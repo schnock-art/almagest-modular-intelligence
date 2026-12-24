@@ -1,0 +1,80 @@
+# Architecture and port contracts
+
+**Design proposal v0.1** · [M1](m1.md) defines the small subset to implement first.
+
+## What crosses a connection?
+
+The unit of exchange is a **typed value**. It carries a description of what the value means and either the data itself or a reference to it. A module can expose several ports, so the same observation can reach different consumers in different forms.
+
+For example, a chart reader might publish the source image, an embedding for retrieval and two measured coordinates with estimated uncertainty. The router can use the embedding to find a specialist. The specialist can request the original image. A numerical solver can use the coordinates without decoding them from text. The three values should share an observation ID so that downstream modules can associate them.
+
+| Concept | Responsibility |
+| --- | --- |
+| Module | Declares versioned inputs and outputs and implements a capability. |
+| Port | Names one input or output and its accepted representation. |
+| Connection | Binds one producer port to one consumer port. Outputs can serve several consumers. |
+| Adapter | A module that converts one declared representation into another. Conversions are directional. |
+| Registry | Describes available modules, ports, adapters and supported versions. |
+| Planner | Checks proposed connections and selects an admissible path. |
+| Runtime | Executes a plan, manages value lifetimes and records what happened. |
+
+A future router can propose which capability to use. The planner still checks each connection. M1 receives an explicit request for a particular solver.
+
+## One interface, several kinds of data
+
+| Family | Example | What the receiver needs to know |
+| --- | --- | --- |
+| Native observation | Image, audio, signal, video | Layout, encoding, sampling or timing, calibration when relevant |
+| Numerical | Longitude, scalar, tensor | Quantity, units, frame, numeric type, shape and relevant observation time |
+| Symbolic | Expression tree | Grammar version, variables, units and allowed operations |
+| Semantic | Retrieval embedding or feature sequence | Encoder revision, preprocessing, layer or pooling, normalisation, dimensions and numeric type |
+| Inference state | Snapshot from a running model | Exact producer, state format, positions, runtime and supported receiver or bridge |
+
+Specify only the fields needed by that representation. A common descriptor format allows independent modules to declare compatibility. It does not imply a universal vector space. A semantic space ID should resolve to an immutable description of the encoder and its processing recipe. Matching vector width alone is insufficient.
+
+Separate the port's **contract** from facts about a particular **value**. A port may require ecliptic longitude in degrees. Two values can satisfy that port individually yet refer to different times. A module declares those cross-input checks as well. Validate actual values against their declarations, including shape, finite numbers and domain limits.
+
+## Connecting modules
+
+1. Check direct compatibility first. A missing required field is an error. Never silently guess a unit, model version or reference frame.
+2. Look for a registered adapter when a direct connection fails. Check that its preconditions hold and its output satisfies the receiving port. If a transformation needs more context, expose the missing input.
+3. Preserve the original value. Record the selected adapter, version, input and output identities and any loss or uncertainty introduced. Unit conversion has ordinary floating point rounding. A learned mapping has an empirical error profile and a limited domain.
+4. Refuse incompatible connections with a structured reason. A learned adapter cannot override an exactness requirement. M1 permits at most one explicit conversion per input.
+5. For later multi-step plans, cap search depth and work, reject cycles within a plan and compare admissible routes using measured task outcomes and total cost. Keep policy decisions reproducible. Iterative reasoning can submit another bounded plan with an explicit stop condition.
+
+## Example of multimodal composition
+
+```mermaid
+flowchart TD
+    A["Chart image"] --> B["Image encoder"]
+    B -->|"Semantic vector"| C["Find a chart reader"]
+    A -->|"Original pixels"| D["Chart reader"]
+    C -->|"Selected capability"| D
+    D -->|"Measured longitudes"| E["Check units, time and frame"]
+    F["Ephemeris for a timestamp"] -->|"Computed longitudes"| E
+    E -->|"Compatible values"| G["Angular separation"]
+    E -->|"Missing context"| H["Explain the mismatch"]
+```
+
+The chart and ephemeris are alternative sources. The chart reader must report uncertainty or abstain when the axis labels are unclear. A precise solver cannot restore precision lost in perception. The M1 fixtures supply measurements directly and isolate the connection logic from perception.
+
+## Execution and memory
+
+For the first executable, plain owned CPU values suffice. Keep storage details out of the solver's mathematical contract. Later, a value may reference an immutable buffer in RAM or VRAM with a recorded owner, lifetime, layout and device. Retain it until all consumers finish, including asynchronous device work. Count every materialisation, device copy and transfer. A pointer valid in one process cannot serve as a remote reference.
+
+The workspace holds intermediate values and their provenance for one task. A composite module can expose a subset of its ports to another AMI instance. Remote execution will also require explicit transport, timeouts, access boundaries and accounting for transferred bytes. Nothing in M1 needs a network listener.
+
+## Sharing meaning and resuming computation
+
+A semantic embedding is useful for retrieval and routing. An inference snapshot lets a compatible receiver resume a computation. They need separate ports and different tests.
+
+For a model handoff, identify the source and target revisions, runtime, direction, supported context length and state components. Use a verified bridge for that pair or fall back to processing the original input when available and allowed. Treat snapshots as sensitive source data and keep their contents out of routine traces. LatentPort is a candidate adapter implementation. It does not define the AMI interface.
+
+## Decisions to revisit
+
+- Measure whether repeated conversions justify multi-step planning or a learned shortcut.
+- Compare a common semantic space with specialised spaces on the same held-out tasks.
+- Introduce hardware scheduling when profiling shows which copies or kernels dominate.
+- Defer the choice of a stable binary interface until two independent implementations need it.
+
+See [the experiments](research.md) for the evidence needed to make these decisions.

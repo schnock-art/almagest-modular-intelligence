@@ -74,4 +74,6 @@ M3.1 development fitting is complete; the [measurement record](m3.1-measurements
 
 The [M3.1.1 review](m3.1.1-review.md) identifies additional abstentions concentrated in nonlinear-shear candidates, investigates exploratory calibration and compares a conditional-normalization wrapper. The [supplementary wraparound design](m3.1.1-wraparound-protocol.md) has not been generated and cannot retroactively satisfy the original selection gate. The [archive](m3.1.1-archive.md) preserves the first-generation artifacts outside Cargo's build directory.
 
+The [M3.1.2 review](m3.1.2-review.md) separates representation accuracy from receiver-level decision reachability and corrects the supplementary design to 32 strata. Its test-only generator and harness remain sealed against production observations pending separate review and authorization. The learned branch of both selected variable-radius nonlinear adapters cannot produce a below-threshold decision with the frozen allowances, though a protected fallback may do so.
+
 How much shared structure should be imposed on independently trained encoders? How should the router trade time against energy when several paths meet the quality requirement? Which capabilities benefit from a learned controller over an explicit plan? Treat these as experiments and keep M1 independent of their answers.

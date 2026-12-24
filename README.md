@@ -12,6 +12,8 @@ For M3.1, avoid the older `m3-bench` and `m3-data validation` commands: they mat
 
 The [M3.1.1 review](docs/m3.1.1-review.md) examines abstention, calibration and an experimental wrapper. First-generation model artifacts are preserved in the local [verified archive](docs/m3.1.1-archive.md); keep a second copy on another physical volume.
 
+[M3.1.2](docs/m3.1.2-review.md) corrects the supplementary protocol and tests a sealed, test-only generator and evaluation harness. It also identifies a receiver-level class-reachability limit for the selected variable-radius nonlinear adapters. Supplementary production data remain ungenerated.
+
 ## Run M3.0.1
 
 ```sh

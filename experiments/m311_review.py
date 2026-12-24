@@ -5,14 +5,15 @@ import pathlib
 from collections import Counter
 
 import m31_train as t
+import m311_verify_archive as verified
 import numpy as np
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "archives" / "m31-2026-12-25"
 ORIGINAL = ARCHIVE / "target-m31"
+manifest,records=verified.verify_archive(ARCHIVE)
 doc = json.loads((ORIGINAL / "development-results.json").read_text(encoding="utf-8"))
-manifest = json.loads((ARCHIVE / "m3.1-selection.json").read_text(encoding="utf-8"))
-records = {r["artifact"]:r for r in doc["results"] if r["status"] == "ok"}
+items={item["artifact"]:item for item in manifest["artifacts"]}
 results = []
 lookup = {"below":1,"at_or_above":0,"abstain":-1}
 for choice in doc["selected"]:
@@ -23,7 +24,7 @@ for choice in doc["selected"]:
     name = pathlib.PureWindowsPath(r["artifact"]).name
     payload = (ORIGINAL/name).read_bytes()
     if hashlib.sha256(payload).hexdigest() != r["sha256"]: raise RuntimeError("artifact hash mismatch")
-    model = json.loads(payload)
+    model = verified.load_bound_model(ARCHIVE,items[r["artifact"]])
     params = []
     for layer in model["layers"]:
         params += [np.array(layer["weights"]).reshape(layer["input"],layer["output"]), np.array(layer["bias"])]
@@ -90,7 +91,9 @@ for a in manifest["artifacts"]:
         linear.setdefault((a["condition"],a["objective"]),[]).append(a["sha256"])
 independence=Counter(len(set(v)) for v in linear.values())
 out={"schema":"ami.m311.diagnostics.v1","role":"selection plus calibration only","exploratory":True,"linear_unique_hashes_per_five_seeds":dict(independence),"results":results}
-(ARCHIVE/"m311-diagnostics.json").write_text(json.dumps(out,indent=2,allow_nan=False),encoding="utf-8")
+output=ROOT/"target"/"m311-diagnostics-reproduction.json"
+output.parent.mkdir(parents=True,exist_ok=True)
+output.write_text(json.dumps(out,indent=2,allow_nan=False),encoding="utf-8")
 totals=Counter()
 for r in results:
     s=r["slices"]["all_labelled"]

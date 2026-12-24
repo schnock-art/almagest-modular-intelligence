@@ -1,0 +1,17 @@
+condition,family,objective,seed,calibration_sum_deg,receiver_permits_below_at_min_uncertainty,receiver_permits_at_or_above_at_min_uncertainty,invalid_source_attempts,invalid_model_given_valid_source,fallback_attempts,positive_labelled,positive_raw_below,positive_raw_at_or_above,positive_raw_abstain,positive_protected_below,positive_protected_at_or_above,positive_protected_abstain,positive_fallback,negative_labelled,negative_raw_below,negative_raw_at_or_above,negative_raw_abstain,negative_protected_below,negative_protected_at_or_above,negative_protected_abstain,negative_fallback,rust_recount_match
+identity__fixed__continuous,linear,cartesian,11,2.0001812916168434e-09,True,True,5,0,0,86,85,0,1,85,0,1,0,72,0,70,2,0,70,2,0,True
+identity__fixed__quantized,linear,cartesian,11,2.000187652726206e-09,True,True,5,0,0,86,32,0,54,32,0,54,0,72,0,30,42,0,30,42,0,True
+identity__variable__continuous,linear,cartesian,11,2.00034747559895e-09,True,True,5,0,0,86,84,0,2,84,0,2,0,72,0,70,2,0,70,2,0,True
+identity__variable__quantized,linear,cartesian,11,2.0002910207533542e-09,True,True,5,0,0,86,23,0,63,23,0,63,0,72,0,30,42,0,30,42,0,True
+independent_rotations__fixed__continuous,linear,cartesian,11,2.0002703471479245e-09,True,True,5,0,0,86,85,0,1,85,0,1,0,72,0,70,2,0,70,2,0,True
+independent_rotations__fixed__quantized,linear,cartesian,11,2.0002051457769545e-09,True,True,5,0,0,86,32,0,54,32,0,54,0,72,0,30,42,0,30,42,0,True
+independent_rotations__variable__continuous,linear,cartesian,11,2.0002854547826612e-09,True,True,5,0,0,86,84,0,2,84,0,2,0,72,0,70,2,0,70,2,0,True
+independent_rotations__variable__quantized,linear,cartesian,11,2.000451638764768e-09,True,True,5,0,0,86,23,0,63,23,0,63,0,72,0,30,42,0,30,42,0,True
+linear_mix__fixed__continuous,linear,cartesian,11,2.000186062448866e-09,True,True,5,0,0,86,85,0,1,85,0,1,0,72,0,70,2,0,70,2,0,True
+linear_mix__fixed__quantized,linear,cartesian,11,2.0001439200993367e-09,True,True,5,0,0,86,32,0,54,32,0,54,0,72,0,30,42,0,30,42,0,True
+linear_mix__variable__continuous,linear,cartesian,11,2.0003530415696425e-09,True,True,5,0,0,86,84,0,2,84,0,2,0,72,0,70,2,0,70,2,0,True
+linear_mix__variable__quantized,linear,cartesian,11,2.0006710970377887e-09,True,True,5,0,0,86,23,0,63,23,0,63,0,72,0,30,42,0,30,42,0,True
+nonlinear_shear__fixed__continuous,relu64x2,cartesian,11,5.982503063744847,True,True,5,0,0,86,19,0,67,19,0,67,0,72,0,30,42,0,30,42,0,True
+nonlinear_shear__fixed__quantized,relu64x2,cartesian,23,4.954099398822722,True,True,5,0,0,86,9,0,77,9,0,77,0,72,0,30,42,0,30,42,0,True
+nonlinear_shear__variable__continuous,relu64x2,cartesian,37,29.66444051522476,False,True,5,0,0,86,0,0,86,0,0,86,0,72,0,28,44,0,28,44,0,True
+nonlinear_shear__variable__quantized,relu64x2,cartesian,11,30.991470549371975,False,True,5,0,0,86,0,0,86,0,0,86,0,72,0,28,44,0,28,44,0,True

@@ -6,7 +6,17 @@ Imagine asking how far apart two planets are in longitude. A chart reader can ex
 
 Almagest Modular Intelligence (AMI) is a research project exploring how specialised modules and their interactions contribute to intelligence at multiple scales. A module can be a function, a neural model, a lookup table, or another AMI instance. Each declares what it accepts and what it produces.
 
-**Status** · M3.0 defines a frozen synthetic geometry experiment and untrained baselines. See the [experiment specification](docs/m3.0.md), [development measurement](docs/m3.0-measurement.md), and [proposed M3.1 protocol](docs/m3.1-protocol.md). No adapter has been trained. Earlier [M2.1](docs/m2.1.md), [M2](docs/m2.md) and [M1](docs/m1.md) interfaces remain available.
+**Status** · M3.0.1 adds invertible representation controls to the frozen M3.0 geometry experiment. See the [refinement](docs/m3.0.1.md), [development measurements](docs/m3.0.1-measurement.md), and [proposed M3.1 protocol](docs/m3.1-protocol.md). No adapter has been trained. Earlier [M3.0](docs/m3.0.md), [M2.1](docs/m2.1.md), [M2](docs/m2.md) and [M1](docs/m1.md) interfaces remain available.
+
+## Run M3.0.1
+
+```sh
+cargo build --release
+target/release/ami m301-contract
+target/release/m301-bench
+```
+
+The benchmark uses development training groups only. Append `.exe` on Windows. Held-out and distribution-shift groups remain reserved.
 
 ## Run M3.0
 

@@ -124,6 +124,7 @@ fn command() -> Result<Value, Error> {
     match args.as_slice() {
         [cmd] if cmd == "list" => Ok(ami::module_descriptions()),
         [cmd] if cmd == "m3-contract" => Ok(ami::m3::contracts()),
+        [cmd] if cmd == "m301-contract" => Ok(ami::m301::contracts()),
         [cmd,path] if cmd == "m3-scene" => {
             let text=fs::read_to_string(path).map_err(|e|fail("file_error",e.to_string()))?;
             let spec:ami::m3::SceneSpec=serde_json::from_str(&text).map_err(|e|fail("invalid_json",e.to_string()))?;

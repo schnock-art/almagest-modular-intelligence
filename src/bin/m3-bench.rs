@@ -225,7 +225,14 @@ fn execute(
             0 => {
                 for input in inputs {
                     if let Some(v) = m3::adapt(black_box(input), route, index) {
-                        checksum = checksum.wrapping_add(black_box(v.cos_sin[0][0].to_bits()));
+                        for value in v
+                            .cos_sin
+                            .into_iter()
+                            .flatten()
+                            .chain(v.angle_uncertainty_deg)
+                        {
+                            checksum = checksum.wrapping_add(black_box(value.to_bits()));
+                        }
                     }
                 }
             }

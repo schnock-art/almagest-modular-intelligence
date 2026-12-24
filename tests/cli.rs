@@ -118,3 +118,17 @@ fn m3_contract_and_sealed_splits() {
     let error: serde_json::Value = serde_json::from_slice(&output.stderr).unwrap();
     assert_eq!(error["code"], "reserved_split");
 }
+
+#[test]
+fn m301_contract_hides_parameters_from_candidate_input() {
+    let output = Command::new(env!("CARGO_BIN_EXE_ami"))
+        .arg("m301-contract")
+        .output()
+        .unwrap();
+    assert!(output.status.success());
+    let value: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(
+        value["candidate_input"]["contains_transform_parameters"],
+        false
+    );
+}

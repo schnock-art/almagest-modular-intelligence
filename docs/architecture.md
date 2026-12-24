@@ -72,6 +72,10 @@ For a model handoff, identify the source and target revisions, runtime, directio
 
 ## Decisions to revisit
 
+### M3.0.1 representation control
+
+The frozen M3.0 source and receiver remain unchanged. A separate, versioned [M3.0.1 representation layer](m3.0.1.md) supplies invertible identity, per-pointer rotation, cross-pointer linear mixing and bounded nonlinear shear controls. Candidate inputs contain only four transformed f64 coordinates; source uncertainty and inverse routing remain outside that input. Because the implementation is public, excluding parameters from the candidate interface is a procedural experimental control, not a secrecy guarantee. The known inverse is a privileged analytical baseline. The previous M3.0 adapter-only timing consumed an incomplete result; the corrected harness and [new measurements](m3.0.1-measurement.md) consume all feature and uncertainty outputs.
+
 ### M3.0 frozen experiment endpoints
 
 The [M3.0 experiment](m3.0.md) freezes its synthetic geometry source, ordered Cartesian observation, directional-feature receiver and uncertainty rules separately from the evolving general registry. Endpoint revisions and source fingerprints are recorded in its [development measurement](m3.0-measurement.md). The receiver's type contains only features and uncertainty, never scene labels, group IDs, radii or other ground truth. The reference angle route reuses M2.1's Cartesian orientation primitive and the receiver reuses M2's interval classifier. This is a controlled source simulation, not an image reader; actual image rendering and perception would introduce another information-loss boundary.

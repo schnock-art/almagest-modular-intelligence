@@ -123,6 +123,20 @@ fn command() -> Result<Value, Error> {
     let registry = Registry::default();
     match args.as_slice() {
         [cmd] if cmd == "list" => Ok(ami::module_descriptions()),
+        [cmd] if cmd == "m3-contract" => Ok(ami::m3::contracts()),
+        [cmd,path] if cmd == "m3-scene" => {
+            let text=fs::read_to_string(path).map_err(|e|fail("file_error",e.to_string()))?;
+            let spec:ami::m3::SceneSpec=serde_json::from_str(&text).map_err(|e|fail("invalid_json",e.to_string()))?;
+            let scene=ami::m3::scene_from_spec(spec).map_err(|_|fail("invalid_scene","Expected finite, in-frame scene parameters and bounded noise.".into()))?;
+            Ok(json!({"continuous":ami::m3::source(&scene,ami::m3::InputMode::Continuous),"quantized":ami::m3::source(&scene,ami::m3::InputMode::Quantized),"scene":scene}))
+        }
+        [cmd, split, mode] if cmd == "m3-data" => {
+            let split=match split.as_str() { "train"=>ami::m3::Split::Train,"validation"=>ami::m3::Split::Validation,"held-out"=>ami::m3::Split::HeldOut,"shift"=>ami::m3::Split::Shift,_=>return Err(fail("invalid_split",format!("Expected train or validation, received {split}."))) };
+            let mode=match mode.as_str() { "fixed"=>ami::m3::RadiusMode::Fixed,"variable"=>ami::m3::RadiusMode::Variable,_=>return Err(fail("invalid_radius_mode",format!("Expected fixed or variable, received {mode}."))) };
+            let data=ami::m3::generate_development(split,mode).map_err(|_| fail("reserved_split","Held-out and shift groups are sealed until candidate selection.".into()))?;
+            let rows:Vec<_>=data.iter().map(|scene| json!({"scene":scene,"continuous":ami::m3::source(scene,ami::m3::InputMode::Continuous),"quantized":ami::m3::source(scene,ami::m3::InputMode::Quantized)})).collect();
+            Ok(json!({"dataset":ami::m3::DATASET_REVISION,"split":split,"radius_mode":mode,"rows":rows}))
+        }
         [cmd, path] if cmd == "m21-run" || cmd == "m21-fov" => {
             let s=fs::read_to_string(path).map_err(|e| fail("file_error", format!("Expected a readable request file; received {e}.")))?;
             let error = |e| { let code=serde_json::to_value(e).expect("serializable error"); fail(code.as_str().unwrap_or("pipeline_error"),format!("M2.1 request rejected: {code}.")) };

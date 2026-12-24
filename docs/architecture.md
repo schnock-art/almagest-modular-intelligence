@@ -72,6 +72,10 @@ For a model handoff, identify the source and target revisions, runtime, directio
 
 ## Decisions to revisit
 
+### M3.0 frozen experiment endpoints
+
+The [M3.0 experiment](m3.0.md) freezes its synthetic geometry source, ordered Cartesian observation, directional-feature receiver and uncertainty rules separately from the evolving general registry. Endpoint revisions and source fingerprints are recorded in its [development measurement](m3.0-measurement.md). The receiver's type contains only features and uncertainty, never scene labels, group IDs, radii or other ground truth. The reference angle route reuses M2.1's Cartesian orientation primitive and the receiver reuses M2's interval classifier. This is a controlled source simulation, not an image reader; actual image rendering and perception would introduce another information-loss boundary.
+
 ### M2.1 representation, trust and composition
 
 `Representation` is a versioned machine-readable identity shared by the M1 adapter planner, M2 catalog and M2.1 composition. `ami list` also exposes structured descriptors for quantity, unit, frame, arity and uncertainty requirements; the existing descriptive M2 strings remain for human readers and are not used as compatibility rules. The original M1 request and adapter API still use string fields at the boundary, which are decoded into identities before routing. This shares semantics without forcing the mutable M1 registry and immutable M2 executable catalog into a premature common plugin framework.

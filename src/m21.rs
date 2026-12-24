@@ -537,6 +537,14 @@ pub struct VectorInput {
     /// Caller-supplied angular uncertainty of the vector direction in degrees.
     pub direction_uncertainty: Uncertainty,
 }
+/// Cartesian y-up orientation in radians for finite, nonzero coordinates.
+pub fn cartesian_angle_rad(x: f64, y: f64) -> Option<f64> {
+    if !x.is_finite() || !y.is_finite() || (x == 0.0 && y == 0.0) {
+        None
+    } else {
+        Some(y.atan2(x))
+    }
+}
 pub fn orientation(v: &VectorInput) -> Result<TrustedAngle<'_>, Error> {
     if v.observation_id.is_empty() {
         return Err(Error::InvalidIdentity);
@@ -553,7 +561,10 @@ pub fn orientation(v: &VectorInput) -> Result<TrustedAngle<'_>, Error> {
     if !v.x.is_finite() || !v.y.is_finite() || (v.x == 0.0 && v.y == 0.0) {
         return Err(Error::InvalidVector);
     }
-    let value = v.y.atan2(v.x).to_degrees().rem_euclid(360.0);
+    let value = cartesian_angle_rad(v.x, v.y)
+        .ok_or(Error::InvalidVector)?
+        .to_degrees()
+        .rem_euclid(360.0);
     // Tiny negative angles can round to 360 in rem_euclid.
     let value = if value == 360.0 { 0.0 } else { value };
     Ok(TrustedAngle {

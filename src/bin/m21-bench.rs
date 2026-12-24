@@ -249,7 +249,7 @@ fn main() {
             "batch_analytic",
             "batch_forced_fallback",
         ];
-        let paths:Vec<_>=(0..6).map(|i| { let mut s=samples[i].clone(); s.sort_by(f64::total_cmp); let median=s[3]; let successes=if i==0 { inputs.len() as u64 } else { let q=if i==1||i==2 { 0 } else if i==3 { 1 } else if i==4 { 2 } else { 3 }; quality[q]["decided"].as_u64().unwrap() }; json!({"path":names[i],"checksum":checksums[i],"median_ns_per_observation":median,"min_ns_per_observation":s[0],"max_ns_per_observation":s[6],"samples_ns_per_observation":samples[i],"throughput_observations_per_second":1e9/median,"ns_per_successful_decision":if successes==0 { None } else { Some(median*inputs.len() as f64/successes as f64) },"allocations":allocation[i]}) }).collect();
+        let paths:Vec<_>=(0..6).map(|i| { let mut s=samples[i].clone(); s.sort_by(f64::total_cmp); let median=s[3]; let successes=if i==0 { inputs.len() as u64 } else { let q=if i==1||i==2 { 0 } else if i==3 { 1 } else if i==4 { 2 } else { 3 }; quality[q]["decided"].as_u64().unwrap() - quality[q]["incorrect"].as_u64().unwrap() }; json!({"path":names[i],"checksum":checksums[i],"median_ns_per_observation":median,"min_ns_per_observation":s[0],"max_ns_per_observation":s[6],"samples_ns_per_observation":samples[i],"throughput_observations_per_second":1e9/median,"ns_per_successful_decision":if successes==0 { None } else { Some(median*inputs.len() as f64/successes as f64) },"allocations":allocation[i]}) }).collect();
         reports.push(
             json!({"batch_size":batch_size,"observations_per_sample":inputs.len(),"output_setup_ns":output_setup_ns,"output_allocations":{"calls":output_allocations.0,"bytes":output_allocations.1},"paths":paths}),
         );

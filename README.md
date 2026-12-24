@@ -6,7 +6,19 @@ Imagine asking how far apart two planets are in longitude. A chart reader can ex
 
 Almagest Modular Intelligence (AMI) is a research project exploring how specialised modules and their interactions contribute to intelligence at multiple scales. A module can be a function, a neural model, a lookup table, or another AMI instance. Each declares what it accepts and what it produces.
 
-**Status** · M2.1 adds bounded adaptive precision, structured representation descriptions and Cartesian orientation composition. See the [M2.1 contract](docs/m2.1.md) and [measurement record](docs/m2.1-measurement.md), the [M2 contract](docs/m2.md) and [record](docs/m2-measurement.md), and the original [M1](docs/m1-measurement.md) and [M1.1](docs/m1.1-measurement.md) records.
+**Status** · M3.0 defines a frozen synthetic geometry experiment and untrained baselines. See the [experiment specification](docs/m3.0.md), [development measurement](docs/m3.0-measurement.md), and [proposed M3.1 protocol](docs/m3.1-protocol.md). No adapter has been trained. Earlier [M2.1](docs/m2.1.md), [M2](docs/m2.md) and [M1](docs/m1.md) interfaces remain available.
+
+## Run M3.0
+
+```sh
+cargo build --release
+target/release/ami m3-contract
+target/release/ami m3-scene fixtures/m3-collision.json
+target/release/ami m3-data train fixed
+target/release/m3-bench
+```
+
+The data command emits a large JSON object containing ground truth and both source representations. Keep ground truth and identity out of adapter inputs. Only development train and validation groups are accessible; held-out and shift groups remain reserved. On Windows use the `.exe` suffix.
 
 ## Run M2.1
 

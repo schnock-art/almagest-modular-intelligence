@@ -101,3 +101,20 @@ fn m21_cli_fallback_and_field_of_view() {
     let r: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
     assert_eq!(r["decision"], "below");
 }
+
+#[test]
+fn m3_contract_and_sealed_splits() {
+    let exe = env!("CARGO_BIN_EXE_ami");
+    let output = Command::new(exe).arg("m3-contract").output().unwrap();
+    assert!(output.status.success());
+    let value: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(value["receiver"]["hidden_ground_truth_access"], false);
+    let output = Command::new(exe)
+        .args(["m3-data", "held-out", "fixed"])
+        .output()
+        .unwrap();
+    assert!(!output.status.success());
+    assert!(output.stdout.is_empty());
+    let error: serde_json::Value = serde_json::from_slice(&output.stderr).unwrap();
+    assert_eq!(error["code"], "reserved_split");
+}

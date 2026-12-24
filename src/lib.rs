@@ -3,6 +3,7 @@ pub mod m2;
 pub mod m21;
 pub mod m3;
 pub mod m301;
+pub mod m311;
 pub mod m31_data;
 pub mod m31_model;
 

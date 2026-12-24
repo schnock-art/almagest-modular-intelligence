@@ -10,6 +10,8 @@ Almagest Modular Intelligence (AMI) is a research project exploring how speciali
 
 For M3.1, avoid the older `m3-bench` and `m3-data validation` commands: they materialize the entire validation split, including the sealed audit role. The M3.1 role-scoped exporter is described in the measurement record.
 
+The [M3.1.1 review](docs/m3.1.1-review.md) examines abstention, calibration and an experimental wrapper. First-generation model artifacts are preserved in the local [verified archive](docs/m3.1.1-archive.md); keep a second copy on another physical volume.
+
 ## Run M3.0.1
 
 ```sh

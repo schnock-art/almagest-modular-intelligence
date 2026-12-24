@@ -186,11 +186,11 @@ impl Artifact {
                 for (i, &value_in) in a.iter().enumerate().take(layer.input) {
                     value += value_in * layer.weights[i * layer.output + j];
                 }
-                if layer_no + 1 < self.layers.len() {
-                    value = value.max(0.0);
-                }
                 if !value.is_finite() {
                     return Err(Error::InvalidInput);
+                }
+                if layer_no + 1 < self.layers.len() {
+                    value = value.max(0.0);
                 }
                 *output = value;
             }

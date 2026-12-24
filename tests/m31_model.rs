@@ -44,6 +44,13 @@ fn neural_relu_and_finite_validation() {
     assert_eq!(a.parameter_count(), 4740);
     assert_eq!(a.infer([0.0; 4]).unwrap(), [1.0; 4]);
     assert_eq!(a.infer([f64::NAN, 0.0, 0.0, 0.0]), Err(Error::InvalidInput));
+    let mut overflow = a.clone();
+    overflow.layers[0].weights[0] = 2.0;
+    overflow.layers[0].weights[64] = -2.0;
+    assert_eq!(
+        overflow.infer([f64::MAX, f64::MAX, 0.0, 0.0]),
+        Err(Error::InvalidInput)
+    );
 }
 
 #[test]

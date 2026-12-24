@@ -14890,7 +14890,7 @@
   ],
   "data_sha256": {
     "development-results.json": "f34c582d4b12b276dcfec89fbd853f0b00f1f7bda6e7c5eb415955dffc1aceb4",
-    "rust-benchmark.json": "958097bce1e342a89b28cc9538c1718e633057cf8d68c6375e182390debc9081"
+    "rust-benchmark.json": "1d8eaa00663d7801a0ae2491918266ed6cb323a13cae665067e4742fed37ccee"
   },
   "source_sha256": {
     "build.rs": "f94cc1fefe02f75a13c5ddb3ca5c70afa6009da86f71c90f4df1e88180c87bcd",
@@ -14899,7 +14899,7 @@
     "src/m3.rs": "dc340ec6aa0ca1807d3a73990461ec51007f6ab115fe846f794000a01ce6ac58",
     "src/m301.rs": "e9435df6ba5986e9530701b1c079df65b4d986078c3822531e751a8e43db58b4",
     "src/m31_data.rs": "48995774fb701c3a6c98e204163a9ca8ba68a821c8bbe366e9e51d952afeffb7",
-    "src/m31_model.rs": "0a9a6a3d446ec7354e977ab70ad77b76079b328b5e9420fa5a596a1c66a8c625",
+    "src/m31_model.rs": "471612dfc33c6d987ac7ffed9b92328c5f3fa8f567b66daa9688447d4fa99997",
     "src/bin/m31-infer.rs": "b2bfb1db738f697d610d476675063c9a4fd9d70889821ef1b9f5ac747164a6ad",
     "src/bin/m31-bench.rs": "f902eebb7194c9c8db3c40d26f2abd80011bc69e68dd040088e33c72e43d1b8b",
     "experiments/m31_train.py": "8b8ef5cb24232d0a89dcc5efaa15a7414e82f8280a768cd63fd20fb763db4a14",

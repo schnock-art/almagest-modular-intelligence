@@ -72,6 +72,14 @@ For a model handoff, identify the source and target revisions, runtime, directio
 
 ## Decisions to revisit
 
+### M1 review and implementation boundaries
+
+- A reusable plan must bind the representations and registry it was built against. M1 stores kind, unit and frame for each input and a snapshot of the registry internally; execution rejects changes. Time and numeric domain are checked on every execution, including the cross-input time equality. The plan is opaque to library callers and its JSON is for inspection, not deserialization or execution.
+- A registry declaration alone cannot provide an implementation. M1 only executes the built-in `turn_to_deg.v1` adapter, rejects unknown implementation IDs during planning, and rejects multiple matching declarations. Future dynamically loaded implementations need versioned contracts and a verifiable binding between declaration and implementation.
+- Equal dimensions do not establish semantic compatibility. M1's minimal descriptor comparison requires equal space IDs and dimensions; future semantic contracts need the immutable encoder and preprocessing descriptions described above. Likewise, a shared time string is only an opaque identity in M1, not evidence of a shared time scale or physical epoch.
+- The largest representable turn below one can round to 360 degrees when multiplied. The adapter clamps this rounding result to the largest f64 below 360, preserving the declared half-open output domain with ordinary floating-point error. Invalid source values are never wrapped.
+- The benchmark includes owned request construction on every path. Its difference between paths is useful for this small workload, but it does not isolate conversion, validation, allocation, or solver costs. Profile representative workloads before introducing caches, richer search, or a different runtime.
+
 - Measure whether repeated conversions justify multi-step planning or a learned shortcut.
 - Compare a common semantic space with specialised spaces on the same held-out tasks.
 - Introduce hardware scheduling when profiling shows which copies or kernels dominate.

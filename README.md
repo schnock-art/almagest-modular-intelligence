@@ -6,7 +6,22 @@ Imagine asking how far apart two planets are in longitude. A chart reader can ex
 
 Almagest Modular Intelligence (AMI) is a research project exploring how specialised modules and their interactions contribute to intelligence at multiple scales. A module can be a function, a neural model, a lookup table, or another AMI instance. Each declares what it accepts and what it produces.
 
-**Status** · Design and implementation briefs. The first executable milestone is M1. No runtime or benchmark results ship in this repository yet.
+**Status** · M1 CPU reference implementation, CLI, synthetic fixtures and tests are available. See the [run record](docs/m1-measurement.md) for one measured result and its limitations.
+
+## Run M1
+
+Install a Rust toolchain, then run from the repository root (on Windows use `ami.exe`):
+
+```sh
+cargo build --release
+target/release/ami list
+target/release/ami plan fixtures/converted.json
+target/release/ami run fixtures/converted.json
+target/release/ami run fixtures/frame-mismatch.json
+target/release/ami bench --iterations 100000
+```
+
+The failure example exits nonzero and writes a JSON error to stderr. Run `cargo test --all-targets` for acceptance tests.
 
 ## Start here
 

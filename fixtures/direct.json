@@ -1,0 +1,20 @@
+{
+    "schema":  "ami.request.v1",
+    "target":  "angular_separation.v1",
+    "inputs":  {
+                   "a":  {
+                             "kind":  "longitude.v1",
+                             "unit":  "deg",
+                             "frame":  "geocentric_ecliptic_of_date",
+                             "time":  "2027-01-01T00:00:00Z",
+                             "value":  359.0
+                         },
+                   "b":  {
+                             "kind":  "longitude.v1",
+                             "unit":  "deg",
+                             "frame":  "geocentric_ecliptic_of_date",
+                             "time":  "2027-01-01T00:00:00Z",
+                             "value":  1
+                         }
+               }
+}

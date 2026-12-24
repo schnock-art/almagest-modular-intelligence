@@ -6,7 +6,7 @@ Imagine asking how far apart two planets are in longitude. A chart reader can ex
 
 Almagest Modular Intelligence (AMI) is a research project exploring how specialised modules and their interactions contribute to intelligence at multiple scales. A module can be a function, a neural model, a lookup table, or another AMI instance. Each declares what it accepts and what it produces.
 
-**Status** · M1 CPU reference implementation, CLI, synthetic fixtures and tests are available. See the [run record](docs/m1-measurement.md) for one measured result and its limitations.
+**Status** · M1 CPU reference implementation, CLI, synthetic fixtures and tests are available. See the [original run record](docs/m1-measurement.md) and [M1.1 comparison](docs/m1.1-measurement.md) for measured results and limitations.
 
 ## Run M1
 

@@ -26,3 +26,40 @@ fn cli_success_and_failure_streams() {
         assert_eq!(error["code"], code);
     }
 }
+
+#[test]
+fn list_uses_library_catalog() {
+    let output = Command::new(env!("CARGO_BIN_EXE_ami"))
+        .arg("list")
+        .output()
+        .unwrap();
+    assert!(output.status.success());
+    let value: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(value, ami::module_descriptions());
+}
+
+#[test]
+fn benchmark_reports_and_checks_each_batch() {
+    let output = Command::new(env!("CARGO_BIN_EXE_ami"))
+        .args(["bench", "--iterations", "25"])
+        .output()
+        .unwrap();
+    assert!(output.status.success());
+    let value: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    let paths = value["paths"].as_array().unwrap();
+    assert_eq!(paths.len(), 6);
+    let expected = paths[0]["checksum"].as_f64().unwrap();
+    for path in paths {
+        let checks = path["batch_checksums"].as_array().unwrap();
+        assert_eq!(checks.len(), 20);
+        assert!(
+            checks
+                .iter()
+                .all(|v| (v.as_f64().unwrap() - expected).abs() <= 1e-8)
+        );
+        let minimum = path["min_ns_per_pair"].as_f64().unwrap();
+        let p95 = path["p95_ns_per_pair"].as_f64().unwrap();
+        let maximum = path["max_ns_per_pair"].as_f64().unwrap();
+        assert!(minimum <= p95 && p95 <= maximum);
+    }
+}

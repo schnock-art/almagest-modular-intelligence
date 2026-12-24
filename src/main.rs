@@ -35,55 +35,72 @@ fn bench(n: usize) -> Result<Value, Error> {
     }
     let registry = Registry::default();
     let p = ami::plan(&example(0), &registry)?;
+    let requests: Vec<_> = (0..n).map(example).collect();
     let run = |path: usize, count: usize| -> Result<f64, Error> {
         let mut sum = 0.0;
+        // Constructed paths deliberately do not traverse the prebuilt request array.
+        #[allow(clippy::needless_range_loop)]
         for i in 0..count {
-            let r = black_box(example(i));
-            let value = match path {
+            let constructed;
+            let r = if path < 3 {
+                constructed = example(i);
+                black_box(&constructed)
+            } else {
+                black_box(&requests[i])
+            };
+            let value = match path % 3 {
                 0 => {
                     let d = (r.inputs.a.value - r.inputs.b.value * 360.0).abs();
                     d.min(360.0 - d)
                 }
-                1 => ami::execute(&r, &p, &registry)?.value,
-                _ => ami::run(&r, &registry)?.result.value,
+                1 => ami::execute(r, &p, &registry)?.value,
+                _ => ami::run(r, &registry)?.result.value,
             };
             sum += black_box(value);
         }
         Ok(black_box(sum))
     };
-    for path in 0..3 {
+    for path in 0..6 {
         run(path, n.min(1000))?;
     }
-    let mut times = [Vec::new(), Vec::new(), Vec::new()];
-    let mut checks = [0.0; 3];
-    for batch in 0..5 {
-        for j in 0..3 {
-            let path = (j + batch) % 3;
+    let expected = run(3, n)?;
+    let mut times: [Vec<f64>; 6] = Default::default();
+    let mut checks: [Vec<f64>; 6] = Default::default();
+    for batch in 0..20 {
+        for j in 0..6 {
+            let path = (j + batch) % 6;
             let start = Instant::now();
             let sum = run(path, n)?;
             times[path].push(start.elapsed().as_secs_f64() * 1e9 / n as f64);
-            checks[path] = sum;
+            if !sum.is_finite() || (sum - expected).abs() > 1e-8 {
+                return Err(fail(
+                    "benchmark_mismatch",
+                    format!(
+                        "Expected checksum {expected}, received {sum} for path {path}, batch {batch}."
+                    ),
+                ));
+            }
+            checks[path].push(sum);
         }
     }
-    if (checks[0] - checks[1]).abs() > 1e-8 || (checks[0] - checks[2]).abs() > 1e-8 {
-        return Err(fail(
-            "benchmark_mismatch",
-            format!("Expected equal checksums, received {checks:?}."),
-        ));
-    }
-    let names = ["inline", "reused_plan", "planning_and_execution"];
-    let paths: Vec<_> = (0..3).map(|i| { let mut sorted = times[i].clone(); sorted.sort_by(f64::total_cmp); json!({"path":names[i], "median_ns_per_pair":sorted[2], "range_ns_per_pair":[sorted[0],sorted[4]], "batch_ns_per_pair":times[i], "checksum":checks[i]}) }).collect();
+    let names = [
+        "inline",
+        "reused_plan",
+        "planning_and_execution",
+        "inline_preconstructed",
+        "reused_plan_preconstructed",
+        "planning_and_execution_preconstructed",
+    ];
+    let paths: Vec<_> = (0..6).map(|i| { let mut sorted = times[i].clone(); sorted.sort_by(f64::total_cmp); json!({"path":names[i], "median_ns_per_pair":(sorted[9] + sorted[10])/2.0, "min_ns_per_pair":sorted[0], "max_ns_per_pair":sorted[19], "p95_ns_per_pair":sorted[18], "range_ns_per_pair":[sorted[0],sorted[19]], "batch_ns_per_pair":times[i], "checksum":expected, "batch_checksums":checks[i]}) }).collect();
     Ok(
-        json!({"iterations_per_batch": n, "batches":5, "sequence":"a=(i*37 mod 36000)/100 degrees; b=(i*73 mod 10000)/10000 turns", "includes":"request construction and kernel; excludes JSON, file access and process startup", "paths":paths, "energy_joules":null, "energy_reason":"No energy meter available."}),
+        json!({"iterations_per_batch": n, "batches":20, "sequence":"a=(i*37 mod 36000)/100 degrees; b=(i*73 mod 10000)/10000 turns", "includes":"paths without _preconstructed include request construction; all exclude JSON, file access and process startup", "percentile":"nearest rank p95 of batch means", "paths":paths, "energy_joules":null, "energy_reason":"No energy meter available."}),
     )
 }
 fn command() -> Result<Value, Error> {
     let args: Vec<String> = env::args().skip(1).collect();
     let registry = Registry::default();
     match args.as_slice() {
-        [cmd] if cmd == "list" => Ok(
-            json!({"modules":[{"id":SOLVER,"inputs":{"a":{"kind":"longitude.v1","unit":"deg","frame":FRAME},"b":{"kind":"longitude.v1","unit":"deg","frame":FRAME}},"output":{"kind":"angular_distance.v1","unit":"deg"},"cross_input":"nonempty identical time"},{"id":"turn_to_deg.v1","input":{"kind":"longitude.v1","unit":"turn","frame":FRAME},"output":{"kind":"longitude.v1","unit":"deg","frame":FRAME},"preserves":["kind","frame","time"]}]}),
-        ),
+        [cmd] if cmd == "list" => Ok(ami::module_descriptions()),
         [cmd, path] if cmd == "plan" || cmd == "run" => {
             let s = fs::read_to_string(path).map_err(|e| {
                 fail(

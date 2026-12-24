@@ -147,3 +147,46 @@ fn deterministic_sweep_and_symmetry() {
         std::mem::swap(&mut r.inputs.a, &mut r.inputs.b);
     }
 }
+
+#[test]
+fn registry_binding_tracks_effective_routes() {
+    let r = fixture();
+    let registry = Registry::default();
+    let p = ami::plan(&r, &registry).unwrap();
+    assert!(ami::execute(&r, &p, &registry.clone()).is_ok());
+    let mut changed = registry.clone();
+    changed.adapters.push(Adapter {
+        id: "unrelated.v1".into(),
+        from_unit: "other".into(),
+        to_unit: "deg".into(),
+    });
+    assert!(ami::execute(&r, &p, &changed).is_ok());
+    changed.adapters.push(registry.adapters[0].clone());
+    assert_eq!(
+        ami::execute(&r, &p, &changed).unwrap_err().code,
+        "stale_plan"
+    );
+    changed = registry.clone();
+    changed.adapters[0].id = "changed.v1".into();
+    assert_eq!(
+        ami::execute(&r, &p, &changed).unwrap_err().code,
+        "stale_plan"
+    );
+    changed = registry.clone();
+    changed.adapters[0].to_unit = "other".into();
+    assert_eq!(
+        ami::execute(&r, &p, &changed).unwrap_err().code,
+        "stale_plan"
+    );
+}
+
+#[test]
+fn nearest_turn_below_one_produces_nearest_degree_below_360() {
+    let turn = 1.0_f64.next_down();
+    assert_eq!((turn * 360.0).to_bits(), 360.0_f64.next_down().to_bits());
+    let mut r = fixture();
+    r.inputs.a.value = 0.0;
+    r.inputs.b.value = turn;
+    let result = ami::run(&r, &Registry::default()).unwrap().result.value;
+    assert_eq!(result.to_bits(), (360.0 - 360.0_f64.next_down()).to_bits());
+}

@@ -2,6 +2,19 @@ use serde::{Deserialize, Serialize};
 
 pub const FRAME: &str = "geocentric_ecliptic_of_date";
 pub const SOLVER: &str = "angular_separation.v1";
+const LONGITUDE: &str = "longitude.v1";
+const DISTANCE: &str = "angular_distance.v1";
+const DEGREES: &str = "deg";
+const TURNS: &str = "turn";
+const ADAPTER: &str = "turn_to_deg.v1";
+
+/// Descriptions of the bounded catalog used by the planner and executor.
+pub fn module_descriptions() -> serde_json::Value {
+    serde_json::json!({"modules":[
+        {"id":SOLVER,"inputs":{"a":{"kind":LONGITUDE,"unit":DEGREES,"frame":FRAME},"b":{"kind":LONGITUDE,"unit":DEGREES,"frame":FRAME}},"output":{"kind":DISTANCE,"unit":DEGREES},"cross_input":"nonempty identical time"},
+        {"id":ADAPTER,"input":{"kind":LONGITUDE,"unit":TURNS,"frame":FRAME},"output":{"kind":LONGITUDE,"unit":DEGREES,"frame":FRAME},"preserves":["kind","frame","time"]}
+    ]})
+}
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -44,35 +57,17 @@ fn error(code: &str, port: Option<&str>, expected: &str, received: &str) -> Erro
     }
 }
 
-#[derive(Clone, Debug, PartialEq, Eq)]
-struct Signature {
-    kind: String,
-    unit: String,
-    frame: String,
-}
-impl From<&Observation> for Signature {
-    fn from(v: &Observation) -> Self {
-        Self {
-            kind: v.kind.clone(),
-            unit: v.unit.clone(),
-            frame: v.frame.clone(),
-        }
-    }
-}
-
 #[derive(Clone, Debug, Serialize, PartialEq, Eq)]
 pub struct PlanInput {
-    port: String,
-    adapter: Option<String>,
+    port: &'static str,
+    adapter: Option<&'static str>,
 }
 #[derive(Clone, Debug, Serialize)]
 pub struct Plan {
-    target: String,
-    inputs: Vec<PlanInput>,
+    target: &'static str,
+    inputs: [PlanInput; 2],
     #[serde(skip)]
-    signatures: [Signature; 2],
-    #[serde(skip)]
-    registry: Registry,
+    units: [&'static str; 2],
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize)]
@@ -89,17 +84,17 @@ impl Default for Registry {
     fn default() -> Self {
         Self {
             adapters: vec![Adapter {
-                id: "turn_to_deg.v1".into(),
-                from_unit: "turn".into(),
-                to_unit: "deg".into(),
+                id: ADAPTER.into(),
+                from_unit: TURNS.into(),
+                to_unit: DEGREES.into(),
             }],
         }
     }
 }
 
 fn validate(v: &Observation, port: &str) -> Result<(), Error> {
-    if v.kind != "longitude.v1" {
-        return Err(error("kind_mismatch", Some(port), "longitude.v1", &v.kind));
+    if v.kind != LONGITUDE {
+        return Err(error("kind_mismatch", Some(port), LONGITUDE, &v.kind));
     }
     if v.frame != FRAME {
         return Err(error("frame_mismatch", Some(port), FRAME, &v.frame));
@@ -112,17 +107,20 @@ fn validate(v: &Observation, port: &str) -> Result<(), Error> {
             "an empty time",
         ));
     }
-    let limit = match v.unit.as_str() {
-        "deg" => 360.0,
-        "turn" => 1.0,
-        _ => return Err(error("unit_mismatch", Some(port), "deg or turn", &v.unit)),
+    validate_value(v.value, &v.unit, port)
+}
+fn validate_value(value: f64, unit: &str, port: &str) -> Result<(), Error> {
+    let limit = match unit {
+        DEGREES => 360.0,
+        TURNS => 1.0,
+        _ => return Err(error("unit_mismatch", Some(port), "deg or turn", unit)),
     };
-    if !v.value.is_finite() || v.value < 0.0 || v.value >= limit {
+    if !value.is_finite() || value < 0.0 || value >= limit {
         return Err(error(
             "invalid_value",
             Some(port),
             &format!("a finite value in [0, {limit})"),
-            &v.value.to_string(),
+            &value.to_string(),
         ));
     }
     Ok(())
@@ -151,56 +149,54 @@ fn validate_request(r: &Request) -> Result<(), Error> {
     }
     Ok(())
 }
+fn route(unit: &str, port: &str, registry: &Registry) -> Result<Option<&'static str>, Error> {
+    if unit == DEGREES {
+        return Ok(None);
+    }
+    let mut matches = registry
+        .adapters
+        .iter()
+        .filter(|a| a.from_unit == unit && a.to_unit == DEGREES);
+    let first = matches.next();
+    if matches.next().is_some() {
+        return Err(error(
+            "ambiguous_adapter",
+            Some(port),
+            "one applicable adapter",
+            "multiple adapters",
+        ));
+    }
+    match first {
+        None => Err(error(
+            "no_adapter",
+            Some(port),
+            "one applicable adapter",
+            "zero adapters",
+        )),
+        Some(a) if a.id == ADAPTER => Ok(Some(ADAPTER)),
+        Some(a) => Err(error("unknown_adapter", Some(port), ADAPTER, &a.id)),
+    }
+}
+
 pub fn plan(r: &Request, registry: &Registry) -> Result<Plan, Error> {
     validate_request(r)?;
-    let mut inputs = Vec::new();
-    for (port, value) in [("a", &r.inputs.a), ("b", &r.inputs.b)] {
-        let adapter = if value.unit == "deg" {
-            None
+    let entry = |port, value: &Observation| -> Result<PlanInput, Error> {
+        Ok(PlanInput {
+            port,
+            adapter: route(&value.unit, port, registry)?,
+        })
+    };
+    let unit = |value: &Observation| {
+        if value.unit == DEGREES {
+            DEGREES
         } else {
-            let matches: Vec<_> = registry
-                .adapters
-                .iter()
-                .filter(|a| a.from_unit == value.unit && a.to_unit == "deg")
-                .collect();
-            match matches.as_slice() {
-                [] => {
-                    return Err(error(
-                        "no_adapter",
-                        Some(port),
-                        "one applicable adapter",
-                        "zero adapters",
-                    ));
-                }
-                [a] if a.id == "turn_to_deg.v1" => Some(a.id.clone()),
-                [a] => {
-                    return Err(error(
-                        "unknown_adapter",
-                        Some(port),
-                        "turn_to_deg.v1",
-                        &a.id,
-                    ));
-                }
-                _ => {
-                    return Err(error(
-                        "ambiguous_adapter",
-                        Some(port),
-                        "one applicable adapter",
-                        "multiple adapters",
-                    ));
-                }
-            }
-        };
-        inputs.push(PlanInput {
-            port: port.into(),
-            adapter,
-        });
-    }
+            TURNS
+        }
+    };
     Ok(Plan {
-        target: r.target.clone(),
-        inputs,
-        signatures: [(&r.inputs.a).into(), (&r.inputs.b).into()],
-        registry: registry.clone(),
+        target: SOLVER,
+        inputs: [entry("a", &r.inputs.a)?, entry("b", &r.inputs.b)?],
+        units: [unit(&r.inputs.a), unit(&r.inputs.b)],
     })
 }
 
@@ -218,8 +214,9 @@ pub struct Run {
 pub fn execute(r: &Request, p: &Plan, registry: &Registry) -> Result<Distance, Error> {
     validate_request(r)?;
     if p.target != r.target
-        || p.registry != *registry
-        || p.signatures != [(&r.inputs.a).into(), (&r.inputs.b).into()]
+        || p.units != [r.inputs.a.unit.as_str(), r.inputs.b.unit.as_str()]
+        || route(&r.inputs.a.unit, "a", registry).ok() != Some(p.inputs[0].adapter)
+        || route(&r.inputs.b.unit, "b", registry).ok() != Some(p.inputs[1].adapter)
     {
         return Err(error(
             "stale_plan",
@@ -229,32 +226,20 @@ pub fn execute(r: &Request, p: &Plan, registry: &Registry) -> Result<Distance, E
         ));
     }
     let convert = |v: &Observation, entry: &PlanInput| -> Result<f64, Error> {
-        let mut result = v.clone();
-        if let Some(id) = &entry.adapter {
-            if id != "turn_to_deg.v1" {
-                return Err(error(
-                    "unknown_adapter",
-                    Some(&entry.port),
-                    "turn_to_deg.v1",
-                    id,
-                ));
-            }
-            result.value *= 360.0;
-            result.unit = "deg".into();
-            // Rounding can produce 360 for a valid value just below one turn.
-            if result.value == 360.0 {
-                result.value = 360.0_f64.next_down();
-            }
-        }
-        validate(&result, &entry.port)?;
-        Ok(result.value)
+        let value = if entry.adapter.is_some() {
+            v.value * 360.0
+        } else {
+            v.value
+        };
+        validate_value(value, DEGREES, entry.port)?;
+        Ok(value)
     };
     let a = convert(&r.inputs.a, &p.inputs[0])?;
     let b = convert(&r.inputs.b, &p.inputs[1])?;
     let d = (a - b).abs();
     Ok(Distance {
-        kind: "angular_distance.v1",
-        unit: "deg",
+        kind: DISTANCE,
+        unit: DEGREES,
         value: d.min(360.0 - d),
     })
 }

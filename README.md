@@ -6,7 +6,9 @@ Imagine asking how far apart two planets are in longitude. A chart reader can ex
 
 Almagest Modular Intelligence (AMI) is a research project exploring how specialised modules and their interactions contribute to intelligence at multiple scales. A module can be a function, a neural model, a lookup table, or another AMI instance. Each declares what it accepts and what it produces.
 
-**Status** · M3.0.1 adds invertible representation controls to the frozen M3.0 geometry experiment. See the [refinement](docs/m3.0.1.md), [development measurements](docs/m3.0.1-measurement.md), and [proposed M3.1 protocol](docs/m3.1-protocol.md). No adapter has been trained. Earlier [M3.0](docs/m3.0.md), [M2.1](docs/m2.1.md), [M2](docs/m2.md) and [M1](docs/m1.md) interfaces remain available.
+**Status** · M3.1 has trained development-only representation adapters under a [frozen protocol](docs/m3.1-protocol.md). See the [measurement record](docs/m3.1-measurements.md) and [selection manifest](docs/m3.1-selection.json). No learned route is promoted; audit, held-out and shift groups remain sealed. Earlier [M3.0.1](docs/m3.0.1.md), [M3.0](docs/m3.0.md), [M2.1](docs/m2.1.md), [M2](docs/m2.md) and [M1](docs/m1.md) interfaces remain available.
+
+For M3.1, avoid the older `m3-bench` and `m3-data validation` commands: they materialize the entire validation split, including the sealed audit role. The M3.1 role-scoped exporter is described in the measurement record.
 
 ## Run M3.0.1
 

@@ -125,6 +125,13 @@ fn command() -> Result<Value, Error> {
         [cmd] if cmd == "list" => Ok(ami::module_descriptions()),
         [cmd] if cmd == "m3-contract" => Ok(ami::m3::contracts()),
         [cmd] if cmd == "m301-contract" => Ok(ami::m301::contracts()),
+        [cmd,role,radius,input,transform] if cmd=="m31-export" => {
+            let role=match role.as_str() {"train"=>ami::m31_data::Role::Train,"early"=>ami::m31_data::Role::EarlyStopping,"tuning"=>ami::m31_data::Role::Tuning,"calibration"=>ami::m31_data::Role::Calibration,"selection"=>ami::m31_data::Role::Selection,_=>return Err(fail("reserved_or_unknown_role","Expected train, early, tuning, calibration, or selection; audit and final roles are sealed.".into()))};
+            let radius=match radius.as_str(){"fixed"=>ami::m3::RadiusMode::Fixed,"variable"=>ami::m3::RadiusMode::Variable,_=>return Err(fail("invalid_radius_mode",format!("Expected fixed or variable, received {radius}.")))};
+            let input=match input.as_str(){"continuous"=>ami::m3::InputMode::Continuous,"quantized"=>ami::m3::InputMode::Quantized,_=>return Err(fail("invalid_input_mode",format!("Expected continuous or quantized, received {input}.")))};
+            let transform=match transform.as_str(){"identity"=>ami::m301::Transform::Identity,"independent_rotations"=>ami::m301::Transform::IndependentRotations,"linear_mix"=>ami::m301::Transform::LinearMix,"nonlinear_shear"=>ami::m301::Transform::NonlinearShear,_=>return Err(fail("invalid_transform",format!("Unknown transform {transform}.")))};
+            Ok(json!({"protocol_commit":"cda72db62a371ce8682b7a21659d5ed290ce1054","role":role,"radius":radius,"input":input,"transform":transform,"rows":ami::m31_data::rows(role,radius,input,transform)}))
+        }
         [cmd,path] if cmd == "m3-scene" => {
             let text=fs::read_to_string(path).map_err(|e|fail("file_error",e.to_string()))?;
             let spec:ami::m3::SceneSpec=serde_json::from_str(&text).map_err(|e|fail("invalid_json",e.to_string()))?;

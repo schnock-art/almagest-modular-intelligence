@@ -7,9 +7,18 @@ use std::collections::HashSet;
 #[test]
 fn deterministic_grouped_development_and_reserved_sets() {
     let train = m3::generate_development(Split::Train, RadiusMode::Variable).unwrap();
-    let validation = m3::generate_development(Split::Validation, RadiusMode::Variable).unwrap();
+    // M3.1 must not materialize the post-selection audit role.
+    let validation: Vec<_> = [
+        ami::m31_data::Role::EarlyStopping,
+        ami::m31_data::Role::Tuning,
+        ami::m31_data::Role::Calibration,
+        ami::m31_data::Role::Selection,
+    ]
+    .into_iter()
+    .flat_map(|role| ami::m31_data::scenes(role, RadiusMode::Variable))
+    .collect();
     assert_eq!(train.len(), 2400);
-    assert_eq!(validation.len(), 800);
+    assert_eq!(validation.len(), 640);
     let again = m3::generate_development(Split::Train, RadiusMode::Variable).unwrap();
     assert_eq!(
         serde_json::to_value(&train).unwrap(),
@@ -135,7 +144,7 @@ fn scalar_batch_routes_and_minimum_norm() {
     for route in [Route::Atan2, Route::Normalize, Route::Indexed] {
         assert_eq!(m3::run(&input, route, &index), Decision::Below);
     }
-    let scenes = m3::generate_development(Split::Validation, RadiusMode::Variable).unwrap();
+    let scenes = ami::m31_data::scenes(ami::m31_data::Role::Selection, RadiusMode::Variable);
     let inputs: Vec<_> = scenes
         .iter()
         .map(|s| m3::source(s, InputMode::Quantized))

@@ -70,4 +70,6 @@ If a candidate passes, first run it alongside the existing route without changin
 
 ## Open decisions
 
+M3.1 development fitting is complete; the [measurement record](m3.1-measurements.md) and [selection manifest](m3.1-selection.json) distinguish candidate selection, mapping evidence and runtime promotion. The wraparound selection slice is under the preregistered minimum, so scientific mapping gates are inconclusive, and the short exploratory timings do not establish promotion. Independent review must preserve the selected artifacts and resolve the underpowered slice without changing thresholds or inspecting sealed groups during this pass. Audit, held-out and distribution-shift groups remain reserved.
+
 How much shared structure should be imposed on independently trained encoders? How should the router trade time against energy when several paths meet the quality requirement? Which capabilities benefit from a learned controller over an explicit plan? Treat these as experiments and keep M1 independent of their answers.

@@ -112,3 +112,7 @@ The synthetic interpolation bound is analytic for the ideal real-valued periodic
 - Defer the choice of a stable binary interface until two independent implementations need it.
 
 See [the experiments](research.md) for the evidence needed to make these decisions.
+
+### M3.1 experiment boundary
+
+The M3.1 model binds an immutable validated `ami.m31.adapter.v1` artifact and accepts only four transformed binary64 coordinates. A separate wrapper receives the source observation for validity, empirical angular allowances and optional norm-range fallback; the unchanged M3.0 receiver makes the decision. Caller-owned batch buffers reuse the binding. This experiment-specific interface is not a general registry extension or a certified uncertainty bound. The role-scoped exporter selects permitted group identities before calling the frozen generator. Original endpoints and dataset remain unchanged. See the [frozen protocol](m3.1-protocol.md), [run configuration](m3.1-run-configuration.md) and [development measurements](m3.1-measurements.md).

@@ -1,0 +1,10 @@
+{
+  "config": {
+    "stages": [{"kind":"table","intervals":16},{"kind":"table","intervals":64},{"kind":"analytic"}],
+    "budget": 3,
+    "threshold_deg": 10.0,
+    "max_uncertainty_deg": 0.1,
+    "trust": {"accept_conditional_floating_point":true,"accept_empirical":false,"accept_external":false}
+  },
+  "input": {"timestamp": 2.1,"observation_id":"synthetic-2.1"}
+}

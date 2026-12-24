@@ -8,6 +8,21 @@ struct PipelineRequest {
     config: ami::m2::Config,
     input: ami::m2::Input,
 }
+#[derive(serde::Deserialize)]
+#[serde(deny_unknown_fields)]
+struct AdaptiveRequest {
+    config: ami::m21::Config,
+    input: ami::m21::Input,
+}
+#[derive(serde::Deserialize)]
+#[serde(deny_unknown_fields)]
+struct FovRequest {
+    vector: ami::m21::VectorInput,
+    centre_deg: f64,
+    half_width_deg: f64,
+    max_uncertainty_deg: f64,
+    trust: ami::m21::TrustPolicy,
+}
 
 fn fail(code: &str, message: String) -> Error {
     Error {
@@ -108,6 +123,18 @@ fn command() -> Result<Value, Error> {
     let registry = Registry::default();
     match args.as_slice() {
         [cmd] if cmd == "list" => Ok(ami::module_descriptions()),
+        [cmd, path] if cmd == "m21-run" || cmd == "m21-fov" => {
+            let s=fs::read_to_string(path).map_err(|e| fail("file_error", format!("Expected a readable request file; received {e}.")))?;
+            let error = |e| { let code=serde_json::to_value(e).expect("serializable error"); fail(code.as_str().unwrap_or("pipeline_error"),format!("M2.1 request rejected: {code}.")) };
+            if cmd == "m21-run" {
+                let r: AdaptiveRequest=serde_json::from_str(&s).map_err(|e| fail("invalid_json",e.to_string()))?;
+                let p=ami::m21::plan(&r.config).map_err(error)?;
+                Ok(json!(ami::m21::execute(&r.input,&p).map_err(error)?))
+            } else {
+                let r: FovRequest=serde_json::from_str(&s).map_err(|e| fail("invalid_json",e.to_string()))?;
+                Ok(json!(ami::m21::field_of_view(&r.vector,r.centre_deg,r.half_width_deg,r.max_uncertainty_deg,r.trust).map_err(error)?))
+            }
+        }
         [cmd, path] if cmd == "m2-run" || cmd == "m2-plan" => {
             let text = fs::read_to_string(path).map_err(|e| fail("file_error", format!("Expected a readable request file; received {e}.")))?;
             let r: PipelineRequest = serde_json::from_str(&text).map_err(|e| fail("invalid_json", format!("Expected a valid pipeline request; received {e}.")))?;

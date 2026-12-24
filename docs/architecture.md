@@ -72,6 +72,16 @@ For a model handoff, identify the source and target revisions, runtime, directio
 
 ## Decisions to revisit
 
+### M2.1 representation, trust and composition
+
+`Representation` is a versioned machine-readable identity shared by the M1 adapter planner, M2 catalog and M2.1 composition. `ami list` also exposes structured descriptors for quantity, unit, frame, arity and uncertainty requirements; the existing descriptive M2 strings remain for human readers and are not used as compatibility rules. The original M1 request and adapter API still use string fields at the boundary, which are decoded into identities before routing. This shares semantics without forcing the mutable M1 registry and immutable M2 executable catalog into a premature common plugin framework.
+
+M2.1 plans own immutable precomputed tables and an explicitly ordered, strictly increasing set of resolutions with at most one final analytical stage and a hard execution budget. They do not rely on the separately mutable M1/M2 registries, so no registry can change their route after planning. Shared circular-distance and interval-classification functions are used by M2 and by the new longitude, Cartesian-orientation and field-of-view tasks. Longitude and Cartesian orientation remain distinct representations and frames; reuse occurs only after compatible operands have been checked.
+
+The M2.1 `TrustedAngle` is an opaque, non-deserializable value with retained source, representation, frame, timestamp where applicable, uncertainty and route provenance. Cartesian input vectors are caller-supplied, marked external and retain their original coordinates and uncertainty; accepting them requires an explicit policy. A field-of-view centre is a configured reference, not a measured vector. Explicit `ExternalAngle` values retain their own provenance and never become engine-origin values. For compatibility, the old M2 `Measurement` remains publicly mutable and must be treated as caller-supplied data, not as a trusted M2.1 intermediate. Neither external claims nor provenance strings are authenticated.
+
+An analytic interpolation bound applies to the ideal synthetic function; floating-point and libm allowances are conditional estimates, not proofs. Empirical estimates and external claims require explicit opt-in, while unknown or inadmissible uncertainty yields abstention. Caller-supplied uncertainty is never silently promoted into a certified bound. [M2.1](m2.1.md) records these rules and [measurements](m2.1-measurement.md) show the limits of adaptive routing on this workload.
+
 ### M2 composition review
 
 M2 introduces a separate, bounded executable catalog in the same library; `ami list` exposes its actual module definitions alongside the retained M1 catalog. Producers and solvers are selected by capability and implementation ID. Their immutable built-in descriptors carry the implementation selector, contracts, domain and accuracy information. M2 still does not offer dynamic registration of external code or general graph execution. M1 retains its existing public registry and API, so the two registry types are not yet a unified extension interface.

@@ -1,5 +1,119 @@
 use serde::{Deserialize, Serialize};
 pub mod m2;
+pub mod m21;
+
+/// Versioned representation identities used for compatibility, independently of display text.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Representation {
+    SyntheticTimestampV1,
+    LongitudeTurnsV1,
+    LongitudeDegreesV1,
+    LongitudePairDegreesV1,
+    AngularDistanceDegreesV1,
+    AngularDistanceWithUncertaintyV1,
+    ThresholdDecisionV1,
+    CartesianVector2V1,
+    CartesianOrientationDegreesV1,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Quantity {
+    SyntheticTimestamp,
+    Longitude,
+    AngularDistance,
+    Decision,
+    CartesianVector,
+    CartesianOrientation,
+}
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Unit {
+    SyntheticTime,
+    Degrees,
+    Turns,
+    Dimensionless,
+    None,
+}
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum FrameContract {
+    None,
+    GeocentricEclipticOfDate,
+    CartesianXyCcwFromPositiveX,
+    Inherited,
+}
+#[derive(Clone, Copy, Debug, Serialize)]
+pub struct RepresentationDescriptor {
+    pub id: Representation,
+    pub version: u8,
+    pub quantity: Quantity,
+    pub unit: Unit,
+    pub frame: FrameContract,
+    pub arity: u8,
+    pub requires_uncertainty: bool,
+}
+impl Representation {
+    pub fn descriptor(self) -> RepresentationDescriptor {
+        use FrameContract as F;
+        use Quantity as Q;
+        use Representation as R;
+        use Unit as U;
+        let (quantity, unit, frame, arity, requires_uncertainty) = match self {
+            R::SyntheticTimestampV1 => (Q::SyntheticTimestamp, U::SyntheticTime, F::None, 1, false),
+            R::LongitudeTurnsV1 => (
+                Q::Longitude,
+                U::Turns,
+                F::GeocentricEclipticOfDate,
+                1,
+                false,
+            ),
+            R::LongitudeDegreesV1 => (
+                Q::Longitude,
+                U::Degrees,
+                F::GeocentricEclipticOfDate,
+                1,
+                false,
+            ),
+            R::LongitudePairDegreesV1 => (
+                Q::Longitude,
+                U::Degrees,
+                F::GeocentricEclipticOfDate,
+                2,
+                false,
+            ),
+            R::AngularDistanceDegreesV1 => (Q::AngularDistance, U::Degrees, F::Inherited, 1, false),
+            R::AngularDistanceWithUncertaintyV1 => {
+                (Q::AngularDistance, U::Degrees, F::Inherited, 1, true)
+            }
+            R::ThresholdDecisionV1 => (Q::Decision, U::None, F::None, 1, false),
+            R::CartesianVector2V1 => (
+                Q::CartesianVector,
+                U::Dimensionless,
+                F::CartesianXyCcwFromPositiveX,
+                2,
+                false,
+            ),
+            R::CartesianOrientationDegreesV1 => (
+                Q::CartesianOrientation,
+                U::Degrees,
+                F::CartesianXyCcwFromPositiveX,
+                1,
+                false,
+            ),
+        };
+        RepresentationDescriptor {
+            id: self,
+            version: 1,
+            quantity,
+            unit,
+            frame,
+            arity,
+            requires_uncertainty,
+        }
+    }
+}
 
 pub const FRAME: &str = "geocentric_ecliptic_of_date";
 pub const SOLVER: &str = "angular_separation.v1";
@@ -11,7 +125,19 @@ const ADAPTER: &str = "turn_to_deg.v1";
 
 /// Descriptions of the bounded catalog used by the planner and executor.
 pub fn module_descriptions() -> serde_json::Value {
-    serde_json::json!({"capabilities":m2::Registry::default().descriptions(),"modules":[
+    let contracts = [
+        Representation::SyntheticTimestampV1,
+        Representation::LongitudeTurnsV1,
+        Representation::LongitudeDegreesV1,
+        Representation::LongitudePairDegreesV1,
+        Representation::AngularDistanceDegreesV1,
+        Representation::AngularDistanceWithUncertaintyV1,
+        Representation::ThresholdDecisionV1,
+        Representation::CartesianVector2V1,
+        Representation::CartesianOrientationDegreesV1,
+    ]
+    .map(Representation::descriptor);
+    serde_json::json!({"contracts":contracts,"capabilities":m2::Registry::default().descriptions(),"m21_capabilities":m21::descriptions(),"modules":[
         {"id":SOLVER,"inputs":{"a":{"kind":LONGITUDE,"unit":DEGREES,"frame":FRAME},"b":{"kind":LONGITUDE,"unit":DEGREES,"frame":FRAME}},"output":{"kind":DISTANCE,"unit":DEGREES},"cross_input":"nonempty identical time"},
         {"id":ADAPTER,"input":{"kind":LONGITUDE,"unit":TURNS,"frame":FRAME},"output":{"kind":LONGITUDE,"unit":DEGREES,"frame":FRAME},"preserves":["kind","frame","time"]}
     ]})
@@ -68,7 +194,7 @@ pub struct Plan {
     target: &'static str,
     inputs: [PlanInput; 2],
     #[serde(skip)]
-    units: [&'static str; 2],
+    representations: [Representation; 2],
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize)]
@@ -150,14 +276,22 @@ fn validate_request(r: &Request) -> Result<(), Error> {
     }
     Ok(())
 }
+fn longitude_representation(unit: &str) -> Option<Representation> {
+    match unit {
+        DEGREES => Some(Representation::LongitudeDegreesV1),
+        TURNS => Some(Representation::LongitudeTurnsV1),
+        _ => None,
+    }
+}
 fn route(unit: &str, port: &str, registry: &Registry) -> Result<Option<&'static str>, Error> {
-    if unit == DEGREES {
+    let representation = longitude_representation(unit);
+    if representation == Some(Representation::LongitudeDegreesV1) {
         return Ok(None);
     }
-    let mut matches = registry
-        .adapters
-        .iter()
-        .filter(|a| a.from_unit == unit && a.to_unit == DEGREES);
+    let mut matches = registry.adapters.iter().filter(|a| {
+        longitude_representation(&a.from_unit) == representation
+            && longitude_representation(&a.to_unit) == Some(Representation::LongitudeDegreesV1)
+    });
     let first = matches.next();
     if matches.next().is_some() {
         return Err(error(
@@ -187,17 +321,13 @@ pub fn plan(r: &Request, registry: &Registry) -> Result<Plan, Error> {
             adapter: route(&value.unit, port, registry)?,
         })
     };
-    let unit = |value: &Observation| {
-        if value.unit == DEGREES {
-            DEGREES
-        } else {
-            TURNS
-        }
-    };
     Ok(Plan {
         target: SOLVER,
         inputs: [entry("a", &r.inputs.a)?, entry("b", &r.inputs.b)?],
-        units: [unit(&r.inputs.a), unit(&r.inputs.b)],
+        representations: [
+            longitude_representation(&r.inputs.a.unit).expect("validated unit"),
+            longitude_representation(&r.inputs.b.unit).expect("validated unit"),
+        ],
     })
 }
 
@@ -215,7 +345,11 @@ pub struct Run {
 pub fn execute(r: &Request, p: &Plan, registry: &Registry) -> Result<Distance, Error> {
     validate_request(r)?;
     if p.target != r.target
-        || p.units != [r.inputs.a.unit.as_str(), r.inputs.b.unit.as_str()]
+        || p.representations.map(Some)
+            != [
+                longitude_representation(&r.inputs.a.unit),
+                longitude_representation(&r.inputs.b.unit),
+            ]
         || route(&r.inputs.a.unit, "a", registry).ok() != Some(p.inputs[0].adapter)
         || route(&r.inputs.b.unit, "b", registry).ok() != Some(p.inputs[1].adapter)
     {

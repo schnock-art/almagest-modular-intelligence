@@ -1,5 +1,7 @@
 # M2 measurement record
 
+**M2.1 review:** the historical timing loop repeats the first `batch_size` observations, so small and large batches do not cover comparable distributions. The results remain as originally recorded; use the [M2.1 measurement](m2.1-measurement.md) for full-domain, rotated comparisons.
+
 Measured 2026-12-24 on the M2 working tree based on `6c06f824c27325c0400e7053f0665dcae3730ed8`. Reproduce from a checkout containing M2:
 
 ```sh

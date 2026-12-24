@@ -1,4 +1,5 @@
 //! Bounded, deterministic synthetic composition. This is not a graph executor.
+use super::Representation as R;
 use serde::{Deserialize, Serialize};
 use std::f64::consts::TAU;
 
@@ -43,6 +44,8 @@ pub struct Module {
     pub implementation: &'static str,
     pub input_contract: &'static str,
     pub output_contract: &'static str,
+    pub input_representation: super::Representation,
+    pub output_representation: super::Representation,
     pub domain: &'static str,
     pub accuracy: &'static str,
     #[serde(skip)]
@@ -54,7 +57,9 @@ const MODULES: [Module; 8] = [
         capability: "longitude_producer.v1",
         implementation: "periodic_analytic.v1",
         input_contract: "synthetic_timestamp.v1",
+        input_representation: super::Representation::SyntheticTimestampV1,
         output_contract: "longitude.turn.v1",
+        output_representation: super::Representation::LongitudeTurnsV1,
         domain: "finite t in [0,16], channels 0 and 1",
         accuracy: "1e-9 degrees numerical allowance, not certified",
         implementation_fn: Implementation::Analytical,
@@ -63,7 +68,9 @@ const MODULES: [Module; 8] = [
         capability: "longitude_producer.v1",
         implementation: "linear_table.v1",
         input_contract: "synthetic_timestamp.v1",
+        input_representation: super::Representation::SyntheticTimestampV1,
         output_contract: "longitude.deg.v1",
+        output_representation: super::Representation::LongitudeDegreesV1,
         domain: "finite t in [0,16], channels 0 and 1",
         accuracy: "linear interpolation bound plus 1e-9 degrees numerical allowance",
         implementation_fn: Implementation::Table,
@@ -72,7 +79,9 @@ const MODULES: [Module; 8] = [
         capability: "longitude_producer.v1",
         implementation: "relu_piecewise.v1",
         input_contract: "synthetic_timestamp.v1",
+        input_representation: super::Representation::SyntheticTimestampV1,
         output_contract: "longitude.deg.v1",
+        output_representation: super::Representation::LongitudeDegreesV1,
         domain: "finite t in [0,16], channels 0 and 1",
         accuracy: "linear interpolation bound plus 1e-9 degrees numerical allowance",
         implementation_fn: Implementation::Relu,
@@ -81,7 +90,9 @@ const MODULES: [Module; 8] = [
         capability: "longitude_producer.v1",
         implementation: "indexed_piecewise.v1",
         input_contract: "synthetic_timestamp.v1",
+        input_representation: super::Representation::SyntheticTimestampV1,
         output_contract: "longitude.deg.v1",
+        output_representation: super::Representation::LongitudeDegreesV1,
         domain: "finite t in [0,16], channels 0 and 1",
         accuracy: "linear interpolation bound plus 1e-9 degrees numerical allowance",
         implementation_fn: Implementation::Indexed,
@@ -90,7 +101,9 @@ const MODULES: [Module; 8] = [
         capability: "unit_adapter.v1",
         implementation: "turn_to_deg.v1",
         input_contract: "longitude.turn.v1",
+        input_representation: super::Representation::LongitudeTurnsV1,
         output_contract: "longitude.deg.v1",
+        output_representation: super::Representation::LongitudeDegreesV1,
         domain: "finite value in [0,1)",
         accuracy: "floating-point rounding included in numerical allowance",
         implementation_fn: Implementation::TurnsToDegrees,
@@ -99,7 +112,9 @@ const MODULES: [Module; 8] = [
         capability: "angular_separation.v1",
         implementation: "separation_arithmetic.v1",
         input_contract: "two longitude.deg.v1, equal frame and observation identity",
+        input_representation: super::Representation::LongitudePairDegreesV1,
         output_contract: "angular_distance.deg.v1",
+        output_representation: super::Representation::AngularDistanceDegreesV1,
         domain: "finite degrees in [0,360)",
         accuracy: "1e-9 degrees numerical allowance, not certified",
         implementation_fn: Implementation::Arithmetic,
@@ -108,7 +123,9 @@ const MODULES: [Module; 8] = [
         capability: "angular_separation.v1",
         implementation: "separation_trigonometric.v1",
         input_contract: "two longitude.deg.v1, equal frame and observation identity",
+        input_representation: super::Representation::LongitudePairDegreesV1,
         output_contract: "angular_distance.deg.v1",
+        output_representation: super::Representation::AngularDistanceDegreesV1,
         domain: "finite degrees in [0,360)",
         accuracy: "1e-9 degrees numerical allowance, not certified",
         implementation_fn: Implementation::Trigonometric,
@@ -117,7 +134,9 @@ const MODULES: [Module; 8] = [
         capability: "threshold.v1",
         implementation: "interval_threshold.v1",
         input_contract: "angular_distance.deg.v1 with uncertainty",
+        input_representation: super::Representation::AngularDistanceWithUncertaintyV1,
         output_contract: "threshold_decision.v1",
+        output_representation: super::Representation::ThresholdDecisionV1,
         domain: "threshold in [0,180], nonnegative finite uncertainty tolerance",
         accuracy: "abstains when interval or tolerance prevents decision",
         implementation_fn: Implementation::Threshold,
@@ -207,11 +226,12 @@ pub fn plan(config: &Config, registry: &Registry) -> Result<Plan, M2Error> {
     let solver = registry.resolve(&config.solver, "angular_separation.v1")?;
     let threshold = registry.resolve("interval_threshold.v1", "threshold.v1")?;
     let adapter = |m: &Module| -> Result<Option<&'static str>, M2Error> {
-        match m.output_contract {
-            "longitude.deg.v1" => Ok(None),
-            "longitude.turn.v1" => {
+        match m.output_representation {
+            R::LongitudeDegreesV1 => Ok(None),
+            R::LongitudeTurnsV1 => {
                 let a = registry.resolve("turn_to_deg.v1", "unit_adapter.v1")?;
-                if a.input_contract != m.output_contract || a.output_contract != "longitude.deg.v1"
+                if a.input_representation != m.output_representation
+                    || a.output_representation != R::LongitudeDegreesV1
                 {
                     return Err(M2Error::IncompatibleContract);
                 }
@@ -220,12 +240,12 @@ pub fn plan(config: &Config, registry: &Registry) -> Result<Plan, M2Error> {
             _ => Err(M2Error::IncompatibleContract),
         }
     };
-    if a.input_contract != "synthetic_timestamp.v1"
-        || b.input_contract != "synthetic_timestamp.v1"
-        || solver.input_contract != "two longitude.deg.v1, equal frame and observation identity"
-        || solver.output_contract != "angular_distance.deg.v1"
-        || threshold.input_contract != "angular_distance.deg.v1 with uncertainty"
-        || threshold.output_contract != "threshold_decision.v1"
+    if a.input_representation != R::SyntheticTimestampV1
+        || b.input_representation != R::SyntheticTimestampV1
+        || solver.input_representation != R::LongitudePairDegreesV1
+        || solver.output_representation != R::AngularDistanceDegreesV1
+        || threshold.input_representation != R::AngularDistanceWithUncertaintyV1
+        || threshold.output_representation != R::ThresholdDecisionV1
     {
         return Err(M2Error::IncompatibleContract);
     }
@@ -248,8 +268,8 @@ fn valid_plan(p: &Plan, registry: &Registry) -> bool {
     }) && p.adapters.iter().flatten().all(|id| {
         registry.resolve(id, "unit_adapter.v1").is_ok_and(|m| {
             m.implementation_fn == Implementation::TurnsToDegrees
-                && m.input_contract == "longitude.turn.v1"
-                && m.output_contract == "longitude.deg.v1"
+                && m.input_representation == R::LongitudeTurnsV1
+                && m.output_representation == R::LongitudeDegreesV1
         })
     })
 }
@@ -260,6 +280,23 @@ pub enum Decision {
     Below,
     AtOrAbove,
     Abstain,
+}
+/// Circular angular distance for already validated angles in degrees.
+pub fn circular_distance(a: f64, b: f64) -> f64 {
+    let d = (a - b).abs();
+    d.min(360.0 - d)
+}
+/// Classification of a distance interval; uncertainty must already be admissible.
+pub fn classify(distance: f64, uncertainty: f64, threshold: f64, tolerance: f64) -> Decision {
+    if uncertainty > tolerance {
+        Decision::Abstain
+    } else if distance + uncertainty < threshold {
+        Decision::Below
+    } else if distance - uncertainty >= threshold {
+        Decision::AtOrAbove
+    } else {
+        Decision::Abstain
+    }
 }
 #[derive(Clone, Debug, Serialize)]
 pub struct Measurement<'a> {
@@ -349,6 +386,16 @@ fn evaluate_valid<'a>(sources: [Measurement<'a>; 2], p: &Plan) -> Result<ResultV
             "deg"
         };
         let limit = if expected_unit == "turn" { 1.0 } else { 360.0 };
+        let representation = match (source.kind, source.unit, source.frame) {
+            ("longitude.v1", "turn", super::FRAME) => Some(R::LongitudeTurnsV1),
+            ("longitude.v1", "deg", super::FRAME) => Some(R::LongitudeDegreesV1),
+            _ => None,
+        };
+        let expected_representation = if p.adapters[i].is_some() {
+            R::LongitudeTurnsV1
+        } else {
+            R::LongitudeDegreesV1
+        };
         let minimum_uncertainty = if p.modules[i].implementation_fn == Implementation::Analytical {
             NUMERIC_ALLOWANCE
         } else {
@@ -356,9 +403,7 @@ fn evaluate_valid<'a>(sources: [Measurement<'a>; 2], p: &Plan) -> Result<ResultV
         };
         if source.producer != p.modules[i].implementation
             || source.channel != i
-            || source.kind != "longitude.v1"
-            || source.unit != expected_unit
-            || source.frame != super::FRAME
+            || representation != Some(expected_representation)
             || !source.value.is_finite()
             || !(0.0..limit).contains(&source.value)
             || !source.uncertainty_deg.is_finite()
@@ -391,7 +436,7 @@ fn evaluate_valid<'a>(sources: [Measurement<'a>; 2], p: &Plan) -> Result<ResultV
     }
     let delta = (converted_degrees[0] - converted_degrees[1]).abs();
     let distance_deg = match p.modules[2].implementation_fn {
-        Implementation::Arithmetic => delta.min(360.0 - delta),
+        Implementation::Arithmetic => circular_distance(converted_degrees[0], converted_degrees[1]),
         Implementation::Trigonometric => {
             let d = delta.to_radians();
             d.sin().abs().atan2(d.cos()).to_degrees()
@@ -401,17 +446,12 @@ fn evaluate_valid<'a>(sources: [Measurement<'a>; 2], p: &Plan) -> Result<ResultV
     let uncertainty_deg =
         sources[0].uncertainty_deg + sources[1].uncertainty_deg + NUMERIC_ALLOWANCE;
     let decision = match p.modules[3].implementation_fn {
-        Implementation::Threshold => {
-            if uncertainty_deg > p.max_uncertainty {
-                Decision::Abstain
-            } else if distance_deg + uncertainty_deg < p.threshold {
-                Decision::Below
-            } else if distance_deg - uncertainty_deg >= p.threshold {
-                Decision::AtOrAbove
-            } else {
-                Decision::Abstain
-            }
-        }
+        Implementation::Threshold => classify(
+            distance_deg,
+            uncertainty_deg,
+            p.threshold,
+            p.max_uncertainty,
+        ),
         _ => unreachable!("threshold selected by registry"),
     };
     Ok(ResultValue {

@@ -6,7 +6,19 @@ Imagine asking how far apart two planets are in longitude. A chart reader can ex
 
 Almagest Modular Intelligence (AMI) is a research project exploring how specialised modules and their interactions contribute to intelligence at multiple scales. A module can be a function, a neural model, a lookup table, or another AMI instance. Each declares what it accepts and what it produces.
 
-**Status** · M2 adds bounded synthetic composition and reusable CPU batch execution. See the [M2 contract](docs/m2.md) and [measurement record](docs/m2-measurement.md), as well as the [original M1](docs/m1-measurement.md) and [M1.1](docs/m1.1-measurement.md) records.
+**Status** · M2.1 adds bounded adaptive precision, structured representation descriptions and Cartesian orientation composition. See the [M2.1 contract](docs/m2.1.md) and [measurement record](docs/m2.1-measurement.md), the [M2 contract](docs/m2.md) and [record](docs/m2-measurement.md), and the original [M1](docs/m1-measurement.md) and [M1.1](docs/m1.1-measurement.md) records.
+
+## Run M2.1
+
+```sh
+cargo build --release
+target/release/ami list
+target/release/ami m21-run fixtures/m21-adaptive.json
+target/release/ami m21-fov fixtures/m21-fov.json
+target/release/m21-bench
+```
+
+On Windows use the `.exe` suffix. The uncertainty allowances are conditional assumptions, not certified numerical bounds; see [M2.1](docs/m2.1.md).
 
 ## Run M2
 

@@ -1,0 +1,5 @@
+{
+  "vector":{"x":1.0,"y":-0.01,"frame":"cartesian_xy_ccw_from_positive_x","observation_id":"direction-1","timestamp":null,"direction_uncertainty":{"kind":"analytic_bound","degrees":0.0,"floating_point_allowance":0.0}},
+  "centre_deg":0.0,"half_width_deg":1.0,"max_uncertainty_deg":0.000001,
+  "trust":{"accept_conditional_floating_point":true,"accept_empirical":false,"accept_external":true}
+}

@@ -14,6 +14,7 @@ We will measure the contribution of an individual module, a composition of modul
 | --- | --- | --- |
 | M1 · Typed ports | Can the engine connect, convert and refuse predictably? | Passing [acceptance cases](m1.md), plans and CPU overhead measurements |
 | M2 · Composition | Can a different producer or solver be substituted without editing its neighbours? | Two independent producers and interchangeable solvers agree within declared tolerances on held-out observations. A third task reuses a module unchanged. |
+| M2.1 · Adaptive precision and cross-domain reuse | Does bounded escalation improve cost at matched decision quality, and can typed numerical capabilities cross domains? | Compare fixed, adaptive and analytic routes on the same full-domain inputs; test Cartesian orientation and field-of-view without conflating them with longitude. |
 | M3 · Learned adapter | Can a direct learned route replace repeated intermediate work? | Fixed-endpoint comparison below, including a no-go outcome if simpler methods win |
 | M4 · Multimodal routing | Does a shared representation help select specialists for unfamiliar examples? | Compare typed rules, one frozen encoder and smaller students at equal task quality. Keep raw observations available. |
 | M5 · State transfer | When is handing over working memory worthwhile? | Benchmark replay, same-model reuse and a supported cross-model bridge on downstream tasks, including failures and bytes moved. |
@@ -28,6 +29,8 @@ Start with a table of synthetic observations and a second producer computing ang
 Then compose longitude, distance and a threshold test. Vary the requested tolerance. Track decisions near the threshold and abstain when the available error estimate cannot resolve a case. A sampled maximum alone cannot certify an error bound. Defer any external ephemeris dependency until the synthetic comparison works.
 
 ## M3 · Can AMI learn its own cables?
+
+M2.1 supplies reusable orientation and threshold primitives, but does not establish a stable cross-language ABI or certify its numerical allowances. On the measured periodic task, adaptive routing did not beat the analytical route at matched observed decision quality; see [the run record](m2.1-measurement.md). Before training, freeze a task-specific versioned input/output descriptor, coordinate convention, observation identity, uncertainty policy, endpoint revisions, data split and decision/abstention semantics. Independently validate them and compare the learned route with analytical, indexed and existing routes on held-out data. The optional conditional floating-point allowance must not be presented as certified. Freeze experiment endpoints, not the whole evolving registry API.
 
 A proposed adapter is an ordinary versioned module with a narrower claim than its endpoints. Its identity includes the source and target contracts, training recipe, evaluation domain and artifact revision.
 

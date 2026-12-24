@@ -80,3 +80,24 @@ fn m2_cli_exposes_plan_and_intermediates() {
     );
     assert_eq!(result["result"]["sources"][0]["unit"], "turn");
 }
+
+#[test]
+fn m21_cli_fallback_and_field_of_view() {
+    let exe = env!("CARGO_BIN_EXE_ami");
+    let output = Command::new(exe)
+        .args(["m21-run", "fixtures/m21-adaptive.json"])
+        .output()
+        .unwrap();
+    assert!(output.status.success());
+    let r: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(r["attempts_used"], 3);
+    assert_eq!(r["attempts"][0]["reason"], "exceeds_tolerance");
+    assert_eq!(r["sources"][0]["representation"], "longitude_degrees_v1");
+    let output = Command::new(exe)
+        .args(["m21-fov", "fixtures/m21-fov.json"])
+        .output()
+        .unwrap();
+    assert!(output.status.success());
+    let r: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(r["decision"], "below");
+}

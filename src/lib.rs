@@ -1,4 +1,5 @@
 use serde::{Deserialize, Serialize};
+pub mod m2;
 
 pub const FRAME: &str = "geocentric_ecliptic_of_date";
 pub const SOLVER: &str = "angular_separation.v1";
@@ -10,7 +11,7 @@ const ADAPTER: &str = "turn_to_deg.v1";
 
 /// Descriptions of the bounded catalog used by the planner and executor.
 pub fn module_descriptions() -> serde_json::Value {
-    serde_json::json!({"modules":[
+    serde_json::json!({"capabilities":m2::Registry::default().descriptions(),"modules":[
         {"id":SOLVER,"inputs":{"a":{"kind":LONGITUDE,"unit":DEGREES,"frame":FRAME},"b":{"kind":LONGITUDE,"unit":DEGREES,"frame":FRAME}},"output":{"kind":DISTANCE,"unit":DEGREES},"cross_input":"nonempty identical time"},
         {"id":ADAPTER,"input":{"kind":LONGITUDE,"unit":TURNS,"frame":FRAME},"output":{"kind":LONGITUDE,"unit":DEGREES,"frame":FRAME},"preserves":["kind","frame","time"]}
     ]})
@@ -226,10 +227,10 @@ pub fn execute(r: &Request, p: &Plan, registry: &Registry) -> Result<Distance, E
         ));
     }
     let convert = |v: &Observation, entry: &PlanInput| -> Result<f64, Error> {
-        let value = if entry.adapter.is_some() {
-            v.value * 360.0
-        } else {
-            v.value
+        let value = match entry.adapter {
+            Some(ADAPTER) => v.value * 360.0,
+            None => v.value,
+            Some(id) => return Err(error("unknown_adapter", Some(entry.port), ADAPTER, id)),
         };
         validate_value(value, DEGREES, entry.port)?;
         Ok(value)

@@ -2,6 +2,13 @@ use ami::{Error, FRAME, Inputs, Observation, Registry, Request, SOLVER};
 use serde_json::{Value, json};
 use std::{env, fs, hint::black_box, process, time::Instant};
 
+#[derive(serde::Deserialize)]
+#[serde(deny_unknown_fields)]
+struct PipelineRequest {
+    config: ami::m2::Config,
+    input: ami::m2::Input,
+}
+
 fn fail(code: &str, message: String) -> Error {
     Error {
         code: code.into(),
@@ -101,6 +108,14 @@ fn command() -> Result<Value, Error> {
     let registry = Registry::default();
     match args.as_slice() {
         [cmd] if cmd == "list" => Ok(ami::module_descriptions()),
+        [cmd, path] if cmd == "m2-run" || cmd == "m2-plan" => {
+            let text = fs::read_to_string(path).map_err(|e| fail("file_error", format!("Expected a readable request file; received {e}.")))?;
+            let r: PipelineRequest = serde_json::from_str(&text).map_err(|e| fail("invalid_json", format!("Expected a valid pipeline request; received {e}.")))?;
+            let registry = ami::m2::Registry::default();
+            let map_error = |e| { let code = serde_json::to_value(e).expect("serializable error"); fail(code.as_str().unwrap_or("pipeline_error"), format!("Pipeline rejected request: {code}.")) };
+            let p = ami::m2::plan(&r.config, &registry).map_err(map_error)?;
+            if cmd == "m2-plan" { Ok(json!(p)) } else { let result = ami::m2::execute(&r.input, &p, &registry).map_err(map_error)?; Ok(json!({"plan":p,"result":result})) }
+        }
         [cmd, path] if cmd == "plan" || cmd == "run" => {
             let s = fs::read_to_string(path).map_err(|e| {
                 fail(
@@ -126,7 +141,7 @@ fn command() -> Result<Value, Error> {
         }
         _ => Err(fail(
             "usage",
-            "Expected list, plan FILE, run FILE, or bench --iterations N.".into(),
+            "Expected list, plan FILE, run FILE, m2-plan FILE, m2-run FILE, or bench --iterations N.".into(),
         )),
     }
 }

@@ -72,6 +72,14 @@ For a model handoff, identify the source and target revisions, runtime, directio
 
 ## Decisions to revisit
 
+### M2 composition review
+
+M2 introduces a separate, bounded executable catalog in the same library; `ami list` exposes its actual module definitions alongside the retained M1 catalog. Producers and solvers are selected by capability and implementation ID. Their immutable built-in descriptors carry the implementation selector, contracts, domain and accuracy information. M2 still does not offer dynamic registration of external code or general graph execution. M1 retains its existing public registry and API, so the two registry types are not yet a unified extension interface.
+
+An M2 plan stores references to the selected immutable definitions. Execution validates their continued presence and rejects duplicates of selected IDs; it checks the adapter when selected, while unrelated registry changes remain harmless. Batch execution validates the route once per call and checks each input independently. Plans and descriptors are opaque to mutation, but the catalog is deliberately limited to built-ins. This trades general discovery and independently loadable modules for a small, inspectable experiment; linear registry scans and closed implementation dispatch should be revisited if the catalog grows.
+
+The synthetic interpolation bound is analytic for the ideal real-valued periodic function. A separate 1e-9-degree floating-point allowance is pragmatic, not certified for every target or math library. Therefore threshold decisions are conditional on that allowance, and sampled agreement is not a proof. Reused intermediate values are caller-supplied data: their descriptors, identity, domain and minimum declared uncertainty are checked, but their provenance and numerical contents cannot be authenticated without recomputing them. See [M2](m2.md) for the full contract and [measurements](m2-measurement.md) for the observed limits.
+
 ### M1 review and implementation boundaries
 
 - A reusable plan must bind its input representations and effective routes. In M1.1 the plan records each validated unit; the only allowed kind and frame are rechecked on every execution, as are the target, time and numeric domains. Execution resolves each applicable adapter against the current mutable registry and rejects a missing, changed or ambiguous route as stale. Unrelated registry entries no longer invalidate a plan. This avoids registry copies and digest collisions, but costs a linear scan per converted input. If the bounded catalog grows, measure before adopting immutable shared registries or explicit generation IDs; public registry mutation would need controlled APIs to make generation IDs reliable. The plan is opaque to library callers and its JSON is for inspection, not deserialization or execution.

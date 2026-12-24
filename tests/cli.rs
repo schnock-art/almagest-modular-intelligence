@@ -63,3 +63,20 @@ fn benchmark_reports_and_checks_each_batch() {
         assert!(minimum <= p95 && p95 <= maximum);
     }
 }
+
+#[test]
+fn m2_cli_exposes_plan_and_intermediates() {
+    let exe = env!("CARGO_BIN_EXE_ami");
+    let output = Command::new(exe)
+        .args(["m2-run", "fixtures/m2.json"])
+        .output()
+        .unwrap();
+    assert!(output.status.success());
+    let result: serde_json::Value = serde_json::from_slice(&output.stdout).unwrap();
+    assert_eq!(result["plan"]["adapters"][0], "turn_to_deg.v1");
+    assert_eq!(
+        result["result"]["sources"][0]["observation_id"],
+        "synthetic-2"
+    );
+    assert_eq!(result["result"]["sources"][0]["unit"], "turn");
+}

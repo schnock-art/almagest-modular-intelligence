@@ -1,0 +1,10 @@
+{
+  "config": {
+    "producer_a": "periodic_analytic.v1",
+    "producer_b": "linear_table.v1",
+    "solver": "separation_arithmetic.v1",
+    "threshold": 10.0,
+    "max_uncertainty": 4.0
+  },
+  "input": {"timestamp": 2.0, "observation_id": "synthetic-2"}
+}

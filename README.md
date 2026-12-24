@@ -6,7 +6,20 @@ Imagine asking how far apart two planets are in longitude. A chart reader can ex
 
 Almagest Modular Intelligence (AMI) is a research project exploring how specialised modules and their interactions contribute to intelligence at multiple scales. A module can be a function, a neural model, a lookup table, or another AMI instance. Each declares what it accepts and what it produces.
 
-**Status** · M1 CPU reference implementation, CLI, synthetic fixtures and tests are available. See the [original run record](docs/m1-measurement.md) and [M1.1 comparison](docs/m1.1-measurement.md) for measured results and limitations.
+**Status** · M2 adds bounded synthetic composition and reusable CPU batch execution. See the [M2 contract](docs/m2.md) and [measurement record](docs/m2-measurement.md), as well as the [original M1](docs/m1-measurement.md) and [M1.1](docs/m1.1-measurement.md) records.
+
+## Run M2
+
+```sh
+cargo build --release
+target/release/ami list
+target/release/ami m2-plan fixtures/m2.json
+target/release/ami m2-run fixtures/m2.json
+target/release/m2-bench
+target/release/m2-bench --allocations
+```
+
+Use the `.exe` suffix on Windows. M2's synthetic timestamps have a declared finite domain and are not calendar timestamps. See [M2](docs/m2.md) for uncertainty, reusable intermediates and batch error handling.
 
 ## Run M1
 

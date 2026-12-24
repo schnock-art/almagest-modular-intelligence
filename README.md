@@ -1,0 +1,30 @@
+# Almagest Modular Intelligence
+
+**Can a system learn better ways to connect the capabilities it already has?**
+
+Imagine asking how far apart two planets are in longitude. A chart reader can extract the angles from an image. An ephemeris can supply them from a timestamp. Either can feed the same numerical solver, provided the coordinates agree. A useful engine should know when to connect those modules directly, when to convert units, and when it lacks enough information to answer.
+
+Almagest Modular Intelligence (AMI) is a research project exploring how specialised modules and their interactions contribute to intelligence at multiple scales. A module can be a function, a neural model, a lookup table, or another AMI instance. Each declares what it accepts and what it produces.
+
+**Status** · Design and implementation briefs. The first executable milestone is M1. No runtime or benchmark results ship in this repository yet.
+
+## Start here
+
+| For | Read |
+| --- | --- |
+| How modules communicate | [Architecture and port contracts](docs/architecture.md) |
+| What to implement first | [M1 · Connect two measurements to a solver](docs/m1.md) |
+| How to test whether a learned connection is useful | [Research roadmap and experiments](docs/research.md) |
+| How to work in this repository | [AGENTS.md](AGENTS.md) |
+
+## The first experiment
+
+A longitude of 359° and a longitude of 1° are 2° apart. Give the engine the second longitude in turns and it should find a conversion. Change the coordinate frame and it should explain why the values cannot be compared. The trace should make both decisions visible.
+
+This small task tests the same distinction that matters for learned representations. Two vectors can have the same shape and still belong to incompatible spaces.
+
+## Longer term
+
+We want to find out whether AMI can discover repeated work, learn a direct connection between modules and keep it only when it improves the whole task. We will compare accuracy, latency, memory, data movement and energy per successful task. Text, images, audio, sensor data and direct exchanges between instances all belong in this design.
+
+The first milestone runs on a CPU. Model training, GPU backends and distributed execution each have a separate research question to answer.

@@ -220,7 +220,8 @@ impl Registry {
         } else {
             self.ledger.serving += alt as u64
         }
-        if shadow || r.monitor {
+        // A synthetic fault must never escape through the unpaired path.
+        if shadow || r.monitor || r.fault {
             let original = if shadow {
                 self.original(r, x)
             } else {

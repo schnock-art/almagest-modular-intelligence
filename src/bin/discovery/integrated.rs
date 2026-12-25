@@ -39,6 +39,26 @@ fn direct(p: &[Op]) -> (i32, i32) {
     (a, b)
 }
 type Memo = ((usize, u64, u16), Option<u8>);
+
+// Close the entire finite rewrite graph offline, even when a single
+// operational search stops at 32 nodes. No results cross into dispatch.
+fn offline_minimum(path: &[Op]) -> u64 {
+    let mut todo = vec![path.to_vec()];
+    let mut visited = HashSet::new();
+    let mut cheapest = ticks(path);
+    while let Some(p) = todo.pop() {
+        if !visited.insert(p.clone()) {
+            continue;
+        }
+        let s = propose(&p, true);
+        cheapest = cheapest.min(ticks(&s.best().path));
+        if s.expanded < s.nodes.len() {
+            // Every one-step successor fits since paths have at most 16 ops.
+            todo.extend(s.nodes.into_iter().skip(1).map(|n| n.path));
+        }
+    }
+    cheapest.into()
+}
 #[derive(Default)]
 struct Agent {
     registry: Registry,
@@ -341,7 +361,7 @@ fn replay(seed: u64, mode: &str) -> (Value, Value) {
         abstain += usize::from(y.is_some_and(|v| decision(v, 90, 2) == 0));
         original += old;
         if lower[j] == 0 {
-            lower[j] = ticks(&propose(p, true).best().path) as u64
+            lower[j] = offline_minimum(p)
         }
         oracle += if seen.insert(key) {
             lower[j]

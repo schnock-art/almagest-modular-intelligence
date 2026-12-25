@@ -50,3 +50,25 @@ def economic_gate(stage, results):
         return "accept" if max(wins) <= .95 and all(
             c["Information"] < min(c["All"], c["None"]) for c in costs) else "inconclusive"
     return lifecycle_gate(stage, results)
+def lifecycle(stage, r, times):
+    if stage == "m3.3.4":
+        safe = True
+        for name in ("immediate", "conditional"):
+            x = r[name]
+            retired = {e["request"] for e in x["log"] if e["state"] == "Retired"}
+            safe &= (not x["violations"] and not x["ledger"]["stale"] and
+                     x["ledger"]["fallbacks"] == 1 and
+                     {64, 96, 144, 192}.issubset(retired) and
+                     (32 in retired) == (name == "immediate"))
+        return dict(safe=safe, immediate=r["immediate"]["cost"], conditional=r["conditional"]["cost"])
+    return integrated(r, times)
+
+
+def lifecycle_gate(stage, results):
+    if stage == "m3.3.4":
+        ratio = sum(r["conditional"] for r in results)/sum(r["immediate"] for r in results)
+        if ratio >= 1 or not all(r["safe"] for r in results):
+            return "reject"
+        return "accept" if ratio <= .99 and all(
+            r["conditional"] < r["immediate"] for r in results) else "inconclusive"
+    return integrated_gate(results)

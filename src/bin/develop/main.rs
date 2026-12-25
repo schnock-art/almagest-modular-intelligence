@@ -32,11 +32,12 @@ fn insert(lib: &mut Library, k: usize, cap: usize, lru: bool) -> usize {
 fn run(stage: &str, seed: u64) -> Value {
     match stage {
         "m3.6.0" => individual::structure(seed),
-        "m3.6.1" => individual::monitor(seed),
-        "m3.6.2" => individual::control(seed),
+        "m3.6.1" => individual::monitor(seed, false),
+        "m3.6.2" => individual::control(seed, false),
         "m3.6.3" => individual::repair(seed),
         "m3.6.4" => history::order(seed),
         "m3.6.5" => history::transfer(seed),
+        "m3.6-controls" => population::matched(seed),
         _ => population::run(stage, seed),
     }
 }

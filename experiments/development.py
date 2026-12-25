@@ -28,6 +28,16 @@ def evaluate(stage, data):
         raise ValueError("need five separate seed clusters")
     rows = [x["rows"] for x in data]
     metrics = {"mean_loss": {k: mean(r[k]["loss"] for r in rows) for k in rows[0]}}
+    if stage == "m3.6-controls":
+        effects = []
+        for r in rows:
+            saving = {k: r[k+"_local_6"]["loss"] - r[k+"_6"]["loss"]
+                      for k in ("same", "diverse")}
+            effects.append(saving["diverse"] - saving["same"])
+        errors = sum(r[k+"_6"]["errors"] for r in rows
+                     for k in ("same", "diverse", "same_local", "diverse_local"))
+        metrics.update(effects=effects, mean=mean(effects))
+        return min(effects) > 0 and not errors, mean(effects) <= 0 or bool(errors), metrics
     if stage == "m3.6.4":
         diffs = [difference(r, "ab", "ba", 2) for r in rows]
         duplicate = all(r["ab"] == r["duplicate"] for r in rows)

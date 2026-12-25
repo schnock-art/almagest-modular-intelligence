@@ -131,10 +131,15 @@ pub fn structure(seed: u64) -> Value {
     out
 }
 
-pub fn monitor(seed: u64) -> Value {
+pub fn monitor(seed: u64, jitter: bool) -> Value {
     let mut out = json!({});
     for arm in ["full", "eight", "sparse", "risk", "event"] {
-        let episodes = [(45, 3), (126, 12), (213, 1), (307, 24), (411, 6)];
+        let mut episodes = [(45, 3), (126, 12), (213, 1), (307, 24), (411, 6)];
+        if jitter {
+            for (j, (start, _)) in episodes.iter_mut().enumerate() {
+                *start = 96 * j + draw(seed, j, 33) % 72;
+            }
+        }
         let mut delays = episodes.map(|(_, len)| len);
         let (mut errors, mut until, mut checks, mut trace, mut visits, mut builds, mut moves) =
             (0, 0, 0, 0, 0, 0, 0);
@@ -192,7 +197,7 @@ pub fn monitor(seed: u64) -> Value {
     out
 }
 
-pub fn control(seed: u64) -> Value {
+pub fn control(seed: u64, jitter: bool) -> Value {
     let mut out = json!({});
     for arm in [
         "always",
@@ -212,7 +217,11 @@ pub fn control(seed: u64) -> Value {
             let (mut prev, mut streak, mut last, mut cost, mut built, mut hits) =
                 (0, 0, 0, 0, 0, 0);
             for i in 0..512 {
-                let k = 1 + (i / dwell) % 6;
+                let k = 1 + if jitter {
+                    draw(seed, i / dwell, 32) % 6
+                } else {
+                    (i / dwell) % 6
+                };
                 if k != prev {
                     lengths[prev] = streak;
                     last = streak;

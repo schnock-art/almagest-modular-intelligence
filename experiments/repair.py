@@ -14,7 +14,7 @@ EXE = ROOT / "target/release" / ("repair.exe" if os.name == "nt" else "repair")
 CONSOLIDATION = [f"m3.5.{i}" for i in range(9)] + ["m3.5", "m3.5.5-transfer"]
 
 
-DEVELOPMENT = [f"m3.6.{i}" for i in range(9)] + ["m3.6", "m3.6-continuity"]
+DEVELOPMENT = [f"m3.6.{i}" for i in range(9)] + ["m3.6", "m3.6-continuity", "m3.6-controls"]
 
 
 def executable(stage):

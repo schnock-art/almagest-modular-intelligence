@@ -625,3 +625,63 @@ mod tests {
         assert_eq!(v["links"]["cells"][0]["retained"], 0);
     }
 }
+
+pub fn matched(seed: u64) -> Value {
+    let mut rows = json!({});
+    for size in [6, 12] {
+        for arm in ["same", "same_local", "diverse", "diverse_local", "central"] {
+            let pooled = arm == "central";
+            let mut g = if pooled {
+                Group::new(1, 6, 1)
+            } else {
+                Group::new(3, 2, 1)
+            };
+            for w in 0..3 {
+                let shift = draw(seed, 0, 31) + if arm.starts_with("diverse") { 2 * w } else { 0 };
+                for t in 0..30 {
+                    let k = 1 + (t + shift) % 6;
+                    g.bill.training +=
+                        5 + insert(&mut g.books[if pooled { 0 } else { w }], k, g.cap, pooled);
+                }
+            }
+            let initial = coverage(&g.books);
+            for i in 0..192 {
+                let mut x = draw(seed, i, 17) % 181;
+                for j in 0..2 {
+                    let k = 1 + draw(seed, i + 512, j) % size;
+                    x = g.step(Request {
+                        arm: if pooled { "central" } else { "delegate" },
+                        owner: i % g.books.len(),
+                        k,
+                        x,
+                        online: !arm.ends_with("_local"),
+                        bad: false,
+                        ring: false,
+                    });
+                }
+            }
+            rows[format!("{arm}_{size}")] = json!({"loss":g.bill.total(),"errors":g.bill.errors,"bill":g.bill,"initial":initial,"end":coverage(&g.books)});
+        }
+    }
+    for (prefix, result) in [
+        ("jitter", crate::individual::monitor(seed, true)),
+        ("random", crate::individual::control(seed, true)),
+    ] {
+        for (k, v) in result.as_object().unwrap() {
+            rows[format!("{prefix}_{k}")] = v.clone();
+        }
+    }
+    rows
+}
+
+#[test]
+fn matched_exposure() {
+    let r = matched(7);
+    assert_eq!(r["same_6"]["initial"][0], 2);
+    assert_eq!(r["diverse_6"]["initial"][0], 6);
+    assert_eq!(
+        r["same_6"]["bill"]["training"],
+        r["diverse_6"]["bill"]["training"]
+    );
+    assert_eq!(r["diverse_local_6"]["bill"]["bytes"], 0);
+}

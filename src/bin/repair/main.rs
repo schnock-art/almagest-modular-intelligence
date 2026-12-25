@@ -1,3 +1,4 @@
+mod analytical;
 mod detect;
 mod locate;
 mod scale;
@@ -14,6 +15,7 @@ fn main() {
         "m3.4.0" => detect::run(seed),
         "m3.4.1" => locate::run(seed),
         "m3.4.2" => select::run(seed),
+        "m3.4.3" => analytical::run(seed),
         _ => panic!("unknown stage"),
     };
     println!(

@@ -25,10 +25,11 @@ cargo build --release
 Run the success and failure examples and the release benchmark in the brief. Report the commands actually run, any skipped checks and why, and the measurement environment. Clearly distinguish observed measurements from estimates and research targets. Keep generated benchmark output, model weights and caches outside version control.
 
 
-## Token-efficient experiment execution
+## Token-efficient monitoring of running commands
 
 Treat computational runtime and agent reasoning as independent
-resources. Minimise agent activity during long-running workloads.
+resources. The guidance below applies to monitoring commands already
+running, not to deciding whether to continue authorised work.
 
 - Design experiments to run autonomously without agent supervision.
 - Prefer blocking execution and long-duration waits over frequent
@@ -59,5 +60,5 @@ Token efficiency must never justify skipping required validation.
 
 ## Completing requested work
 
-Carry out the user's requested implementation and verification. Token-efficient execution guidance applies while an independent long-running command is executing. It does not limit implementation, debugging, testing, documentation, or necessary progress updates. Continue through reviewable stages without waiting for a new prompt. If interrupted by a tool failure or usage limit, report the precise blocker and preserve progress. Never claim an unverified reason for an incomplete turn.
+Carry out the user's requested implementation and verification. Token-efficient monitoring does not limit implementation, debugging, testing, documentation, or necessary progress updates. A commit or protocol draft is a milestone, not completion: continue through the remaining authorised implementation and verification in the same turn unless blocked. If interrupted by a tool failure or usage limit, report the precise blocker and preserve progress. Never claim an unverified reason for an incomplete turn.
 

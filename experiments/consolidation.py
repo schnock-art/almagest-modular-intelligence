@@ -62,3 +62,24 @@ def decide(stage, s):
         return (losses <= .05*360 and losses < sum(v["output"] for v in s),
                 losses > .2*360 or any(v["silent"] for v in s), s)
     return recursive_gate(stage, s)
+def recursive(stage, x):
+    if stage == "m3.5.6":
+        return dict(gain=x["economic"]["success"]-x["flat"]["success"],
+                    vs_manual=x["economic"]["success"]-x["manual"]["success"],
+                    errors=sum(v["errors"] for v in x.values()))
+    if stage == "m3.5.7":
+        h, i = x["hysteresis"], x["immediate"]
+        return dict(gain=i["cost"]-h["cost"], churn=i["churn"]-h["churn"],
+                    unsafe=h["errors"] > x["flat"]["errors"] or h["incompatible"] > 0)
+    return organization(stage, x)
+
+
+def recursive_gate(stage, s):
+    if stage == "m3.5.6":
+        gain = mean(v["gain"] for v in s)
+        return (gain >= 32 and sum(v["vs_manual"] for v in s) > 0,
+                gain <= 0 or any(v["errors"] for v in s), s)
+    if stage == "m3.5.7":
+        return (sum(v["gain"] for v in s) > 0,
+                sum(v["churn"] for v in s) <= 0 or any(v["unsafe"] for v in s), s)
+    return organization_gate(stage, s)

@@ -3,6 +3,8 @@ mod learn;
 #[path = "../repair/net.rs"]
 #[allow(dead_code)]
 mod net;
+mod reverse;
+mod tree;
 #[path = "../study/world.rs"]
 #[allow(dead_code)]
 mod world;
@@ -17,6 +19,8 @@ fn main() {
         "m3.5.3" => finite::simplify(seed),
         "m3.5.4" => learn::run(seed),
         "m3.5.5" => learn::repairs(seed),
+        "m3.5.6" => tree::run(seed),
+        "m3.5.7" => reverse::run(seed),
         _ => panic!("unknown study"),
     };
     println!(

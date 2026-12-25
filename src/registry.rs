@@ -123,6 +123,15 @@ impl Registry {
         self.change(i, k, Retired, reason);
         self.slots.remove(k);
     }
+    /// Withdraw a live shortcut and resume the caller's immutable source.
+    pub fn decompose(&mut self, request: usize, id: usize, reason: &'static str) -> bool {
+        if let Some(index) = self.index(id) {
+            self.retire(request, index, reason);
+            true
+        } else {
+            false
+        }
+    }
     pub fn offer(&mut self, r: Request, expected: u32, economic: bool) -> bool {
         if self.contains(r.id) || !r.workspace || !valid(r.path) {
             return false;

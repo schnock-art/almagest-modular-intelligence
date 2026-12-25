@@ -82,19 +82,20 @@ fn replay(seed: u64, profile: [usize; 7], mode: &str, start: usize, reverse: boo
         let tap = rnd(4) % 100 < demand;
         layout = match mode {
             "flat" => 0,
+            "shared" => 1,
+            "redundant" => 5,
             "merged" => 4,
             "partial" => 3,
             "random" => rnd(5) % 6,
             "greedy" => *options.iter().min_by_key(|&&l| processing(l, tap)).unwrap(),
             "adaptive" if i > 0 && i % 16 == 0 => {
                 trial_cost += options.len() * history.len();
-                *options
+                options
                     .iter()
-                    .min_by(|&&a, &&b| {
-                        let eval = |l| predict(&history, l, limit as u32, error as u32, prior);
-                        eval(a).total_cmp(&eval(b))
-                    })
+                    .map(|&l| (l, predict(&history, l, limit as u32, error as u32, prior)))
+                    .min_by(|a, b| a.1.total_cmp(&b.1))
                     .unwrap()
+                    .0
             }
             _ => layout,
         };
@@ -153,7 +154,16 @@ pub fn run(seed: u64) -> Value {
         ("scarce", [4, 10, 25, 50, 1, 40, 100]),
         ("unfamiliar", [7, 25, 50, 60, 3, 60, 200]),
     ] {
-        for mode in ["flat", "merged", "partial", "random", "greedy", "adaptive"] {
+        for mode in [
+            "flat",
+            "merged",
+            "partial",
+            "random",
+            "greedy",
+            "adaptive",
+            "shared",
+            "redundant",
+        ] {
             let mut cells = vec![];
             for start in [0, 4] {
                 for reverse in [false, true] {

@@ -104,3 +104,14 @@ def organization_gate(stage, s):
                 all(v["contrast"] > 0 for v in s),
                 total["adaptive"] >= best or harm > 0, s)
     return lifetime_gate(s)
+def lifecycle(x):
+    costs = {k: v["loss"] for k, v in x.items() if k != "order"}
+    return dict(costs=costs, regret=costs["complete"]-min(costs[k] for k in ("manual","flat","compiler")),
+                extra=x["complete"]["errors"]-x["flat"]["errors"])
+
+
+def lifetime_gate(s):
+    ratios = [sum(v["costs"]["complete"] for v in s)/sum(v["costs"][k] for v in s)
+              for k in ("flat","manual","compiler")]
+    return (max(ratios) <= .90 and all(v["regret"] < 0 for v in s),
+            max(ratios) >= 1 or any(v["extra"] > 0 for v in s), s)

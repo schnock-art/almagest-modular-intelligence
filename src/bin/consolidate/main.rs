@@ -1,5 +1,6 @@
 mod finite;
 mod learn;
+mod lifetime;
 #[path = "../repair/net.rs"]
 #[allow(dead_code)]
 mod net;
@@ -23,6 +24,7 @@ fn main() {
         "m3.5.6" => tree::run(seed),
         "m3.5.7" => reverse::run(seed),
         "m3.5.8" => pressure::run(seed),
+        "m3.5" => lifetime::run(seed),
         _ => panic!("unknown study"),
     };
     println!(

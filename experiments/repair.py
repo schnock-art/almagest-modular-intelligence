@@ -22,6 +22,8 @@ def fingerprint(stage):
     files = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "src").rglob("*.rs"))
     if stage in CONSOLIDATION:
         files += ["experiments/consolidation.py", "docs/m3.5.0-protocol.md"]
+        if stage == "m3.5.8":
+            files.append("docs/m3.5.8-sensitivity-protocol.md")
     return dict(binary=digest(executable(stage).read_bytes()), cpu=platform.processor(),
                 system=platform.platform(), python=platform.python_version(),
                 files=signature(files+["Cargo.toml", "Cargo.lock", "experiments/m314_store.py",

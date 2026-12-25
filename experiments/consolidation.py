@@ -34,3 +34,31 @@ def evaluate(stage, data):
         gain = mean(v["gain"] for v in s)
         return gain >= .25, gain <= 0 or any(v["errors"] for v in s), s
     return decide(stage, s)
+def later(stage, x):
+    if stage == "m3.5.4":
+        from statistics import median
+        t, d = x["teacher"], x["distilled"]
+        losses = [(d[key]["errors"][j]-t[key]["errors"][j])/512
+                  for key in ("normal", "shift") for j in range(2)]
+        rare = (d["normal"]["rare_errors"]-t["normal"]["rare_errors"])/t["normal"]["rare"]
+        gap = max(abs(d[k]["abstain"]-t[k]["abstain"])/512 for k in ("normal", "shift"))
+        return dict(losses=losses, rare=rare, gap=gap, smaller=d["params"] < t["params"],
+                    faster=median(d["normal"]["ns"]) < median(t["normal"]["ns"]))
+    if stage == "m3.5.5":
+        rows = [v for cases in x.values() for v in cases.values()]
+        return dict(local=sum(int(n > 0) for v in rows for n in v["local"]["changes"]),
+                    output=sum(int(n > 0) for v in rows for n in v["output"]["changes"]),
+                    silent=sum(not v["local"]["conflict_refused"] for v in rows))
+    return recursive(stage, x)
+
+
+def decide(stage, s):
+    if stage == "m3.5.4":
+        ok = all(max(v["losses"]) <= .02 and v["rare"] <= .05 and v["gap"] <= .02
+                 and v["smaller"] and v["faster"] for v in s)
+        return ok, max(map(mean, zip(*(v["losses"] for v in s)))) > .1, s
+    if stage == "m3.5.5":
+        losses = sum(v["local"] for v in s)
+        return (losses <= .05*360 and losses < sum(v["output"] for v in s),
+                losses > .2*360 or any(v["silent"] for v in s), s)
+    return recursive_gate(stage, s)

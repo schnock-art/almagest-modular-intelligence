@@ -1,4 +1,8 @@
 mod finite;
+mod learn;
+#[path = "../repair/net.rs"]
+#[allow(dead_code)]
+mod net;
 #[path = "../study/world.rs"]
 #[allow(dead_code)]
 mod world;
@@ -11,6 +15,8 @@ fn main() {
         "m3.5.1" => finite::mine(seed),
         "m3.5.2" => finite::encapsulate(seed),
         "m3.5.3" => finite::simplify(seed),
+        "m3.5.4" => learn::run(seed),
+        "m3.5.5" => learn::repairs(seed),
         _ => panic!("unknown study"),
     };
     println!(

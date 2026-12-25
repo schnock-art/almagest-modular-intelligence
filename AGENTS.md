@@ -23,3 +23,36 @@ cargo build --release
 ```
 
 Run the success and failure examples and the release benchmark in the brief. Report the commands actually run, any skipped checks and why, and the measurement environment. Clearly distinguish observed measurements from estimates and research targets. Keep generated benchmark output, model weights and caches outside version control.
+
+
+## Token-efficient experiment execution
+
+Treat computational runtime and agent reasoning as independent
+resources. Minimise agent activity during long-running workloads.
+
+- Design experiments to run autonomously without agent supervision.
+- Prefer blocking execution and long-duration waits over frequent
+  polling, using the longest practical supported wait.
+- Avoid generating progress commentary for routine execution.
+- Do not repeatedly inspect unchanged logs or intermediate results.
+- Do not perform speculative analysis while waiting for results.
+- Delegate progress tracking, ETA calculation, checkpointing,
+  validation and failure detection to local deterministic code.
+- Write detailed logs to disk and return concise summaries.
+- Avoid loading large result files into the agent context. Use local
+  scripts to extract relevant statistics and anomalies.
+- Avoid rereading unchanged files and experiment documentation.
+- Never use additional AI agents solely to monitor running processes.
+
+For long-running experiments, communicate primarily when:
+
+1. Execution begins, including estimated duration.
+2. A meaningful failure or decision requires attention.
+3. Execution completes and results are available.
+
+When supported, wait for process completion without intermediate
+model invocations. Otherwise, use infrequent polling with intervals
+proportional to expected runtime.
+
+Preserve scientific rigour, verification and auditability.
+Token efficiency must never justify skipping required validation.

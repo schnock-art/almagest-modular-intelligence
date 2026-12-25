@@ -9,7 +9,7 @@ import m311_verify_archive as archive
 import m313_rehearsal as rehearsal
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-OUT=ROOT/"target/m313-rehearsal"
+OUT=ROOT/"target/m313-rehearsal-v2"
 manifest,_=archive.verify_archive()
 conditions=sorted({a["condition"] for a in manifest["artifacts"]})
 OUT.mkdir(parents=True,exist_ok=True)

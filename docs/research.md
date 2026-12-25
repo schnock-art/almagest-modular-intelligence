@@ -1,5 +1,11 @@
 # Research roadmap and experiments
 
+## M3 conclusion and proposed M4
+
+The [synthesis](m3-synthesis.md) consolidates M3.0 through M3.7 and defines a proposed paired real-image and text study. Proceed to M4 design review with explicit intermediate outputs and a fixed planner. The M3.7 [longitudinal gate](m3.7-review.md) was inconclusive. Keep frozen learned routes and experimental policies outside the default path.
+
+Remaining questions are recorded for future work. Independent calibration families could test transfer prices beyond the two-point line model. Information-preserving chains and protected intermediate probes could distinguish accumulated competence from endpoint saturation. A future comparison could equalise private and archival bytes, vary verification reliability and measure actual transport. None of these investigations blocks a bounded M4 feasibility study.
+
 ## M3.6 outcome and recommendation before M4
 
 The [longitudinal evaluation](m3.6-review.md) failed both pooled comparisons. Communication helped against isolated workers. [Matched controls](m3.6-controls-review.md) found a small extra delegation gain from complementary histories, sensitive to vocabulary size. [History effects](m3.6.4-review.md) disappeared by 32 common requests. [Turnover](m3.6-continuity-review.md) restored coverage without preserving original entries. The [measurement record](m3.6-measurements.md) indexes all decisions.

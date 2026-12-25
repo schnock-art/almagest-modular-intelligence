@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+**M3.7 concludes the synthetic M3 studies.** Preserving historical mappings helped after source loss. The integrated comparison against cached central execution was inconclusive. Read the [M3 synthesis and M4 proposal](docs/m3-synthesis.md), [integrated review](docs/m3.7-review.md) and [measurements with individual reviews](docs/m3.7-measurements.md). No M4 implementation or policy promotion is included.
+
+After `cargo build --release`, use `target/release/ami experiment run m3.7` with Python on PATH. Replace `run` with `status`, `resume` or `report`. Stages include `m3.7.0` through `m3.7.9`, `m3.7-continuity` and `m3.7-origin`. Run `python experiments/knowledge.py` after completing all stages for fresh-process verification.
+
 **M3.6 complete.** Complementary histories increased delegation savings in a matched six-key experiment. The pooled single instance still won the longitudinal study. [Integrated review](docs/m3.6-review.md) and [measurements, individual reviews and reproduction](docs/m3.6-measurements.md) cover all twelve studies. No experimental policy is promoted.
 
 Build with `cargo build --release` and run `target/release/ami experiment run m3.6` with Python on PATH. Use `status`, `resume` or `report` in place of `run`. Individual studies use `m3.6.0` through `m3.6.8`, `m3.6-continuity` and `m3.6-controls`.

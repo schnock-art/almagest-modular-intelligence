@@ -1,5 +1,15 @@
 # Architecture and port contracts
 
+## M3.7 knowledge and observation boundaries
+
+The [knowledge binary](../src/bin/knowledge/main.rs) uses the shared deterministic workload draw and [existing experiment controller](../experiments/repair.py). Fit consumes tagged input-output samples. A calibration maps x in 0 through 15 to ax + c with a in 1 through 4 and c in 0 through 99. Ordered composition explicitly reduces each downstream input modulo 16. This lossy adapter can erase differences, as the [generational audit](m3.7.5-review.md) demonstrates. A two-byte packet encodes coefficients. A network offer adds the key. Receipt checks the catalog bounds. This check alone cannot validate environmental truth.
+
+[Acquisition](../src/bin/knowledge/acquisition.rs) separates public recurrence work, paid observation and evaluation. The [network](../src/bin/knowledge/network.rs) stores at most six local entries per site. Its routing function receives the current request, mutable ledger, availability and remaining bandwidth. The harness controls which sensors can still supply samples. A remote query sends key, value and response. The archive is a separately priced store. A local restart clears the selected disposable vector. All agents share one process and trusted catalog. Isolation is by data flow, with no hostile-code sandbox guarantee.
+
+[Historical studies](../src/bin/knowledge/historical.rs) expose a one-time finite mapping. Operational state includes private entries, replica or fragment channels, archive slots, owner hints and the explicit edge-code control. Scores and workload seeds remain in the harness. Diagnostic guesses never feed back. The opaque survivor permits calls only in the simulated policy. All actual audit files stay intact.
+
+[Analysis](../experiments/knowledge.py) verifies seed namespaces, resource totals, phase sums and reset checks. It uses fresh workers for untimed replay. [Measurement rendering](../experiments/knowledge_tables.py) separately implements numerical checks. Use the [reproduction commands](m3.7-measurements.md). The production solver has no new dependency on the simulator.
+
 ## Experimental M3.6 local populations
 
 The [development binary](../src/bin/develop/main.rs) reuses the M3.5 draw function and AMI finite angular operations. A key k denotes reconstruction R, duplicate reconstruction F and rotation A(k) on integer degrees 0 through 180. Exact consolidation removes the two identity reconstructions. These keys represent a fixed typed catalog. A library holds a bounded ordered subset. Membership changes execution cost while preserving numerical meaning. It does not grant the ability to run arbitrary code.

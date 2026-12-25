@@ -419,6 +419,18 @@ impl Planner {
         let result = (|| -> Result<Value, &'static str> {
             let o = &r.observation;
             o.rgb()?;
+            let rep = &r.representation;
+            if rep.layer != "single_line"
+                || rep.dimension != 1
+                || rep.precision != "utf8"
+                || rep.normalisation != "none"
+                || rep.domain != "two-row-panel.v1"
+                || !matches!(rep.preprocessing.as_str(), "gray" | "otsu")
+                || rep.encoder.is_empty()
+                || rep.revision.is_empty()
+            {
+                return Err("incompatible_tokens");
+            }
             if r.stale {
                 return Err("stale_observation");
             }
@@ -469,6 +481,10 @@ impl Planner {
                 }
             }
             if !issues.is_empty()
+                && !(parsed.operation == Op::Number
+                    && r.tokens
+                        .iter()
+                        .all(|t| t.text.is_empty() || decode(t, 50.).is_ok()))
                 && (!matches!(parsed.operation, Op::Reading | Op::Above | Op::Below)
                     || r.tokens.iter().any(|t| {
                         t.text.split_whitespace().next() == parsed.target.as_deref()

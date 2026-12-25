@@ -202,8 +202,13 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
             "python3".into()
         }
     });
+    let script = if env::args().nth(3).as_deref() == Some("m3.2") {
+        "experiments/m32.py"
+    } else {
+        "experiments/experiment.py"
+    };
     process::Command::new(python)
-        .arg(std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("experiments/experiment.py"))
+        .arg(std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join(script))
         .args(env::args_os().skip(2))
         .status()
 }

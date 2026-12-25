@@ -18,6 +18,8 @@ The [M3.1.1 review](docs/m3.1.1-review.md) examines abstention, calibration and 
 
 [M3.1.4](docs/m3.1.4.md) adds the local test runner. Use `ami experiment run m3.1.4`, `ami experiment status`, `ami experiment resume` and `ami experiment report`. It checkpoints serial Rust measurements before parallel analysis and keeps detailed progress on disk.
 
+[M3.2](docs/m3.2.md) adds synthetic task-aware planning. The finite sweep passed, but no workload met the usefulness gate. Run `cargo build --release` then `target/release/ami experiment run m3.2`. This experiment uses no M3.1 data.
+
 ## Run M3.0.1
 
 ```sh

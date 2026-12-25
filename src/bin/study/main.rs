@@ -1,9 +1,16 @@
+mod replay;
 mod utility;
 mod world;
 fn main() {
     let a: Vec<_> = std::env::args().collect();
     let row = match a[1].as_str() {
         "m3.2.1" => utility::run(a[2].parse().unwrap(), &a[3], &a[4]),
+        "m3.2.2" => replay::run(
+            a[2].parse().unwrap(),
+            &a[3],
+            a[4].parse().unwrap(),
+            a[5].parse().unwrap(),
+        ),
         _ => panic!("unknown study"),
     };
     println!("{row}");

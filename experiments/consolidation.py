@@ -83,3 +83,24 @@ def recursive_gate(stage, s):
         return (sum(v["gain"] for v in s) > 0,
                 sum(v["churn"] for v in s) <= 0 or any(v["unsafe"] for v in s), s)
     return organization_gate(stage, s)
+def organization(stage, x):
+    if stage == "m3.5.8":
+        def avg(profile, mode):
+            return sum(v["occupancy"][4] for v in x[profile][mode])
+        return dict(loss={m: sum(cell["loss"] for p in x.values() for cell in p[m])
+                          for m in x["stable"]},
+                    errors={m: sum(cell["errors"] for p in x.values() for cell in p[m])
+                            for m in x["stable"]},
+                    contrast=avg("stable", "adaptive")-avg("fault", "adaptive"))
+    return lifecycle(x)
+
+
+def organization_gate(stage, s):
+    if stage == "m3.5.8":
+        total = {m: sum(v["loss"][m] for v in s) for m in s[0]["loss"]}
+        best = min(total[m] for m in ("flat", "merged", "partial"))
+        harm = sum(v["errors"]["adaptive"]-v["errors"]["greedy"] for v in s)
+        return (total["adaptive"] <= .9*min(best, total["greedy"]) and
+                all(v["contrast"] > 0 for v in s),
+                total["adaptive"] >= best or harm > 0, s)
+    return lifetime_gate(s)

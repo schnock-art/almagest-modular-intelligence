@@ -3,6 +3,7 @@ mod learn;
 #[path = "../repair/net.rs"]
 #[allow(dead_code)]
 mod net;
+mod pressure;
 mod reverse;
 mod tree;
 #[path = "../study/world.rs"]
@@ -21,6 +22,7 @@ fn main() {
         "m3.5.5" => learn::repairs(seed),
         "m3.5.6" => tree::run(seed),
         "m3.5.7" => reverse::run(seed),
+        "m3.5.8" => pressure::run(seed),
         _ => panic!("unknown study"),
     };
     println!(

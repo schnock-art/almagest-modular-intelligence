@@ -34,6 +34,7 @@ fn features(p: &[u8; 400]) -> [f64; 4] {
     ]
 }
 struct Images {
+    stress: bool,
     grouped: bool,
     seed: u64,
     seen: HashSet<[u8; 400]>,
@@ -44,7 +45,8 @@ impl Images {
             .map(|i| {
                 let random = |k| draw(self.seed, i * 8 + k / 64, k % 64);
                 let y = kind == 0 && i % 2 == 0;
-                let texture = kind != 0 || y != (random(0) % 100 >= 98);
+                let texture =
+                    kind != 0 || y != (!(self.stress && start == 0) && random(0) % 100 >= 98);
                 let (cx, cy, radius) = if self.grouped {
                     geometry(self.seed, i, random(1))
                 } else {
@@ -135,8 +137,9 @@ fn geometry(seed: u64, i: usize, draw: usize) -> (usize, usize, usize) {
     let id = (37 * (start + draw % width) + seed as usize) % 108;
     (7 + id % 6, 7 + id / 6 % 6, 3 + id / 36)
 }
-pub fn run(seed: u64, grouped: bool) -> Value {
+pub fn run(seed: u64, grouped: bool, stress: bool) -> Value {
     let mut images = Images {
+        stress,
         grouped,
         seed,
         seen: HashSet::new(),

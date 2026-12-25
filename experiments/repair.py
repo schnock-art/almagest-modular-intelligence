@@ -8,7 +8,7 @@ import time
 
 from m314_store import BASE, ROOT, atomic, digest, encode, exclusive, read, save, signature
 
-STAGES = ["m3.3.5"] + [f"m3.4.{i}" for i in range(7)] + ["m3.4", "m3.4.6-grouped"]
+STAGES = ["m3.3.5"] + [f"m3.4.{i}" for i in range(7)] + ["m3.4", "m3.4.6-grouped", "m3.4.6-stress"]
 EXE = ROOT / "target/release" / ("repair.exe" if os.name == "nt" else "repair")
 
 

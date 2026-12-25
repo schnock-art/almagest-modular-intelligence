@@ -1,5 +1,11 @@
 # Research roadmap and experiments
 
+## M3.6 outcome and recommendation before M4
+
+The [longitudinal evaluation](m3.6-review.md) failed both pooled comparisons. Communication helped against isolated workers. [Matched controls](m3.6-controls-review.md) found a small extra delegation gain from complementary histories, sensitive to vocabulary size. [History effects](m3.6.4-review.md) disappeared by 32 common requests. [Turnover](m3.6-continuity-review.md) restored coverage without preserving original entries. The [measurement record](m3.6-measurements.md) indexes all decisions.
+
+Keep M4 at proposal stage. The next intermediate study should independently vary private reconstruction cost, peer discovery cost, verifier reliability and overlap. Use a stronger compiler, a pooled controller with the same evidence access and a directory that declines expensive searches. Include post-reset probes whose needed definitions cannot be regenerated from a common catalog. Track provenance and protected outputs through repeated changes. Require positive paired lifetime savings against the pooled alternatives, measured runtime confirmation and no additional protected regressions before considering promotion.
+
 ## M3.5 outcome and next decisions
 
 The [longitudinal review](m3.5-review.md) rejects promotion. Exact naming helped under a call limit. Without that limit the manual library won and the compiler ran faster than discovery. Learned compression failed rare-case preservation. Protected observations remained useful even when the main result recovered.

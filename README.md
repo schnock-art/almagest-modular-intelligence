@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+**M3.6 complete.** Complementary histories increased delegation savings in a matched six-key experiment. The pooled single instance still won the longitudinal study. [Integrated review](docs/m3.6-review.md) and [measurements, individual reviews and reproduction](docs/m3.6-measurements.md) cover all twelve studies. No experimental policy is promoted.
+
+Build with `cargo build --release` and run `target/release/ami experiment run m3.6` with Python on PATH. Use `status`, `resume` or `report` in place of `run`. Individual studies use `m3.6.0` through `m3.6.8`, `m3.6-continuity` and `m3.6-controls`.
+
 **M3.5 complete.** On synthetic workloads the system acquired reusable compositions and repaired a shared offset. A three-entry manual library still achieved lower lifetime loss. Experimental policies remain opt-in. [Scientific review](docs/m3.5-review.md) and [measurements and reproduction](docs/m3.5-measurements.md) cover the full series.
 
 After `cargo build --release`, run `target/release/ami experiment run m3.5` with Python on PATH. Replace `run` with `status`, `resume` or `report`. Individual stages use `m3.5.0` through `m3.5.8` and `m3.5.5-transfer`.

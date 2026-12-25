@@ -1,5 +1,15 @@
 # Architecture and port contracts
 
+## Experimental M3.6 local populations
+
+The [development binary](../src/bin/develop/main.rs) reuses the M3.5 draw function and AMI finite angular operations. A key k denotes reconstruction R, duplicate reconstruction F and rotation A(k) on integer degrees 0 through 180. Exact consolidation removes the two identity reconstructions. These keys represent a fixed typed catalog. A library holds a bounded ordered subset. Membership changes execution cost while preserving numerical meaning. It does not grant the ability to run arbitrary code.
+
+[Individual studies](../src/bin/develop/individual.rs) compare graph factoring, monitoring, effort allocation and observable repair. [History and transfer](../src/bin/develop/history.rs) separate canonical membership from insertion order and analytical reconstruction from empirical evidence. Import offers carry origin seed, degree flag, dependency version, key, body and use count. The receiver checks compatibility and audits the whole domain. Recipes omit the body. Direct copy relies on a trusted catalog. Removal restores local fallback. Offers are local simulations, with no network deserialisation boundary.
+
+[Population studies](../src/bin/develop/population.rs) pass current requests to groups with private libraries, per-key routing hints and execution counters. A peer query can discover a holder. Delegation returns an independently checked result, while exchange installs a checked catalog entry, possibly evicting another. Offline links disable discovery. The simulator chooses demand and availability. Online policies do not inspect the future stream. Central controls pool entries with FIFO or LRU replacement. The integrated study combines exact compilation, bounded retention, validated local communication and replacement. Separate scalar repair and monitoring studies do not confer safety on the group model.
+
+The [controller](../experiments/repair.py) retains the shared benchmark lock, version fingerprints and keyed compressed checkpoints. Run creates a fresh directory. Resume requires unchanged inputs and computes missing seeds. Status counts verified records. Report requires five. [Parallel replay](../experiments/development.py) ignores timing only. [Table rendering](../experiments/development_tables.py) checks accounting and gates without editing records.
+
 ## Experimental M3.5 capability contract
 
 The [Rust registry](../src/consolidation.rs) distinguishes a primitive (a frozen pure operation), a module (a callable implementation), a route (ordered steps) and a recurring composition (a pattern in route history). Registration makes a validated composition a reusable capability. A wrapper keeps the expansion. Consolidation rewrites the implementation while retaining its original path and evidence. A higher-order definition calls earlier capabilities by versioned handle.

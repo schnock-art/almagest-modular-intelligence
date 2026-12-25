@@ -1,6 +1,7 @@
 mod confirm;
 mod economics;
 mod graphs;
+mod integrated;
 mod lifecycle;
 mod search;
 #[path = "../study/world.rs"]
@@ -15,6 +16,7 @@ fn main() {
         "m3.3.2" => search::run(seed),
         "m3.3.3" => economics::run(seed),
         "m3.3.4" => lifecycle::run(seed),
+        "m3.3" => integrated::run(seed),
         _ => panic!("unknown stage"),
     };
     let mut baseline = run();

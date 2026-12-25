@@ -72,3 +72,18 @@ def lifecycle_gate(stage, results):
         return "accept" if ratio <= .99 and all(
             r["conditional"] < r["immediate"] for r in results) else "inconclusive"
     return integrated_gate(results)
+def integrated(r, times):
+    return dict(safe=all(not v["errors"] and not v["ledger"]["stale"] and
+                         v["abstain"] == r["original"]["abstain"] for v in r.values()),
+                cost={k: v["cost"] for k, v in r.items()},
+                timing={k: {m: median(t[k][m] for t in times) for m in times[0][k]} for k in r})
+
+
+def integrated_gate(results):
+    base = ["original", "memo", "compiler"]
+    costs = [r["cost"] for r in results]
+    ratios = [sum(c["auto"] for c in costs)/sum(c[k] for c in costs) for k in base]
+    if not all(r["safe"] for r in results) or max(ratios) >= 1:
+        return "reject"
+    return "accept" if max(ratios) <= .9 and all(
+        c["auto"] < min(c[k] for k in base) for c in costs) else "inconclusive"

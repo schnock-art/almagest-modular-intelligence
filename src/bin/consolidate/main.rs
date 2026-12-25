@@ -21,6 +21,7 @@ fn main() {
         "m3.5.3" => finite::simplify(seed),
         "m3.5.4" => learn::run(seed),
         "m3.5.5" => learn::repairs(seed),
+        "m3.5.5-transfer" => learn::transfer(seed),
         "m3.5.6" => tree::run(seed),
         "m3.5.7" => reverse::run(seed),
         "m3.5.8" => pressure::run(seed),

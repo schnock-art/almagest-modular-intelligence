@@ -5,6 +5,10 @@ from statistics import mean
 
 def summarize(item):
     stage, x = item
+    if stage == "m3.5.5-transfer":
+        return dict(mae=[mean(v["mae"] for v in x[str(w)]) for w in (3,4,5)],
+                    primary=sum(v["changes"][0] for a in x.values() for v in a),
+                    rollback=sum(v["rollback"] for a in x.values() for v in a))
     if stage == "m3.5.0":
         matrix = x["matrix"]
         return dict(errors=sum(matrix[3][1:3]), counter=sum(matrix[0][1:3]))
@@ -23,6 +27,10 @@ def evaluate(stage, data):
         raise ValueError("expected five independent seeds")
     with ProcessPoolExecutor(max_workers=3) as pool:
         s = list(pool.map(summarize, [(stage, d["rows"]) for d in data]))
+    if stage == "m3.5.5-transfer":
+        mae = list(map(mean, zip(*(v["mae"] for v in s))))
+        return (max(mae) < .5 and not any(v["primary"] for v in s),
+                mean(mae) >= .5 or any(v["rollback"] for v in s), s)
     if stage == "m3.5.0":
         return all(v["counter"] for v in s), any(v["errors"] for v in s), s
     if stage == "m3.5.1":

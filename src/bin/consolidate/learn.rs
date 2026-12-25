@@ -34,6 +34,7 @@ struct Small {
 }
 impl Small {
     fn fit(seed: u64, width: usize, soft: bool, n: &Net) -> Self {
+        let first = if width > 2 { 32 } else { 20 };
         let mut s = Self {
             w: (0..width)
                 .map(|i| std::array::from_fn(|j| net::val(seed, 920, i * 5 + j) * 0.4))
@@ -41,8 +42,8 @@ impl Small {
             a: (0..if width == 0 { 4 } else { width })
                 .map(|i| {
                     [
-                        net::val(seed, 920, 20 + 2 * i) * 0.4,
-                        net::val(seed, 920, 21 + 2 * i) * 0.4,
+                        net::val(seed, 920, first + 2 * i) * 0.4,
+                        net::val(seed, 920, first + 1 + 2 * i) * 0.4,
                     ]
                 })
                 .collect(),
@@ -85,8 +86,9 @@ impl Small {
         }
         s
     }
-    fn forward(&self, e: &Example) -> ([f64; 4], [f64; 2]) {
-        let mut h = e.x;
+    fn forward(&self, e: &Example) -> ([f64; 5], [f64; 2]) {
+        let mut h = [0.; 5];
+        h[..4].copy_from_slice(&e.x);
         for (i, w) in self.w.iter().enumerate() {
             let v = w[4] + (0..4).map(|j| w[j] * e.x[j]).sum::<f64>();
             h[i] = if self.w.len() == 1 { v } else { v.tanh() }
@@ -306,4 +308,75 @@ pub fn repairs(seed: u64) -> Value {
         }
     }
     out
+}
+fn forecast(taps: &[usize]) -> f64 {
+    (1..=3).filter(|site| !taps.contains(site)).count() as f64 / 3.
+}
+impl Small {
+    fn exposed(&self, e: &Example, edits: [f64; 3]) -> [f64; 4] {
+        let (mut h, _) = self.forward(e);
+        h[0] += edits[0];
+        let mut z = self.bias;
+        for (w, v) in self.a.iter().zip(h) {
+            z[0] += w[0] * v;
+            z[1] += w[1] * v
+        }
+        z[0] += edits[1];
+        [z[0] + edits[2], z[1], h[0], z[0] - 1.]
+    }
+}
+fn localize(taps: &[usize], probe: impl Fn(usize, usize) -> f64) -> [f64; 3] {
+    let mut fix = [0.; 3];
+    for &tap in taps {
+        let mean = (5000..5016).map(|i| probe(tap, i)).sum::<f64>() / 16.;
+        if mean.abs() > 1e-10 {
+            fix[tap - 1] = -mean;
+            break;
+        }
+    }
+    fix
+}
+pub fn transfer(seed: u64) -> Value {
+    let n = teacher(seed);
+    let mut data = json!({});
+    for width in 3..=5 {
+        let student = Small::fit(seed, width, width != 5, &n);
+        let mut rows = vec![];
+        for taps in [&[1, 2, 3][..], &[1, 3], &[3]] {
+            let prediction = forecast(taps);
+            let mut changes = [0; 4];
+            let mut loss = 0.;
+            let mut failures = 0;
+            let mut rollback = 0;
+            for trial in 0..30 {
+                let mut injection = [0.; 3];
+                injection[crate::world::draw(seed, trial, 19) % 3] = 0.75;
+                let fix = localize(taps, |tap, i| {
+                    let e = point(seed, i, false);
+                    let readout = [2, 3, 0][tap - 1];
+                    student.exposed(&e, injection)[readout] - student.exposed(&e, [0.; 3])[readout]
+                });
+                let mut bad = false;
+                for i in 6000..6128 {
+                    let e = point(seed, i, false);
+                    let good = student.exposed(&e, [0.; 3]);
+                    let restored = student.forward(&e).1;
+                    rollback += usize::from(good[..2] != restored);
+                    let repaired =
+                        student.exposed(&e, std::array::from_fn(|k| injection[k] + fix[k]));
+                    for j in 0..4 {
+                        if (good[j] >= 0.) != (repaired[j] >= 0.) {
+                            changes[j] += 1;
+                            bad = true
+                        }
+                    }
+                }
+                failures += usize::from(bad);
+                loss += (prediction - f64::from(bad)).abs();
+            }
+            rows.push(json!({"taps":taps,"risk":prediction,"changes":changes,"mae":loss/30.,"failures":failures,"rollback":rollback}));
+        }
+        data[width.to_string()] = json!(rows);
+    }
+    data
 }

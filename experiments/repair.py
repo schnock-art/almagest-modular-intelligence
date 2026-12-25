@@ -11,7 +11,7 @@ from repair_audit import audit, patches
 
 STAGES = ["m3.3.5"] + [f"m3.4.{i}" for i in range(7)] + ["m3.4", "m3.4.6-grouped", "m3.4.6-stress"]
 EXE = ROOT / "target/release" / ("repair.exe" if os.name == "nt" else "repair")
-CONSOLIDATION = [f"m3.5.{i}" for i in range(9)] + ["m3.5"]
+CONSOLIDATION = [f"m3.5.{i}" for i in range(9)] + ["m3.5", "m3.5.5-transfer"]
 
 
 def executable(stage):
@@ -35,7 +35,7 @@ def control(stage, action):
     home = BASE / stage
     latest = home / "latest"
     if stage in CONSOLIDATION:
-        start = 35001 + 100*CONSOLIDATION.index(stage)
+        start = 36101 if stage == "m3.5.5-transfer" else 35001 + 100*CONSOLIDATION.index(stage)
     else:
         start = 33601 if stage == STAGES[0] else 33901+100*STAGES.index(stage)
     with exclusive(BASE / "benchmark.lock"):

@@ -23,15 +23,14 @@ struct Response {
     // Coordinates relative to input, exposed only where taps are available.
     taps: [Option<i32>; 4],
     value: Option<i32>,
-    expected: i32,
+    expected: Option<i32>,
     protected: i32,
     redundant: i32,
     raw: i32,
-    label: bool,
 }
 impl Response {
     fn ok(&self) -> bool {
-        self.value == Some(self.expected) && self.protected == self.raw
+        self.expected.is_some() && self.value == self.expected && self.protected == self.raw
     }
 }
 trait Interface {
@@ -105,7 +104,8 @@ fn diagnose(api: &impl Interface, result: &mut Outcome) -> Vec<Edit> {
                     _ => want,
                 };
                 repaired == want
-                    && o.value == Some(o.expected + got - repaired)
+                    && o.expected
+                        .is_some_and(|target| o.value == Some(target + got - repaired))
                     && o.protected == o.raw
             })
         })
@@ -116,12 +116,12 @@ fn policy(api: &impl Interface, conventional: bool) -> Outcome {
     let mut result = Outcome::default();
     for i in 0..8 {
         let r = api.query(i, None);
-        result.labels += usize::from(r.label);
+        result.labels += usize::from(r.expected.is_some());
         monitor.observe(
             r.raw,
             r.value.is_some(),
             r.value != Some(r.redundant),
-            r.label.then(|| r.ok()),
+            r.expected.map(|_| r.ok()),
         );
     }
     result.suspicious = monitor.disagreement || monitor.drift;
@@ -225,12 +225,11 @@ impl Interface for Fixture<'_> {
         }
         Response {
             raw,
-            expected,
+            expected: (self.regime != "sparse" || i == 7 || i >= 8).then_some(expected),
             protected: raw,
             taps,
             value: (self.regime != "loss").then_some(z),
             redundant: expected + 3 * i32::from(self.regime == "misleading"),
-            label: self.regime != "sparse" || i == 7,
         }
     }
 }
@@ -282,4 +281,68 @@ pub fn run(seed: u64) -> Value {
         rows[env] = json!(episodes)
     }
     rows
+}
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn withheld_and_ambiguous() {
+        let mut f = Fixture {
+            seed: 97,
+            g: 1,
+            regime: "sparse",
+            site: 0,
+        };
+        for i in 0..7 {
+            assert!(f.query(i, None).expected.is_none())
+        }
+        let o = policy(&f, false);
+        assert!(o.confirmed);
+        assert_eq!(o.labels, 1);
+        assert_eq!(o.probes, 0);
+        assert!(o.live().is_none());
+        f.regime = "hidden";
+        for j in [0, 1] {
+            f.site = j;
+            let x = policy(&f, false);
+            assert!(x.location.is_none());
+            assert!(!x.adopted);
+        }
+    }
+    #[test]
+    fn reject_disagreement_and_rollback() {
+        let mut f = Fixture {
+            seed: 91,
+            g: 0,
+            regime: "misleading",
+            site: 2,
+        };
+        let o = policy(&f, false);
+        assert!(o.suspicious && !o.confirmed && !o.adopted);
+        f.regime = "regress";
+        let original = f.query(80, None).value;
+        let r = policy(&f, false);
+        assert_eq!(r.location, Some(2));
+        assert_eq!((r.validated, r.shadow, r.monitored), (8, 2, 5));
+        assert!(r.adopted && r.retired);
+        assert_eq!(f.query(80, r.live()).value, original);
+        assert_eq!(r.log.last().unwrap().0, State::Retired);
+    }
+    #[test]
+    fn single_fault_repair_preserves_outputs() {
+        for site in 0..4 {
+            for regime in ["scale", "single"] {
+                let f = Fixture {
+                    seed: 99,
+                    g: 1,
+                    regime,
+                    site,
+                };
+                let r = policy(&f, false);
+                assert_eq!(r.location, Some(site));
+                assert!(r.live().is_some());
+                assert_eq!(audit(&f, r.live()), 32);
+            }
+        }
+    }
 }

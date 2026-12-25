@@ -7,6 +7,7 @@ import subprocess
 import time
 
 from m314_store import BASE, ROOT, atomic, digest, encode, exclusive, read, save, signature
+from repair_audit import audit, patches
 
 STAGES = ["m3.3.5"] + [f"m3.4.{i}" for i in range(7)] + ["m3.4", "m3.4.6-grouped", "m3.4.6-stress"]
 EXE = ROOT / "target/release" / ("repair.exe" if os.name == "nt" else "repair")
@@ -17,7 +18,8 @@ def fingerprint(stage):
     return dict(binary=digest(EXE.read_bytes()), cpu=platform.processor(),
                 system=platform.platform(), python=platform.python_version(),
                 files=signature(files+["Cargo.toml", "Cargo.lock", "experiments/m314_store.py",
-                    "experiments/repair.py", f"docs/{stage}-protocol.md"]))
+                    "experiments/repair.py", "experiments/repair_audit.py",
+                    f"docs/{stage}-protocol.md"]))
 
 
 def control(stage, action):
@@ -47,12 +49,21 @@ def control(stage, action):
                     continue
                 row = json.loads(subprocess.check_output([EXE, stage, str(seed)], cwd=ROOT))
                 save(path, key, row)
-            data.append(read(path, key))
+            item = read(path, key)
+            if item["seed"] != seed:
+                raise ValueError("wrong seed in checkpoint")
+            data.append(item)
         result = dict(directory=str(directory), completed=len(data), total=5)
         if action != "status":
             if len(data) != 5:
                 raise ValueError("incomplete study")
-            atomic(directory / "report.json", encode(dict(result, first_seed=start, data=data)))
+            passed, failed, metrics = audit(stage, data)
+            result["verdict"] = "reject" if failed else "accept" if passed else "inconclusive"
+            revisions = list(patches(stage, data, digest(encode(meta))))
+            if revisions:
+                atomic(directory / "edits.json", encode(revisions))
+            atomic(directory / "report.json", encode(dict(result, first_seed=start, data=data,
+                                                           metrics=metrics)))
         return result
 
 

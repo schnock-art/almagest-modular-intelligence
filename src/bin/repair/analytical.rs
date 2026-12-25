@@ -188,3 +188,18 @@ pub fn run(seed: u64) -> Value {
     }
     rows
 }
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn no_masking_or_ambiguous_edits() {
+        let data = [(-2., 1., -1.), (0., 3., 3.), (2., -1., 7.)];
+        let cal = [(1., -3., 5.)];
+        let models = candidates(&data);
+        assert!(choose(&models, &data, &cal, true).is_none());
+        let m = choose(&models, &data, &cal, false).unwrap();
+        assert_eq!(m.apply(8., 0.), 19.);
+        let ambiguous = [(1., 1., 1.); 4];
+        assert!(choose(&candidates(&ambiguous), &ambiguous, &ambiguous, false).is_none());
+    }
+}

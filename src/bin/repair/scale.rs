@@ -165,3 +165,20 @@ pub fn run(seed: u64) -> Value {
     }
     rows
 }
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn transform_energy() {
+        for n in [1, 64, 1024] {
+            let x: Vec<i32> = (0..n).map(|j| j % 17 - 8).collect();
+            let sum: i64 = x.iter().map(|&v| i64::from(v * v)).sum();
+            for d in 1..=3 {
+                let expected = if n == 1 { sum } else { sum << d };
+                for odd in [true, false] {
+                    assert_eq!(energy(&x, d, odd), expected)
+                }
+            }
+        }
+    }
+}

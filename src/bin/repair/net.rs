@@ -325,3 +325,30 @@ pub fn run(seed: u64) -> Value {
     }
     out
 }
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn residual_and_merged_heads_agree() {
+        let data: Vec<_> = (0..40).map(|i| sample(72, i, false)).collect();
+        let base = Net::init(13);
+        let before = base.params();
+        let models = variants(&base, &data[..16], &data[16..]);
+        let find = |label| &models.iter().find(|x| x.0 == label).unwrap().1;
+        for i in 90..160 {
+            let e = sample(72, i, false);
+            let a = find("adapter").logits(&e);
+            let b = find("ridge").logits(&e);
+            assert!((a[0] - b[0]).abs() < 1e-10);
+            assert_eq!(a[1], base.logits(&e)[1])
+        }
+        assert_eq!(before, base.params());
+    }
+    #[test]
+    fn identical_evidence_opposite_labels() {
+        let e = sample(42, 0, true);
+        let n = Net::init(1);
+        assert!(!conflict(&n, &[e, e]));
+        assert!(conflict(&n, &[e, Example { y: !e.y, ..e }]));
+    }
+}

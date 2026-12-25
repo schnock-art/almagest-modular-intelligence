@@ -218,3 +218,34 @@ pub fn run(seed: u64, grouped: bool, stress: bool) -> Value {
     }
     out
 }
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn no_shared_templates() {
+        for seed in [34801, 34901] {
+            let mut seen = HashSet::new();
+            for offset in 0..6 {
+                let templates: HashSet<_> =
+                    (0..108).map(|j| geometry(seed, offset * 1000, j)).collect();
+                assert!(templates.is_disjoint(&seen));
+                seen.extend(templates);
+            }
+            assert_eq!(seen.len(), 108);
+        }
+    }
+    #[test]
+    fn pixels_determine_features() {
+        let mut imgs = Images {
+            seed: 55,
+            grouped: true,
+            stress: true,
+            seen: HashSet::new(),
+        };
+        let batch = imgs.batch(0, 128, 0);
+        for item in batch {
+            assert_eq!(item.x[0] > 0., item.y);
+            assert_eq!(item.aux, item.y)
+        }
+    }
+}

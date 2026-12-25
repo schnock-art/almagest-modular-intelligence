@@ -145,10 +145,24 @@ def record(item, folder):
 
 
 def replay(path):
+    """A revision transition requires new metadata. Loss events carry no image."""
+    disconnected = set()
+    last = {}
     with path.open(encoding="utf8") as f:
         for line in f:
             row = json.loads(line)
+            if row.get("event") == "disconnect":
+                disconnected.add(row["stream"])
+                continue
             meta, key = row["observation"], row["sha256"]
+            stream, rev = meta["stream"], meta["revision"]
+            if stream in disconnected:
+                if stream in last and rev <= last[stream]:
+                    raise ValueError("reconnection requires a newer revision")
+                disconnected.remove(stream)
+            if rev < last.get(stream, rev):
+                raise ValueError("obsolete replay revision")
+            last[stream] = rev
             if len(key) != 64 or any(c not in "0123456789abcdef" for c in key):
                 raise ValueError("invalid replay digest")
             image = path.parent / (key + ".png")

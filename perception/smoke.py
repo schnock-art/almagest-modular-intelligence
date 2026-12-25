@@ -28,4 +28,5 @@ with patch("desktop.cameras", return_value=[]):
     app.stop()
     assert app.last is None
     app.close()
+    root.mainloop()
 print("Desktop synthetic start, inspect, stop and close OK")

@@ -225,7 +225,15 @@ def causal(e, a, b):
             )
             loss = 0 if answer == want else 1 if answer is None else 10
             cases[v][arm] = dict(
-                answer=answer, loss=loss, sensitive=sensitive, refusal=r.get("refusal")
+                answer=answer,
+                loss=loss,
+                sensitive=sensitive,
+                refusal=r.get("refusal"),
+                target=target,
+                observed_b=observed,
+                observed_a=reading(r, "A"),
+                raw=[(t["text"], t["confidence"]) for t in r.get("tokens", [])],
+                expected_b=right if want is not None else None,
             )
     return cases
 

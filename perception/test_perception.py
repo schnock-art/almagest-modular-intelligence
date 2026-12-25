@@ -123,3 +123,18 @@ class TestVision(unittest.TestCase):
         self.assertIsNone(s.error)
         self.assertTrue(s.released.is_set())
         self.assertTrue(s.results.take()[2]["answer"])
+
+
+class TestReplayChanges(unittest.TestCase):
+    def test_reconnect_revision(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "replay.jsonl"
+            record(frame(panel(), stream="cam"), tmp)
+            with path.open("a") as f:
+                print(json.dumps({"event": "disconnect", "stream": "cam"}), file=f)
+            record(frame(panel()[:200], stream="cam", revision=2), tmp)
+            self.assertEqual([x.meta["revision"] for x in source(path)], [1, 2])
+            rows = path.read_text().splitlines()
+            path.write_text("\n".join(rows[:2] + rows[:1]))
+            with self.assertRaisesRegex(ValueError, "newer revision"):
+                list(source(path))

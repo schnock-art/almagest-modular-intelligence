@@ -339,7 +339,11 @@ class App:
         if isinstance(answer, bool):
             answer = "Yes" if answer else "No"
         self.answer.config(text=refusal or str(answer), fg=WARN if refusal else ACCENT)
-        lines = [result["instruction"], "", "OCR   /   uncalibrated scores"]
+        lines = [
+            result["instruction"],
+            "Verify digits against the image.",
+            "OCR   /   uncalibrated scores",
+        ]
         for tok in result["tokens"]:
             lines.append(f"{tok['text'] or '(empty)'}    {tok['confidence']:.0f}")
         for reading in result["readings"]:
@@ -350,7 +354,7 @@ class App:
         lines += [
             "",
             " > ".join(result["plan"]),
-            result["source"],
+            result["source"].rsplit("/", 1)[0],
             "CPU   /   " + ("Retry" if result["retried"] else "First pass"),
         ]
         lines += [
@@ -426,7 +430,16 @@ class App:
 
     def close(self):
         self.stop()
-        self.root.destroy()
+        self.root.withdraw()
+        self.wait_release(time.monotonic() + 3)
+
+    def wait_release(self, limit):
+        if time.monotonic() < limit and any(
+            not x.released.is_set() or not x.done for x in self.retiring
+        ):
+            self.root.after(25, lambda: self.wait_release(limit))
+        else:
+            self.root.destroy()
 
 
 def launch():

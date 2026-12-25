@@ -410,3 +410,4 @@ pub fn parse_request(s: &str) -> Result<Request, Error> {
     })
 }
 pub mod m32;
+pub mod shortcut;

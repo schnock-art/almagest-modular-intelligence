@@ -25,7 +25,7 @@ def analyze(item):
         result = dict(gains=gains, violations=violations)
     else:
         from discovery_gates import analyze_seed
-        result = analyze_seed(stage, rows)
+        result = analyze_seed(stage, data)
     result["median_ns"] = median(data["ns"])
     return result, data
 

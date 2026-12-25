@@ -1,0 +1,195 @@
+//! Finite angular dataflow. Only whole degrees enter and leave a path.
+use serde::Serialize;
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, Serialize)]
+pub enum Op {
+    I,
+    M,
+    U,
+    D,
+    R,
+    A(u8),
+    F,
+}
+use Op::*;
+pub type Path = Vec<Op>;
+impl Op {
+    pub fn ticks(self) -> u32 {
+        match self {
+            I => 1,
+            M => 2,
+            U | D => 3,
+            R => 18,
+            A(_) => 4,
+            F => 38,
+        }
+    }
+}
+pub fn ticks(path: &[Op]) -> u32 {
+    path.iter().map(|o| o.ticks()).sum()
+}
+pub fn valid(path: &[Op]) -> bool {
+    let mut scaled = false;
+    for op in path {
+        match op {
+            U if !scaled => scaled = true,
+            D if scaled => scaled = false,
+            U | D => return false,
+            _ if scaled => return false,
+            _ => (),
+        }
+    }
+    !scaled && path.len() <= 16
+}
+pub fn execute(path: &[Op], x: u16) -> Option<u8> {
+    if x > 180 || !valid(path) {
+        return None;
+    }
+    let mut v = x as u32;
+    let reconstruct = |y: u32| (y * y).isqrt();
+    for &op in path {
+        v = match op {
+            I => v,
+            M => 180 - v,
+            U => v * 1000,
+            D => v / 1000,
+            R => reconstruct(v),
+            A(k) => (v + k as u32) % 181,
+            F => (reconstruct(v) + reconstruct(std::hint::black_box(v))) / 2,
+        };
+    }
+    Some(v as u8)
+}
+pub fn decision(y: u8, h: u8, u: u8) -> u8 {
+    if i32::from(y) + i32::from(u) < h.into() {
+        1
+    } else if i32::from(y) - i32::from(u) >= h.into() {
+        2
+    } else {
+        0
+    }
+}
+#[derive(Clone, Debug, Serialize)]
+pub struct Event {
+    pub path: Path,
+    pub revision: u64,
+    pub input: u16,
+    pub output: Option<u8>,
+    pub ns: u64,
+    pub fallback: bool,
+    pub correct: Option<bool>,
+}
+#[derive(Debug, Serialize)]
+pub struct Opportunity {
+    pub path: Path,
+    pub revision: u64,
+    pub calls: u32,
+    pub repeats: u32,
+    pub shared: bool,
+    pub flags: Vec<&'static str>,
+    pub ns: u64,
+    pub moved: u64,
+    pub failures: u32,
+    pub fallback: u32,
+    pub observed: u32,
+    pub correct: u32,
+    pub scan: u32,
+    pub score: f64,
+}
+#[derive(Default)]
+pub struct Trace {
+    events: std::collections::VecDeque<Event>,
+}
+impl Trace {
+    pub fn record(&mut self, e: Event) {
+        if e.path.len() > 16 {
+            return;
+        }
+        if self.events.len() == 256 {
+            self.events.pop_front();
+        }
+        self.events.push_back(e);
+    }
+    pub fn bytes(&self) -> usize {
+        size_of::<Self>()
+            + self.events.capacity() * size_of::<Event>()
+            + self
+                .events
+                .iter()
+                .map(|e| e.path.capacity() * size_of::<Op>())
+                .sum::<usize>()
+    }
+    pub fn rank(&self) -> Vec<Opportunity> {
+        let mut rows: Vec<Opportunity> = vec![];
+        let mut seen = std::collections::HashSet::new();
+        for e in &self.events {
+            let i = rows
+                .iter()
+                .position(|r| r.path == e.path && r.revision == e.revision)
+                .unwrap_or_else(|| {
+                    let mut flags = vec![];
+                    if e.path.contains(&U) {
+                        flags.extend(["conversion", "precision"])
+                    }
+                    if e.path.contains(&R) || e.path.contains(&F) {
+                        flags.push("reconstruction")
+                    }
+                    if e.path.contains(&F) {
+                        flags.push("duplicate branch")
+                    }
+                    if e.path.len() > 1 && valid(&e.path) {
+                        flags.push("direct candidate")
+                    }
+                    rows.push(Opportunity {
+                        path: e.path.clone(),
+                        revision: e.revision,
+                        calls: 0,
+                        repeats: 0,
+                        shared: false,
+                        flags,
+                        ns: 0,
+                        moved: 0,
+                        failures: 0,
+                        fallback: 0,
+                        observed: 0,
+                        correct: 0,
+                        scan: 0,
+                        score: 0.,
+                    });
+                    rows.len() - 1
+                });
+            let r = &mut rows[i];
+            r.calls += 1;
+            r.repeats += u32::from(!seen.insert((i, e.input)));
+            r.ns += e.ns;
+            r.moved += 8 * e.path.len() as u64;
+            r.failures += u32::from(e.output.is_none());
+            r.fallback += e.fallback as u32;
+            r.observed += e.correct.is_some() as u32;
+            r.correct += u32::from(e.correct == Some(true));
+            r.scan += 1 + e.path.len() as u32;
+        }
+        for i in 0..rows.len() {
+            let shared = rows.iter().enumerate().any(|(j, b)| {
+                i != j
+                    && b.revision == rows[i].revision
+                    && b.path
+                        .iter()
+                        .zip(&rows[i].path)
+                        .next()
+                        .is_some_and(|(x, y)| x == y)
+            });
+            let r = &mut rows[i];
+            r.shared = shared;
+            if shared {
+                r.flags.push("shared prefix")
+            }
+            if r.repeats > 0 {
+                r.flags.push("memo candidate")
+            }
+            let n = r.calls as f64;
+            r.score = (n - n.sqrt()) * ticks(&r.path) as f64 - r.scan as f64;
+        }
+        rows.sort_by(|a, b| b.score.total_cmp(&a.score));
+        rows
+    }
+}

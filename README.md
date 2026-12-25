@@ -20,6 +20,27 @@ The [M3.1.1 review](docs/m3.1.1-review.md) examines abstention, calibration and 
 
 [M3.2](docs/m3.2.md) adds synthetic task-aware planning. The finite sweep passed, but no workload met the usefulness gate. Run `cargo build --release` then `target/release/ami experiment run m3.2`. This experiment uses no M3.1 data.
 
+## Run M3.3 shortcut discovery
+
+The [integrated review](docs/m3.3-review.md) found exact rewrites on unfamiliar integer compositions. On this workload deterministic compilation was cheaper than autonomous discovery. The default planner is unchanged. The [research roadmap](docs/research.md) links the six preregistrations, measurement records and reviews.
+
+Build from the repository root with Rust and standard-library Python 3.9 or newer. Set AMI_PYTHON to select an interpreter. No model download or training is required.
+
+```powershell
+cargo build --release
+target/release/ami experiment run m3.3.0
+target/release/ami experiment run m3.3.1
+target/release/ami experiment run m3.3.2
+target/release/ami experiment run m3.3.3
+target/release/ami experiment run m3.3.4
+target/release/ami experiment run m3.3
+target/release/ami experiment status m3.3
+target/release/ami experiment resume m3.3
+target/release/ami experiment report m3.3
+```
+
+Substitute any listed stage for m3.3 in the last three commands. Run creates a separate local directory. Status verifies completed seed files, resume fills gaps after checking the environment fingerprint, and report rebuilds report.json from verified checkpoints. Use these after completion or interruption since the serial benchmark lock covers the whole run. Output under target/experiments is ignored by Git. Each stage generates its own synthetic inputs.
+
 ## Run the synthetic experience and reuse studies
 
 [M3.2.1](docs/m3.2.1-review.md) found that feedback helped in some settings and failed under sparse labels. [M3.2.2](docs/m3.2.2-review.md) found that exact reuse preserved decisions and saved time on repetitive workloads. Neither study changes the default planner.

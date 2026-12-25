@@ -107,6 +107,48 @@ scores while retaining history. Hard changes never wait for feedback.
 Use inspect for cached slots and Trace for hit, refresh, change and
 eviction counts. The implementation is single-process and in memory.
 
+## Experimental shortcut discovery
+
+`shortcut::Path` is a linear composition of pure, frozen integer operators.
+Inputs and outputs are whole angular degrees in 0..180. The only internal
+unit conversion is a typed millidegree round trip. Invalid inputs and
+ill-typed paths return None. A legal path of at most 16 operators returns
+a distance. The downstream decision uses a separate threshold and
+uncertainty. No conversion from floating point is defined here.
+
+`Trace` retains at most 256 events, keyed for ranking by path and revision.
+It records repeated inputs, shared prefixes, representation work and
+optional feedback. Missing quality observations stay missing. The scan
+uses declared operator ticks and recent frequency. The controller owns
+the observation window and must scope revisions and paths consistently.
+
+`propose` explores up to 32 typed paths breadth first. A proposal carries
+the replacement, rule names and evidence status. Exact rewrites rely on
+the documented operator identities and unchanged domain. Conditional,
+bounded, empirical and unknown evidence cannot enter the registry.
+`proof` replays the deterministic derivation and `verify` separately
+compares the finite outputs. Replay shares code with search and should
+not be treated as an independent proof assistant.
+
+`registry::Registry` owns up to four live slots and the last 128 changes.
+Offer performs economic screening, derivation checks and admission to
+shadow. Dispatch takes the current immutable original path, identity,
+revision, resource availability and distribution signal. The caller
+retains the original. Each live slot depends only on primitives, so
+recursive shortcuts are unrepresentable. A changed path or missing
+workspace removes the slot before dispatch. A revision-only change
+can trigger reproof. Shift signals restart shadow. Two paired successes
+activate a slot. A mismatch returns the original and retires the slot.
+Observed price loss also retires it. The synthetic fault flag always
+forces paired comparison. Ordinary unchecked calls rely on the declared
+frozen semantics. This single-process registry has no cross-thread
+publication, persistent deployment or external authority.
+
+Ledger fields distinguish simulated discovery, construction, validation,
+shadow, dispatch, monitoring and transition ticks. The integrated runner
+adds storage rent. It measures elapsed time separately. Future demand,
+offline verification and the regret comparator cannot feed selection.
+
 ## Decisions to revisit
 
 ### M3.0.1 representation control

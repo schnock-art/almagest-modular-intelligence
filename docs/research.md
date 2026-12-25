@@ -94,6 +94,17 @@ The [protocol](m3.2.2-protocol.md), [measurements](m3.2.2-measurements.md) and [
 
 **Risks and dependencies.** Trace selection bias, changing endpoints, accidental data leakage and rare-case regressions can invalidate a proposal. This depends on reliable M3.2 contracts and leaves trace retention and evidence expiry open.
 
+The completed synthetic studies used five paired seeds per stage. The table records each primary gate. No method was promoted. Learned shortcuts were deferred because inexpensive algebraic rules already solved the exact workload. First-seen order and a one-use forecast tested the role of history.
+
+Stage | Question | Preregistration | Measurements | Scientific review
+---|---|---|---|---
+M3.3.0 | Does pooling transfer? | [Protocol](m3.3.0-protocol.md) | [Results](m3.3.0-measurements.md) | [Rejected](m3.3.0-review.md)
+M3.3.1 | Is full tracing economical? | [Protocol](m3.3.1-protocol.md) | [Results](m3.3.1-measurements.md) | [Rejected](m3.3.1-review.md)
+M3.3.2 | Can bounded rules simplify unfamiliar paths? | [Protocol](m3.3.2-protocol.md) | [Results](m3.3.2-measurements.md) | [Accepted](m3.3.2-review.md)
+M3.3.3 | Does selective information pay? | [Protocol](m3.3.3-protocol.md) | [Results](m3.3.3-measurements.md) | [Rejected](m3.3.3-review.md)
+M3.3.4 | Can revision-only reproof save work safely? | [Protocol](m3.3.4-protocol.md) | [Results](m3.3.4-measurements.md) | [Accepted](m3.3.4-review.md)
+M3.3 | Does discovery outperform established methods? | [Protocol](m3.3-protocol.md) | [Results](m3.3-measurements.md) | [Rejected](m3.3-review.md)
+
 ### M3.4 · Targeted connection repair
 
 **Hypothesis and motivation.** Localized interventions can repair a diagnosed connection while preserving other capabilities. M3.1.3 distinguishes representation fidelity from uncertainty compatibility and task usefulness.

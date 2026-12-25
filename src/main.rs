@@ -204,7 +204,7 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
     });
     let script = if env::args()
         .nth(3)
-        .is_some_and(|s| s == "m3.3.5" || s.starts_with("m3.4"))
+        .is_some_and(|s| s == "m3.3.5" || s.starts_with("m3.4") || s.starts_with("m3.5"))
     {
         "experiments/repair.py"
     } else if env::args().nth(3).is_some_and(|s| s.starts_with("m3.3")) {

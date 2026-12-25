@@ -11,11 +11,18 @@ from repair_audit import audit, patches
 
 STAGES = ["m3.3.5"] + [f"m3.4.{i}" for i in range(7)] + ["m3.4", "m3.4.6-grouped", "m3.4.6-stress"]
 EXE = ROOT / "target/release" / ("repair.exe" if os.name == "nt" else "repair")
+CONSOLIDATION = [f"m3.5.{i}" for i in range(9)] + ["m3.5"]
+
+
+def executable(stage):
+    return EXE.with_name("consolidate" + EXE.suffix) if stage in CONSOLIDATION else EXE
 
 
 def fingerprint(stage):
     files = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "src").rglob("*.rs"))
-    return dict(binary=digest(EXE.read_bytes()), cpu=platform.processor(),
+    if stage in CONSOLIDATION:
+        files += ["experiments/consolidation.py", "docs/m3.5.0-protocol.md"]
+    return dict(binary=digest(executable(stage).read_bytes()), cpu=platform.processor(),
                 system=platform.platform(), python=platform.python_version(),
                 files=signature(files+["Cargo.toml", "Cargo.lock", "experiments/m314_store.py",
                     "experiments/repair.py", "experiments/repair_audit.py",
@@ -25,7 +32,10 @@ def fingerprint(stage):
 def control(stage, action):
     home = BASE / stage
     latest = home / "latest"
-    start = 33601 if stage == STAGES[0] else 33901+100*STAGES.index(stage)
+    if stage in CONSOLIDATION:
+        start = 35001 + 100*CONSOLIDATION.index(stage)
+    else:
+        start = 33601 if stage == STAGES[0] else 33901+100*STAGES.index(stage)
     with exclusive(BASE / "benchmark.lock"):
         if action == "run":
             run = str(time.time_ns())
@@ -47,7 +57,7 @@ def control(stage, action):
             if not path.exists():
                 if action not in ("run", "resume"):
                     continue
-                row = json.loads(subprocess.check_output([EXE, stage, str(seed)], cwd=ROOT))
+                row = json.loads(subprocess.check_output([executable(stage), stage, str(seed)], cwd=ROOT))
                 save(path, key, row)
             item = read(path, key)
             if item["seed"] != seed:
@@ -57,7 +67,11 @@ def control(stage, action):
         if action != "status":
             if len(data) != 5:
                 raise ValueError("incomplete study")
-            passed, failed, metrics = audit(stage, data)
+            if stage in CONSOLIDATION:
+                from consolidation import evaluate
+                passed, failed, metrics = evaluate(stage, data)
+            else:
+                passed, failed, metrics = audit(stage, data)
             result["verdict"] = "reject" if failed else "accept" if passed else "inconclusive"
             revisions = list(patches(stage, data, digest(encode(meta))))
             if revisions:
@@ -70,6 +84,6 @@ def control(stage, action):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["run", "status", "resume", "report"])
-    parser.add_argument("stage", choices=STAGES)
+    parser.add_argument("stage", choices=STAGES + CONSOLIDATION)
     args = parser.parse_args()
     print(encode(control(args.stage, args.action)).decode())

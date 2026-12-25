@@ -149,6 +149,43 @@ shadow, dispatch, monitoring and transition ticks. The integrated runner
 adds storage rent. It measures elapsed time separately. Future demand,
 offline verification and the regret comparator cannot feed selection.
 
+## Experimental targeted repair
+
+The Rust repair binary runs finite CPU experiments. The original graph is
+immutable. The integrated controller sees public stage increments, available
+taps, a redundant witness and labelled residuals when available. The
+generator owns injection, the hidden site and the final audit. Detection
+records drift and disagreement independently of confirmed faults. An
+unavailable input or contract breach can be confirmed without labels,
+but the integrated intervention requires two labels. Only a unique
+supported location permits a local edit. Multiple possible origins cause
+refusal even when a downstream transform could disguise the discrepancy.
+
+Candidate execution uses an optional overlay. The integrated policy
+reuses M3.3 lifecycle states, with its own diagnostic and validation
+conditions. The intervention log records proposal, evaluation, held-out
+validation, paired shadow comparisons and activation. The original serves
+the shadow requests. A new monitored residual suspends and retires the
+overlay. The next request uses the original graph. Rollback cannot repair
+a persistent external defect. The synthetic protected branch is independent
+of the edited path. It is a weaker test than shared learned features.
+
+The separate neural experiments use an eight-unit tanh representation,
+two outputs and independent model copies. A ridge edit penalises changes
+on protected features. Exact representation conflicts preclude a head-only
+solution. The selected edits remain empirical. The model controller
+stores complete original and selected weights and version-bound changes
+for the neural and vision experiments. Sequential rollback reconstructs
+from the frozen initial weights and remaining ordered batches.
+These studies neither write a production registry nor update M3.1.
+
+The controller serialises timing under the shared benchmark lock. Each
+stage has its own source, executable, environment and seed fingerprints.
+Checkpoint checksums detect damaged or mismatched local data. Rebuild
+after edits before starting a new run. The gate audit consumes completed
+seed records only. Timing variation is recorded separately from
+deterministic model and decision records.
+
 ## Decisions to revisit
 
 ### M3.0.1 representation control

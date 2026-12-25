@@ -20,6 +20,32 @@ The [M3.1.1 review](docs/m3.1.1-review.md) examines abstention, calibration and 
 
 [M3.2](docs/m3.2.md) adds synthetic task-aware planning. The finite sweep passed, but no workload met the usefulness gate. Run `cargo build --release` then `target/release/ami experiment run m3.2`. This experiment uses no M3.1 data.
 
+## Run the scale and targeted repair experiments
+
+The [scale study](docs/m3.3.5-review.md) found that repeated stable numerical work can amortise introspection. The [integrated repair study](docs/m3.4-review.md) found that conservative local edits cost less overall but restored fewer graphs than rollback. These are CPU experiments on synthetic data. No model or repair policy is promoted. The [roadmap](docs/research.md) links the protocols, measurements and reviews.
+
+Build from the repository root with Rust and Python 3.9 or newer. Only the Python standard library is needed by these controllers. Set AMI_PYTHON to choose an interpreter.
+
+```powershell
+cargo build --release
+target/release/ami experiment run m3.3.5
+target/release/ami experiment run m3.4.0
+target/release/ami experiment run m3.4.1
+target/release/ami experiment run m3.4.2
+target/release/ami experiment run m3.4.3
+target/release/ami experiment run m3.4.4
+target/release/ami experiment run m3.4.5
+target/release/ami experiment run m3.4.6
+target/release/ami experiment run m3.4.6-grouped
+target/release/ami experiment run m3.4.6-stress
+target/release/ami experiment run m3.4
+target/release/ami experiment status m3.4
+target/release/ami experiment resume m3.4
+target/release/ami experiment report m3.4
+```
+
+Every listed stage accepts all four actions independently. Run starts a fresh directory under target/experiments. After exit or interruption, status checks completed seed files and resume verifies the fingerprint before filling gaps. Report rebuilds report.json from the latest verified checkpoints and writes edits.json for the neural and vision edit studies. These outputs stay outside Git. The two extra vision studies are separately preregistered sensitivity tests. See [replay and model rollback](docs/m3.4-verification.md).
+
 ## Run M3.3 shortcut discovery
 
 The [integrated review](docs/m3.3-review.md) found exact rewrites on unfamiliar integer compositions. On this workload deterministic compilation was cheaper than autonomous discovery. The default planner is unchanged. The [research roadmap](docs/research.md) links the six preregistrations, measurement records and reviews.

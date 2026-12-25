@@ -105,6 +105,10 @@ M3.3.3 | Does selective information pay? | [Protocol](m3.3.3-protocol.md) | [Res
 M3.3.4 | Can revision-only reproof save work safely? | [Protocol](m3.3.4-protocol.md) | [Results](m3.3.4-measurements.md) | [Accepted](m3.3.4-review.md)
 M3.3 | Does discovery outperform established methods? | [Protocol](m3.3-protocol.md) | [Results](m3.3-measurements.md) | [Rejected](m3.3-review.md)
 
+### M3.3.5 · Numerical scale and amortisation
+
+The [protocol](m3.3.5-protocol.md), [measurements](m3.3.5-measurements.md) and [review](m3.3.5-review.md) test real vector transforms. Reuse duration mattered more than vector length alone. The comparison with compilation was inconclusive.
+
 ### M3.4 · Targeted connection repair
 
 **Hypothesis and motivation.** Localized interventions can repair a diagnosed connection while preserving other capabilities. M3.1.3 distinguishes representation fidelity from uncertainty compatibility and task usefulness.
@@ -114,6 +118,21 @@ M3.3 | Does discovery outperform established methods? | [Protocol](m3.3-protocol
 **Evaluation and decision.** Track the targeted error, unaffected tasks, calibration, interference across successive repairs, cost and rollback. Accept a repair only against preregistered held-out preservation and improvement criteria; reject broad regressions or improvements explained by changed evaluation data.
 
 **Risks and dependencies.** Mislocalized failures, overfitting, destructive interference and unreliable uncertainty can make repairs worse. This depends on diagnostic evidence and leaves minimal-intervention definitions and cumulative repair budgets open.
+
+The completed experiments separate diagnosis from restoration. The integrated gate rejected local intervention at lower service coverage. The two follow-up image studies preserve the primary result and are reported separately. See [verification](m3.4-verification.md).
+
+Stage | Study | Protocol | Measurements | Primary gate and review
+---|---|---|---|---
+M3.4.0 | Detection | [Design](m3.4.0-protocol.md) | [Data](m3.4.0-measurements.md) | [Accepted](m3.4.0-review.md)
+M3.4.1 | Localisation | [Design](m3.4.1-protocol.md) | [Data](m3.4.1-measurements.md) | [Accepted](m3.4.1-review.md)
+M3.4.2 | Intervention choice | [Design](m3.4.2-protocol.md) | [Data](m3.4.2-measurements.md) | [Accepted](m3.4.2-review.md)
+M3.4.3 | Analytical repair | [Design](m3.4.3-protocol.md) | [Data](m3.4.3-measurements.md) | [Accepted](m3.4.3-review.md)
+M3.4.4 | Learned edits | [Design](m3.4.4-protocol.md) | [Data](m3.4.4-measurements.md) | [Inconclusive](m3.4.4-review.md)
+M3.4.5 | Interference | [Design](m3.4.5-protocol.md) | [Data](m3.4.5-measurements.md) | [Inconclusive](m3.4.5-review.md)
+M3.4.6 | Procedural vision | [Design](m3.4.6-protocol.md) | [Data](m3.4.6-measurements.md) | [Inconclusive](m3.4.6-review.md)
+Grouped | Disjoint geometry | [Design](m3.4.6-grouped-protocol.md) | [Data](m3.4.6-grouped-measurements.md) | [Inconclusive](m3.4.6-grouped-review.md)
+Stress | Perfect training cue | [Design](m3.4.6-stress-protocol.md) | [Data](m3.4.6-stress-measurements.md) | [Inconclusive](m3.4.6-stress-review.md)
+M3.4 | Integrated lifecycle | [Design](m3.4-protocol.md) | [Data](m3.4-measurements.md) | [Rejected](m3.4-review.md)
 
 ### M3.5 · Capability consolidation
 

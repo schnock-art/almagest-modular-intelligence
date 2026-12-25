@@ -70,6 +70,43 @@ A semantic embedding is useful for retrieval and routing. An inference snapshot 
 
 For a model handoff, identify the source and target revisions, runtime, direction, supported context length and state components. Use a verified bridge for that pair or fall back to processing the original input when available and allowed. Treat snapshots as sensitive source data and keep their contents out of routine traces. LatentPort is a candidate adapter implementation. It does not define the AMI interface.
 
+## Experimental utility and plan reuse
+
+`experience::Route` wraps an M3.2 Capability with workspace and certified
+coverage percentages for active and inactive fallback. The catalog author
+is responsible for those certificates. Keep task budgets and utility latency
+in ticks, workspace in catalog units, and utility cost weight in tenths per
+tick. Admission checks domain, type, mathematical exclusions, resources
+and coverage independently of estimated reward. Pass a consistent task
+budget to select a bounded fallback chain. Utility latency can veto that
+chain. Unknown cost cannot meet a hard latency ceiling.
+
+`experience::rank` returns ordered estimates or structured blocks and the
+winning index. Shadow is for offline ablation only. Always check admission
+before using shadow output. Record post-dispatch events through
+`History::observe`. Resolve each decision ticket once against the same
+history with a trusted correctness label or None. The caller owns pending
+tickets and must bound their queue. An evicted ticket expires. Counts
+separate pending and labelled decisions, abstentions and fallback outcomes.
+Route declarations, revisions and active branch participate in every key.
+Shared retains domain, Pooled omits it and task-specific keys retain all
+requirements. FIFO capacity bounds local evidence. These are historical
+estimates with no certificate authority.
+
+`reuse::Cache::choose` takes the complete ordered candidate slice, task,
+utility, history and distribution epoch. It returns an index and Trace.
+Use the same immutable snapshot through dispatch. Reinvoke on any change.
+The caller must include newly registered competitors. Scope excludes
+unrelated registries. Task and utility identify a FIFO entry. Each slot
+binds its full route, admission outcome and, for admitted routes, the
+counts used to score it. Structure mode reuses admission and rescans
+scores. Exact compares the entire slice and relevant counts. Incremental
+reuses unchanged slots and rescans winners when needed. Adaptive may
+defer empirical changes within seven more attempts. An epoch refreshes
+scores while retaining history. Hard changes never wait for feedback.
+Use inspect for cached slots and Trace for hit, refresh, change and
+eviction counts. The implementation is single-process and in memory.
+
 ## Decisions to revisit
 
 ### M3.0.1 representation control

@@ -20,6 +20,26 @@ The [M3.1.1 review](docs/m3.1.1-review.md) examines abstention, calibration and 
 
 [M3.2](docs/m3.2.md) adds synthetic task-aware planning. The finite sweep passed, but no workload met the usefulness gate. Run `cargo build --release` then `target/release/ami experiment run m3.2`. This experiment uses no M3.1 data.
 
+## Run the synthetic experience and reuse studies
+
+[M3.2.1](docs/m3.2.1-review.md) found that feedback helped in some settings and failed under sparse labels. [M3.2.2](docs/m3.2.2-review.md) found that exact reuse preserved decisions and saved time on repetitive workloads. Neither study changes the default planner.
+
+Build from the repository root with Rust and standard-library Python 3.9 or newer. Set AMI_PYTHON to select an interpreter. Each run starts a new local experiment. The remaining commands operate on that stage's latest run.
+
+```powershell
+cargo build --release
+target/release/ami experiment run m3.2.1
+target/release/ami experiment status m3.2.1
+target/release/ami experiment resume m3.2.1
+target/release/ami experiment report m3.2.1
+target/release/ami experiment run m3.2.2
+target/release/ami experiment status m3.2.2
+target/release/ami experiment resume m3.2.2
+target/release/ami experiment report m3.2.2
+```
+
+The controller prints a JSON summary and directory under `target/experiments`. Run `python experiments/study_tables.py m3.2.1` or substitute `m3.2.2` for Markdown tables. A shared benchmark lock covers the whole run, including checkpoint writes. Status and report are available after exit or interruption. Resume checks the binary, source and environment fingerprint before filling missing cells. Rebuild before starting a new run after code changes.
+
 ## Run M3.0.1
 
 ```sh

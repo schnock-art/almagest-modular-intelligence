@@ -76,6 +76,14 @@ These stages test bounded mechanisms before M6 examines acquisition and consolid
 
 **Risks and dependencies.** Empirical estimates are not guarantees; unknown evidence must stay unknown. Revision changes must invalidate affected plans. Open questions include evidence lifetime, cost-model calibration and how to express conditional fallback without inventing a universal ontology.
 
+### M3.2.1 · Experience-based utility estimation
+
+The [protocol](m3.2.1-protocol.md), [measurements](m3.2.1-measurements.md) and [review](m3.2.1-review.md) separate proven feasibility from empirical ranking. Shared context passed eight of eighteen settings and failed all sparse comparisons. Carry forward the feedback boundary and test pooled estimates independently.
+
+### M3.2.2 · Plan reuse and consolidation
+
+The [protocol](m3.2.2-protocol.md), [measurements](m3.2.2-measurements.md) and [review](m3.2.2-review.md) compare exact and incremental validity against fresh planning. Exact reuse matched choices in every cell and met the speed gate in half. For shortcut discovery include evidence acquisition and invalidation costs in the comparison with fresh planning. Neither study promotes a policy.
+
 ### M3.3 · Automatic shortcut discovery
 
 **Hypothesis and motivation.** Traces of recurring expensive compositions can reveal safe shortcuts; M2.1 and M3.1 show that an apparent shortcut can lose after validation and fallback costs.

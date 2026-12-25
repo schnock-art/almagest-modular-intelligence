@@ -16,6 +16,8 @@ The [M3.1.1 review](docs/m3.1.1-review.md) examines abstention, calibration and 
 
 [M3.1.3](docs/m3.1.3-review.md) preregisters grid-cell bootstrap sampling and rehearses the supplementary analysis and in-process benchmark on independent test scenes. Production supplementary and reserved M3.1 groups remain sealed.
 
+[M3.1.4](docs/m3.1.4.md) adds the local test runner. Use `ami experiment run m3.1.4`, `ami experiment status`, `ami experiment resume` and `ami experiment report`. It checkpoints serial Rust measurements before parallel analysis and keeps detailed progress on disk.
+
 ## Run M3.0.1
 
 ```sh

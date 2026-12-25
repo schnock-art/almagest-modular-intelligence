@@ -288,3 +288,58 @@ mod tests {
         }
     }
 }
+#[derive(Debug, Clone, Copy, Serialize, PartialEq, Eq)]
+pub enum Sampling {
+    None,
+    All,
+    Fixed,
+    Uncertain,
+    Information,
+}
+#[derive(Default, Debug, Clone, Serialize)]
+pub struct Economy {
+    pub attempts: u32,
+    pub samples: u32,
+    pub expected: u32,
+    pub toll: u32,
+}
+impl Economy {
+    pub fn projected(&self, original: u32, alternative: u32, setup: u32) -> i64 {
+        (original as i64 - alternative as i64 - 1 - self.toll as i64) * self.expected as i64
+            - setup as i64
+    }
+    pub fn sample(&mut self, mode: Sampling, i: usize, original: u32, alternative: u32) -> bool {
+        self.attempts += 1;
+        let buy = match mode {
+            Sampling::None => false,
+            Sampling::All => true,
+            Sampling::Fixed => i.is_multiple_of(8),
+            Sampling::Uncertain => self.attempts <= 4 || self.attempts.is_multiple_of(32),
+            Sampling::Information => {
+                self.projected(original, alternative, 0)
+                    > i64::from(1 + self.samples)
+                        * (i64::from(original) + i64::from(alternative) + i64::from(self.toll))
+            }
+        };
+        if buy {
+            self.samples += 1;
+        }
+        buy
+    }
+}
+pub fn proof(original: &[Op], candidate: &Proposal) -> bool {
+    if !valid(original) || candidate.evidence != Evidence::Exact {
+        return false;
+    }
+    let search = propose(original, true);
+    let derived = search.best();
+    derived.path == candidate.path && derived.rules == candidate.rules
+}
+pub fn setup(s: &Search) -> (u32, u32, u32) {
+    let best = s.best();
+    (
+        (s.expanded + s.edges) as u32,
+        (1 + best.path.len()) as u32,
+        best.rules.len() as u32,
+    )
+}

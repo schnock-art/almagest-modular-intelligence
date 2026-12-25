@@ -33,3 +33,20 @@ def gate(stage, results):
             return "reject"
         return "accept" if all(r["control"] and r["wins"] >= 8 for r in results) else "inconclusive"
     return economic_gate(stage, results)
+def economics(stage, r, times):
+    if stage == "m3.3.3":
+        return dict(costs={k: sum(cell[k]["cost"] for cell in r.values()) for k in next(iter(r.values()))},
+                    violations=sum(v["violations"] for cell in r.values() for v in cell.values()))
+    return lifecycle(stage, r, times)
+
+
+def economic_gate(stage, results):
+    if stage == "m3.3.3":
+        costs = [r["costs"] for r in results]
+        wins = [sum(c["Information"] for c in costs)/sum(c[k] for c in costs)
+                for k in ("All", "None")]
+        if max(wins) >= 1 or any(r["violations"] for r in results):
+            return "reject"
+        return "accept" if max(wins) <= .95 and all(
+            c["Information"] < min(c["All"], c["None"]) for c in costs) else "inconclusive"
+    return lifecycle_gate(stage, results)

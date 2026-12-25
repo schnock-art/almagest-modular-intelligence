@@ -1,4 +1,5 @@
 mod confirm;
+mod economics;
 mod graphs;
 mod search;
 #[path = "../study/world.rs"]
@@ -11,6 +12,7 @@ fn main() {
         "m3.3.0" => confirm::run(seed),
         "m3.3.1" => graphs::trace(seed),
         "m3.3.2" => search::run(seed),
+        "m3.3.3" => economics::run(seed),
         _ => panic!("unknown stage"),
     };
     let mut baseline = run();

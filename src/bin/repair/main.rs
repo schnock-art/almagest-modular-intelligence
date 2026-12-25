@@ -5,6 +5,7 @@ mod net;
 mod scale;
 mod select;
 mod sequence;
+mod vision;
 #[path = "../study/world.rs"]
 #[allow(dead_code)]
 mod world;
@@ -20,6 +21,7 @@ fn main() {
         "m3.4.3" => analytical::run(seed),
         "m3.4.4" => net::run(seed),
         "m3.4.5" => sequence::run(seed),
+        "m3.4.6" => vision::run(seed),
         _ => panic!("unknown stage"),
     };
     println!(

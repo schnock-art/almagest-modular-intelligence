@@ -193,3 +193,98 @@ impl Trace {
         rows
     }
 }
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
+pub enum Evidence {
+    Exact,
+    Conditional,
+    Bounded(u8),
+    Empirical,
+    Unknown,
+}
+#[derive(Debug, Clone, Serialize)]
+pub struct Proposal {
+    pub path: Path,
+    pub rules: Vec<&'static str>,
+    pub evidence: Evidence,
+}
+#[derive(Debug, Serialize)]
+pub struct Search {
+    pub nodes: Vec<Proposal>,
+    pub edges: usize,
+    pub expanded: usize,
+}
+impl Search {
+    pub fn best(&self) -> &Proposal {
+        self.nodes.iter().min_by_key(|p| ticks(&p.path)).unwrap()
+    }
+}
+pub fn propose(path: &[Op], analytical: bool) -> Search {
+    let mut nodes = vec![Proposal {
+        path: path.to_vec(),
+        rules: vec![],
+        evidence: if valid(path) {
+            Evidence::Exact
+        } else {
+            Evidence::Unknown
+        },
+    }];
+    let mut edges = 0;
+    let mut expanded = 0;
+    while valid(path) && expanded < nodes.len() && nodes.len() < 32 {
+        let root = nodes[expanded].clone();
+        expanded += 1;
+        for i in 0..root.path.len() {
+            let (count, to, rule) = match &root.path[i..] {
+                [I, ..] => (1, None, "identity"),
+                [U, D, ..] => (2, None, "scale round trip"),
+                [M, M, ..] => (2, None, "inverse"),
+                [F, ..] => (1, Some(R), "share reconstruction"),
+                [R, ..] if analytical => (1, None, "integer reconstruction"),
+                [A(a), A(b), ..] if analytical => {
+                    (2, Some(A(((*a as u16 + *b as u16) % 181) as u8)), "fuse")
+                }
+                [M, A(k), M, ..] if analytical => (3, Some(A((181 - *k % 181) % 181)), "conjugate"),
+                _ => continue,
+            };
+            edges += 1;
+            let mut p = root.clone();
+            p.path.splice(i..i + count, to);
+            if !nodes.iter().any(|n| n.path == p.path) {
+                p.rules.push(rule);
+                nodes.push(p);
+                if nodes.len() == 32 {
+                    break;
+                }
+            }
+        }
+    }
+    Search {
+        nodes,
+        edges,
+        expanded,
+    }
+}
+pub fn verify(a: &[Op], b: &[Op]) -> bool {
+    valid(a)
+        && valid(b)
+        && (0..=181)
+            .chain([u16::MAX])
+            .all(|x| execute(a, x) == execute(b, x))
+}
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn typed_rewrites() {
+        assert_eq!(execute(&[U], 3), None);
+        assert_eq!(execute(&[D], 4), None);
+        for k in 0..=255 {
+            let a = [M, A(k), M, U, D, F];
+            let p = propose(&a, true);
+            assert!(p.nodes.len() <= 32);
+            for n in p.nodes {
+                assert!(verify(&a, &n.path))
+            }
+        }
+    }
+}

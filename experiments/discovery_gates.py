@@ -18,3 +18,18 @@ def decide(stage, results):
             return "reject"
         return "accept" if n >= 4 and ratio <= 2 else "inconclusive"
     return gate(stage, results)
+def summarize(stage, r, times):
+    if stage == "m3.3.2":
+        paths = r["paths"]
+        return dict(violations=sum(p["violations"] for p in paths),
+                    control=paths[2]["combined"] == paths[2]["original"],
+                    wins=sum(p["combined"] < p["original"] for p in paths[6:]))
+    return economics(stage, r, times)
+
+
+def gate(stage, results):
+    if stage == "m3.3.2":
+        if any(r["violations"] for r in results) or sum(r["wins"] for r in results) < 25:
+            return "reject"
+        return "accept" if all(r["control"] and r["wins"] >= 8 for r in results) else "inconclusive"
+    return economic_gate(stage, results)

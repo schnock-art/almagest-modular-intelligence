@@ -1,5 +1,6 @@
 mod confirm;
 mod graphs;
+mod search;
 #[path = "../study/world.rs"]
 #[allow(dead_code)]
 mod world;
@@ -9,6 +10,7 @@ fn main() {
     let run = || match args[1].as_str() {
         "m3.3.0" => confirm::run(seed),
         "m3.3.1" => graphs::trace(seed),
+        "m3.3.2" => search::run(seed),
         _ => panic!("unknown stage"),
     };
     let mut baseline = run();

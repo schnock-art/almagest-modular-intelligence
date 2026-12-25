@@ -1,5 +1,9 @@
 # Architecture and port contracts
 
+## M4 perception
+
+The [observation architecture](m4-architecture.md) defines device, stream, capture, bundle and derived representation identities. The Rust perception module validates typed joins, plans and interval arithmetic. Local OpenCV and Tesseract adapters feed the same worker for desktop, CLI and replay. Physical controls and privacy are described in the [operator guide](m4.md).
+
 ## M3.7 knowledge and observation boundaries
 
 The [knowledge binary](../src/bin/knowledge/main.rs) uses the shared deterministic workload draw and [existing experiment controller](../experiments/repair.py). Fit consumes tagged input-output samples. A calibration maps x in 0 through 15 to ax + c with a in 1 through 4 and c in 0 through 99. Ordered composition explicitly reduces each downstream input modulo 16. This lossy adapter can erase differences, as the [generational audit](m3.7.5-review.md) demonstrates. A two-byte packet encodes coefficients. A network offer adds the key. Receipt checks the catalog bounds. This check alone cannot validate environmental truth.

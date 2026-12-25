@@ -1,5 +1,21 @@
 # Research roadmap and experiments
 
+## M4 perception roadmap
+
+The [pilot record](m4-measurements.md) separates engineering checks from confirmation under the [M3 design](m3-synthesis.md). M4.0 through M4.4 have working CPU implementations. Physical evidence remains outstanding. No later stage has been implemented.
+
+Stage | Status or proposed next decision
+---|---
+M4.0 | RGB providers, replay and registered-bundle contract checks passed. Preserve stream timing and calibration independence.
+M4.1 | Optical pilot inconclusive. Improve digit, sign and decimal validation on new development groups. Never treat the OCR score as a calibrated reading interval.
+M4.2 | Causal pilot inconclusive. Test adjacent thresholds that separate likely reading errors. Include independently authored instructions and a frozen direct comparator before confirming.
+M4.3 | Shared OCR preserved the protected decisions at lower cost on generated panels. Obtain new capture conditions before claiming broader interoperability.
+M4.4 | Bounded offline execution passed. Verify physical start, stop, reconnection, sustained resource use and actual FPS with an operator.
+M4.5 | Proposed physical RGB campaign. Start with the [capture procedure](m4.md), document object and session groups and independently annotate paired scenes. Separate screen photographs from real devices. Freeze a new calibration split, add general region detection and fit selective confidence thresholds only on development data.
+M4.6 | Proposed RealSense provider. Start with unchanged RGB processing. Enumerate streams separately, record time domains and drift, preserve depth scale, masks, intrinsics and extrinsics, and measure registration error against known physical targets before enabling fusion.
+M4.7 | Proposed depth-assisted spatial questions. Compare RGB alone, registered metric depth and explicitly labelled relative estimates under missing pixels, occlusion, skew and calibration revisions. Keep RGB fallback operational.
+M4.8 | Proposed multimodal reuse and planning. Compare fixed OCR and parser, frozen direct vision-language model and conditional routing on matched devices and information. Meter movement, validation, protected tasks and sustained latency. Require independent benefit before learned adapter or scheduler promotion.
+
 ## M3 conclusion and proposed M4
 
 The [synthesis](m3-synthesis.md) consolidates M3.0 through M3.7 and defines a proposed paired real-image and text study. Proceed to M4 design review with explicit intermediate outputs and a fixed planner. The M3.7 [longitudinal gate](m3.7-review.md) was inconclusive. Keep frozen learned routes and experimental policies outside the default path.

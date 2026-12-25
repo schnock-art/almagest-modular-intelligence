@@ -1,6 +1,24 @@
 # Almagest Modular Intelligence
 
-**M3.7 concludes the synthetic M3 studies.** Preserving historical mappings helped after source loss. The integrated comparison against cached central execution was inconclusive. Read the [M3 synthesis and M4 proposal](docs/m3-synthesis.md), [integrated review](docs/m3.7-review.md) and [measurements with individual reviews](docs/m3.7-measurements.md). No M4 implementation or policy promotion is included.
+## M4 perception lab
+
+**M4.0 through M4.4 are available for local pilots.** Read labelled digital panels from an image, folder, recording, replay or explicitly enabled RGB camera. A frozen CPU OCR module supplies readings to the Rust planner. Inspect the raw text and units before trusting an answer. This controlled two-row reader has not been validated on real instruments.
+
+[Setup, commands and physical capture](docs/m4.md) | [Architecture](docs/m4-architecture.md) | [Measurements and scientific reviews](docs/m4-measurements.md) | [Roadmap](docs/research.md)
+
+On the provisioned workstation, from the project root
+
+```powershell
+cargo build --release
+target/release/ami vision run synthetic -q 'Is instrument B above 25 degrees Celsius?'
+target/release/ami vision app
+```
+
+The desktop opens with a generated panel selected and the camera off. Press Start / Apply for the chosen source. Saving a frame requires a separate action. For the optical target on another screen run `target/release/ami vision panel`. Use Space to advance.
+
+## Earlier research
+
+**M3.7 concludes the synthetic M3 studies.** Preserving historical mappings helped after source loss. The integrated comparison against cached central execution was inconclusive. Read the [M3 synthesis and M4 proposal](docs/m3-synthesis.md), [integrated review](docs/m3.7-review.md) and [measurements with individual reviews](docs/m3.7-measurements.md). No M3 policy was promoted.
 
 After `cargo build --release`, use `target/release/ami experiment run m3.7` with Python on PATH. Replace `run` with `status`, `resume` or `report`. Stages include `m3.7.0` through `m3.7.9`, `m3.7-continuity` and `m3.7-origin`. Run `python experiments/knowledge.py` after completing all stages for fresh-process verification.
 

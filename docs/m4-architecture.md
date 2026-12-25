@@ -1,0 +1,27 @@
+# M4 | Sensor and perception contracts
+
+## Identity and alignment
+
+A device can supply multiple streams. Each [provider](../perception/sources.py) produces a read-only RGB8 array and an observation contract. Device, stream, observation ID, revision and sequence are separate. Observation IDs include a fresh nonce for live and newly decoded input. Replay preserves recorded IDs. Local presentation time for video, monotonic frame receipt for cameras and unknown time for stills must not be silently compared. Null metadata is unknown. The provider revision is a session epoch, not a calibration certificate. The camera adapter converts BGR to RGB before dispatch. Original sensor exposure and intrinsics are unavailable here.
+
+The [Rust contracts](../src/perception.rs) check modality, representation, size, format, channel order and precision. Bundle registration accepts an already registered measured metric depth observation only with explicit common clock, time tolerance, matching registered frame, same grid, matching calibration records with intrinsic and extrinsic references and a valid mask. Different clocks, resolutions, frames, missing calibration and relative estimates fail independently of RGB. The predicate is a synchronisation and registration check. It cannot estimate calibration or resample depth. The pilot normalised-box adapter demonstrates explicit coordinate conversion, including a round-trip check. No point-cloud or RealSense implementation.
+
+A recorded sequence can include a standalone disconnect line such as `{"event":"disconnect","stream":"camera/0"}`. A subsequent observation on that stream must carry a newer revision. Synthetic disconnect tests use a mock device. The replay file represents only approved frames and explicit events. Sequence gaps and dropped fields remain observable. No inference of missing pixels or automatic time synchronisation.
+
+## Representation and execution
+
+A local [worker](../perception/engine.py) owns the frozen model and a persistent Rust JSON-lines subprocess. It asks for a plan before OCR. Invalid instructions skip optical work. The parser retains the instruction, current-frame requirement, operation, target, attribute and threshold. The plan key includes stream revision, representation, geometry, calibration, model/preprocessing identity, module and question. Only the parsed task is cached. Pixel values and readings are not cached between frames.
+
+The sequence is native acquisition, RGB8, grayscale or thresholded row, frozen OCR text, labelled interval and decision. Structured tokens include source ID, region and uncalibrated score. The inspector carries the source observation and representation descriptor. The planner checks geometry and source before consuming tokens. Exact descriptor comparison includes encoder, model revision, layer, dimension, normalisation, preprocessing, precision and validity domain. A common semantic schema can accept independently generated text. Raw embedding substitution is untested. No assumption of aligned equal-length embeddings.
+
+A measurement interval covers half a digit of the final decimal place. Fahrenheit conversion scales the interval, differences add absolute errors, ratios reject zero-crossing denominators and offset scales. Duplicate accepted labels, low evidence for the target and incompatible units cause explicit refusal. The display reader cannot detect every missing sign or digit. A valid decimal string may describe the wrong quantity.
+
+## Lifetimes and privacy
+
+The [desktop](../perception/desktop.py) runs capture and inference on separate threads. Each session has one pending frame and one pending result with overwrite counters. NumPy buffers are read-only and shared by reference. ROI slicing borrows storage. Grayscale conversion, bytes for Tesseract and preview rendering allocate. The output image is rendered from the exact item passed through inference. Session generation, source ID and a 1500 ms receipt-age limit guard publication. Old workers cannot publish into the current session. Stop invalidates the session immediately. Workers release the camera in a finally block and close the Rust process. An in-progress driver read or native inference cannot be forcibly interrupted safely. Closing waits up to three seconds for shutdown.
+
+Preview FPS counts actual acquisition and inference since session start. The displayed preview follows inference rate. Media playback uses relative presentation timestamps, while pilot video timing processes frames as quickly as possible. Hardware FPS controls are requests. The visible stale count includes expired results, separate from overwritten frames. No server or network stream input is required. Camera selection alone cannot open the device. Explicit Save frame writes data locally. The frame checksum protects payload integrity, not authenticity of supplied metadata. Use trusted local files.
+
+## Extension boundary
+
+An RGB-D provider can emit an independent depth stream with acquisition timestamps, explicit clock transforms, calibration revisions and per-pixel validity. It must provide a registration capability with declared frame direction before spatial joins. Preserve raw depth, relative predictions and measured metric geometry as distinct representations. Loss of an auxiliary stream should revoke only dependent plans. An IMU or microphone would need its own units, temporal window and validity contract. Neither should be passed through the current RGB-only frame adapter.

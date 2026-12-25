@@ -1,5 +1,6 @@
 mod analytical;
 mod detect;
+mod integrated;
 mod locate;
 mod net;
 mod scale;
@@ -22,6 +23,7 @@ fn main() {
         "m3.4.4" => net::run(seed),
         "m3.4.5" => sequence::run(seed),
         "m3.4.6" => vision::run(seed),
+        "m3.4" => integrated::run(seed),
         _ => panic!("unknown stage"),
     };
     println!(

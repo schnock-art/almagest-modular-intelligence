@@ -14,6 +14,8 @@ The [M3.1.1 review](docs/m3.1.1-review.md) examines abstention, calibration and 
 
 [M3.1.2](docs/m3.1.2-review.md) corrects the supplementary protocol and tests a sealed, test-only generator and evaluation harness. It also identifies a receiver-level class-reachability limit for the selected variable-radius nonlinear adapters. Supplementary production data remain ungenerated.
 
+[M3.1.3](docs/m3.1.3-review.md) preregisters grid-cell bootstrap sampling and rehearses the supplementary analysis and in-process benchmark on independent test scenes. Production supplementary and reserved M3.1 groups remain sealed.
+
 ## Run M3.0.1
 
 ```sh

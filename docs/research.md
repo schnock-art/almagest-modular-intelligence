@@ -76,4 +76,6 @@ The [M3.1.1 review](m3.1.1-review.md) identifies additional abstentions concentr
 
 The [M3.1.2 review](m3.1.2-review.md) separates representation accuracy from receiver-level decision reachability and corrects the supplementary design to 32 strata. Its test-only generator and harness remain sealed against production observations pending separate review and authorization. The learned branch of both selected variable-radius nonlinear adapters cannot produce a below-threshold decision with the frozen allowances, though a protected fallback may do so.
 
+The [M3.1.3 readiness review](m3.1.3-review.md) preregisters bootstrap sampling within the fixed grid cells, checks all paired artifact allowances, and rehearses the evaluation using only the independent test namespace. Conditional bootstrap intervals do not resolve sparse or dependent groups, and the supplementary production experiment remains sealed.
+
 How much shared structure should be imposed on independently trained encoders? How should the router trade time against energy when several paths meet the quality requirement? Which capabilities benefit from a learned controller over an explicit plan? Treat these as experiments and keep M1 independent of their answers.

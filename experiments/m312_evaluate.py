@@ -3,12 +3,19 @@ import json
 import pathlib
 import subprocess
 import time
+from functools import lru_cache
 
 import m311_verify_archive as archive
 import m312_generator as gen
 import numpy as np
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
+
+@lru_cache(maxsize=16)
+def _nested_indices(cell_sizes, repetitions, seed):
+    """Cache fixed-design paired draws; uint8 is safe for at most 255 groups."""
+    rng=np.random.Generator(np.random.PCG64(seed))
+    return tuple(tuple(rng.integers(0,n,size=(repetitions,n)).astype(np.uint8) for n in stratum) for stratum in cell_sizes)
 
 def selected_item(manifest, condition):
     selected=next(s for s in manifest["selected"] if s["condition"]==condition)
@@ -103,6 +110,60 @@ def paired_bootstrap(groups, strata, *, repetitions=10000, seed=3112027, expecte
     # Do not silently condition the interval on replicates with nonzero denominators.
     interval=None if undefined else np.quantile(samples,[0.025,0.975],method="linear").tolist()
     return {"estimate":point,"interval":interval,"undefined_replicates":undefined}
+
+def nested_grid_bootstrap(groups, strata, grid_by_group, *, grid=None, repetitions=10000, seed=3112027, expected_groups_per_stratum=16, minimum_eligible=5, minimum_observations=5, observation_counts=None):
+    """Condition on fixed grid cells; preserve paired group identities and weights.
+
+    A group value is (candidate group mean, baseline group mean), or None when
+    the slice has no eligible observations. Missing group keys are errors, not
+    silently dropped. Observation counts refer to eligible labelled attempts.
+    """
+    if np.__version__!="2.3.5":raise RuntimeError("bootstrap requires NumPy 2.3.5")
+    if repetitions<1 or not strata or grid not in (None,0.5,1.0,2.0): raise ValueError("invalid bootstrap request")
+    keys=sorted(strata);cells={};eligible=0;observations=0;seen=set();excluded=[]
+    for key in keys:
+        members=strata[key]
+        if len(members)!=expected_groups_per_stratum or len(set(members))!=len(members) or seen.intersection(members):
+            return {"status":"inconclusive","reason":"missing_or_duplicate_groups","estimate":None,"interval":None,"undefined_replicates":repetitions}
+        seen.update(members)
+        if any(g not in groups or g not in grid_by_group for g in members):
+            return {"status":"inconclusive","reason":"missing_group_data","missing_group_ids":[g for g in members if g not in groups or g not in grid_by_group],"estimate":None,"interval":None,"undefined_replicates":repetitions}
+        parts={q:[g for g in members if grid_by_group[g]==q] for q in (0.5,1.0,2.0)}
+        if sum(map(len,parts.values()))!=len(members): raise ValueError("unknown grid")
+        include=[grid] if grid is not None else list(parts)
+        if any(len(parts[q])<2 for q in include):
+            return {"status":"inconclusive","reason":"insufficient_cell_groups","estimate":None,"interval":None,"undefined_replicates":repetitions}
+        chosen=[g for q in include for g in parts[q]]
+        present=[g for g in chosen if groups[g] is not None]
+        excluded.extend(g for g in chosen if groups[g] is None)
+        if not present:return {"status":"inconclusive","reason":"empty_required_stratum","estimate":None,"interval":None,"undefined_replicates":repetitions,"excluded_group_ids":excluded}
+        if any(len(groups[g])!=2 or not all(np.isfinite(value) for value in groups[g]) for g in present):
+            return {"status":"inconclusive","reason":"nonfinite_group_outcome","estimate":None,"interval":None,"undefined_replicates":repetitions}
+        if observation_counts is not None and any(g not in observation_counts or not isinstance(observation_counts[g],int) or observation_counts[g]<1 for g in present):
+            return {"status":"inconclusive","reason":"missing_or_invalid_observation_count","estimate":None,"interval":None,"undefined_replicates":repetitions}
+        eligible+=len(present)
+        observations+=sum((observation_counts or {}).get(g,1) for g in present)
+        cells[key]=[parts[q] for q in include]
+    if eligible<minimum_eligible or observations<minimum_observations:
+        return {"status":"inconclusive","reason":"insufficient_eligible_data","estimate":None,"interval":None,"undefined_replicates":repetitions}
+    size_key=tuple(tuple(len(members) for members in cells[key]) for key in keys)
+    if any(n>255 for stratum in size_key for n in stratum):raise ValueError("bootstrap cell exceeds supported size")
+    cached=_nested_indices(size_key,repetitions,seed)
+    point=[];samples=[];undefined=np.zeros(repetitions,dtype=bool);sizes={}
+    for k,key in enumerate(keys):
+        sums=np.zeros(repetitions);counts=np.zeros(repetitions,dtype=np.int64);source=[];sizes[str(key)]=[]
+        for c,members in enumerate(cells[key]):
+            sizes[str(key)].append(len(members))
+            values=np.asarray([np.nan if groups[g] is None else groups[g][0]-groups[g][1] for g in members],dtype=float)
+            if np.any(~np.isfinite(values[~np.isnan(values)])): raise ValueError("nonfinite group outcome")
+            source.extend(values.tolist())
+            sampled=values[cached[k][c]]
+            sums+=np.nansum(sampled,axis=1);counts+=np.sum(~np.isnan(sampled),axis=1)
+        valid=counts>0;undefined|=~valid
+        samples.append(np.divide(sums,counts,out=np.zeros_like(sums),where=valid))
+        point.append(float(np.nanmean(source)))
+    differences=np.mean(np.vstack(samples),axis=0);missing=int(undefined.sum())
+    return {"status":"inconclusive" if missing else "ok","reason":"undefined_replicates" if missing else None,"estimate":float(np.mean(point)),"interval":None if missing else np.quantile(differences,[0.025,0.975],method="linear").tolist(),"undefined_replicates":missing,"eligible_groups":eligible,"eligible_observations":observations,"excluded_group_ids":excluded,"cell_sizes":sizes}
 
 def main():
     import argparse

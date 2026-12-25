@@ -303,3 +303,22 @@ pub fn run(seed: u64) -> Value {
     }
     rows
 }
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn transfer_without_memorization() {
+        let mut b = Book::default();
+        let mut bill = Bill::default();
+        let history = vec![word("ab", 7); 12];
+        b.mine(&history, 8, true, true, &mut bill);
+        assert!(!b.entries.is_empty());
+        let test = word("abc", 7);
+        let plan = b.plan(&test, &mut bill);
+        assert!(plan.len() < test.len());
+        for x in (0..=181).chain([u16::MAX]) {
+            assert_eq!(b.execute(&test, &plan, x, &mut bill), execute(&test, x))
+        }
+        assert_eq!(b.execute(&word("cbc", 7), &plan, 10, &mut bill), None);
+    }
+}

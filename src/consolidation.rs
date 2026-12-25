@@ -42,7 +42,9 @@ pub struct Descriptor {
     pub original: Path,
     pub implementation: Path,
     pub rules: Vec<&'static str>,
+    /// Successful empirical observations are distinct from rewrite evidence.
     pub observations: usize,
+    pub agreements: usize,
 }
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
 pub enum Failure {
@@ -59,7 +61,7 @@ pub struct Answer {
     pub intermediate: Option<u8>,
 }
 impl Descriptor {
-    pub fn planner(&self, id: Handle) -> Capability {
+    fn planner(&self, id: Handle) -> Capability {
         Capability {
             representation: Representation::AngularDistanceDegreesV1,
             degrees: true,
@@ -70,7 +72,14 @@ impl Descriptor {
                 output: Output::Identity,
                 floor: Evidence::Guaranteed(self.contract.margin),
                 error: Some(0),
-                ticks: Some(shortcut::ticks(&self.implementation) as u16),
+                ticks: Some(
+                    (shortcut::ticks(&self.implementation)
+                        + self
+                            .contract
+                            .tap
+                            .map_or(0, |t| shortcut::ticks(&self.original[..t])))
+                        as u16,
+                ),
                 revision: id.revision,
                 source: id.index as u32,
             },
@@ -127,6 +136,18 @@ impl Registry {
     pub fn call(&self, id: Handle, x: u16) -> Result<Answer, Failure> {
         self.inspect(id)?.evaluate(x)
     }
+    /// Only credited after a caller supplies an independently checked result.
+    pub fn observe(&mut self, id: Handle, agreed: bool) -> Result<(), Failure> {
+        self.inspect(id)?;
+        let d = &mut self.entries[id.index].1;
+        d.observations = d.observations.saturating_add(1);
+        d.agreements = d.agreements.saturating_add(usize::from(agreed));
+        Ok(())
+    }
+    /// Reconstruct the original path under the current dependencies.
+    pub fn decompose(&self, id: Handle) -> Result<&[Op], Failure> {
+        Ok(&self.inspect(id)?.original)
+    }
     pub fn register(
         &mut self,
         contract: Contract,
@@ -163,6 +184,7 @@ impl Registry {
             original,
             rules: vec![],
             observations: 0,
+            agreements: 0,
         };
         if simplify && contract.tap.is_none() {
             let search = shortcut::propose(&d.original, true);
@@ -174,7 +196,10 @@ impl Registry {
             d.rules = w.rules.clone();
         }
         for (h, old) in &self.entries {
-            if old == &d {
+            if old.contract == d.contract
+                && old.source == d.source
+                && old.implementation == d.implementation
+            {
                 return Ok(*h);
             }
         }
@@ -202,9 +227,20 @@ impl Registry {
         slot.implementation = vec![op];
         slot.rules.clear();
         slot.observations = 0;
+        slot.agreements = 0;
         Ok(*h)
     }
     pub fn plan(&self, task: m32::Task, ids: &[Handle]) -> Result<m32::Plan, Failure> {
+        // A common angular type does not imply the same transformation.
+        // The first requested handle fixes the semantics of alternatives.
+        if let Some((first, rest)) = ids.split_first() {
+            let reference = self.inspect(*first)?;
+            for id in rest {
+                if !reference.interchangeable(self.inspect(*id)?) {
+                    return Err(Failure::Contract);
+                }
+            }
+        }
         let caps: Result<Vec<_>, _> = ids
             .iter()
             .map(|&id| {

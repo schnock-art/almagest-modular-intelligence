@@ -1,0 +1,64 @@
+"""Serial CPU studies with isolated, immutable per-seed records."""
+import argparse
+import json
+import os
+import platform
+import subprocess
+import time
+
+from m314_store import BASE, ROOT, atomic, digest, encode, exclusive, read, save, signature
+
+STAGES = ["m3.3.5"] + [f"m3.4.{i}" for i in range(7)] + ["m3.4"]
+EXE = ROOT / "target/release" / ("repair.exe" if os.name == "nt" else "repair")
+
+
+def fingerprint(stage):
+    files = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "src").rglob("*.rs"))
+    return dict(binary=digest(EXE.read_bytes()), cpu=platform.processor(),
+                system=platform.platform(), python=platform.python_version(),
+                files=signature(files+["Cargo.toml", "Cargo.lock", "experiments/m314_store.py",
+                    "experiments/repair.py", f"docs/{stage}-protocol.md"]))
+
+
+def control(stage, action):
+    home = BASE / stage
+    latest = home / "latest"
+    start = 33601 if stage == STAGES[0] else 33901+100*STAGES.index(stage)
+    with exclusive(BASE / "benchmark.lock"):
+        if action == "run":
+            run = str(time.time_ns())
+            meta = fingerprint(stage)
+            atomic(home / run / "environment.json", encode(meta))
+            atomic(latest, run.encode())
+        else:
+            run = latest.read_text()
+            if not run.isdecimal():
+                raise ValueError("invalid identifier")
+            meta = json.loads((home / run / "environment.json").read_bytes())
+            if action == "resume" and meta != fingerprint(stage):
+                raise ValueError("fingerprint changed")
+        directory = home / run
+        data = []
+        for seed in range(start, start+5):
+            key = digest(encode([stage, run, meta, seed]))
+            path = directory / f"{seed}.z"
+            if not path.exists():
+                if action not in ("run", "resume"):
+                    continue
+                row = json.loads(subprocess.check_output([EXE, stage, str(seed)], cwd=ROOT))
+                save(path, key, row)
+            data.append(read(path, key))
+        result = dict(directory=str(directory), completed=len(data), total=5)
+        if action != "status":
+            if len(data) != 5:
+                raise ValueError("incomplete study")
+            atomic(directory / "report.json", encode(dict(result, first_seed=start, data=data)))
+        return result
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("action", choices=["run", "status", "resume", "report"])
+    parser.add_argument("stage", choices=STAGES)
+    args = parser.parse_args()
+    print(encode(control(args.stage, args.action)).decode())

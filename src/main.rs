@@ -202,7 +202,12 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
             "python3".into()
         }
     });
-    let script = if env::args().nth(3).is_some_and(|s| s.starts_with("m3.3")) {
+    let script = if env::args()
+        .nth(3)
+        .is_some_and(|s| s == "m3.3.5" || s.starts_with("m3.4"))
+    {
+        "experiments/repair.py"
+    } else if env::args().nth(3).is_some_and(|s| s.starts_with("m3.3")) {
         "experiments/discovery.py"
     } else if matches!(env::args().nth(3).as_deref(), Some("m3.2.1" | "m3.2.2")) {
         "experiments/study.py"

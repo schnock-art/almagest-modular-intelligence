@@ -1,0 +1,17 @@
+mod scale;
+#[path = "../study/world.rs"]
+#[allow(dead_code)]
+mod world;
+fn main() {
+    let args: Vec<_> = std::env::args().collect();
+    let seed = args[2].parse().unwrap();
+    let start = std::time::Instant::now();
+    let rows = match args[1].as_str() {
+        "m3.3.5" => scale::run(seed),
+        _ => panic!("unknown stage"),
+    };
+    println!(
+        "{}",
+        serde_json::json!({"seed":seed,"rows":rows,"ns":start.elapsed().as_nanos()as u64})
+    );
+}

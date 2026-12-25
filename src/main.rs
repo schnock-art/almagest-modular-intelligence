@@ -194,7 +194,33 @@ fn command() -> Result<Value, Error> {
         )),
     }
 }
+fn experiment() -> Result<process::ExitStatus, std::io::Error> {
+    let python = env::var_os("AMI_PYTHON").unwrap_or_else(|| {
+        if cfg!(windows) {
+            "python".into()
+        } else {
+            "python3".into()
+        }
+    });
+    process::Command::new(python)
+        .arg(std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("experiments/experiment.py"))
+        .args(env::args_os().skip(2))
+        .status()
+}
+
 fn main() {
+    if env::args().nth(1).as_deref() == Some("experiment") {
+        match experiment() {
+            Ok(status) => process::exit(status.code().unwrap_or(1)),
+            Err(e) => {
+                eprintln!(
+                    "{}",
+                    json!({"error": format!("Cannot start AMI_PYTHON: {e}")})
+                );
+                process::exit(1);
+            }
+        }
+    }
     match command() {
         Ok(v) => println!("{v}"),
         Err(e) => {

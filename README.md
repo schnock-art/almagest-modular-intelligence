@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+**M3.5 complete.** On synthetic workloads the system acquired reusable compositions and repaired a shared offset. A three-entry manual library still achieved lower lifetime loss. Experimental policies remain opt-in. [Scientific review](docs/m3.5-review.md) and [measurements and reproduction](docs/m3.5-measurements.md) cover the full series.
+
+After `cargo build --release`, run `target/release/ami experiment run m3.5` with Python on PATH. Replace `run` with `status`, `resume` or `report`. Individual stages use `m3.5.0` through `m3.5.8` and `m3.5.5-transfer`.
+
 **Can a system learn better ways to connect the capabilities it already has?**
 
 Imagine asking how far apart two planets are in longitude. A chart reader can extract the angles from an image. An ephemeris can supply them from a timestamp. Either can feed the same numerical solver, provided the coordinates agree. A useful engine should know when to connect those modules directly, when to convert units, and when it lacks enough information to answer.

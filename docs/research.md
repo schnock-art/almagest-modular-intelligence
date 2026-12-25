@@ -1,5 +1,11 @@
 # Research roadmap and experiments
 
+## M3.5 outcome and next decisions
+
+The [longitudinal review](m3.5-review.md) rejects promotion. Exact naming helped under a call limit. Without that limit the manual library won and the compiler ran faster than discovery. Learned compression failed rare-case preservation. Protected observations remained useful even when the main result recovered.
+
+Before M4, preregister a separate comparison on independently generated grammars with unseen motifs, varied call budgets and measured selection overhead. Include fixed sharing, a compiler and a manual library with explicit authoring cost. Cross independent and common faults with missing feedback. Require preservation of protected decisions across repeated repairs. Keep M4 at the proposal stage pending a reproducible lifetime benefit and repair safety on those controls.
+
 [Overview](../README.md) · [Architecture](architecture.md) · [First implementation](m1.md)
 
 ## Hypothesis

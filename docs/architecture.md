@@ -1,5 +1,15 @@
 # Architecture and port contracts
 
+## Experimental M3.5 capability contract
+
+The [Rust registry](../src/consolidation.rs) distinguishes a primitive (a frozen pure operation), a module (a callable implementation), a route (ordered steps) and a recurring composition (a pattern in route history). Registration makes a validated composition a reusable capability. A wrapper keeps the expansion. Consolidation rewrites the implementation while retaining its original path and evidence. A higher-order definition calls earlier capabilities by versioned handle.
+
+The external contract fixes frame, integer angular domain up to 180 degrees, decision margin, invalid-input response and required prefix observation. Preserve error versus abstention. Check alternatives for interchangeable transformations before task-aware planning. Syntax, sampled values and decision agreement each provide weaker evidence than typed full-domain comparison. Conditional rules remain restricted to their declared domain. Neural measurements confer no exact replacement rights.
+
+Reject backedges and stale dependencies. Resolve live versions before dispatch and price any required reconstruction. Retain an original snapshot outside the live registry for rollback across revisions. Withdrawal for invalidity takes precedence over economic hysteresis.
+
+The [study binary](../src/bin/consolidate) also exercises specialised simulation models. Recursive shortest cover, finite layout selection and neural probes are separate experiments. The integrated pipeline uses exact dictionary entries, periodic mining, bounded retention and checked residual correction. It does not install these strategies in the normal solver. The [controller](../experiments/repair.py) serialises measured seeds under the shared lock and checkpoints keyed results. [Report processing](../experiments/consolidation.py) can parallelise after timing.
+
 **Design proposal v0.1** · [M1](m1.md) defines the small subset to implement first.
 
 ## What crosses a connection?

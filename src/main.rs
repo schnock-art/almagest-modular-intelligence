@@ -202,7 +202,9 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
             "python3".into()
         }
     });
-    let script = if env::args().nth(3).as_deref() == Some("m3.2") {
+    let script = if matches!(env::args().nth(3).as_deref(), Some("m3.2.1" | "m3.2.2")) {
+        "experiments/study.py"
+    } else if env::args().nth(3).as_deref() == Some("m3.2") {
         "experiments/m32.py"
     } else {
         "experiments/experiment.py"

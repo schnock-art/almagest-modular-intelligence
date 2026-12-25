@@ -1,6 +1,7 @@
 mod detect;
 mod locate;
 mod scale;
+mod select;
 #[path = "../study/world.rs"]
 #[allow(dead_code)]
 mod world;
@@ -12,6 +13,7 @@ fn main() {
         "m3.3.5" => scale::run(seed),
         "m3.4.0" => detect::run(seed),
         "m3.4.1" => locate::run(seed),
+        "m3.4.2" => select::run(seed),
         _ => panic!("unknown stage"),
     };
     println!(

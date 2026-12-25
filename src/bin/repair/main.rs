@@ -1,6 +1,7 @@
 mod analytical;
 mod detect;
 mod locate;
+mod net;
 mod scale;
 mod select;
 #[path = "../study/world.rs"]
@@ -16,6 +17,7 @@ fn main() {
         "m3.4.1" => locate::run(seed),
         "m3.4.2" => select::run(seed),
         "m3.4.3" => analytical::run(seed),
+        "m3.4.4" => net::run(seed),
         _ => panic!("unknown stage"),
     };
     println!(

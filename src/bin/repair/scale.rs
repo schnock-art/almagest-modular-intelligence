@@ -9,7 +9,7 @@ fn energy(x: &[i32], depth: usize, odd: bool) -> i64 {
         if odd {
             v.rotate_left(1)
         }
-        for p in v.chunks_exact_mut(2) {
+        for p in v.as_chunks_mut::<2>().0 {
             let (a, b) = (p[0], p[1]);
             p[0] = a + b;
             p[1] = a - b;

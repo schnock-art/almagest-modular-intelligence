@@ -34,6 +34,7 @@ fn features(p: &[u8; 400]) -> [f64; 4] {
     ]
 }
 struct Images {
+    grouped: bool,
     seed: u64,
     seen: HashSet<[u8; 400]>,
 }
@@ -44,9 +45,11 @@ impl Images {
                 let random = |k| draw(self.seed, i * 8 + k / 64, k % 64);
                 let y = kind == 0 && i % 2 == 0;
                 let texture = kind != 0 || y != (random(0) % 100 >= 98);
-                let cx = 7 + random(1) % 6;
-                let cy = 7 + random(2) % 6;
-                let radius = 3 + random(3) % 3;
+                let (cx, cy, radius) = if self.grouped {
+                    geometry(self.seed, i, random(1))
+                } else {
+                    (7 + random(1) % 6, 7 + random(2) % 6, 3 + random(3) % 3)
+                };
                 let pixels = std::array::from_fn(|j: usize| {
                     let (x, z) = (j % 20, j / 20);
                     let a = x.abs_diff(cx);
@@ -120,8 +123,21 @@ fn metrics(n: &Net, ordinary: &[Example], sets: &[Vec<Example>], required: usize
 fn recall(n: &Net, data: &[Example]) -> usize {
     data.iter().filter(|e| e.y && n.logits(e)[0] >= 0.).count()
 }
-pub fn run(seed: u64) -> Value {
+fn geometry(seed: u64, i: usize, draw: usize) -> (usize, usize, usize) {
+    let (start, width) = match i / 1000 {
+        0 => (0, 40),
+        1 => (40, 8),
+        2 => (48, 8),
+        3 => (56, 8),
+        4 => (64, 16),
+        _ => (80, 28),
+    };
+    let id = (37 * (start + draw % width) + seed as usize) % 108;
+    (7 + id % 6, 7 + id / 6 % 6, 3 + id / 36)
+}
+pub fn run(seed: u64, grouped: bool) -> Value {
     let mut images = Images {
+        grouped,
         seed,
         seen: HashSet::new(),
     };

@@ -142,7 +142,7 @@ pub fn run(seed: u64) -> Value {
                 };
                 let noise = match env {
                     "noisy" if i < 100 => {
-                        if draw(seed, i, 2) % 2 == 0 {
+                        if draw(seed, i, 2).is_multiple_of(2) {
                             0.05
                         } else {
                             -0.05

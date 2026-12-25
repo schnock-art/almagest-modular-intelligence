@@ -22,7 +22,8 @@ fn main() {
         "m3.4.3" => analytical::run(seed),
         "m3.4.4" => net::run(seed),
         "m3.4.5" => sequence::run(seed),
-        "m3.4.6" => vision::run(seed),
+        "m3.4.6" => vision::run(seed, false),
+        "m3.4.6-grouped" => vision::run(seed, true),
         "m3.4" => integrated::run(seed),
         _ => panic!("unknown stage"),
     };

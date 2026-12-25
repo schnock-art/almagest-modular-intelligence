@@ -226,6 +226,53 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
 }
 
 fn main() {
+    if env::args().nth(1).as_deref() == Some("vision-core") {
+        use std::io::{self, BufRead, Write};
+        let mut engine = ami::perception::Planner::default();
+        for line in io::stdin().lock().lines().map_while(Result::ok) {
+            let v = serde_json::from_str(&line)
+                .and_then(|v| ami::perception::rpc(&mut engine, v))
+                .unwrap_or_else(|e| json!({"refusal":"invalid_contract","detail":e.to_string()}));
+            println!("{v}");
+            if io::stdout().flush().is_err() {
+                break;
+            }
+        }
+        return;
+    }
+    if env::args().nth(1).as_deref() == Some("vision")
+        || (env::args().nth(1).as_deref() == Some("experiment")
+            && env::args().nth(3).is_some_and(|s| s.starts_with("m4.")))
+    {
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+        let local = root.join(if cfg!(windows) {
+            "target/m4-env/Scripts/python.exe"
+        } else {
+            "target/m4-env/bin/python"
+        });
+        let python = env::var_os("AMI_VISION_PYTHON").unwrap_or_else(|| {
+            if local.is_file() {
+                local.into_os_string()
+            } else if cfg!(windows) {
+                "python".into()
+            } else {
+                "python3".into()
+            }
+        });
+        let status = process::Command::new(python)
+            .arg(root.join("perception/cli.py"))
+            .args(env::args_os().skip(1))
+            .env("AMI_CORE", env::current_exe().unwrap())
+            .status();
+        match status {
+            Ok(s) => process::exit(s.code().unwrap_or(1)),
+            Err(e) => {
+                eprintln!("Cannot launch local perception host {e}");
+                process::exit(1);
+            }
+        }
+    }
+
     if env::args().nth(1).as_deref() == Some("experiment") {
         match experiment() {
             Ok(status) => process::exit(status.code().unwrap_or(1)),

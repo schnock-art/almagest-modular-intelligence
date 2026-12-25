@@ -56,3 +56,8 @@ proportional to expected runtime.
 
 Preserve scientific rigour, verification and auditability.
 Token efficiency must never justify skipping required validation.
+
+## Completing requested work
+
+Carry out the user's requested implementation and verification. Token-efficient execution guidance applies while an independent long-running command is executing. It does not limit implementation, debugging, testing, documentation, or necessary progress updates. Continue through reviewable stages without waiting for a new prompt. If interrupted by a tool failure or usage limit, report the precise blocker and preserve progress. Never claim an unverified reason for an incomplete turn.
+

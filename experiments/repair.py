@@ -17,7 +17,12 @@ CONSOLIDATION = [f"m3.5.{i}" for i in range(9)] + ["m3.5", "m3.5.5-transfer"]
 DEVELOPMENT = [f"m3.6.{i}" for i in range(9)] + ["m3.6", "m3.6-continuity", "m3.6-controls"]
 
 
+KNOWLEDGE = [f"m3.7.{i}" for i in range(10)] + ["m3.7", "m3.7-continuity", "m3.7-origin"]
+
+
 def executable(stage):
+    if stage in KNOWLEDGE:
+        return EXE.with_name("knowledge" + EXE.suffix)
     if stage in DEVELOPMENT:
         return EXE.with_name("develop" + EXE.suffix)
     return EXE.with_name("consolidate" + EXE.suffix) if stage in CONSOLIDATION else EXE
@@ -25,6 +30,8 @@ def executable(stage):
 
 def fingerprint(stage):
     files = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "src").rglob("*.rs"))
+    if stage in KNOWLEDGE:
+        files += ["experiments/knowledge.py", "docs/m3.7.0-protocol.md", "docs/m3.7-methods.md"]
     if stage in DEVELOPMENT:
         files += ["experiments/development.py", "docs/m3.6.0-protocol.md", "docs/m3.6-methods.md"]
     if stage in CONSOLIDATION:
@@ -41,7 +48,9 @@ def fingerprint(stage):
 def control(stage, action):
     home = BASE / stage
     latest = home / "latest"
-    if stage in DEVELOPMENT:
+    if stage in KNOWLEDGE:
+        start = 39001 + 100*KNOWLEDGE.index(stage)
+    elif stage in DEVELOPMENT:
         start = 37001 + 100*DEVELOPMENT.index(stage)
     elif stage in CONSOLIDATION:
         start = 36101 if stage == "m3.5.5-transfer" else 35001 + 100*CONSOLIDATION.index(stage)
@@ -78,7 +87,10 @@ def control(stage, action):
         if action != "status":
             if len(data) != 5:
                 raise ValueError("incomplete study")
-            if stage in DEVELOPMENT:
+            if stage in KNOWLEDGE:
+                from knowledge import evaluate
+                passed, failed, metrics = evaluate(stage, data)
+            elif stage in DEVELOPMENT:
                 from development import evaluate
                 passed, failed, metrics = evaluate(stage, data)
             elif stage in CONSOLIDATION:
@@ -98,6 +110,6 @@ def control(stage, action):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["run", "status", "resume", "report"])
-    parser.add_argument("stage", choices=STAGES + CONSOLIDATION + DEVELOPMENT)
+    parser.add_argument("stage", choices=STAGES + CONSOLIDATION + DEVELOPMENT + KNOWLEDGE)
     args = parser.parse_args()
     print(encode(control(args.stage, args.action)).decode())

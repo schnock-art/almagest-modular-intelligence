@@ -62,6 +62,50 @@ If a candidate passes, first run it alongside the existing route without changin
 
 ## Measurement protocol
 
+## M3.2–M3.5 · Connections as research objects
+
+These stages test bounded mechanisms before M6 examines acquisition and consolidation across unfamiliar workloads at system scale. M4 studies multimodal specialist routing; M5 studies state transfer. They are application domains and do not replace the connection-level experiments below.
+
+### M3.2 · Task-aware connection planning
+
+**Hypothesis and motivation.** Machine-readable task requirements and evidence can identify unusable connections before execution. M3.1.3 showed that some representation-compatible learned routes cannot produce required decisions under the frozen receiver policy.
+
+**Experiment and controls.** Vary thresholds, required classes, domains, uncertainty, quality, budget, abstention and fallback on independent synthetic inputs. Compare task-aware planning with compatibility-only, cheapest-compatible and fixed-preference planners, and an offline exhaustive oracle that is inaccessible to the operational planner.
+
+**Evaluation and decision.** Measure infeasibility identification, false rejection and acceptance, coverage, fallback, latency, avoided work, memory and cost per correct decision as route count and depth vary. Require zero unsound impossibility claims within the validated contract domain; reject claims of usefulness without matched-quality evidence. A slower planner is a valid negative result.
+
+**Risks and dependencies.** Empirical estimates are not guarantees; unknown evidence must stay unknown. Revision changes must invalidate affected plans. Open questions include evidence lifetime, cost-model calibration and how to express conditional fallback without inventing a universal ontology.
+
+### M3.3 · Automatic shortcut discovery
+
+**Hypothesis and motivation.** Traces of recurring expensive compositions can reveal safe shortcuts; M2.1 and M3.1 show that an apparent shortcut can lose after validation and fallback costs.
+
+**Experiment and controls.** Compare proposed analytical simplifications, reusable intermediates and learned connections with the original route, fixed hand-written shortcuts and shuffled or irrelevant trace controls. Include discovery and training costs, shadow evaluation and rollback.
+
+**Evaluation and decision.** Measure matched-quality latency, failure and abstention rates, memory, preparation cost and break-even reuse. Accept only independently validated improvements that recover their costs under a declared workload; reject unsupported equivalence and regressions.
+
+**Risks and dependencies.** Trace selection bias, changing endpoints, accidental data leakage and rare-case regressions can invalidate a proposal. This depends on reliable M3.2 contracts and leaves trace retention and evidence expiry open.
+
+### M3.4 · Targeted connection repair
+
+**Hypothesis and motivation.** Localized interventions can repair a diagnosed connection while preserving other capabilities. M3.1.3 distinguishes representation fidelity from uncertainty compatibility and task usefulness.
+
+**Experiment and controls.** Diagnose incompatible representations, calibration or analytical parameters; compare constrained weight edits, low-rank updates and small corrective adapters against no repair, full retraining and unrelated edits. A later applied vision study should test recurring false positives alongside preserved existing performance.
+
+**Evaluation and decision.** Track the targeted error, unaffected tasks, calibration, interference across successive repairs, cost and rollback. Accept a repair only against preregistered held-out preservation and improvement criteria; reject broad regressions or improvements explained by changed evaluation data.
+
+**Risks and dependencies.** Mislocalized failures, overfitting, destructive interference and unreliable uncertainty can make repairs worse. This depends on diagnostic evidence and leaves minimal-intervention definitions and cumulative repair budgets open.
+
+### M3.5 · Capability consolidation
+
+**Hypothesis and motivation.** Frequently used compositions can become reusable modules with versioned contracts while preserving provenance and observed behaviour.
+
+**Experiment and controls.** Compare encapsulation, distillation and computational compression with the original composition, simple caching and uncompressed wrappers; investigate bounded hierarchical and recursive composition only after simple cases.
+
+**Evaluation and decision.** Measure held-out task quality, uncertainty, compatibility, provenance, latency, memory and amortised preparation cost. Accept consolidation only when declared guarantees and matched-quality comparisons survive independent review; reject unsupported claims of inherited guarantees.
+
+**Risks and dependencies.** Distillation can erase rare behaviours, provenance can be lost and recursive contracts can become unmanageable. This depends on earlier discovery and repair experiments; module boundaries and invalidation rules remain open.
+
 - **Correctness.** Define success and tolerances before the run. Count all attempts, failures, abstentions, retries and fallbacks. Keep task families, near-duplicates and generated variants together when splitting data. Report aggregate and worst-slice outcomes.
 - **Speed and memory.** Give latency distributions, throughput, CPU RAM and peak VRAM where applicable, plus bytes copied across boundaries. Separate cold start, warm execution and preparation. Report tokens per second only for token-generating tasks.
 - **Energy.** Divide total measured joules across all attempts by successful task count. Include failures and retries in the numerator. Record the meter, sampling interval, hardware scope and idle treatment. Use sufficiently long repeated batches. Label a GPU-only reading as such. Report unavailable data or zero successes as `null` with a reason.

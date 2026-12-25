@@ -1,4 +1,5 @@
 mod detect;
+mod locate;
 mod scale;
 #[path = "../study/world.rs"]
 #[allow(dead_code)]
@@ -10,6 +11,7 @@ fn main() {
     let rows = match args[1].as_str() {
         "m3.3.5" => scale::run(seed),
         "m3.4.0" => detect::run(seed),
+        "m3.4.1" => locate::run(seed),
         _ => panic!("unknown stage"),
     };
     println!(

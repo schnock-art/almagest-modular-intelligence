@@ -14,12 +14,19 @@ EXE = ROOT / "target/release" / ("repair.exe" if os.name == "nt" else "repair")
 CONSOLIDATION = [f"m3.5.{i}" for i in range(9)] + ["m3.5", "m3.5.5-transfer"]
 
 
+DEVELOPMENT = [f"m3.6.{i}" for i in range(9)] + ["m3.6", "m3.6-continuity"]
+
+
 def executable(stage):
+    if stage in DEVELOPMENT:
+        return EXE.with_name("develop" + EXE.suffix)
     return EXE.with_name("consolidate" + EXE.suffix) if stage in CONSOLIDATION else EXE
 
 
 def fingerprint(stage):
     files = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "src").rglob("*.rs"))
+    if stage in DEVELOPMENT:
+        files += ["experiments/development.py", "docs/m3.6.0-protocol.md", "docs/m3.6-methods.md"]
     if stage in CONSOLIDATION:
         files += ["experiments/consolidation.py", "docs/m3.5.0-protocol.md"]
         if stage == "m3.5.8":
@@ -34,7 +41,9 @@ def fingerprint(stage):
 def control(stage, action):
     home = BASE / stage
     latest = home / "latest"
-    if stage in CONSOLIDATION:
+    if stage in DEVELOPMENT:
+        start = 37001 + 100*DEVELOPMENT.index(stage)
+    elif stage in CONSOLIDATION:
         start = 36101 if stage == "m3.5.5-transfer" else 35001 + 100*CONSOLIDATION.index(stage)
     else:
         start = 33601 if stage == STAGES[0] else 33901+100*STAGES.index(stage)
@@ -69,7 +78,10 @@ def control(stage, action):
         if action != "status":
             if len(data) != 5:
                 raise ValueError("incomplete study")
-            if stage in CONSOLIDATION:
+            if stage in DEVELOPMENT:
+                from development import evaluate
+                passed, failed, metrics = evaluate(stage, data)
+            elif stage in CONSOLIDATION:
                 from consolidation import evaluate
                 passed, failed, metrics = evaluate(stage, data)
             else:
@@ -86,6 +98,6 @@ def control(stage, action):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["run", "status", "resume", "report"])
-    parser.add_argument("stage", choices=STAGES + CONSOLIDATION)
+    parser.add_argument("stage", choices=STAGES + CONSOLIDATION + DEVELOPMENT)
     args = parser.parse_args()
     print(encode(control(args.stage, args.action)).decode())

@@ -158,7 +158,11 @@ impl Registry {
         self.entries.iter().find(|e| e.id == id)
     }
     pub fn plan<'a>(&self, r: &'a Request) -> Result<super::super::Plan<'a>, super::super::Error> {
-        for (step, op) in r.steps.iter().enumerate() {
+        self.admit(r)?;
+        super::super::plan(r)
+    }
+    pub fn admit(&self, r: &Request) -> Result<(), super::super::Error> {
+        for (step, op) in r.steps.iter().take(super::super::LIMIT + 1).enumerate() {
             if name(op).is_some_and(|id| self.find(id).is_none()) {
                 return Err(super::super::Error {
                     status: Status::Unsupported,
@@ -167,10 +171,15 @@ impl Registry {
                 });
             }
         }
-        super::super::plan(r)
+        if r.steps.len() > super::super::LIMIT {
+            return Err(super::super::Error {
+                status: Status::Exhausted,
+                step: None,
+                reason: "step_limit",
+            });
+        }
+        Ok(())
     }
-}
-impl Registry {
     pub fn candidates(&self, inputs: &[Kind]) -> impl Iterator<Item = &Entry> {
         self.entries
             .iter()

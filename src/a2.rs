@@ -375,11 +375,22 @@ fn decision(r: &Input, task: Task, facts: Facts, answer: Truth) -> Decision {
 }
 impl Template {
     pub fn new(input: &Input, task: Task) -> Result<Self> {
+        Self::registered(input, task, None)
+    }
+    pub fn registered(
+        input: &Input,
+        task: Task,
+        registry: Option<&a1::math::Registry>,
+    ) -> Result<Self> {
         descriptor(input)?;
+        let request = program(task);
+        if let Some(reg) = registry {
+            reg.admit(&request).map_err(|_| bad("not_registered"))?;
+        }
         Ok(Self {
             context: input.expected.context.clone(),
             task,
-            pattern: a1::Pattern::compile(program(task)).map_err(failed)?,
+            pattern: a1::Pattern::compile(request).map_err(failed)?,
         })
     }
     pub fn inspect(&self) -> Json {

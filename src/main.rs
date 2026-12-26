@@ -452,6 +452,30 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
 }
 
 fn main() {
+    if env::args().nth(1).as_deref() == Some("a11")
+        && env::args().nth(2).as_deref() == Some("experiment")
+    {
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+        let python = env::var_os("AMI_PYTHON").unwrap_or_else(|| {
+            root.join("target/m4-env/Scripts/python.exe")
+                .into_os_string()
+        });
+        match process::Command::new(python)
+            .arg(root.join("experiments/a11.py"))
+            .args(env::args_os().skip(3))
+            .current_dir(root)
+            .status()
+        {
+            Ok(status) => process::exit(status.code().unwrap_or(1)),
+            Err(e) => {
+                eprintln!(
+                    "{}",
+                    json!({"code":"experiment_error","message":e.to_string()})
+                );
+                process::exit(1)
+            }
+        }
+    }
     if env::args().nth(1).as_deref() == Some("vision-core") {
         use std::io::{self, BufRead, Write};
         let mut engine = ami::perception::Planner::default();

@@ -1,0 +1,5 @@
+{"schema":"ami.a11.v1","domain":"typed.v1","observation":"duplicate-1","steps":[
+  {"op":"input","data":{"chance":{"p":0.5,"sources":1,"group":1}}},
+  {"op":"input","data":{"chance":{"p":0.7,"sources":1,"group":1}}},
+  {"op":"math","function":"independent_and","args":[0,1]}
+]}

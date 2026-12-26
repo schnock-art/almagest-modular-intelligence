@@ -1,5 +1,19 @@
 # Architecture and port contracts
 
+## A1.1 mathematical objects and discovery
+
+[Contract guide](a11.md) · [Measured consequences](a11-review.md)
+
+A1's small inline values could not own variable-length inputs without making every intermediate expensive. The extended schema adds two operations to the same straight-line request. Input declares a structured mathematical literal. Math names an operation and references up to four earlier ports. The original A1 schema rejects these additions. Both schemas use the same preflight, topological execution loop and step-local errors. The registry checks availability before handing the request to that planner. It cannot construct a solution or infer missing operations.
+
+Kind records typed properties such as dimension, frame, unit, graph size or directedness. A plan borrows its immutable request. A Value input handle refers to an original step, an object handle to a result in the receipt. Inspect the matching output kind for meaning, especially the frame of a bounding envelope. Owned results live only with that execution. Reusing the result vector clears prior contents and keeps outer capacity. It does not retain operand pointers, cache answers, recycle every inner allocation or change the lifetime of a borrowed request.
+
+Compact arrays and nalgebra views avoid copying borrowed dot-product operands. Row-major matrix conversion and decomposition still allocate. Exact polynomial arithmetic has local arbitrary-precision intermediates and checked finite wire values. Spatial and statistical operations have different assumptions. There is no conversion from a confidence interval to a logical fact. Explicit projection to a scalar is needed to compare a probability. Bayesian updates preserve evidence bitsets within the observation, and callers remain responsible for assigning independent sources correctly.
+
+The same A2 template can now be checked against a catalogue at construction. Its literal restrictions are unchanged. Extended arbitrary arrays cannot be rebound. A separate A2 adapter reuses validated reading bounds and the selected row's two corners in the parent pixel frame. The two-corner test relies specifically on the query rectangle. It is not valid for arbitrary nonconvex polygons. The original evidence is included in the CLI trace.
+
+The complexity labels are symbolic estimates for a kernel after validation. No routing decision consumes them. Result shapes dependent on values, such as graph witnesses and solution sets, are bounded by input limits rather than a predicted length. Frame identifiers are local, units are a closed list and time assumes one observation-local clock. External library types do not appear on the wire.
+
 ## A2 checked observation binding
 
 [A2](a2.md) separates an immutable recipe from a short-lived binding. M1 revalidates changed inputs on a reusable plan. A1 binds both structure and values to one request. A2 compiles a private A1 prototype and permits only ordered, distinct, in-range point and interval literal replacements. The public immutable A1 plan still takes no replacements. Its executor is shared. No cached evidence changes hands between bindings. A2 keeps one capture context per template and borrows the concrete observation for each execution.

@@ -227,15 +227,48 @@ fn a2_command(args: &[String]) -> Result<Value, Error> {
         _ => Err(usage()),
     }
 }
-fn a1_command(args: &[String]) -> Result<Value, Error> {
-    use ami::a1::{self, Status};
+fn a1_command(args: &[String], extended: bool) -> Result<Value, Error> {
+    use ami::a1::{self, Status, math};
+    let registry = extended.then(math::Registry::full);
+    if let Some(reg) = &registry {
+        match args {
+            [cmd] if cmd == "families" => {
+                return Ok(json!(
+                    reg.entries()
+                        .iter()
+                        .map(|e| e.family)
+                        .collect::<std::collections::BTreeSet<_>>()
+                ));
+            }
+            [cmd] if cmd == "list" => return Ok(json!(reg.entries())),
+            [cmd, f] if cmd == "list" => {
+                return Ok(json!(
+                    reg.entries()
+                        .iter()
+                        .filter(|e| e.family == f)
+                        .collect::<Vec<_>>()
+                ));
+            }
+            [cmd, id] if cmd == "inspect" => {
+                return reg
+                    .describe(id)
+                    .ok_or_else(|| fail("unsupported", id.clone()));
+            }
+            _ => {}
+        }
+    }
     use std::io::Read;
     let (action, path) = match args {
         [action] if action == "list" => {
             return Ok(json!(a1::CONTRACTS.iter().map(|c| c.0).collect::<Vec<_>>()));
         }
         [action] if action == "inspect" => return Ok(a1::inspect()),
-        [action, path] if matches!(action.as_str(), "plan" | "run") => (action, path),
+        [action, path]
+            if matches!(action.as_str(), "plan" | "run")
+                || extended && matches!(action.as_str(), "trace" | "panel") =>
+        {
+            (action, path)
+        }
         _ => {
             return Err(fail(
                 "usage",
@@ -250,25 +283,61 @@ fn a1_command(args: &[String]) -> Result<Value, Error> {
     if raw.len() > 65536 {
         return Err(fail("refused", "A1 request exceeds 65536 bytes".into()));
     }
-    let r: a1::Request =
-        serde_json::from_slice(&raw).map_err(|e| fail("invalid", e.to_string()))?;
+    let mut evidence = None;
+    let r: a1::Request = if action == "panel" {
+        let x: ami::a2::Input =
+            serde_json::from_slice(&raw).map_err(|e| fail("invalid", e.to_string()))?;
+        let request = ami::a2::extended_panel(&x).map_err(|e| fail(e.kind, e.reason.into()))?;
+        evidence = Some(x);
+        request
+    } else {
+        serde_json::from_slice(&raw).map_err(|e| fail("invalid", e.to_string()))?
+    };
+    if !extended && r.schema == "ami.a11.v1" {
+        return Err(fail("incompatible", "use a11".into()));
+    }
     let error = |e: a1::Error| Error {
         code: match e.status {
             Status::Invalid => "invalid",
             Status::Incompatible => "incompatible",
             Status::Refused => "refused",
             Status::Failed => "failed",
+            Status::Impossible => "impossible",
+            Status::Insufficient => "insufficient",
+            Status::Unsupported => "unsupported",
+            Status::Unstable => "unstable",
+            Status::Exhausted => "exhausted",
         }
         .into(),
         port: e.step.map(|i| format!("steps[{i}]")),
         message: e.reason.into(),
     };
-    let plan = a1::plan(&r).map_err(error)?;
+    let plan = match &registry {
+        Some(reg) => reg.plan(&r),
+        None => a1::plan(&r),
+    }
+    .map_err(error)?;
     let mut out = json!({"request":plan.request(),"ports":plan.kinds()});
-    if action == "run" {
+    if action != "plan" {
         let receipt = plan.execute().map_err(error)?;
         out["values"] = json!(receipt.values());
         out["answer"] = json!(receipt.answer());
+        if extended {
+            if let Some(x) = evidence {
+                out["evidence"] = json!(x);
+            }
+            out["objects"] = json!(receipt.objects);
+            match receipt.answer() {
+                a1::Value::Object(i) => out["answer"] = json!(receipt.objects[i]),
+                a1::Value::Input(i) => out["answer"] = json!(&r.steps[i]),
+                _ => {}
+            }
+            if action == "run" {
+                return Ok(
+                    json!({"observation":r.observation,"answer":out["answer"],"port":plan.kinds().last()}),
+                );
+            }
+        }
     }
     Ok(out)
 }
@@ -277,7 +346,8 @@ fn command() -> Result<Value, Error> {
     let registry = Registry::default();
     match args.as_slice() {
         [cmd,rest @ ..] if cmd=="a2"=>a2_command(rest),
-        [cmd,rest @ ..] if cmd=="a1"=>a1_command(rest),
+        [cmd,rest @ ..] if cmd=="a1"=>a1_command(rest,false),
+        [cmd,rest @ ..] if cmd=="a11"=>a1_command(rest,true),
         [cmd] if cmd == "list" => Ok(ami::module_descriptions()),
         [cmd] if cmd == "m3-contract" => Ok(ami::m3::contracts()),
         [cmd] if cmd == "m301-contract" => Ok(ami::m301::contracts()),
@@ -382,6 +452,30 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
 }
 
 fn main() {
+    if env::args().nth(1).as_deref() == Some("a11")
+        && env::args().nth(2).as_deref() == Some("experiment")
+    {
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+        let python = env::var_os("AMI_PYTHON").unwrap_or_else(|| {
+            root.join("target/m4-env/Scripts/python.exe")
+                .into_os_string()
+        });
+        match process::Command::new(python)
+            .arg(root.join("experiments/a11.py"))
+            .args(env::args_os().skip(3))
+            .current_dir(root)
+            .status()
+        {
+            Ok(status) => process::exit(status.code().unwrap_or(1)),
+            Err(e) => {
+                eprintln!(
+                    "{}",
+                    json!({"code":"experiment_error","message":e.to_string()})
+                );
+                process::exit(1)
+            }
+        }
+    }
     if env::args().nth(1).as_deref() == Some("vision-core") {
         use std::io::{self, BufRead, Write};
         let mut engine = ami::perception::Planner::default();

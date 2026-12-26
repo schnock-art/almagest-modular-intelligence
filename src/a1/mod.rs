@@ -1,5 +1,6 @@
 //! A1: exact, bounded, observation-local straight-line programs.
 mod graph;
+pub mod math;
 pub use graph::{Edge, Graph, Node, Path};
 use serde::{Deserialize, Serialize};
 use serde_json::{Value as Json, json};
@@ -76,6 +77,13 @@ pub struct Request {
 #[derive(Debug, Deserialize, Serialize)]
 #[serde(tag = "op", rename_all = "snake_case", deny_unknown_fields)]
 pub enum Op {
+    Input {
+        data: math::Data,
+    },
+    Math {
+        function: math::Function,
+        args: Vec<usize>,
+    },
     Truth {
         value: Truth,
     },
@@ -164,6 +172,7 @@ pub enum Op {
 #[derive(Clone, Copy, Debug, Serialize, PartialEq, Eq)]
 #[serde(rename_all = "snake_case")]
 pub enum Kind {
+    Math(math::Type),
     Truth,
     Point(Space),
     Vector(Space),
@@ -176,6 +185,8 @@ pub enum Kind {
 #[derive(Clone, Copy, Debug, Serialize, PartialEq, Eq)]
 #[serde(rename_all = "snake_case")]
 pub enum Value {
+    Input(usize),
+    Object(usize),
     Truth(Truth),
     Point(XY),
     Vector(XY),
@@ -188,6 +199,11 @@ pub enum Value {
 #[derive(Clone, Copy, Debug, Serialize, PartialEq, Eq)]
 #[serde(rename_all = "snake_case")]
 pub enum Status {
+    Impossible,
+    Insufficient,
+    Unsupported,
+    Unstable,
+    Exhausted,
     Invalid,
     Incompatible,
     Refused,
@@ -208,6 +224,7 @@ pub struct Plan<'a> {
 pub struct Receipt<'a> {
     pub observation: &'a str,
     pub request: &'a Request,
+    pub objects: Vec<math::Data>,
     values: [Value; LIMIT],
     len: usize,
 }
@@ -229,10 +246,11 @@ pub fn plan(r: &Request) -> Result<Plan<'_>, Error> {
         step: None,
         reason,
     };
-    if r.schema != "ami.a1.v1" {
+    let extended = r.schema == "ami.a11.v1";
+    if !extended && r.schema != "ami.a1.v1" {
         return Err(reject(Incompatible, "schema"));
     }
-    if r.domain != "integer.v1" {
+    if r.domain != if extended { "typed.v1" } else { "integer.v1" } {
         return Err(reject(Incompatible, "domain"));
     }
     if r.observation.trim().is_empty() || r.observation.len() > 128 {
@@ -263,6 +281,18 @@ pub fn plan(r: &Request) -> Result<Plan<'_>, Error> {
             }
         };
         kinds[i] = match *op {
+            Input { .. } | Math { .. } if !extended => return Err(err(Incompatible, "schema")),
+            Input { ref data } => Kind::Math(data.port().map_err(|(s, r)| err(s, r))?),
+            Math { function, ref args } => {
+                if args.len() > 4 {
+                    return Err(err(Exhausted, "operand_limit"));
+                }
+                let mut ports = [Kind::Truth; 4];
+                for (p, &j) in ports.iter_mut().zip(args) {
+                    *p = get(j)?
+                }
+                math::infer(function, &ports[..args.len()]).map_err(|(s, r)| err(s, r))?
+            }
             Truth { .. } => Kind::Truth,
             And { a, b } | Or { a, b } if pair(a, b)? == Kind::Truth => Kind::Truth,
             Not { a } | Require { a } if get(a)? == Kind::Truth => Kind::Truth,
@@ -351,13 +381,19 @@ impl<'a> Plan<'a> {
         &self.kinds[..self.request.steps.len()]
     }
     pub fn execute(&self) -> Result<Receipt<'a>, Error> {
-        self.execute_with(|_| None)
+        self.execute_reusing(Vec::new())
+    }
+    pub fn execute_reusing(&self, mut objects: Vec<math::Data>) -> Result<Receipt<'a>, Error> {
+        objects.clear();
+        self.execute_with(objects, |_| None)
     }
     fn execute_with(
         &self,
+        mut objects: Vec<math::Data>,
         mut literal: impl FnMut(usize) -> Option<Value>,
     ) -> Result<Receipt<'a>, Error> {
         use Value::*;
+
         let mut values = [Truth(self::Truth::Unknown); LIMIT];
         for (i, op) in self.request.steps.iter().enumerate() {
             let fail = |status, reason| Error {
@@ -383,6 +419,26 @@ impl<'a> Plan<'a> {
                 continue;
             }
             values[i] = match *op {
+                Op::Input { .. } => Input(i),
+                Op::Math { function, ref args } => {
+                    match math::apply(
+                        function,
+                        &self.kinds,
+                        self.request,
+                        &values[..i],
+                        &objects,
+                        args,
+                    )
+                    .map_err(|(s, r)| fail(s, r))?
+                    {
+                        math::Out::Core(v) => v,
+                        math::Out::New(o) => {
+                            let j = objects.len();
+                            objects.push(o);
+                            Object(j)
+                        }
+                    }
+                }
                 Op::Truth { value } => Truth(value),
                 Op::And { a, b } => Truth(read!(Truth, a).and(read!(Truth, b))),
                 Op::Or { a, b } => Truth(
@@ -455,6 +511,7 @@ impl<'a> Plan<'a> {
             };
         }
         Ok(Receipt {
+            objects,
             observation: &self.request.observation,
             request: self.request,
             values,
@@ -533,7 +590,7 @@ impl Pattern {
             prev = Some(i);
         }
         let mut it = slots.iter().peekable();
-        let r = p.execute_with(move |i| it.next_if(|s| s.0 == i).map(|s| s.1))?;
+        let r = p.execute_with(Vec::new(), move |i| it.next_if(|s| s.0 == i).map(|s| s.1))?;
         Ok((r.values, r.len))
     }
 }

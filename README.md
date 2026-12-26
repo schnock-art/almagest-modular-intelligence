@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## A2 perception and typed composition
+
+Run `cargo build --release` then `target/release/ami a2 trace joint fixtures/a2/panel.json`. The example uses frozen M4 tokens and does not open a camera. [Agent guide and replay](docs/a2.md) · [Measurements and limits](docs/a2-review.md).
+
 ## A1 foundational reference modules
 
 Build with `cargo build --release`. Run `target/release/ami a1 inspect` and `target/release/ami a1 run fixtures/a1/instrument.json`. The result is unknown because the measurement straddles the threshold. [Agent guide](docs/a1.md) · [CPU evaluation and A2 recommendation](docs/a1-review.md).

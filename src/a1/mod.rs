@@ -351,6 +351,12 @@ impl<'a> Plan<'a> {
         &self.kinds[..self.request.steps.len()]
     }
     pub fn execute(&self) -> Result<Receipt<'a>, Error> {
+        self.execute_with(|_| None)
+    }
+    fn execute_with(
+        &self,
+        mut literal: impl FnMut(usize) -> Option<Value>,
+    ) -> Result<Receipt<'a>, Error> {
         use Value::*;
         let mut values = [Truth(self::Truth::Unknown); LIMIT];
         for (i, op) in self.request.steps.iter().enumerate() {
@@ -371,6 +377,10 @@ impl<'a> Plan<'a> {
                         _ => unreachable!(),
                     }
                 };
+            }
+            if let Some(value) = literal(i) {
+                values[i] = value;
+                continue;
             }
             values[i] = match *op {
                 Op::Truth { value } => Truth(value),
@@ -485,4 +495,45 @@ pub fn inspect() -> Json {
     "space":"{frame:u32,unit:pixel|mm}","xy":"[i64,i64]","bounds":"{lo:i64,hi:i64} or null",
     "units":["pixel","mm","count","milli_c"],"limits":{"nodes":16,"terms":16,"steps":LIMIT},
     "contracts":CONTRACTS})
+}
+
+// Internal compiled A1 program. Only compatible point and interval literals
+// can be replaced. Never expose the prototype as observation provenance.
+pub(crate) struct Pattern {
+    prototype: Request,
+    kinds: [Kind; LIMIT],
+}
+impl Pattern {
+    pub(crate) fn prototype(&self) -> &Request {
+        &self.prototype
+    }
+    pub(crate) fn compile(prototype: Request) -> Result<Self, Error> {
+        let kinds = plan(&prototype)?.kinds;
+        Ok(Self { prototype, kinds })
+    }
+    pub(crate) fn apply(&self, slots: &[(usize, Value)]) -> Result<([Value; LIMIT], usize), Error> {
+        let p = Plan {
+            request: &self.prototype,
+            kinds: self.kinds,
+        };
+        let mut prev = None;
+        for &(i, v) in slots {
+            let valid = match (p.request.steps.get(i), v) {
+                (Some(Op::Point { .. }), Value::Point(_)) => true,
+                (Some(Op::Interval { .. }), Value::Interval(Some(b))) => b.lo <= b.hi,
+                _ => false,
+            };
+            if !valid || prev.is_some_and(|j| i <= j) {
+                return Err(Error {
+                    status: Status::Incompatible,
+                    step: Some(i),
+                    reason: "invalid_literal_slot",
+                });
+            }
+            prev = Some(i);
+        }
+        let mut it = slots.iter().peekable();
+        let r = p.execute_with(move |i| it.next_if(|s| s.0 == i).map(|s| s.1))?;
+        Ok((r.values, r.len))
+    }
 }

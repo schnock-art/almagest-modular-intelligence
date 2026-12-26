@@ -118,6 +118,115 @@ fn bench(n: usize) -> Result<Value, Error> {
         json!({"iterations_per_batch": n, "batches":20, "sequence":"a=(i*37 mod 36000)/100 degrees; b=(i*73 mod 10000)/10000 turns", "includes":"paths without _preconstructed include request construction; all exclude JSON, file access and process startup", "percentile":"nearest rank p95 of batch means", "paths":paths, "energy_joules":null, "energy_reason":"No energy meter available."}),
     )
 }
+fn a2_command(args: &[String]) -> Result<Value, Error> {
+    use ami::a2::{self, Input, Route, Task, Template};
+    use std::io::Read;
+    let usage = || {
+        fail("usage","ami a2 list | plan|bind|trace|compare|stream TASK FILE | run|batch TASK FILE fixed|fresh|reuse|text".into())
+    };
+    if args == ["list"] {
+        return Ok(
+            json!({"schema":"ami.a2.v1","tasks":a2::TASKS,"routes":["fixed","fresh","reuse","text"]}),
+        );
+    }
+    let [action, name, path, rest @ ..] = args else {
+        return Err(usage());
+    };
+    let task: Task = serde_json::from_value(json!(name)).map_err(|_| usage())?;
+    let mut raw = Vec::new();
+    fs::File::open(path)
+        .and_then(|f| f.take(1048577).read_to_end(&mut raw))
+        .map_err(|e| fail("file_error", e.to_string()))?;
+    if raw.len() > 1048576 {
+        return Err(fail("refused", "file_limit".into()));
+    }
+    let parse = |e: serde_json::Error| fail("invalid", e.to_string());
+    let err = |e: a2::Error| fail(e.kind, e.reason.into());
+    let records: Vec<Input> = if matches!(action.as_str(), "stream" | "compare" | "batch") {
+        serde_json::from_slice(&raw).map_err(parse)?
+    } else {
+        vec![serde_json::from_slice(&raw).map_err(parse)?]
+    };
+    if records.is_empty() || records.len() > 256 {
+        return Err(fail("invalid", "record_count".into()));
+    }
+    let input = &records[0];
+    if action == "batch" {
+        let [route] = rest else { return Err(usage()) };
+        let route: Route = serde_json::from_value(json!(route)).map_err(|_| usage())?;
+        let t = if route == Route::Reuse {
+            Some(Template::new(input, task).map_err(err)?)
+        } else {
+            None
+        };
+        return Ok(json!(
+            records
+                .iter()
+                .map(|r| a2::run(r, task, route, t.as_ref()))
+                .collect::<Vec<_>>()
+        ));
+    }
+    if action == "compare" {
+        let mut cached = None;
+        let mut results = vec![];
+        for r in &records {
+            let key = &r.expected.context;
+            let rebuild = cached.as_ref().is_none_or(|(k, _)| k != key);
+            if rebuild {
+                cached = Template::new(r, task).ok().map(|t| (key.clone(), t));
+            }
+            let reference = a2::run(r, task, Route::Fixed, None);
+            for route in [Route::Fresh, Route::Reuse, Route::Text] {
+                let value = if route == Route::Reuse && cached.is_none() {
+                    Template::new(r, task).and_then(|t| t.bind(r)?.execute())
+                } else {
+                    a2::run(r, task, route, cached.as_ref().map(|(_, t)| t))
+                };
+                if value != reference {
+                    return Err(fail("failed", "route_mismatch".into()));
+                }
+            }
+            if reference.is_ok() {
+                cached
+                    .as_ref()
+                    .unwrap()
+                    .1
+                    .bind(r)
+                    .map_err(err)?
+                    .verify_immutable()
+                    .map_err(err)?;
+            }
+            results.push(json!({"source":r.expected.id,"rebuild":rebuild,"result":reference}));
+        }
+        return Ok(json!(results));
+    }
+    if action == "run" {
+        let [route] = rest else { return Err(usage()) };
+        let route: Route = serde_json::from_value(json!(route)).map_err(|_| usage())?;
+        let t = if route == Route::Reuse {
+            Some(Template::new(input, task).map_err(err)?)
+        } else {
+            None
+        };
+        return Ok(json!(a2::run(input, task, route, t.as_ref()).map_err(err)?));
+    }
+    if !rest.is_empty() {
+        return Err(usage());
+    }
+    let template = Template::new(input, task).map_err(err)?;
+    match action.as_str() {
+        "plan" => Ok(template.inspect()),
+        "bind" => Ok(template.bind(input).map_err(err)?.inspect()),
+        "trace" => template.bind(input).map_err(err)?.trace().map_err(err),
+        "stream" => Ok(json!(
+            records
+                .iter()
+                .map(|r| template.bind(r).and_then(|b| b.execute()))
+                .collect::<Vec<_>>()
+        )),
+        _ => Err(usage()),
+    }
+}
 fn a1_command(args: &[String]) -> Result<Value, Error> {
     use ami::a1::{self, Status};
     use std::io::Read;
@@ -167,6 +276,7 @@ fn command() -> Result<Value, Error> {
     let args: Vec<String> = env::args().skip(1).collect();
     let registry = Registry::default();
     match args.as_slice() {
+        [cmd,rest @ ..] if cmd=="a2"=>a2_command(rest),
         [cmd,rest @ ..] if cmd=="a1"=>a1_command(rest),
         [cmd] if cmd == "list" => Ok(ami::module_descriptions()),
         [cmd] if cmd == "m3-contract" => Ok(ami::m3::contracts()),

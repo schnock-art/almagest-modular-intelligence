@@ -4,6 +4,8 @@ Begin with [the overview](README.md), [port contracts](docs/architecture.md) and
 
 ## Efficiency research
 
+For E4.1 read the [registration](docs/e41-protocol.md) and [review](docs/e41-review.md). Preserve the separation of physical windows, replayed lifetimes and evaluation-only outcomes. Resample complete recipes and scene groups. Run experiments/audit_e41.py under the M4 environment with the local run number after review. E4.2 is design only.
+
 Read the [E4 protocol](docs/e4-protocol.md) and [review](docs/e4-review.md). Separate calibration and held-out blocks. Keep task labels and evaluation outcomes out of the selector. Omitted stages are attribution controls only. Verify protected outcomes, charge failed trials, use new run numbers for changed builds and keep raw checkpoints local. The optional local model supplement requires an already installed model.
 
 ## Extended mathematics

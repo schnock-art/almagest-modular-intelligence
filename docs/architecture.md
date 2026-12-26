@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## E4.1 changing conditions
+
+The opt-in `ami e41` controller uses the E4 release worker, masked selector, A2 verification, M4 extraction, E1 energy meter and keyed local checkpoints. It keeps timing and application semantics outside the online rules. A profile predicts a scalar service cost before receiving the next completed observation. A search can request a budgeted paired probe using demand and uncertainty. Only an eligible result can activate an alternative in replay. The simulator owns future schedules, prevents invalid reuse and charges every attempt. The evaluation oracle has no decision authority. Parallel wall time stays separate from serial stage shares.
+
+Synthetic scenes preserve a source identity per observation. Duplicate sources cannot become independent votes. The latest target is evaluation-only. A separate physical subset rechecks live outcomes and energy. See [E4.1 evidence and CLI units](e41-review.md).
+
 ## E4 serial observations and investment decisions
 
 The opt-in `ami e4` command delegates to the M4 Python environment. The release e4 worker accepts local newline JSON for A1.1 probe batches or checked A2 joint evaluation. The controller owns generation, blinded key mapping, eligibility checks and checkpointing. The selector receives exclusive serial histories, counts, trial deltas via paired timings, eligibility and a demand horizon. Nested OCR measurements remain diagnostic detail. Overlapping traces cannot be summed into this contract. No production plan is edited.

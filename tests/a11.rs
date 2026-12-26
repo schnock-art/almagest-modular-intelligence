@@ -603,3 +603,45 @@ fn panel_and_negative_compositions() {
         );
     }
 }
+
+#[test]
+fn numerical_endpoints() {
+    let rare = |sources| D::Chance {
+        p: 1e-200,
+        sources,
+        group: 1,
+    };
+    assert_eq!(
+        data(IndependentAnd, vec![rare(1), rare(2)])
+            .unwrap_err()
+            .status,
+        Status::Unstable
+    );
+    assert_eq!(
+        data(Conditional, vec![D::Joint([0., 1e-30, 0., 1.])])
+            .unwrap_err()
+            .status,
+        Status::Unstable
+    );
+    assert_eq!(
+        data(
+            Bayes,
+            vec![
+                rare(1),
+                D::Likelihood {
+                    yes: 1e-200,
+                    no: 1.,
+                    source: 2
+                }
+            ]
+        )
+        .unwrap_err()
+        .status,
+        Status::Unstable
+    );
+    assert_eq!(data(Norm, vec![v(&[1e-200])]).unwrap()["real"][1], 1e-200);
+    assert_eq!(
+        data(Euclidean, vec![v(&[1e-200]), v(&[0.])]).unwrap()["real"][1],
+        1e-200
+    );
+}

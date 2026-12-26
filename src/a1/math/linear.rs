@@ -46,11 +46,18 @@ pub(super) fn eval(f: Function, a: &Args<'_>) -> R<Out> {
     if let Data::Vector(s, _) = a.data(0) {
         let x = v(0);
         let result = match f {
-            Norm => return real(s.unit, x.norm()),
+            Norm => return real(s.unit, x.iter().fold(0.0_f64, |r, v| r.hypot(*v))),
             Scale => x * a.real(1),
             VecAdd => x + v(1),
             VecSub => x - v(1),
-            Euclidean => return real(s.unit, (x - v(1)).norm()),
+            Euclidean => {
+                return real(
+                    s.unit,
+                    x.iter()
+                        .zip(v(1).iter())
+                        .fold(0.0_f64, |r, (a, b)| r.hypot(a - b)),
+                );
+            }
             Dot => return real(Unit::Count, x.dot(&v(1))),
             Cross => {
                 return vector(

@@ -3,6 +3,24 @@ use statrs::{
     distribution::{ContinuousCDF, StudentsT},
     statistics::Statistics,
 };
+// A rounded endpoint would assert impossible or certain evidence.
+fn mass(x: f64, y: f64) -> R<f64> {
+    let value = x * y;
+    if value == 0. && x > 0. && y > 0. {
+        return Err(UNSTABLE);
+    }
+    Ok(value)
+}
+fn conditional(yes: f64, no: f64) -> R<f64> {
+    if yes + no == 0. {
+        return Err(EMPTY);
+    }
+    let p = yes / (yes + no);
+    if (p == 0. && yes > 0.) || (p == 1. && no > 0.) {
+        return Err(UNSTABLE);
+    }
+    Ok(p)
+}
 fn stats(f: Function, a: &Args<'_>) -> R<Out> {
     use Function::*;
     let x = a.vector(0).1;
@@ -106,10 +124,7 @@ pub(super) fn eval(f: Function, a: &Args<'_>) -> R<Out> {
             let Data::Joint([_, b, _, ab]) = *a.data(0) else {
                 unreachable!()
             };
-            if b + ab == 0. {
-                return Err(EMPTY);
-            }
-            return real(Unit::Count, ab / (ab + b));
+            return real(Unit::Count, conditional(ab, b)?);
         }
         Probability | Bayes | IndependentAnd => {
             let Data::Chance { p, sources, group } = *a.data(0) else {
@@ -127,14 +142,10 @@ pub(super) fn eval(f: Function, a: &Args<'_>) -> R<Out> {
                     if group == 0 || g != group {
                         return Err((Status::Refused, "independence_required"));
                     }
-                    (p * q, more, g)
+                    (mass(p, q)?, more, g)
                 }
                 Data::Likelihood { yes, no, source } => {
-                    let norm = p * yes + (1. - p) * no;
-                    if norm == 0. {
-                        return Err(EMPTY);
-                    }
-                    (p * yes / norm, source, 0)
+                    (conditional(mass(p, yes)?, mass(1. - p, no)?)?, source, 0)
                 }
                 _ => unreachable!(),
             };

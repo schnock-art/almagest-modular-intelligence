@@ -1,10 +1,14 @@
 # Research roadmap and experiments
 
-## Cross-cutting research branches: foundational abstractions and ecological intelligence
+## Cross-cutting research branches: foundational abstractions, ecological intelligence and memory
 
 **Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** [E4](e4-review.md) located 9/10 resolved bottlenecks and abstained on three ambiguous queues. Simple timings tied. Four bounded changes paid at 100 jobs, but changed demand defeated the fifth. [E4.1](e41-review.md) improved service forecasts but did not establish the value of adaptive investigation. Binding second-look budgets compromised quality. Keep simple timing and one-shot trials as A3 controls. Reserve [E4.2](e42-design.md) for a separate hardware comparison and preserve acquisition research after transfer. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
 
-### Questions after A1.1
+### Research plan after E4.1
+
+Freeze the [external benchmark panels](benchmarks.md) and test [R1 memory contracts](retention.md) before A3. E4.2 remains an independent hardware study and can proceed once matched panels are ready.
+
+### Earlier questions after A1.1
 
 In E4, can AMI identify the dominant cost from its own telemetry without being told which component to optimise? Blind the selection procedure to our expected answer. Vary the expensive stage and include null cases. Score localisation, intervention cost, protected quality and decisions to acquire better evidence. Test whether accounting for validation, conversion and reuse changes capability selection. Never encode an instruction to optimise perception first.
 
@@ -80,6 +84,14 @@ E4 · **CPU-first practical and lifetime efficiency.** Establish reproducible or
 
 E5 · **Ecological scaling.** Track validated task-family coverage and difficulty at fixed quality, resource cost of adding each new capability, recurring inference cost, search and coordination overhead, memory/storage, invalidation and failed attempts over complete workload histories. Compare abstraction and plasticity with independent capability growth, caching, compilation, distillation and fixed shared modules. Fit alternative scaling models only over measured ranges with uncertainty; reject claims of decoupling if overhead, quality loss or omitted costs explain the apparent gain. Report absolute resource use as well as intensity: efficiency alone does not imply lower total ecological impact as demand grows. Preserve reproducible and auditable accounting, and keep hardware manufacture, electricity source and broader lifecycle claims distinct from measured operational compute.
 
+### R · Retention, memory and experience
+
+The [R research plan](retention.md) starts with the cost of repeating rejected investigations. Record the evidence and scope of a decision. Test separately whether it still applies and whether revisiting it is worth the cost. Compare against a bounded cache before adding more machinery. R2 joins transfer, R3 tests forgetting, R4 tests abstraction, R5 tests consolidation and R6 tests exchange between instances.
+
+### External evidence
+
+Use the [dataset register and sampling plan](benchmarks.md) for text, images, multimodal tasks, temporal evidence and computational workloads. Run small fixed panels during development. Reserve fresh grouped samples for milestones and full eligible splits for justified claims. Freeze permitted memory and input privileges before comparison.
+
 ### Proposed research sequence
 
 Use E1 to guide monitoring across A and M. Keep M4 perception work moving throughout. Review priorities after each stage and record what evidence changed the next decision.
@@ -91,8 +103,14 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 2a | A1.1 · Extended mathematical foundations (completed after A2) | Expansion to 98 entries made enumeration more expensive while fixed cached execution remained stable. See the [evaluation](a11-review.md). |
 | 3 | A2 + M4 · Perception and reasoning | Exact crops and checked row bindings passed on frozen evidence. Reuse saved reasoning time. Perspective geometry and physical accuracy remain open. |
 | 4 | [E4 results](e4-review.md) · CPU benchmarks | At matched quality and coverage, which compositions justify their costs on ordinary hardware? Use these measurements as a baseline for transfer experiments. |
-| 5 | A3 + M5/M6 · Cross-domain transfer | Can AMI discover useful mappings on unseen task families? Include state transfer or capability acquisition where the task requires it and measure their separate contributions. |
-| 6 | A4 · Abstraction formation | Can AMI extract a reusable capability that earns back discovery and validation costs while preserving existing behaviour? |
+| 4a | [E4.1](e41-review.md) · Evaluated | Adaptive forecasts improved. Paid investigation remains inconclusive. Binding second-look budgets failed quality gates. |
+| 4b | [Benchmark panels](benchmarks.md) + [R1](retention.md) · Proposed next | Can AMI safely remember a rejected trial and recognise when evidence no longer applies? |
+| Separate | [E4.2](e42-design.md) · Design only | Compare hardware-optimised inference at matched quality and evidence access independently of A3. |
+| 5 | A3 + R2 · Cross-domain transfer | Can AMI discover useful mappings on unseen task families? Include state transfer or capability acquisition where the task requires it and measure their separate contributions. |
+| 5a | M5 + R3 · State transfer | Which retained state earns its storage cost under changing demand? |
+| 6 | A4 + R4 · Abstraction formation | Can AMI extract a reusable capability that earns back discovery and validation costs while preserving existing behaviour? |
+| 6a | M6 + R5 · Acquisition and consolidation | Can a new procedure preserve prior capabilities and repay discovery costs? |
+| 6b | R6 · Exchange | Can another instance validate and reuse permitted experience more cheaply than acquiring it independently? |
 | 7 | A5 + E5 · Scaling | As verified coverage grows, how do acquisition cost, recurring cost and total resource use change? Test linear and sublinear growth against simpler baselines. |
 
 Use A1 and A2 as reference paths. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.

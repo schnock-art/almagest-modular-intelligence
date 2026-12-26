@@ -1,5 +1,7 @@
 # Almagest Modular Intelligence
 
+The [research roadmap](docs/research.md) now proposes [external benchmark panels](docs/benchmarks.md) and [typed memory experiments](docs/retention.md) before cross-domain transfer. Both are research plans.
+
 ## E4.1 computational self-assessment
 
 [Results and reproducible commands](docs/e41-review.md) cover blind diagnosis, changing service cost, paid investigation and controlled second looks. With the provisioned Windows M4 environment and release binaries, try `target/release/ami e41 run 2`, `target/release/ami e41 review 2` and `target/release/ami e41 invest 2 4`. Use a new number for a new study. No production policy changed.

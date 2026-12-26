@@ -1,0 +1,609 @@
+{
+  "h1": [
+    0.4993757457027508,
+    0.4877787249035057,
+    0.5130375925328272
+  ],
+  "h2": [
+    0.08169025816563356,
+    0.07167663867429214,
+    0.09185233923232422
+  ],
+  "h3": [
+    0.614695720945721,
+    0.47752190517815524,
+    0.7326915272227773
+  ],
+  "policies": {
+    "never": {
+      "total": 76.981160903,
+      "probe": 0.0,
+      "rejected": 0.0,
+      "regret": 28.287948909,
+      "saving": [
+        0.3366118138103265,
+        0.2861037641746288,
+        0.38504700438075123
+      ],
+      "p05": -0.23155288407334929,
+      "worst": -0.8268162063474278,
+      "peak": 0,
+      "hits": 0,
+      "evicted": 0,
+      "wrong": 0,
+      "missed": 4481,
+      "decisions_us": 5.2,
+      "restart_us": 0.0,
+      "trials": 0,
+      "silent_found": 0,
+      "delay": null,
+      "by_case": {
+        "stable_negative": 6.81483978,
+        "stable_positive": 6.93026581,
+        "demand": 15.022866878,
+        "setup": 6.94995497,
+        "revision": 7.021076943,
+        "hardware": 6.767069092,
+        "silent": 6.919149671,
+        "reversal": 6.729165402,
+        "distractors": 6.995031411,
+        "recurrence": 6.831740946
+      }
+    },
+    "once": {
+      "total": 73.370313693,
+      "probe": 8.023259157,
+      "rejected": 5.485163528,
+      "regret": 24.677101698999998,
+      "saving": [
+        0.40935825910896056,
+        0.39742154813715236,
+        0.4209839931117985
+      ],
+      "p05": -0.10042317599503042,
+      "worst": -0.8490880705184054,
+      "peak": 465.846875,
+      "hits": 6921,
+      "evicted": 247,
+      "wrong": 392,
+      "missed": 1234,
+      "decisions_us": 10.8,
+      "restart_us": 3.4,
+      "trials": 759,
+      "silent_found": 5,
+      "delay": 0,
+      "by_case": {
+        "stable_negative": 6.997126999,
+        "stable_positive": 3.34667038,
+        "demand": 15.246790254,
+        "setup": 7.179944814,
+        "revision": 4.906769535,
+        "hardware": 4.739364995,
+        "silent": 6.874331548,
+        "reversal": 9.523787125,
+        "distractors": 9.467584729,
+        "recurrence": 5.087943314
+      }
+    },
+    "recompute": {
+      "total": 124.452318882,
+      "probe": 75.756129972,
+      "rejected": 44.726390203,
+      "regret": 75.75910688799999,
+      "saving": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "p05": 0.0,
+      "worst": 0.0,
+      "peak": 0,
+      "hits": 0,
+      "evicted": 0,
+      "wrong": 4,
+      "missed": 4,
+      "decisions_us": 5.2,
+      "restart_us": 0.0,
+      "trials": 7680,
+      "silent_found": 32,
+      "delay": 0,
+      "by_case": {
+        "stable_negative": 17.472392965,
+        "stable_positive": 8.487032176,
+        "demand": 12.893376223,
+        "setup": 10.102734562,
+        "revision": 12.201611131,
+        "hardware": 11.924655603,
+        "silent": 12.238536527,
+        "reversal": 13.622651249,
+        "distractors": 14.037414042,
+        "recurrence": 11.471914404
+      }
+    },
+    "decision": {
+      "total": 84.89480368,
+      "probe": 17.303839363,
+      "rejected": 3.463526087,
+      "regret": 36.20159168599999,
+      "saving": [
+        0.2706158618916286,
+        0.21703859190356986,
+        0.3210993806427239
+      ],
+      "p05": -0.1004226232456972,
+      "worst": -0.8491001390924615,
+      "peak": 250.0875,
+      "hits": 5461,
+      "evicted": 0,
+      "wrong": 0,
+      "missed": 2518,
+      "decisions_us": 10.8,
+      "restart_us": 3.2,
+      "trials": 2219,
+      "silent_found": 5,
+      "delay": 0,
+      "by_case": {
+        "stable_negative": 7.953928682,
+        "stable_positive": 8.487967876,
+        "demand": 15.246799254,
+        "setup": 7.179614414,
+        "revision": 7.696053238,
+        "hardware": 7.470283504,
+        "silent": 7.68642717,
+        "reversal": 7.749836935,
+        "distractors": 7.490560441,
+        "recurrence": 7.933332166
+      }
+    },
+    "identity": {
+      "total": 88.146379334,
+      "probe": 22.171902347,
+      "rejected": 6.063754743,
+      "regret": 39.45316734,
+      "saving": [
+        0.24800941646981745,
+        0.19554675041240974,
+        0.29688786128466566
+      ],
+      "p05": -0.10042172213778246,
+      "worst": -0.8490843158509211,
+      "peak": 378.06875,
+      "hits": 4970,
+      "evicted": 241,
+      "wrong": 0,
+      "missed": 2197,
+      "decisions_us": 15.25,
+      "restart_us": 3.3,
+      "trials": 2710,
+      "silent_found": 5,
+      "delay": 0,
+      "by_case": {
+        "stable_negative": 7.953954782,
+        "stable_positive": 8.488078976,
+        "demand": 15.246791254,
+        "setup": 7.179601914,
+        "revision": 7.696053038,
+        "hardware": 7.470294604,
+        "silent": 7.68642557,
+        "reversal": 7.749916935,
+        "distractors": 10.741886595,
+        "recurrence": 7.933375666
+      }
+    },
+    "conditions": {
+      "total": 73.369987093,
+      "probe": 8.023259157,
+      "rejected": 5.485163528,
+      "regret": 24.676775099000004,
+      "saving": [
+        0.4093616509071671,
+        0.39742752026313743,
+        0.4209843190775201
+      ],
+      "p05": -0.100420645432682,
+      "worst": -0.8491205215730897,
+      "peak": 465.846875,
+      "hits": 6921,
+      "evicted": 247,
+      "wrong": 392,
+      "missed": 1234,
+      "decisions_us": 10.6,
+      "restart_us": 3.4,
+      "trials": 759,
+      "silent_found": 5,
+      "delay": 0,
+      "by_case": {
+        "stable_negative": 6.997138899,
+        "stable_positive": 3.34666558,
+        "demand": 15.246860854,
+        "setup": 7.179622814,
+        "revision": 4.906764035,
+        "hardware": 4.739386095,
+        "silent": 6.874321348,
+        "reversal": 9.523758625,
+        "distractors": 9.467515929,
+        "recurrence": 5.087952914
+      }
+    },
+    "summary": {
+      "total": 63.520792933,
+      "probe": 8.023259157,
+      "rejected": 5.485163528,
+      "regret": 14.827580939,
+      "saving": [
+        0.4993757457027508,
+        0.48944610931054217,
+        0.5105081260806071
+      ],
+      "p05": 0.22697854540406873,
+      "worst": 0.07754740120040104,
+      "peak": 643.159375,
+      "hits": 6921,
+      "evicted": 247,
+      "wrong": 383,
+      "missed": 371,
+      "decisions_us": 12.4,
+      "restart_us": 4.35,
+      "trials": 759,
+      "silent_found": 5,
+      "delay": 0,
+      "by_case": {
+        "stable_negative": 6.997221999,
+        "stable_positive": 3.34671158,
+        "demand": 7.748598994,
+        "setup": 4.830045215,
+        "revision": 4.906833335,
+        "hardware": 4.739445995,
+        "silent": 6.874359448,
+        "reversal": 9.523795025,
+        "distractors": 9.467685929,
+        "recurrence": 5.086095413
+      }
+    },
+    "full": {
+      "total": 63.521303133,
+      "probe": 8.023259157,
+      "rejected": 5.485163528,
+      "regret": 14.828091139000001,
+      "saving": [
+        0.4993713893163175,
+        0.48944209739883315,
+        0.5105033226383325
+      ],
+      "p05": 0.22690839379972513,
+      "worst": 0.07754740120040104,
+      "peak": 725.4,
+      "hits": 6921,
+      "evicted": 247,
+      "wrong": 383,
+      "missed": 371,
+      "decisions_us": 12.65,
+      "restart_us": 4.7,
+      "trials": 759,
+      "silent_found": 5,
+      "delay": 0,
+      "by_case": {
+        "stable_negative": 6.997217899,
+        "stable_positive": 3.34673968,
+        "demand": 7.748602094,
+        "setup": 4.830008515,
+        "revision": 4.906884735,
+        "hardware": 4.739497295,
+        "silent": 6.874372048,
+        "reversal": 9.523823925,
+        "distractors": 9.468003029,
+        "recurrence": 5.086153913
+      }
+    },
+    "exact": {
+      "total": 75.798550763,
+      "probe": 20.365698844,
+      "rejected": 12.659947188,
+      "regret": 27.105338768999992,
+      "saving": [
+        0.40015947326767026,
+        0.3899873312668176,
+        0.4113019599224158
+      ],
+      "p05": 0.10094267858378574,
+      "worst": 0.03142098579515484,
+      "peak": 1021.375,
+      "hits": 5689,
+      "evicted": 903,
+      "wrong": 372,
+      "missed": 363,
+      "decisions_us": 23.95,
+      "restart_us": 10.1,
+      "trials": 1991,
+      "silent_found": 7,
+      "delay": 1.5714285714285714,
+      "by_case": {
+        "stable_negative": 7.906360675,
+        "stable_positive": 3.79520823,
+        "demand": 7.972656231,
+        "setup": 5.963087018,
+        "revision": 6.297805523,
+        "hardware": 6.123432154,
+        "silent": 7.8371335,
+        "reversal": 9.885045132,
+        "distractors": 12.322067308,
+        "recurrence": 7.695754992
+      }
+    },
+    "fifo": {
+      "total": 63.520730233,
+      "probe": 8.023259157,
+      "rejected": 5.485163528,
+      "regret": 14.827518239,
+      "saving": [
+        0.499376442719963,
+        0.48944557169675074,
+        0.5105094488579771
+      ],
+      "p05": 0.22697802115280172,
+      "worst": 0.0775519960280524,
+      "peak": 643.159375,
+      "hits": 6921,
+      "evicted": 247,
+      "wrong": 383,
+      "missed": 371,
+      "decisions_us": 12.1,
+      "restart_us": 4.25,
+      "trials": 759,
+      "silent_found": 5,
+      "delay": 0,
+      "by_case": {
+        "stable_negative": 6.997241399,
+        "stable_positive": 3.34671028,
+        "demand": 7.748588794,
+        "setup": 4.829971715,
+        "revision": 4.906801035,
+        "hardware": 4.739458595,
+        "silent": 6.874386948,
+        "reversal": 9.523801525,
+        "distractors": 9.467675929,
+        "recurrence": 5.086094013
+      }
+    },
+    "lru": {
+      "total": 63.399750819,
+      "probe": 7.902083543,
+      "rejected": 5.381058996,
+      "regret": 14.706538824999996,
+      "saving": [
+        0.500457386405317,
+        0.4903699508593513,
+        0.5117750753741124
+      ],
+      "p05": 0.2215055236959375,
+      "worst": 0.07755107706252218,
+      "peak": 643.04375,
+      "hits": 6932,
+      "evicted": 236,
+      "wrong": 383,
+      "missed": 371,
+      "decisions_us": 12.4,
+      "restart_us": 4.25,
+      "trials": 748,
+      "silent_found": 5,
+      "delay": 0,
+      "by_case": {
+        "stable_negative": 6.997211799,
+        "stable_positive": 3.34671998,
+        "demand": 7.748603194,
+        "setup": 4.830013415,
+        "revision": 4.906815935,
+        "hardware": 4.739472095,
+        "silent": 6.874373748,
+        "reversal": 9.523812325,
+        "distractors": 9.346581015,
+        "recurrence": 5.086147313
+      }
+    },
+    "expiry": {
+      "total": 73.599241421,
+      "probe": 24.292368462,
+      "rejected": 14.911857267,
+      "regret": 24.906029427,
+      "saving": [
+        0.4125969778268785,
+        0.40859655212853885,
+        0.4167985896488896
+      ],
+      "p05": 0.17900166384290486,
+      "worst": 0.10174272927525929,
+      "peak": 644.178125,
+      "hits": 5269,
+      "evicted": 236,
+      "wrong": 39,
+      "missed": 35,
+      "decisions_us": 19.45,
+      "restart_us": 4.35,
+      "trials": 2411,
+      "silent_found": 32,
+      "delay": 0.96875,
+      "by_case": {
+        "stable_negative": 9.276839001,
+        "stable_positive": 4.465443477,
+        "demand": 8.867980844,
+        "setup": 5.973769119,
+        "revision": 6.416578913,
+        "hardware": 6.255850617,
+        "silent": 6.532967461,
+        "reversal": 7.21104702,
+        "distractors": 11.458775268,
+        "recurrence": 7.139989701
+      }
+    },
+    "bounded": {
+      "total": 64.933113832,
+      "probe": 14.27472732,
+      "rejected": 9.069847551,
+      "regret": 16.239901838,
+      "saving": [
+        0.4832507597357032,
+        0.47800758776434304,
+        0.4889741570159139
+      ],
+      "p05": 0.27810189318993606,
+      "worst": 0.21303659655735807,
+      "peak": 643.934375,
+      "hits": 6278,
+      "evicted": 242,
+      "wrong": 111,
+      "missed": 99,
+      "decisions_us": 15.3,
+      "restart_us": 4.3,
+      "trials": 1402,
+      "silent_found": 32,
+      "delay": 2.96875,
+      "by_case": {
+        "stable_negative": 7.90811178,
+        "stable_positive": 3.793780532,
+        "demand": 8.194992122,
+        "setup": 5.287887313,
+        "revision": 5.491151528,
+        "hardware": 5.368387561,
+        "silent": 5.9467543,
+        "reversal": 7.014074968,
+        "distractors": 10.009924269,
+        "recurrence": 5.918049459
+      }
+    }
+  },
+  "windows": {
+    "recompute": {
+      "us": 80.2116515232496,
+      "cpu_us": 83.51149118118653,
+      "mj": 2.8661197218599677
+    },
+    "summary": {
+      "us": 84.51791549295774,
+      "cpu_us": 79.22535211267606,
+      "mj": 2.7987143668732393
+    },
+    "full": {
+      "us": 83.28263041065482,
+      "cpu_us": 86.70921198668147,
+      "mj": 3.0112402874583792
+    },
+    "bounded": {
+      "us": 87.36895748398369,
+      "cpu_us": 81.9015725101922,
+      "mj": 2.7388538145602794
+    }
+  },
+  "scaling": [
+    {
+      "ns": 69714600,
+      "cpu_s": 0.046875,
+      "lo": 756951022319444,
+      "hi": 756951667851944,
+      "peak": [
+        5120000
+      ],
+      "metrics": {
+        "build": 4300,
+        "bytes": 2806,
+        "encode": 8800,
+        "invalidate": 2300,
+        "lookup": 18175700,
+        "loops": 1000000,
+        "n": 10,
+        "persist": 7944300,
+        "restore": 7629700,
+        "validate": 35426600,
+        "write": 9300
+      }
+    },
+    {
+      "ns": 91436000,
+      "cpu_s": 0.078125,
+      "lo": 756951742543055,
+      "hi": 756952371131111,
+      "peak": [
+        5136384
+      ],
+      "metrics": {
+        "build": 32400,
+        "bytes": 27245,
+        "encode": 87200,
+        "invalidate": 2500,
+        "lookup": 29945800,
+        "loops": 1000000,
+        "n": 100,
+        "persist": 8018100,
+        "restore": 9920700,
+        "validate": 42762400,
+        "write": 79400
+      }
+    },
+    {
+      "ns": 179522900,
+      "cpu_s": 0.15625,
+      "lo": 756952475424166,
+      "hi": 756953955165555,
+      "peak": [
+        7315456
+      ],
+      "metrics": {
+        "build": 208100,
+        "bytes": 274299,
+        "encode": 592400,
+        "invalidate": 4000,
+        "lookup": 71653900,
+        "loops": 1000000,
+        "n": 1000,
+        "persist": 8959600,
+        "restore": 10257000,
+        "validate": 85572400,
+        "write": 799700
+      }
+    },
+    {
+      "ns": 255225200,
+      "cpu_s": 0.25,
+      "lo": 756954020401666,
+      "hi": 756956108855277,
+      "peak": [
+        28602368
+      ],
+      "metrics": {
+        "build": 2070300,
+        "bytes": 2771803,
+        "encode": 5470100,
+        "invalidate": 102400,
+        "lookup": 90089800,
+        "loops": 1000000,
+        "n": 10000,
+        "persist": 16699900,
+        "restore": 18799700,
+        "validate": 104403600,
+        "write": 7943800
+      }
+    },
+    {
+      "ns": 850635600,
+      "cpu_s": 0.796875,
+      "lo": 756956224823055,
+      "hi": 756966127139444,
+      "peak": [
+        225828864
+      ],
+      "metrics": {
+        "build": 23364600,
+        "bytes": 28016807,
+        "encode": 55749300,
+        "invalidate": 2251200,
+        "lookup": 133284700,
+        "loops": 1000000,
+        "n": 100000,
+        "persist": 102281800,
+        "restore": 162355000,
+        "validate": 184718800,
+        "write": 84743100
+      }
+    }
+  ],
+  "digest": "3133c264b17fe793046ad591303dd0fc89ebca26be300cbb2df4830de16036ab"
+}

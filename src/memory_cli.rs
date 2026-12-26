@@ -10,6 +10,13 @@ pub fn run(args: &[String]) -> Result<Value, Status> {
     let space = Space::Development;
     let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("target/r1");
     fs::create_dir_all(&dir).map_err(|_| Status::Io)?;
+    let guard = fs::OpenOptions::new()
+        .create(true)
+        .truncate(false)
+        .write(true)
+        .open(dir.join("development.lock"))
+        .map_err(|_| Status::Io)?;
+    guard.try_lock().map_err(|_| Status::Conflict)?;
     let path = dir.join("development.bin");
     let mut store = match fs::read(&path) {
         Ok(data) => Store::restore(space, &data)?,
@@ -25,7 +32,33 @@ pub fn run(args: &[String]) -> Result<Value, Status> {
         }
         [a] if a == "list" => return Ok(json!(store.ids(space)?)),
         [a, id] if a == "inspect" => return Ok(json!(store.inspect(space, id)?)),
-        [a, id, file, t] if matches!(a.as_str(), "retrieve" | "validate" | "replay") => {
+        [a, id, file, t, input] if a == "replay" => {
+            let scope: Scope = load(file)?;
+            let entry = store.retrieve(space, id, &scope, parse(t)?)?;
+            let ami::memory::Experience::Procedure { task } = entry.record.data else {
+                return Err(Status::Incompatible);
+            };
+            let current: ami::a2::Input = load(input)?;
+            if scope.frame != current.expected.context.frame
+                || scope.units != "milli-C"
+                || scope.hardware != "cpu"
+                || scope.implementation != "a2.v1"
+                || scope.workload
+                    != format!(
+                        "panel.{}",
+                        serde_json::to_value(task).unwrap().as_str().unwrap()
+                    )
+            {
+                return Err(Status::Incompatible);
+            }
+            let result = ami::a2::Template::new(&current, task)
+                .and_then(|plan| plan.bind(&current)?.execute());
+            return match result {
+                Ok(answer) => Ok(json!({"revision":entry.revision,"current":answer})),
+                Err(e) => Ok(json!({"status":"refused","reason":e.reason,"kind":e.kind})),
+            };
+        }
+        [a, id, file, t] if matches!(a.as_str(), "retrieve" | "validate") => {
             let scope: Scope = load(file)?;
             let entry = store.retrieve(space, id, &scope, parse(t)?)?;
             return Ok(

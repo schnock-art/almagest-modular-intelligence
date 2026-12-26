@@ -2,7 +2,7 @@
 
 ## Cross-cutting research branches: foundational abstractions and ecological intelligence
 
-**Status: [E1 measured on one CPU](e1-review.md).** Full observation was material on four of six tasks. Next test fixed sampling, batch accounting and bypass in E2. Defer E3 until adaptation recovers its own costs against those controls. A1 can proceed independently. The remaining proposals complement the existing M4 perception, M5 state transfer and M6 acquisition milestones.
+**Status: [E1](e1-review.md) and [E2](e2-review.md) measured on one CPU.** Prioritise A1. E2 found no qualifying simple comparator across every history and no clear adaptive saving against batch accounting. Keep batch accounting as a research control. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important. The remaining proposals complement the existing M4 perception, M5 state transfer and M6 acquisition milestones.
 
 ### Architectural direction
 
@@ -80,7 +80,7 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 
 | Priority | Milestones | Question for the next decision |
 | --- | --- | --- |
-| 1 | E1–E3 · Resource awareness | How much does telemetry cost on representative CPU workloads? If E1 finds material overhead, test adaptive sampling against simpler schedules in E2 and verify drift detection and protected behaviour in E3. Otherwise proceed directly to A1. |
+| 1 | E1–E3 · Resource awareness | E1 and E2 complete on the reference CPU. Defer E3 until adaptation demonstrates a net gain at matched information quality. |
 | 2 | A1 · Foundational modules | Can logic, geometry, graph reasoning and algebra share typed contracts that preserve uncertainty? Start with analytical implementations and independent reference tests. |
 | 3 | A2 + M4 · Perception and reasoning | Can AMI combine grounded regions, containment and logical predicates directly, preserving refusals when evidence is ambiguous? Compare with a fixed pipeline on the same observations. |
 | 4 | E4 · CPU benchmarks | At matched quality and coverage, which compositions justify their costs on ordinary hardware? Use these measurements as a baseline for transfer experiments. |

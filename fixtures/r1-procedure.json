@@ -1,0 +1,8 @@
+{
+  "id": "joint",
+  "scope": {"workload":"panel.joint","implementation":"a2.v1","hardware":"cpu","frame":"a2.pixels","units":"milli-C"},
+  "source":"fixtures/a2/panel.json",
+  "observed":0, "created":1, "expires":20, "cost_ns":0,
+  "dependencies":{},
+  "data":{"procedure":{"task":"joint"}}
+}

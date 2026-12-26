@@ -451,8 +451,19 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
         .status()
 }
 
+mod memory_cli;
 fn main() {
     let args: Vec<_> = env::args().collect();
+    if args.get(1).is_some_and(|x| x == "memory") {
+        match memory_cli::run(&args[2..]) {
+            Ok(v) => println!("{v}"),
+            Err(status) => {
+                eprintln!("{}", json!({"status":status}));
+                process::exit(1)
+            }
+        }
+        return;
+    }
     let b1 = args.get(1).is_some_and(|x| x == "bench")
         && args.get(2).is_some_and(|x| {
             matches!(

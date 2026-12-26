@@ -53,7 +53,21 @@ E4 · **CPU-first practical and lifetime efficiency.** Establish reproducible or
 
 E5 · **Ecological scaling.** Track validated task-family coverage and difficulty at fixed quality, resource cost of adding each new capability, recurring inference cost, search and coordination overhead, memory/storage, invalidation and failed attempts over complete workload histories. Compare abstraction and plasticity with independent capability growth, caching, compilation, distillation and fixed shared modules. Fit alternative scaling models only over measured ranges with uncertainty; reject claims of decoupling if overhead, quality loss or omitted costs explain the apparent gain. Report absolute resource use as well as intensity: efficiency alone does not imply lower total ecological impact as demand grows. Preserve reproducible and auditable accounting, and keep hardware manufacture, electricity source and broader lifecycle claims distinct from measured operational compute.
 
-**Priority and dependencies.** E1 is a small near-term diagnostic that can run independently of ongoing perception work. E2–E3 should follow only after E1 measures the bottleneck. A1 can start with existing numerical and decision primitives while M4 continues; A2 depends on stable typed contracts and suitable perceptual inputs. A3–A5 and E4–E5 are staged investigations tied to M5/M6 as needed. Do not reopen sealed datasets, rewrite historical outcomes or promote experimental policies as part of this roadmap change.
+### Proposed research sequence
+
+Start with E1 so that measurements can guide how much effort to spend on monitoring across A and M. Keep M4 perception work moving throughout. The order below sets priorities for new experiments. Review it after each stage and record what evidence changed the next decision.
+
+| Priority | Milestones | Question for the next decision |
+| --- | --- | --- |
+| 1 | E1–E3 · Resource awareness | How much does telemetry cost on representative CPU workloads? If E1 finds material overhead, test adaptive sampling against simpler schedules in E2 and verify drift detection and protected behaviour in E3. Otherwise proceed directly to A1. |
+| 2 | A1 · Foundational modules | Can logic, geometry, graph reasoning and algebra share typed contracts that preserve uncertainty? Start with analytical implementations and independent reference tests. |
+| 3 | A2 + M4 · Perception and reasoning | Can AMI combine grounded regions, containment and logical predicates directly, preserving refusals when evidence is ambiguous? Compare with a fixed pipeline on the same observations. |
+| 4 | E4 · CPU benchmarks | At matched quality and coverage, which compositions justify their costs on ordinary hardware? Use these measurements as a baseline for transfer experiments. |
+| 5 | A3 + M5/M6 · Cross-domain transfer | Can AMI discover useful mappings on unseen task families? Include state transfer or capability acquisition where the task requires it and measure their separate contributions. |
+| 6 | A4 · Abstraction formation | Can AMI extract a reusable capability that earns back discovery and validation costs while preserving existing behaviour? |
+| 7 | A5 + E5 · Scaling | As verified coverage grows, how do acquisition cost, recurring cost and total resource use change? Test linear and sublinear growth against simpler baselines. |
+
+A1 can begin with existing primitives while E studies run. Bring a specific M4 bottleneck forward if it blocks A2. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.
 
 ## Intermediate perception milestones
 

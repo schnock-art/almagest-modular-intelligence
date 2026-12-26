@@ -90,6 +90,23 @@ Start with E1 so that measurements can guide how much effort to spend on monitor
 
 A1 can begin with existing primitives while E studies run. Bring a specific M4 bottleneck forward if it blocks A2. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.
 
+## G · Generalist and agentic intelligence (long-term north star)
+
+**Proposed future research, after M6.** G depends on evidence from M, A and E; it does not change their current priorities or imply that generalist capability has been established. Revisit scope and sequencing after M6.
+
+| Stage | Research objective |
+| --- | --- |
+| G1 | Code perception: syntax trees, symbols, dependencies and typed representations. |
+| G2 | Bounded code modification and compiler-guided repair with independent tests. |
+| G3 | Multi-step task execution in isolated, reproducible environments with explicit tool and resource budgets. |
+| G4 | Experience-driven acquisition and reuse of programming capabilities across unseen repositories and languages. |
+| G5 | Agentic collaboration and delegation, compared with a single agent with equivalent tools and resources. |
+| G6 | Propose improvements to AMI itself, with independent verification, human approval before promotion and rollback. |
+
+**Evaluation.** Computational efficiency is a primary research outcome alongside independently verified task success and coverage. Use suitable versions of HumanEval, MBPP, SWE-bench and Terminal-Bench where applicable, plus longitudinal held-out task sequences. Freeze benchmark versions and test access; prevent leakage and evaluate transfer on unseen repositories. Compare conventional agents with persistent memory, reusable skills, tools and optimisation, as well as deterministic baselines. Match task information, quality targets and resource budgets where feasible.
+
+Report total CPU/GPU time, wall time, peak memory, data movement, model calls and tokens, measured energy per successful task, and monetary cost where observable. Include failed attempts, retries, verification, external model inference, acquisition, maintenance and resource-prediction overhead. Distinguish local measurements from unavailable remote energy; never equate tokens with joules. Report cumulative and marginal cost across task histories, absolute resource use and quality/coverage under fixed budgets. Test whether structural adaptation earns back its costs compared with strong memory and skill-reuse baselines; no efficiency advantage is assumed. Keep CPU-first as a reference objective and permit justified accelerators or external models.
+
 ## Intermediate perception milestones
 
 - [M4.4.1](m4.4.1.md) implements visual grounding and selective perception. [Independent pilot](m4.4.1-review.md) remains inconclusive.

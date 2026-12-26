@@ -1,0 +1,218 @@
+[
+  {
+    "name": "scan",
+    "tier": "regression",
+    "split": "train",
+    "groups": 96,
+    "manifest": "d3407eb575d3a866d6bed9db894ab770d9feec212b26d1469fcb1600eeaa4d16",
+    "download_ms": 0,
+    "prepare_ms": 2.9726,
+    "decode_ms": 10.1294,
+    "sample_ms": 32.5897,
+    "counts": {
+      "inputs": 96,
+      "unsupported_command": 96
+    },
+    "ns": {
+      "verification_or_oracle": 13700
+    },
+    "autonomous": 0,
+    "discovered": 0,
+    "unsupported_arms": [
+      "command->actions"
+    ]
+  },
+  {
+    "name": "scan",
+    "tier": "milestone",
+    "split": "test",
+    "groups": 192,
+    "manifest": "623ad4a6594564d54e34c037ef2558268890e1bbadb7275d83d5e4b09d4fe545",
+    "download_ms": 0,
+    "prepare_ms": 2.9522,
+    "decode_ms": 16.0142,
+    "sample_ms": 23.8662,
+    "counts": {
+      "inputs": 192,
+      "unsupported_command": 192
+    },
+    "ns": {
+      "verification_or_oracle": 25200
+    },
+    "autonomous": 0,
+    "discovered": 0,
+    "unsupported_arms": [
+      "command->actions"
+    ]
+  },
+  {
+    "name": "gsm8k",
+    "tier": "regression",
+    "split": "train",
+    "groups": 96,
+    "manifest": "12f931e3719cc65777fe280754d30239f4c85207d88a02c30a235c29ed7796df",
+    "download_ms": 0,
+    "prepare_ms": 3.7249,
+    "decode_ms": 49.1026,
+    "sample_ms": 25.2737,
+    "counts": {
+      "inputs": 96,
+      "expressions": 316,
+      "Mult": 127,
+      "exact": 316,
+      "fits_i64_pair": 316,
+      "Sub": 60,
+      "unsupported_text": 96,
+      "Div": 64,
+      "Add": 104
+    },
+    "ns": {
+      "verification_or_oracle": 3221100
+    },
+    "autonomous": 0,
+    "discovered": 0,
+    "unsupported_arms": [
+      "question->number"
+    ]
+  },
+  {
+    "name": "gsm8k",
+    "tier": "milestone",
+    "split": "test",
+    "groups": 192,
+    "manifest": "55180b1a5c815294ff3371552fe589e30d2c6308e4e8e3c68bc63da47f523ade",
+    "download_ms": 0,
+    "prepare_ms": 3.5886,
+    "decode_ms": 58.2803,
+    "sample_ms": 12.79,
+    "counts": {
+      "inputs": 192,
+      "expressions": 625,
+      "Add": 194,
+      "exact": 625,
+      "fits_i64_pair": 625,
+      "Mult": 267,
+      "unsupported_text": 192,
+      "Sub": 124,
+      "Div": 118
+    },
+    "ns": {
+      "verification_or_oracle": 6106400
+    },
+    "autonomous": 0,
+    "discovered": 0,
+    "unsupported_arms": [
+      "question->number"
+    ]
+  },
+  {
+    "name": "doclaynet",
+    "tier": "regression",
+    "split": "val",
+    "groups": 96,
+    "manifest": "e507ebdd77d3aa88a13c8c6c8959169fb74ccd975f54feafaa49ccb2a300b9f9",
+    "download_ms": 0,
+    "prepare_ms": 8.3906,
+    "decode_ms": 482.3565,
+    "sample_ms": 10.8203,
+    "counts": {
+      "inputs": 4175,
+      "boxes": 64056,
+      "valid_rects": 64027,
+      "vertical_pairs": 609763,
+      "unsupported_detection": 4175
+    },
+    "ns": {
+      "conversion": 10263500,
+      "verification_or_oracle": 45602200
+    },
+    "autonomous": 0,
+    "discovered": 0,
+    "unsupported_arms": [
+      "pixels->layout"
+    ]
+  },
+  {
+    "name": "doclaynet",
+    "tier": "milestone",
+    "split": "test",
+    "groups": 192,
+    "manifest": "45b107e5e85d44e9fed26527cbc5fe766ab760f0fdf4f3f1c179c70a2c3183fa",
+    "download_ms": 0,
+    "prepare_ms": 8.3179,
+    "decode_ms": 846.4337,
+    "sample_ms": 9.8572,
+    "counts": {
+      "inputs": 4902,
+      "boxes": 65346,
+      "valid_rects": 65274,
+      "vertical_pairs": 572805,
+      "unsupported_detection": 4902
+    },
+    "ns": {
+      "conversion": 13129900,
+      "verification_or_oracle": 48701000
+    },
+    "autonomous": 0,
+    "discovered": 0,
+    "unsupported_arms": [
+      "pixels->layout"
+    ]
+  },
+  {
+    "name": "clevr",
+    "tier": "regression",
+    "split": "val",
+    "groups": 96,
+    "manifest": "23b5891ce7a082eae9eadd0f0b88fd8b12b7c57acc5518d853cf71b3ee0fd860",
+    "download_ms": 0,
+    "prepare_ms": 48.8406,
+    "decode_ms": 5138.1139,
+    "sample_ms": 38.3583,
+    "counts": {
+      "inputs": 960,
+      "correct": 960
+    },
+    "ns": {
+      "conversion": 101800,
+      "planning": 2794800,
+      "execution": 3907900,
+      "verification_or_oracle": 167000
+    },
+    "autonomous": 0,
+    "discovered": 0,
+    "unsupported_arms": [
+      "scene+question",
+      "image+program",
+      "image+question"
+    ]
+  },
+  {
+    "name": "clevr",
+    "tier": "milestone",
+    "split": "val",
+    "groups": 192,
+    "manifest": "8142f9973f68f14e6bd47e5f72f5ead4b8596831adeffd6ef672e6a5be0ea38c",
+    "download_ms": 0,
+    "prepare_ms": 49.4518,
+    "decode_ms": 5175.7035,
+    "sample_ms": 36.4448,
+    "counts": {
+      "inputs": 1920,
+      "correct": 1920
+    },
+    "ns": {
+      "conversion": 228800,
+      "planning": 5642900,
+      "execution": 7788300,
+      "verification_or_oracle": 335100
+    },
+    "autonomous": 0,
+    "discovered": 0,
+    "unsupported_arms": [
+      "scene+question",
+      "image+program",
+      "image+question"
+    ]
+  }
+]

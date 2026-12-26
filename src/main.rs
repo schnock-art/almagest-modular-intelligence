@@ -451,9 +451,29 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
         .status()
 }
 
+mod memory_cli;
 fn main() {
+    let args: Vec<_> = env::args().collect();
+    if args.get(1).is_some_and(|x| x == "memory") {
+        match memory_cli::run(&args[2..]) {
+            Ok(v) => println!("{v}"),
+            Err(status) => {
+                eprintln!("{}", json!({"status":status}));
+                process::exit(1)
+            }
+        }
+        return;
+    }
+    let b1 = args.get(1).is_some_and(|x| x == "bench")
+        && args.get(2).is_some_and(|x| {
+            matches!(
+                x.as_str(),
+                "list" | "prepare" | "sample" | "run" | "review" | "inspect"
+            )
+        });
+    let r1 = args.get(1).is_some_and(|x| x == "r1");
     let e41 = env::args().nth(1).as_deref() == Some("e41");
-    let e4 = e41 || env::args().nth(1).as_deref() == Some("e4");
+    let e4 = b1 || r1 || e41 || env::args().nth(1).as_deref() == Some("e4");
     if e4
         || env::args().nth(1).as_deref() == Some("a11")
             && env::args().nth(2).as_deref() == Some("experiment")
@@ -464,7 +484,11 @@ fn main() {
                 .into_os_string()
         });
         match process::Command::new(python)
-            .arg(root.join(if e41 {
+            .arg(root.join(if b1 {
+                "experiments/b1.py"
+            } else if r1 {
+                "experiments/r1.py"
+            } else if e41 {
                 "experiments/e41.py"
             } else if e4 {
                 "experiments/e4.py"

@@ -6,7 +6,7 @@
 
 ### Research plan after E4.1
 
-Freeze the [external benchmark panels](benchmarks.md) and test [R1 memory contracts](retention.md) before A3. E4.2 remains an independent hardware study and can proceed once matched panels are ready.
+[B1](b1-review.md) froze four external panels. [R1](r1-review.md) found that summary evidence supports repricing when demand changes. Rechecking inactive alternatives reduced missed improvements at additional overall cost. Proceed to A3 + R2 with disjoint source and target groups, a frozen permission list, deceptive near matches and a no-transfer control. E4.2 remains an independent hardware study and can proceed once matched panels are ready.
 
 ### Earlier questions after A1.1
 
@@ -104,7 +104,7 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 3 | A2 + M4 · Perception and reasoning | Exact crops and checked row bindings passed on frozen evidence. Reuse saved reasoning time. Perspective geometry and physical accuracy remain open. |
 | 4 | [E4 results](e4-review.md) · CPU benchmarks | At matched quality and coverage, which compositions justify their costs on ordinary hardware? Use these measurements as a baseline for transfer experiments. |
 | 4a | [E4.1](e41-review.md) · Evaluated | Adaptive forecasts improved. Paid investigation remains inconclusive. Binding second-look budgets failed quality gates. |
-| 4b | [Benchmark panels](benchmarks.md) + [R1](retention.md) · Proposed next | Can AMI safely remember a rejected trial and recognise when evidence no longer applies? |
+| 4b | [Benchmark panels](benchmarks.md) + [R1](retention.md) · Evaluated | Can AMI safely remember a rejected trial and recognise when evidence no longer applies? |
 | Separate | [E4.2](e42-design.md) · Design only | Compare hardware-optimised inference at matched quality and evidence access independently of A3. |
 | 5 | A3 + R2 · Cross-domain transfer | Can AMI discover useful mappings on unseen task families? Include state transfer or capability acquisition where the task requires it and measure their separate contributions. |
 | 5a | M5 + R3 · State transfer | Which retained state earns its storage cost under changing demand? |

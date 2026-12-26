@@ -1,5 +1,15 @@
 # Architecture and port contracts
 
+## A2 checked observation binding
+
+[A2](a2.md) separates an immutable recipe from a short-lived binding. M1 revalidates changed inputs on a reusable plan. A1 binds both structure and values to one request. A2 compiles a private A1 prototype and permits only ordered, distinct, in-range point and interval literal replacements. The public immutable A1 plan still takes no replacements. Its executor is shared. No cached evidence changes hands between bindings. A2 keeps one capture context per template and borrows the concrete observation for each execution.
+
+The M4 RGB validator and OCR decoder own format, grammar, domain and minimum quality checks. M4 already supports question parsing, unit conversion and interval decisions. A2 deliberately narrows this to grayscale two-row Celsius evidence and exact pixel crops. A manual adapter parses the original decimal spelling for conservative integer bounds, maps row corners, derives the interval difference and vertical gap, and preserves token indices. M4.4.1 region parentage informs the checks. Its perspective-mapped polygons cannot be silently replaced by A1 rectangles. Neither the M4 planner nor the visual application depends on A2.
+
+Slots inherit the prototype's declared units and local pixel space. The adapter determines whether a milli-Celsius value is an absolute reading or a difference. Only strict comparison consumes the difference. This convention is private to the recipe and insufficient for general-purpose unit conversion. Graph and affine reasoning were unnecessary here. The supported [scope and trust boundary](a2.md) require a caller-supplied expected capture. Source identity alone does not authenticate data or guarantee live freshness.
+
+Python acquisition and Rust CLI exchange JSON. M4 tokens still contain OCR text. After decoding, composition uses integer pairs, bounds and truth values in process. The text comparison pays an additional complete JSON round trip. No binary transport, language model or persistent plan registry is implied.
+
 ## A1 typed composition
 
 [A1 contracts and examples](a1.md) use one observation-local list of at most 32 operations. Parsing, checking, execution and presentation are separate. A private plan borrows the entire immutable request and records every output kind. Its typed references can only point backwards. A receipt borrows the request and retains intermediate values so the source, operations and units remain recoverable. The executor cannot accept a different request. These contracts are experimental and separate from the M1 registry.

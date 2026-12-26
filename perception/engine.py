@@ -15,7 +15,7 @@ CORE = os.environ.get(
     "AMI_CORE", str(ROOT / "target/release" / ("ami.exe" if os.name == "nt" else "ami"))
 )
 QUESTION = "Is instrument B above 25 degrees Celsius?"
-MODULES = ("typed", "fixed", "binary", "adaptive")
+MODULES = ("typed", "fixed", "binary", "adaptive", "ground", "retry")
 
 
 def representation(binary=False):
@@ -136,6 +136,10 @@ class Engine:
         return r
 
     def run(self, item, q=QUESTION, module="typed", reuse=False):
+        if module in ("ground", "retry"):
+            from regions import ground
+
+            return ground(self, item, q, "multi" if module == "ground" else "retry")
         start = now()
         binary = module == "binary"
         plan = self.join(item, q, [], module, reuse, plan=True, binary=binary)

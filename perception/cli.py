@@ -89,7 +89,7 @@ def main():
     elif op == "verify":
         from pilot import verify_all
 
-        verify_all()
+        verify_all(args.input if args.input != "synthetic" else None)
     elif op == "evaluate":
         from capture import evaluate
 
@@ -108,7 +108,9 @@ def main():
                             item,
                             args.question,
                             [],
-                            args.module,
+                            "typed"
+                            if args.module in ("ground", "retry")
+                            else args.module,
                             plan=True,
                             binary=args.module == "binary",
                         )

@@ -452,7 +452,8 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
 }
 
 fn main() {
-    let e4 = env::args().nth(1).as_deref() == Some("e4");
+    let e41 = env::args().nth(1).as_deref() == Some("e41");
+    let e4 = e41 || env::args().nth(1).as_deref() == Some("e4");
     if e4
         || env::args().nth(1).as_deref() == Some("a11")
             && env::args().nth(2).as_deref() == Some("experiment")
@@ -463,7 +464,9 @@ fn main() {
                 .into_os_string()
         });
         match process::Command::new(python)
-            .arg(root.join(if e4 {
+            .arg(root.join(if e41 {
+                "experiments/e41.py"
+            } else if e4 {
                 "experiments/e4.py"
             } else {
                 "experiments/a11.py"

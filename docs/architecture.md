@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## E4 serial observations and investment decisions
+
+The opt-in `ami e4` command delegates to the M4 Python environment. The release e4 worker accepts local newline JSON for A1.1 probe batches or checked A2 joint evaluation. The controller owns generation, blinded key mapping, eligibility checks and checkpointing. The selector receives exclusive serial histories, counts, trial deltas via paired timings, eligibility and a demand horizon. Nested OCR measurements remain diagnostic detail. Overlapping traces cannot be summed into this contract. No production plan is edited.
+
+The frozen recommendation precedes independent omission controls and full held-out alternatives. `review` validates checkpoints and reduces the evidence, `inspect` returns forecasts and contrasts, and `invest` ranks only recommendations passing the held-out gate at 100 jobs. A recommendation is scoped to one queue, build and demand mix. See [E4 methods, units and limitations](e4-review.md).
+
 ## A1.1 mathematical objects and discovery
 
 [Contract guide](a11.md) · [Measured consequences](a11-review.md)

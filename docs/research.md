@@ -2,7 +2,7 @@
 
 ## Cross-cutting research branches: foundational abstractions and ecological intelligence
 
-**Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** Next run E4 on matched acquisition, transport and reasoning, then A3 on held-out transfer, followed by acquisition research. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
+**Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** [E4](e4-review.md) located 9/10 resolved bottlenecks and abstained on three ambiguous queues. Simple timings tied. Four bounded changes paid at 100 jobs, but changed demand defeated the fifth. Proceed to A3 on held-out transfer, followed by acquisition research. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
 
 ### Questions after A1.1
 
@@ -90,7 +90,7 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 2 | A1 · Foundational modules | Five bounded CPU families share typed predicates. Three manually authored compositions passed. Plans bind one immutable observation. Test safe rebinding in A2. |
 | 2a | A1.1 · Extended mathematical foundations (completed after A2) | Expansion to 98 entries made enumeration more expensive while fixed cached execution remained stable. See the [evaluation](a11-review.md). |
 | 3 | A2 + M4 · Perception and reasoning | Exact crops and checked row bindings passed on frozen evidence. Reuse saved reasoning time. Perspective geometry and physical accuracy remain open. |
-| 4 | E4 · CPU benchmarks | At matched quality and coverage, which compositions justify their costs on ordinary hardware? Use these measurements as a baseline for transfer experiments. |
+| 4 | [E4 results](e4-review.md) · CPU benchmarks | At matched quality and coverage, which compositions justify their costs on ordinary hardware? Use these measurements as a baseline for transfer experiments. |
 | 5 | A3 + M5/M6 · Cross-domain transfer | Can AMI discover useful mappings on unseen task families? Include state transfer or capability acquisition where the task requires it and measure their separate contributions. |
 | 6 | A4 · Abstraction formation | Can AMI extract a reusable capability that earns back discovery and validation costs while preserving existing behaviour? |
 | 7 | A5 + E5 · Scaling | As verified coverage grows, how do acquisition cost, recurring cost and total resource use change? Test linear and sublinear growth against simpler baselines. |

@@ -452,8 +452,10 @@ fn experiment() -> Result<process::ExitStatus, std::io::Error> {
 }
 
 fn main() {
-    if env::args().nth(1).as_deref() == Some("a11")
-        && env::args().nth(2).as_deref() == Some("experiment")
+    let e4 = env::args().nth(1).as_deref() == Some("e4");
+    if e4
+        || env::args().nth(1).as_deref() == Some("a11")
+            && env::args().nth(2).as_deref() == Some("experiment")
     {
         let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
         let python = env::var_os("AMI_PYTHON").unwrap_or_else(|| {
@@ -461,8 +463,12 @@ fn main() {
                 .into_os_string()
         });
         match process::Command::new(python)
-            .arg(root.join("experiments/a11.py"))
-            .args(env::args_os().skip(3))
+            .arg(root.join(if e4 {
+                "experiments/e4.py"
+            } else {
+                "experiments/a11.py"
+            }))
+            .args(env::args_os().skip(if e4 { 2 } else { 3 }))
             .current_dir(root)
             .status()
         {

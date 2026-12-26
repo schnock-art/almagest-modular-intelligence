@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## E4 practical efficiency
+
+[Blind diagnosis and measured outcomes](docs/e4-review.md) found four worthwhile interventions under repeated demand. No default changed. With the Windows M4 environment and release binaries, run `target/release/ami e4 run 3`, then `target/release/ami e4 invest 3` and `target/release/ami e4 inspect 3 dense`. Choose an unused number for a new study.
+
 ## A1.1 extended mathematics
 
 Build with `cargo build --release`. Try `target/release/ami a11 families`, `target/release/ami a11 inspect solve_linear` and `target/release/ami a11 trace fixtures/a11/capacity.json`. The extended catalogue exposes 76 new entries alongside the 22 A1 entries. [Contracts and agent examples](docs/a11.md) · [Scaling, costs and limits](docs/a11-review.md).

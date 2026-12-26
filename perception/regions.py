@@ -171,8 +171,8 @@ def ground(e, item, q, mode="multi", manual=None, width=800, scale=1, proposals=
     det = now() - t
     attempts = []
     matches = []
-    calls = warp = ocr = volume = 0
-    result = plan
+    calls = warp = ocr = volume = prep = copy = 0
+    result = plan.copy()
     failure = "no_relevant_region" if not rs else "unreadable_region"
     labels = []
     for r in rs[: 3 if mode in ("multi", "retry") else 1]:
@@ -191,11 +191,14 @@ def ground(e, item, q, mode="multi", manual=None, width=800, scale=1, proposals=
             tokens, stats = e.extract(child, binary)
             calls += len(tokens)
             ocr += stats["ocr_ns"]
+            prep += stats["preprocess_ns"]
+            copy += stats["copy_ns"]
             volume += stats["copy_bytes"]
             a = e.join(child, q, tokens, "binary" if binary else "typed", binary=binary)
             attempts.append(
                 dict(
                     region=r["id"],
+                    derived=child.meta,
                     tokens=tokens,
                     readings=a["readings"],
                     reason=a["refusal"],
@@ -248,8 +251,8 @@ def ground(e, item, q, mode="multi", manual=None, width=800, scale=1, proposals=
         rectification_ns=warp,
         ocr_ns=ocr,
         copy_bytes=volume,
-        copy_ns=0,
-        preprocess_ns=0,
+        copy_ns=copy,
+        preprocess_ns=prep,
         retried=calls > 2,
         elapsed_ns=now() - t,
         processed_binary=binary if matches else mode != "gray",

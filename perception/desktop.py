@@ -451,15 +451,24 @@ class App:
 
     def explore(self):
         self.mode = "Explore"
+        self.question.delete(0, "end")
+        self.question.insert(0, "What instruments are visible?")
         self.module.set("ground")
-        if self.last:
+        if self.session and not self.session.done:
+            self.session.question = self.question.get()
+            self.session.module = "ground"
+        elif self.last:
             self.analyse(self.last[0], None)
         else:
             self.answer.config(text="Press Start to explore")
 
     def ask(self):
         self.mode = "Ask"
-        if self.last:
+        self.module.set("ground")
+        if self.session and not self.session.done:
+            self.session.question = self.question.get()
+            self.session.module = "ground"
+        elif self.last:
             self.analyse(self.last[0], None)
         else:
             self.answer.config(text="Press Start to ask")

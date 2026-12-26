@@ -39,6 +39,7 @@ def main():
     parser.add_argument("--module", choices=MODULES, default="typed")
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--seed", type=int, default=41000)
+    parser.add_argument("--width", type=int, default=800)
     args = parser.parse_args(sys.argv[2:])
     op = args.operation
     if op == "providers":
@@ -116,7 +117,20 @@ def main():
                         )
                     )
                     break
-                emit(e.run(item, args.question, args.module, reuse=True))
+                if args.module in ("ground", "retry"):
+                    from regions import ground
+
+                    emit(
+                        ground(
+                            e,
+                            item,
+                            args.question,
+                            "retry" if args.module == "retry" else "multi",
+                            width=args.width,
+                        )
+                    )
+                else:
+                    emit(e.run(item, args.question, args.module, reuse=True))
                 if args.limit and i + 1 >= args.limit:
                     break
 

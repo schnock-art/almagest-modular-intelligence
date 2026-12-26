@@ -250,8 +250,19 @@ pub fn parse(q: &str) -> Result<Task, &'static str> {
             "two",
             "readings",
         ]
+        | [
+            "what",
+            "is",
+            "the",
+            "difference",
+            "between",
+            "the",
+            "readings",
+        ]
         | ["difference"] => Difference,
-        ["what", "is", "the", "reading", "of", "instrument", a] | ["read", a] => {
+        ["what", "is", "the", "reading", "of", "instrument", a]
+        | ["read", a]
+        | ["read", "instrument", a] => {
             target = Some(*a);
             Reading
         }

@@ -118,10 +118,56 @@ fn bench(n: usize) -> Result<Value, Error> {
         json!({"iterations_per_batch": n, "batches":20, "sequence":"a=(i*37 mod 36000)/100 degrees; b=(i*73 mod 10000)/10000 turns", "includes":"paths without _preconstructed include request construction; all exclude JSON, file access and process startup", "percentile":"nearest rank p95 of batch means", "paths":paths, "energy_joules":null, "energy_reason":"No energy meter available."}),
     )
 }
+fn a1_command(args: &[String]) -> Result<Value, Error> {
+    use ami::a1::{self, Status};
+    use std::io::Read;
+    let (action, path) = match args {
+        [action] if action == "list" => {
+            return Ok(json!(a1::CONTRACTS.iter().map(|c| c.0).collect::<Vec<_>>()));
+        }
+        [action] if action == "inspect" => return Ok(a1::inspect()),
+        [action, path] if matches!(action.as_str(), "plan" | "run") => (action, path),
+        _ => {
+            return Err(fail(
+                "usage",
+                "ami a1 list | inspect | plan FILE | run FILE".into(),
+            ));
+        }
+    };
+    let mut raw = Vec::new();
+    fs::File::open(path)
+        .and_then(|f| f.take(65537).read_to_end(&mut raw))
+        .map_err(|e| fail("file_error", e.to_string()))?;
+    if raw.len() > 65536 {
+        return Err(fail("refused", "A1 request exceeds 65536 bytes".into()));
+    }
+    let r: a1::Request =
+        serde_json::from_slice(&raw).map_err(|e| fail("invalid", e.to_string()))?;
+    let error = |e: a1::Error| Error {
+        code: match e.status {
+            Status::Invalid => "invalid",
+            Status::Incompatible => "incompatible",
+            Status::Refused => "refused",
+            Status::Failed => "failed",
+        }
+        .into(),
+        port: e.step.map(|i| format!("steps[{i}]")),
+        message: e.reason.into(),
+    };
+    let plan = a1::plan(&r).map_err(error)?;
+    let mut out = json!({"request":plan.request(),"ports":plan.kinds()});
+    if action == "run" {
+        let receipt = plan.execute().map_err(error)?;
+        out["values"] = json!(receipt.values());
+        out["answer"] = json!(receipt.answer());
+    }
+    Ok(out)
+}
 fn command() -> Result<Value, Error> {
     let args: Vec<String> = env::args().skip(1).collect();
     let registry = Registry::default();
     match args.as_slice() {
+        [cmd,rest @ ..] if cmd=="a1"=>a1_command(rest),
         [cmd] if cmd == "list" => Ok(ami::module_descriptions()),
         [cmd] if cmd == "m3-contract" => Ok(ami::m3::contracts()),
         [cmd] if cmd == "m301-contract" => Ok(ami::m301::contracts()),

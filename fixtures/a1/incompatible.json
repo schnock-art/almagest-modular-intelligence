@@ -1,0 +1,9 @@
+{"schema":"ami.a1.v1","domain":"integer.v1","observation":"incompatible-01","steps":[
+  {"op":"point","space":{"frame":1,"unit":"pixel"},"xy":[3,4]},
+  {"op":"region","space":{"frame":2,"unit":"pixel"},"lo":[0,0],"hi":[3,5]},
+  {"op":"contains","region":1,"point":0},
+  {"op":"interval","unit":"milli_c","bounds":{"lo":24000,"hi":26000}},
+  {"op":"interval","unit":"milli_c","bounds":{"lo":25000,"hi":25000}},
+  {"op":"above","a":3,"b":4},
+  {"op":"and","a":2,"b":5}
+]}

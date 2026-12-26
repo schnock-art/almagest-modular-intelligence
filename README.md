@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## A1 foundational reference modules
+
+Build with `cargo build --release`. Run `target/release/ami a1 inspect` and `target/release/ami a1 run fixtures/a1/instrument.json`. The result is unknown because the measurement straddles the threshold. [Agent guide](docs/a1.md) · [CPU evaluation and A2 recommendation](docs/a1-review.md).
+
 ## E2 computational self-modelling
 
 [E2 results and reproduction](docs/e2-review.md) support moving to A1. The adaptive schedule did not establish a lifetime saving. On the provisioned Windows RAPL host run `cargo build --release --bin e2` then `target/m4-env/Scripts/python.exe experiments/e2.py 2`. This experiment is opt-in and leaves normal execution unchanged.

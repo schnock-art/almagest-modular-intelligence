@@ -1,5 +1,21 @@
 # Architecture and port contracts
 
+## A1 typed composition
+
+[A1 contracts and examples](a1.md) use one observation-local list of at most 32 operations. Parsing, checking, execution and presentation are separate. A private plan borrows the entire immutable request and records every output kind. Its typed references can only point backwards. A receipt borrows the request and retains intermediate values so the source, operations and units remain recoverable. The executor cannot accept a different request. These contracts are experimental and separate from the M1 registry.
+
+### Reuse and consolidation review
+
+| Existing capability | Decision in A1 |
+|---|---|
+| M1 descriptors, adapter search, plan and checked execution in `src/lib.rs` | Keep explicit revision, frame and unit checks and one planner. M1 uses angular f64 observations and can revalidate changed values. A1 requires exact integers and binds values as well as types. Translation is an explicit step. |
+| M2 circular distance and threshold classification, M2.1 trust and uncertainty | Keep circular and tolerance semantics local. An ordered integer bound cannot represent a wrapped arc or a trust policy. |
+| M3 synthetic scenes, representation contracts, discovery paths and registry lifecycle | Reuse local deterministic oracles and revision discipline. A route between representations is different from an edge between observed nodes. A1 has no learned adapters, route search or lifecycle state. |
+| M4 typed readings, interval reasoning and observation-scoped regions | Carry one source ID and explicit frames. Keep measured confidence, oriented polygons, calibration and OCR outside A1. A2 needs a checked conversion with units, rounding and source mapping. |
+| E1 and E2 accounting | Reuse the package reader, lock and atomic checkpoints. Keep the observer outside the operation loop. |
+
+Only scalar predicates and explicitly compatible values cross family boundaries. Graph witnesses retain local node identities. Affine coefficients require an integer domain. Pixel coordinates need a space even when width and numerical representation agree. A1 does not infer origin, synchronisation or physical meaning from equal shapes. The caller is responsible for assembling one coherent observation. [Evaluation](a1-review.md) discusses the cost of this constraint.
+
 ## E2 experimental resource profiles
 
 [E2](e2-review.md) lives entirely in the opt-in release worker. One MemoryV1 belongs to a single history, backend, host, executable and policy budget. Recreate it on any change of that scope. KeyV1 identifies the fixed kernel or converted composition, dimension, count regime and revision within that scope. Matching uses at most eight slots with first-empty insertion and slot zero eviction on overflow. A different revision cannot hit an old key. Returning to a previous key can reuse its snapshot within the history.

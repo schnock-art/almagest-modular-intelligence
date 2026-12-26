@@ -414,4 +414,5 @@ pub mod m32;
 pub mod registry;
 pub mod shortcut;
 
+pub mod a1;
 pub mod perception;

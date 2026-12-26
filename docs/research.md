@@ -2,7 +2,7 @@
 
 ## Cross-cutting research branches: foundational abstractions and ecological intelligence
 
-**Status: [E1](e1-review.md) and [E2](e2-review.md) measured on one CPU.** Prioritise A1. E2 found no qualifying simple comparator across every history and no clear adaptive saving against batch accounting. Keep batch accounting as a research control. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important. The remaining proposals complement the existing M4 perception, M5 state transfer and M6 acquisition milestones.
+**Status: [E1](e1-review.md), [E2](e2-review.md) and [A1](a1-review.md) evaluated on one CPU.** Next compare typed, text-mediated and fixed M4 composition in A2. Keep batch accounting as a research control. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important. The remaining proposals complement the existing M4 perception, M5 state transfer and M6 acquisition milestones.
 
 ### Architectural direction
 
@@ -81,14 +81,14 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | Priority | Milestones | Question for the next decision |
 | --- | --- | --- |
 | 1 | E1–E3 · Resource awareness | E1 and E2 complete on the reference CPU. Defer E3 until adaptation demonstrates a net gain at matched information quality. |
-| 2 | A1 · Foundational modules | Can logic, geometry, graph reasoning and algebra share typed contracts that preserve uncertainty? Start with analytical implementations and independent reference tests. |
+| 2 | A1 · Foundational modules | Five bounded CPU families share typed predicates. Three manually authored compositions passed. Plans bind one immutable observation. Test safe rebinding in A2. |
 | 3 | A2 + M4 · Perception and reasoning | Can AMI combine grounded regions, containment and logical predicates directly, preserving refusals when evidence is ambiguous? Compare with a fixed pipeline on the same observations. |
 | 4 | E4 · CPU benchmarks | At matched quality and coverage, which compositions justify their costs on ordinary hardware? Use these measurements as a baseline for transfer experiments. |
 | 5 | A3 + M5/M6 · Cross-domain transfer | Can AMI discover useful mappings on unseen task families? Include state transfer or capability acquisition where the task requires it and measure their separate contributions. |
 | 6 | A4 · Abstraction formation | Can AMI extract a reusable capability that earns back discovery and validation costs while preserving existing behaviour? |
 | 7 | A5 + E5 · Scaling | As verified coverage grows, how do acquisition cost, recurring cost and total resource use change? Test linear and sublinear growth against simpler baselines. |
 
-A1 can begin with existing primitives while E studies run. Bring a specific M4 bottleneck forward if it blocks A2. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.
+Use A1 as a reference for A2. Bring a specific M4 bottleneck forward if it blocks A2. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.
 
 ## G · Generalist and agentic intelligence (long-term north star)
 

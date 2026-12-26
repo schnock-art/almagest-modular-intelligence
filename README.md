@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## E1 observer cost
+
+[Release measurements and review](docs/e1-review.md) support testing cheap fixed schedules in E2. No execution defaults changed. On the provisioned Windows host run `cargo build --release` then `target/m4-env/Scripts/python.exe experiments/e1.py 2`. Reuse the number to resume.
+
 ## M4.4.1 visual grounding
 
 Launch `target/release/ami vision app`, choose **ground**, select a file or camera and press **Start / Apply**. Use Explore for proposals, Inspect for a manual crop or four corners, and Ask for a supported question. Try `target/release/ami vision run .\panel.png --module ground -q 'B above 25 C'`. [Guide](docs/m4.4.1.md) and [pilot limitations](docs/m4.4.1-review.md).

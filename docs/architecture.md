@@ -1,5 +1,13 @@
 # Architecture and port contracts
 
+## E2 experimental resource profiles
+
+[E2](e2-review.md) lives entirely in the opt-in release worker. One MemoryV1 belongs to a single history, backend, host, executable and policy budget. Recreate it on any change of that scope. KeyV1 identifies the fixed kernel or converted composition, dimension, count regime and revision within that scope. Matching uses at most eight slots with first-empty insertion and slot zero eviction on overflow. A different revision cannot hit an old key. Returning to a previous key can reuse its snapshot within the history.
+
+Schedule once before a batch. PlanV1 holds the prior EstimateV1 (ns/task, absolute last change, age in skipped uses and observation count) or unknown, plus watch status and optional detailed stride. The plan is for immediate synchronous use only. Complete it once with measured batch nanoseconds or no reading. Cached estimates bypass per-task prediction. An explicit audit forces full recording. The evaluator owns separate clocks, records and package endpoints, outside the policy interface.
+
+No recursive observer, route selection or hard-limit authority exists here. Monitoring budgets are empirical targets. Unknown, stale and estimated costs confer no permission to run a constrained task. Last change is descriptive, not a calibrated bound. There is no persistent profile, cross-host reuse, automatic expiry, trained predictor or default planner integration.
+
 ## E1 experimental boundary
 
 The [observer experiment](e1-review.md) keeps resource observation outside the task. The CLI controller owns order, warm-up requests, checkpoint identity and independent batch records. Its private release worker takes one JSON line per batch `[workload, arm, phase, count]` and returns `[wall_ns, cpu_ns_or_null, events, encoded_bytes]`. This trusted local research interface terminates on invalid work. M1 continues to own route validation and plan provenance. The optional keyword `Engine.extract(..., timed=False)` skips Python stage clocks and returns zero timing placeholders, which callers must treat as unavailable. Volume, OCR evidence and geometry checks stay active. Default extraction still times stages.

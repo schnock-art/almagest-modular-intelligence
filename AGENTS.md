@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## Efficiency research
+
+Read the [E4 protocol](docs/e4-protocol.md) and [review](docs/e4-review.md). Separate calibration and held-out blocks. Keep task labels and evaluation outcomes out of the selector. Omitted stages are attribution controls only. Verify protected outcomes, charge failed trials, use new run numbers for changed builds and keep raw checkpoints local. The optional local model supplement requires an already installed model.
+
 ## Extended mathematics
 
 For work on the extended mathematical ports, see [A1.1](docs/a11.md) and the [repertoire study](docs/a11-review.md). Use `ami a11 list` and `ami a11 inspect ID` before authoring a request. Preserve the existing A1 planner and A2 binding checks. Extend the typed port tests and independent examples for new entries. Treat the catalogue study's exact levels and coverage expectations as a frozen research design. Use new run numbers for changes. Keep private evidence and raw measurements out of Git.

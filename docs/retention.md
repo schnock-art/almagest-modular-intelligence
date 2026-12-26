@@ -1,6 +1,6 @@
 # R · Retention, memory and experience
 
-Proposed research branch · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)
+R1 evaluated, later stages proposed · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)
 
 **Question.** When does retaining experience improve future decisions enough to justify writing, retrieving, validating and sometimes forgetting it? Start with explicit typed access and lifecycle rules. Test whether useful associations and retention policies emerge through experience. Keep the existing component stores until a shared interface demonstrates a benefit.
 
@@ -39,3 +39,38 @@ Inventory existing A2 plans, M3 adapters, M4 observations and E-series profiles.
 | R6 after R5 | Exchange permitted memory between instances. | Compare independent discovery, result sharing and capability transfer. Reject incompatible revisions and duplicate evidence. Measure verification and transport. |
 
 Each stage is conditional on the preceding evidence. No shared database, learned routing, automatic forgetting or cross-instance exchange is enabled by this plan.
+
+## Implemented R1 contract
+
+[Scientific review](r1-review.md) and [Rust types](../src/memory.rs). One BTreeMap per isolated store. No extra dependencies. Conceptual roles can overlap. Decision and Trial represent episodic computational memory, Procedure references an A2 task, Percept references an observation and its correlation group. No semantic fact engine or general retrieval policy.
+
+| Existing owner | What persists or is reused | R1 boundary |
+|---|---|---|
+| A1 / A1.1 | Immutable checked plan, canonical math and borrowed inputs in process | No borrowed arrays or bound answers serialized |
+| A2 | Compiled pattern and context with per-observation binding | Replay rebuilds the structure and rechecks current facts, frame and provenance |
+| M3 | Learned parameters and revision-specific adapters | Keep specialized model files and compatibility tests |
+| M3.5 | Consolidated procedures and protected audit evidence | References only, no consolidation or migration |
+| M4 | Observation IDs, crops, tokens and local replay files | Preserve source and correlation, no image copies in memory |
+| E1 / E2 | Physical samples and session profiles | Hardware and implementation scope mandatory for cost claims |
+| E4 / E4.1 | Keyed local timing, trial and lifetime checkpoints | Frozen historical evidence, no initial R1 target memories |
+
+The store owner chooses development, calibration, regression, confirmatory or transfer at creation. Only the owner holds the handle. No transfer importer. Separate instances for every sequence and policy, including pilot invocations. Namespace checks are local API isolation, not hostile-process security or encrypted storage. The user CLI exposes development only. No cross-instance exchange.
+
+Record IDs are unique among live entries. Put without an expected revision conflicts on an existing ID. Supersession requires its exact previous revision. Dependencies bind ID and revision. Parents must outlive children. Delete, invalidate and supersede remove all descendants. Expiry advances a logical watermark. Inspect is for audit and can show expired entries. Retrieve checks exact scope and creation <= now < expiry. A caller owns the clock and must supply current, monotone time. A failed lookup distinguishes absent, incompatible, stale and inaccessible. Deleted entries become absent. Re-recording is explicit with a new generation. Evidence IDs, source and correlation must all differ before two percept references qualify as distinct candidates. That test cannot establish statistical independence. Do not combine confidence merely by reading a record.
+
+One snapshot contains a version marker, current generation, entries and limits. A checksum detects accidental damage. Restore verifies namespace, revision order, dependency lifetimes and sizes. CLI access takes an exclusive local file lock. Save syncs a pending file and replaces the current snapshot. An incomplete pending file is ignored. No fallback to old backups, secure erase, malicious rollback protection or distributed durability. Snapshots must be trusted local inputs. A stale backup restored externally can undo deletion. Historical policy traces remain separate from this development scratchpad.
+
+### Scratch commands
+
+~~~powershell
+target/release/ami memory stats
+target/release/ami memory record fixtures/r1-procedure.json
+target/release/ami memory list
+target/release/ami memory inspect joint
+target/release/ami memory validate joint fixtures/r1-scope.json 5
+target/release/ami memory retrieve joint fixtures/r1-scope.json 5
+target/release/ami memory replay joint fixtures/r1-scope.json 5 fixtures/a2/panel.json
+target/release/ami memory invalidate joint
+~~~
+
+Other operations are supersede FILE EXPECTED_REVISION, expire TICK and delete ID. The development file target/r1/development.bin has a 1024 record and 4 MiB payload limit. Limits count serialized record bytes separately from index overhead. The procedure fixture has an illustrative zero cost. It carries a task reference only. The separate [R1 study](r1-review.md) explains how to inspect the source and economic consequence of a retained intervention.

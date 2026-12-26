@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## B1 and R1 trust boundaries
+
+The B1 release CLI delegates to a local registry and stateless scorers. The acquisition layer verifies pinned bytes before decoding and freezes group manifests. Only an explicit prepare request with --download can fetch data. The evaluator owns target labels and GSM8K solutions. CLEVR execution takes objects, relations and an ordered supplied program. No R1 handle crosses this boundary. See [evidence limits](b1-review.md).
+
+R1 uses a typed Rust Store per namespace. Its deterministic index joins exact scope and record revision with a half-open time interval. Memory is advisory. Perceptual records refer to existing observations without changing confidence. Procedure replay resolves a task, then applies A2 to a newly provided input with all original checks. Trial costs remain scoped to work and implementation. The experimental controller owns the hidden service block and the offline oracle. No implicit cross-group memory or transfer. See [lifecycle](retention.md).
+
 ## E4.1 changing conditions
 
 The opt-in `ami e41` controller uses the E4 release worker, masked selector, A2 verification, M4 extraction, E1 energy meter and keyed local checkpoints. It keeps timing and application semantics outside the online rules. A profile predicts a scalar service cost before receiving the next completed observation. A search can request a budgeted paired probe using demand and uncertainty. Only an eligible result can activate an alternative in replay. The simulator owns future schedules, prevents invalid reuse and charges every attempt. The evaluation oracle has no decision authority. Parallel wall time stays separate from serial stage shares.

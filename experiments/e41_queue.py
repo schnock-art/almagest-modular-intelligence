@@ -30,7 +30,7 @@ def spec(f,i,seed=84100):
     rng=random.Random(seed+100*f+i)
     names=RECIPES[f].split() if f>=0 else ["fresh","capacity","execute"]
     width=rng.choice([8,64,256,1024,2048])
-    level=rng.choice([22,40,60,98]) if not set(names)&{"fresh","reuse","hand","validate"} else 98
+    level=rng.choice([22,40,60,98]) if not set(names)&{"fresh","reuse","hand","validate","convert"} else 98
     if level<98:
         width=0
     target=rng.uniform(.4,.85)*1e6 if "readout" not in names else 10e6

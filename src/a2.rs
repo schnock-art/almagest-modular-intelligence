@@ -490,3 +490,51 @@ pub fn run(r: &Input, task: Task, route: Route, cached: Option<&Template>) -> Re
         }
     }
 }
+
+/// A1.1 adapter. Bind the entire measured row to an exact closed rectangle
+/// represented as a polygon. The A2 decoder owns the evidence checks.
+pub fn extended_panel(input: &Input) -> Result<a1::Request> {
+    use a1::math::{Data, Function};
+    let facts = adapt(input, Task::Selected)?;
+    let space = Space {
+        frame: 0,
+        unit: Unit::Pixel,
+    };
+    let math = |function, args| Op::Math { function, args };
+    Ok(a1::Request {
+        schema: "ami.a11.v1".into(),
+        domain: "typed.v1".into(),
+        observation: input.expected.id.clone(),
+        steps: vec![
+            Op::Input {
+                data: Data::Polygon(
+                    space,
+                    vec![[0., 200.], [815., 200.], [815., 415.], [0., 415.]],
+                ),
+            },
+            Op::Point {
+                space,
+                xy: facts.b.lo,
+            },
+            Op::Point {
+                space,
+                xy: facts.b.hi,
+            },
+            math(Function::Coordinates, vec![1]),
+            math(Function::Coordinates, vec![2]),
+            math(Function::InPolygon, vec![0, 3]),
+            math(Function::InPolygon, vec![0, 4]),
+            Op::And { a: 5, b: 6 },
+            Op::Interval {
+                unit: Unit::MilliC,
+                bounds: Some(facts.b.bounds),
+            },
+            Op::Interval {
+                unit: Unit::MilliC,
+                bounds: Some(exact(25000)),
+            },
+            Op::Above { a: 8, b: 9 },
+            Op::And { a: 7, b: 10 },
+        ],
+    })
+}

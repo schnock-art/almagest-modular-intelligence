@@ -1,0 +1,10 @@
+{"schema":"ami.a11.v1","domain":"typed.v1","observation":"risk-1","steps":[
+  {"op":"input","data":{"chance":{"p":0.2,"sources":1,"group":0}}},
+  {"op":"input","data":{"likelihood":{"yes":0.8,"no":0.1,"source":2}}},
+  {"op":"math","function":"bayes","args":[0,1]},
+  {"op":"math","function":"probability","args":[2]},
+  {"op":"input","data":{"vector":[{"frame":0,"unit":"count"},[0.3,0.4,0.5]]}},
+  {"op":"math","function":"mean","args":[4]},
+  {"op":"math","function":"real_above","args":[3,5]},
+  {"op":"require","a":6}
+]}

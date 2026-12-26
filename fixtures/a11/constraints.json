@@ -1,0 +1,9 @@
+{"schema":"ami.a11.v1","domain":"typed.v1","observation":"constraints-1","steps":[
+  {"op":"input","data":{"domain":[-3,-2,-1,0,1,2,3]}},
+  {"op":"input","data":{"polynomial":[[-4,1],[0,1],[1,1]]}},
+  {"op":"math","function":"solve_le","args":[0,1]},
+  {"op":"input","data":{"polynomial":[[1,1],[-1,1]]}},
+  {"op":"math","function":"solve_le","args":[0,3]},
+  {"op":"math","function":"common","args":[2,4]},
+  {"op":"math","function":"consistent","args":[5]}
+]}

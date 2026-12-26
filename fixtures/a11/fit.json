@@ -1,0 +1,5 @@
+{"schema":"ami.a11.v1","domain":"typed.v1","observation":"fit-1","steps":[
+  {"op":"input","data":{"matrix":{"rows":2,"cols":2,"values":[3,1,1,2]}}},
+  {"op":"input","data":{"vector":[{"frame":0,"unit":"count"},[9,8]]}},
+  {"op":"math","function":"solve_linear","args":[0,1]}
+]}

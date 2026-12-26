@@ -11,3 +11,4 @@ num-rational = "0.4"
 petgraph = { version = "0.8", default-features = false, features = ["std"] }
 geo = { version = "0.34", default-features = false }
 statrs = { version = "0.19", default-features = false, features = ["std"] }
+gauss-quad = { version = "0.3.2", default-features = false, features = ["std"] }

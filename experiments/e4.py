@@ -96,7 +96,7 @@ def physical(jobs,procs,meter,b):
     for name,k in schedule:
         def batch():
             start=now()
-            for i in range(1,501):
+            for i in range(1,5001):
                 if k=="kernel":
                     _,width,stages,_=CASES[name]
                     jobs.rpc("probe",[98,width,"kernel",stages["fresh"]])

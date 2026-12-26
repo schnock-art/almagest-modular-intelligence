@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## E1 experimental boundary
+
+The [observer experiment](e1-review.md) keeps resource observation outside the task. The CLI controller owns order, warm-up requests, checkpoint identity and independent batch records. Its private release worker takes one JSON line per batch `[workload, arm, phase, count]` and returns `[wall_ns, cpu_ns_or_null, events, encoded_bytes]`. This trusted local research interface terminates on invalid work. M1 continues to own route validation and plan provenance. The optional keyword `Engine.extract(..., timed=False)` skips Python stage clocks and returns zero timing placeholders, which callers must treat as unavailable. Volume, OCR evidence and geometry checks stay active. Default extraction still times stages.
+
+The Windows process meter and separate package reader can change independently of the task. Observation cannot call the scheduler again. The one-entry queue measures marginal indirection only. There is no resource advice on the planner path. Future profiles should bind workload, representation, implementation, device, meter scope, units and revision to an immutable snapshot. Account for lookup and update outside the observer, cap calls and preserve fixed fallback.
+
 [Visual region contracts](m4.4.1.md) extend RGB observations with source-scoped polygon proposals, reversible coordinate mappings, derived frames and bounded OCR evidence. The original fixed-row routes remain available.
 
 ## M4 perception

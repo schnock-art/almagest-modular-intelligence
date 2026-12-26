@@ -66,8 +66,8 @@ class Engine:
             raise RuntimeError("Rust core exited")
         return json.loads(line)
 
-    def extract(self, item, binary=False, roi=None):
-        t = now()
+    def extract(self, item, binary=False, roi=None, *, timed=True):
+        t = now() if timed else 0
         h, w = item.rgb.shape[:2]
         if h < 2 or [w, h] != item.meta["size"]:
             raise ValueError("invalid image geometry")
@@ -77,15 +77,15 @@ class Engine:
         for i, (x, y, width, height) in enumerate(regions):
             if roi is not None and i != roi:
                 continue
-            t0 = now()
+            t0 = now() if timed else 0
             gray = cv.cvtColor(item.rgb[y : y + height], cv.COLOR_RGB2GRAY)
             if binary:
                 gray = cv.threshold(gray, 0, 255, cv.THRESH_BINARY | cv.THRESH_OTSU)[1]
-            t1 = now()
+            t1 = now() if timed else 0
             data = gray.tobytes()
             volume += len(data)
             self.api.SetImageBytes(data, width, height, 1, width)
-            t2 = now()
+            t2 = now() if timed else 0
             text = self.api.GetUTF8Text().strip()
             score = self.api.MeanTextConf()
             tokens.append(
@@ -98,13 +98,13 @@ class Engine:
             )
             prep += t1 - t0
             copy += t2 - t1
-            ocr += now() - t2
+            ocr += now() - t2 if timed else 0
         return tokens, dict(
             preprocess_ns=prep,
             copy_ns=copy,
             ocr_ns=ocr,
             copy_bytes=volume,
-            extraction_ns=now() - t,
+            extraction_ns=now() - t if timed else 0,
         )
 
     def join(

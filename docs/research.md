@@ -2,7 +2,7 @@
 
 ## Cross-cutting research branches: foundational abstractions and ecological intelligence
 
-**Status: proposed, not implemented or experimentally established.** These branches complement the existing M4 perception, M5 state transfer and M6 acquisition milestones rather than replacing or renumbering them. Begin with bounded CPU studies; promote only independently validated results. Branch identifiers A and E are research tracks, not dates or commitments to parallel execution.
+**Status: [E1 measured on one CPU](e1-review.md).** Full observation was material on four of six tasks. Next test fixed sampling, batch accounting and bypass in E2. Defer E3 until adaptation recovers its own costs against those controls. A1 can proceed independently. The remaining proposals complement the existing M4 perception, M5 state transfer and M6 acquisition milestones.
 
 ### Architectural direction
 
@@ -76,7 +76,7 @@ E5 · **Ecological scaling.** Track validated task-family coverage and difficult
 
 ### Proposed research sequence
 
-Start with E1 so that measurements can guide how much effort to spend on monitoring across A and M. Keep M4 perception work moving throughout. The order below sets priorities for new experiments. Review it after each stage and record what evidence changed the next decision.
+Use E1 to guide monitoring across A and M. Keep M4 perception work moving throughout. Review priorities after each stage and record what evidence changed the next decision.
 
 | Priority | Milestones | Question for the next decision |
 | --- | --- | --- |

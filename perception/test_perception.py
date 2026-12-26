@@ -16,6 +16,10 @@ class TestVision(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, Engine() as e:
             root = Path(tmp)
             item = frame(panel())
+            tokens, stats = e.extract(item, timed=False)
+            self.assertEqual(tokens, e.extract(item)[0])
+            self.assertEqual(stats["copy_bytes"], 320000)
+            self.assertTrue(all(v == 0 for k, v in stats.items() if k.endswith("_ns")))
             record(item, root)
             r = next(source(root / "replay.jsonl"))
             np.testing.assert_array_equal(item.rgb, r.rgb)

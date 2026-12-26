@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## E4.1 computational self-assessment
+
+[Results and reproducible commands](docs/e41-review.md) cover blind diagnosis, changing service cost, paid investigation and controlled second looks. With the provisioned Windows M4 environment and release binaries, try `target/release/ami e41 run 2`, `target/release/ami e41 review 2` and `target/release/ami e41 invest 2 4`. Use a new number for a new study. No production policy changed.
+
 ## E4 practical efficiency
 
 [Blind diagnosis and measured outcomes](docs/e4-review.md) found four worthwhile interventions under repeated demand. No default changed. With the Windows M4 environment and release binaries, run `target/release/ami e4 run 3`, then `target/release/ami e4 invest 3` and `target/release/ami e4 inspect 3 dense`. Choose an unused number for a new study.

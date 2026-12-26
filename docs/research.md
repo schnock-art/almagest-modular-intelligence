@@ -2,7 +2,13 @@
 
 ## Cross-cutting research branches: foundational abstractions and ecological intelligence
 
-**Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md) and [A2](a2-review.md) evaluated on one CPU.** Next run a bounded E4 study of acquisition, transport and reasoning on matched evidence. Retain the handwritten pipeline as a control. Gate A3 transfer claims on independently specified mappings and held-out tasks. Keep batch accounting as the resource control. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
+**Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** Next run E4 on matched acquisition, transport and reasoning, then A3 on held-out transfer, followed by acquisition research. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
+
+### Questions after A1.1
+
+In E4, can AMI identify the dominant cost from its own telemetry without being told which component to optimise? Blind the selection procedure to our expected answer. Vary the expensive stage and include null cases. Score localisation, intervention cost, protected quality and decisions to acquire better evidence. Test whether accounting for validation, conversion and reuse changes capability selection. Never encode an instruction to optimise perception first.
+
+In A3 compare explicit mappings, retrieval, a compiler and learned selection across held-out domains. Include misleading metric, frame and independence matches. Test flat versus hierarchical organisation when measured discovery work warrants it. Later distinguish a missing capability from an incompatible port or weak evidence before attempting acquisition. Require independent oracles, transfer tests, lifetime accounting and rollback before accepting a newly composed or acquired operation. These remain research questions.
 
 ### Architectural direction
 
@@ -82,6 +88,7 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | --- | --- | --- |
 | 1 | E1–E3 · Resource awareness | E1 and E2 complete on the reference CPU. Defer E3 until adaptation demonstrates a net gain at matched information quality. |
 | 2 | A1 · Foundational modules | Five bounded CPU families share typed predicates. Three manually authored compositions passed. Plans bind one immutable observation. Test safe rebinding in A2. |
+| 2a | A1.1 · Extended mathematical foundations (completed after A2) | Expansion to 98 entries made enumeration more expensive while fixed cached execution remained stable. See the [evaluation](a11-review.md). |
 | 3 | A2 + M4 · Perception and reasoning | Exact crops and checked row bindings passed on frozen evidence. Reuse saved reasoning time. Perspective geometry and physical accuracy remain open. |
 | 4 | E4 · CPU benchmarks | At matched quality and coverage, which compositions justify their costs on ordinary hardware? Use these measurements as a baseline for transfer experiments. |
 | 5 | A3 + M5/M6 · Cross-domain transfer | Can AMI discover useful mappings on unseen task families? Include state transfer or capability acquisition where the task requires it and measure their separate contributions. |

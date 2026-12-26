@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## Extended mathematics
+
+For work on the extended mathematical ports, see [A1.1](docs/a11.md) and the [repertoire study](docs/a11-review.md). Use `ami a11 list` and `ami a11 inspect ID` before authoring a request. Preserve the existing A1 planner and A2 binding checks. Extend the typed port tests and independent examples for new entries. Treat the catalogue study's exact levels and coverage expectations as a frozen research design. Use new run numbers for changes. Keep private evidence and raw measurements out of Git.
+
 ## First assignment
 
 If asked to implement M1, deliver the complete CPU reference path, CLI, fixtures, tests and reproducible measurement described in the brief. Keep the change small enough to review as one unit. The default implementation choice is one Rust package with a library and an `ami` binary. This choice applies to M1. The interface is intended to work across languages.

@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## A1.1 extended mathematics
+
+Build with `cargo build --release`. Try `target/release/ami a11 families`, `target/release/ami a11 inspect solve_linear` and `target/release/ami a11 trace fixtures/a11/capacity.json`. The extended catalogue exposes 76 new entries alongside the 22 A1 entries. [Contracts and agent examples](docs/a11.md) · [Scaling, costs and limits](docs/a11-review.md).
+
 ## A2 perception and typed composition
 
 Run `cargo build --release` then `target/release/ami a2 trace joint fixtures/a2/panel.json`. The example uses frozen M4 tokens and does not open a camera. [Agent guide and replay](docs/a2.md) · [Measurements and limits](docs/a2-review.md).

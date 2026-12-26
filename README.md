@@ -202,4 +202,8 @@ This small task tests the same distinction that matters for learned representati
 
 We want to find out whether AMI can discover repeated work, learn a direct connection between modules and keep it only when it improves the whole task. We will compare accuracy, latency, memory, data movement and energy per successful task. Text, images, audio, sensor data and direct exchanges between instances all belong in this design.
 
-The first milestone runs on a CPU. Model training, GPU backends and distributed execution each have a separate research question to answer.
+The architecture remains CPU-first, targeting ordinary consumer hardware. GPU backends and distributed execution are optional research directions, justified by matched-quality resource measurements.
+
+The [foundational abstractions and ecological intelligence branches](docs/research.md#cross-cutting-research-branches-foundational-abstractions-and-ecological-intelligence) propose logic, geometry and other reusable abstractions as first-class capabilities, nonlinguistic composition, cross-domain transfer, and adaptive resource observability. Their long-term hypothesis is that capability can grow without proportional growth in computational cost. This remains an experimental question, not a demonstrated scaling law.
+
+**An intelligence that learns not only what to compute, but how to need less computation.**

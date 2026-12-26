@@ -245,6 +245,14 @@ class App:
             text="Select a source and press Start",
         )
         self.canvas.pack(fill="both", expand=True)
+        self.serial = 0
+        self.mode = "Ask"
+        for title, cmd in [
+            ("Ask", self.ask),
+            ("Inspect", self.select),
+            ("Explore", self.explore),
+        ]:
+            button(top, title, cmd).pack(side="right", padx=4)
         self.tick()
 
     def refresh(self):
@@ -267,6 +275,7 @@ class App:
             self.pick.set(title)
 
     def stop(self):
+        self.serial += 1
         self.revision += 1
         if self.session:
             self.session.stop.set()
@@ -319,7 +328,24 @@ class App:
         self.last = (item, result)
         img = Image.fromarray(item.rgb)
         draw = ImageDraw.Draw(img)
-        for tok in result["tokens"]:
+        for i, region in enumerate(result.get("regions", [])[:8]):
+            poly = [tuple(p) for p in region["polygon"]]
+            color = (
+                ACCENT
+                if region == result["selected"] and not result["refusal"]
+                else WARN
+                if i < 3
+                else DIM
+            )
+            draw.line(poly + [poly[0]], fill=color, width=4)
+            draw.text(
+                poly[0],
+                f"R{i + 1} {region['score']:.2f}",
+                fill=color,
+                stroke_width=2,
+                stroke_fill=BG,
+            )
+        for tok in [] if "regions" in result else result["tokens"]:
             x, y, w, h = tok["region"]
             draw.rectangle(
                 (x, y, x + w - 1, y + h - 1),
@@ -346,6 +372,10 @@ class App:
         ]
         for tok in result["tokens"]:
             lines.append(f"{tok['text'] or '(empty)'}    {tok['confidence']:.0f}")
+        if "regions" in result:
+            lines.insert(
+                0, f"{len(result['regions'])} proposals / {result['calls']} OCR calls"
+            )
         for reading in result["readings"]:
             m = reading["measure"]
             lines.append(
@@ -418,6 +448,162 @@ class App:
                     self.footer.config(text="Saved selected frame to " + folder)
                 except Exception as exc:
                     self.footer.config(text=str(exc))
+
+    def explore(self):
+        self.mode = "Explore"
+        self.module.set("ground")
+        if self.last:
+            self.analyse(self.last[0], None)
+        else:
+            self.answer.config(text="Press Start to explore")
+
+    def ask(self):
+        self.mode = "Ask"
+        if self.last:
+            self.analyse(self.last[0], None)
+        else:
+            self.answer.config(text="Press Start to ask")
+
+    def analyse(self, item, points, callback=None):
+        from regions import ground
+
+        self.serial += 1
+        ticket = self.serial
+        q = self.question.get()
+        response = []
+
+        def work():
+            try:
+                with Engine() as engine:
+                    response.append(ground(engine, item, q, manual=points))
+            except Exception as exc:
+                response.append(exc)
+
+        def poll():
+            if ticket != self.serial:
+                return
+            if not response:
+                self.root.after(25, poll)
+                return
+            r = response[0]
+            if isinstance(r, Exception):
+                self.answer.config(text=str(r))
+                return
+            if callback:
+                callback(r)
+            elif self.last and self.last[0] is item:
+                self.show(item, r)
+
+        threading.Thread(target=work, daemon=True).start()
+        poll()
+
+    def select(self):
+        if not self.last:
+            return
+        from regions import rectify, preprocess
+
+        item, initial = self.last
+        win = tk.Toplevel(self.root)
+        win.title("Inspect   /   frozen frame   /   drag or click four corners")
+        im = Image.fromarray(item.rgb)
+        im.thumbnail((780, 520))
+        sx = item.rgb.shape[1] / im.width
+        sy = item.rgb.shape[0] / im.height
+        cv = tk.Canvas(win, width=im.width, height=im.height, highlightthickness=0)
+        cv.photo = ImageTk.PhotoImage(im)
+        cv.create_image(0, 0, anchor="nw", image=cv.photo)
+        cv.grid(row=0, column=0)
+        preview = tk.Label(win, text="Select a region")
+        preview.grid(row=0, column=1)
+        bar = ttk.Frame(win)
+        bar.grid(row=1, column=0, columnspan=2)
+        output = tk.Text(win, height=10, width=100)
+        output.grid(row=2, column=0, columnspan=2, sticky="ew")
+        points = []
+        four = tk.BooleanVar(value=False)
+
+        def display(r):
+            if not win.winfo_exists():
+                return
+            output.delete("1.0", "end")
+            output.insert(
+                "end",
+                f"Manual {r.get('manual')}   Answer {r.get('answer')}   {r.get('refusal')}\n"
+                + json.dumps(r, indent=2),
+            )
+            candidate = r.get("selected") or next(iter(r.get("regions", [])), None)
+            if candidate:
+                candidate = candidate.copy()
+                child = rectify(item, candidate)
+                gray = preprocess(child.rgb, r.get("processed_binary", True))
+                view = Image.new("RGB", (440, 440))
+                view.paste(Image.fromarray(child.rgb).resize((440, 220)))
+                view.paste(Image.fromarray(gray).resize((440, 220)), (0, 220))
+                preview.photo = ImageTk.PhotoImage(view)
+                preview.config(image=preview.photo)
+                preview.bind("<Button-1>", lambda _: zoom(gray))
+
+        def zoom(gray):
+            z = tk.Toplevel(win)
+            label = tk.Label(z)
+            label.photo = ImageTk.PhotoImage(Image.fromarray(gray))
+            label.config(image=label.photo)
+            label.pack()
+
+        def clear():
+            self.serial += 1
+            points.clear()
+            cv.delete("roi")
+            preview.config(image="", text="Select a region")
+            preview.unbind("<Button-1>")
+            output.delete("1.0", "end")
+
+        def press(ev):
+            if len(points) == 4 or not four.get():
+                clear()
+            points.append((ev.x, ev.y))
+            cv.create_oval(
+                ev.x - 3, ev.y - 3, ev.x + 3, ev.y + 3, fill=ACCENT, tags="roi"
+            )
+
+        def drag(ev):
+            if points and not four.get():
+                cv.delete("box")
+                cv.create_rectangle(
+                    *points[0], ev.x, ev.y, outline=ACCENT, width=2, tags=("roi", "box")
+                )
+
+        def release(ev):
+            if not points:
+                return
+            if not four.get():
+                x, y = points[0]
+                points.extend([(ev.x, y), (ev.x, ev.y), (x, ev.y)])
+            if len(points) == 4:
+                cv.create_polygon(points, outline=ACCENT, fill="", width=2, tags="roi")
+                self.analyse(
+                    item,
+                    [
+                        (
+                            min(im.width - 1, max(x, 0)) * sx,
+                            min(im.height - 1, max(y, 0)) * sy,
+                        )
+                        for x, y in points
+                    ],
+                    display,
+                )
+
+        cv.bind("<Button-1>", press)
+        cv.bind("<B1-Motion>", drag)
+        cv.bind("<ButtonRelease-1>", release)
+        ttk.Checkbutton(bar, text="Four corners", variable=four, command=clear).pack(
+            side="left"
+        )
+        ttk.Button(bar, text="Clear / redraw", command=clear).pack(side="left")
+        ttk.Label(
+            bar, text="   Rectified above   /   OCR input below   /   click to zoom"
+        ).pack(side="left")
+        display(initial)
 
     def inspect(self):
         if self.last:

@@ -17,7 +17,7 @@ from model import MODEL
 sys.path.insert(0, str(ROOT / "experiments"))
 from m314_store import BASE, atomic, digest, encode, exclusive, read, save, signature
 
-STAGES = [f"m4.{i}" for i in range(5)]
+STAGES = [f"m4.{i}" for i in range(5)] + ["m4.4.1"]
 
 
 def video_file(folder, a, b, n):
@@ -349,7 +349,11 @@ def trajectory(index, seed):
     t = now()
     with tempfile.TemporaryDirectory() as tmp, Engine() as e:
         cold = now() - t
-        if index in (0, 4):
+        if index == 5:
+            import scenes
+
+            data = scenes.run(e, seed)
+        elif index in (0, 4):
             data = (contracts if index == 0 else continuous)(e, a, b, Path(tmp))
         else:
             data = (optics, causal, reuse)[index - 1](e, a, b)
@@ -367,6 +371,10 @@ def trajectory(index, seed):
 
 def verdict(index, items):
     rows = [x["data"] for x in items]
+    if index == 5:
+        import scenes
+
+        return scenes.decision(rows)
     if index == 0:
         ok = all(all(r["checks"].values()) for r in rows)
         return "accept" if ok else "reject"
@@ -467,7 +475,11 @@ def control(action, stage):
             if action != "status" and meta != fingerprint(stage):
                 raise ValueError("fingerprint changed, use a new run")
         records = []
-        for seed in range(42001 + 100 * index, 42006 + 100 * index):
+        for seed in (
+            range(43101, 43106)
+            if index == 5
+            else range(42001 + 100 * index, 42006 + 100 * index)
+        ):
             key = digest(encode([stage, run, meta, seed]))
             path = home / run / f"{seed}.z"
             if not path.exists():
@@ -494,15 +506,17 @@ def stable(x):
         return {
             k: stable(v)
             for k, v in x.items()
-            if k != "ns"
+            if k not in ("ns", "timers")
             and not k.endswith("_ns")
             and k not in ("rss", "core_rss", "peak")
         }
     return x
 
 
-def verify_all():
+def verify_all(only=None):
     for index, stage in enumerate(STAGES):
+        if only and only != stage:
+            continue
         status = control("status", stage)
         folder = BASE / stage / status["run"]
         data = json.loads((folder / "report.json").read_bytes())

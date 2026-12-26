@@ -1,0 +1,12 @@
+{"schema":"ami.a1.v1","domain":"integer.v1","observation":"warehouse-01","steps":[
+  {"op":"point","space":{"frame":1,"unit":"pixel"},"xy":[1,2]},
+  {"op":"vector","space":{"frame":1,"unit":"pixel"},"xy":[2,2]},
+  {"op":"translate","point":0,"vector":1,"to_frame":2},
+  {"op":"point","space":{"frame":2,"unit":"pixel"},"xy":[4,5]},
+  {"op":"distance","a":2,"b":3},
+  {"op":"interval","unit":"pixel","bounds":{"lo":2,"hi":3}},
+  {"op":"above","a":4,"b":5},
+  {"op":"region","space":{"frame":2,"unit":"pixel"},"lo":[3,4],"hi":[6,7]},
+  {"op":"contains","point":2,"region":7},
+  {"op":"and","a":6,"b":8}
+]}

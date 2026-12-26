@@ -1,0 +1,10 @@
+{"schema":"ami.a1.v1","domain":"integer.v1","observation":"route-01","steps":[
+  {"op":"graph","graph":{"nodes":3,"directed":true,"edges":[{"from":0,"to":1},{"from":1,"to":2}]}},
+  {"op":"path","graph":0,"from":0,"to":2},
+  {"op":"reachable","path":1},
+  {"op":"simplify","terms":[[2,1],[-1,2]]},
+  {"op":"evaluate","expr":3,"x":4},
+  {"op":"interval","unit":"count","bounds":{"lo":5,"hi":6}},
+  {"op":"above","a":4,"b":5},
+  {"op":"and","a":2,"b":6}
+]}

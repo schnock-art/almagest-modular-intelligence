@@ -1,0 +1,55 @@
+# External benchmark plan
+
+Proposed after [E4.1](e41-review.md) · [Roadmap](research.md) · [Memory experiments](retention.md)
+
+Use generated controls to isolate a mechanism and external problems to test whether it travels. First freeze a small CLEVR reasoning set, a GSM8K text set and a DocLayNet layout set. Start with the task AMI can actually execute. An unsupported interface is a coverage gap. No downloads, adapters or scheduled runs are introduced here.
+
+## How much to run
+
+| Tier | Trigger | Proposed size per eligible dataset | Purpose |
+| --- | --- | --- | --- |
+| Development | Local change to an affected component | 16–32 fixed development groups | Catch regressions cheaply. Include difficult cases. |
+| Regression | Relevant PR or release candidate | 64–128 fixed development groups | Compare against the previous revision with identical inputs. |
+| Milestone | Before a research decision | Fresh held-out groups sized from pilot variance, budget and target precision | Evaluate paired quality and resource outcomes under a frozen protocol. |
+| Full | A consequential result, replication or public benchmark claim | Entire eligible official evaluation split when justified | Follow official scoring, access restrictions and submission limits. Publish exclusions. |
+
+Do not silently sample an expensive run down or describe a subset as a leaderboard result. Keep the routine panels reusable and disjoint from confirmation. If a split is small, use fewer development groups and preserve independent evaluation. If a team tunes on a milestone panel, retire it from confirmation. A surprising result warrants a fresh test with preregistered criteria before claiming a breakthrough.
+
+**Sampling unit.** Freeze upstream splits first. Within each allowed split, group related questions by source image, chart, document, story, sequence or generating template as appropriate. Check for duplicate sources across splits. Hold out entire families for transfer. Stratify by difficulty, modality and reasoning depth where available. Order groups within strata by a stable digest of dataset revision, public seed and group ID. Keep nested development panels. Sample complete episodes in order for temporal studies. Report group and item counts, exclusions, weighting and uncertainty using paired group resampling. Separate stress cases from prevalence estimates.
+
+**Reproducible manifest.** Record release URL, revision, archive digest, terms and review date, attribution, allowed purpose, transformations, split, grouping rule, seed, sampler version, selected IDs or manifest digest, scorer, run budget, hardware and model revisions. Keep raw content and restricted IDs local. Cache frozen evidence by revision for policy comparisons. Validate live acquisition separately and charge actual costs. Publish aggregate results, provenance and permitted metadata.
+
+**Memory boundary.** Start independent evaluations with a clean store. Isolate development, calibration, trial and evaluation namespaces. A declared transfer arm may load a frozen source snapshot. Target labels, answer keys, oracle programs, cached outputs and future observations stay outside that snapshot. Reset between groups unless a registered online task explicitly carries state forward. Log reads, writes and invalidations. Report cold and warm costs separately.
+
+## Candidate register and licence screen
+
+Links point to release pages, data cards or repositories. These are planning decisions. Before enabling any source, pin the exact artefact, verify its terms for the intended use, record attribution and check images, annotations, derived features, redistribution and model training separately. A code licence alone does not clear third-party content. Keep restricted sources optional and out of default CI. Hold means permission or scope is unresolved.
+
+### First candidates
+
+| Source | Terms found | AMI experiment and limitation |
+| --- | --- | --- |
+| [CLEVR](https://cs.stanford.edu/people/jcjohns/clevr/) | Publisher releases data under CC BY 4.0. Attribute and mark changes. | A3 spatial predicates. Compare scene + program, scene + question, image + program and image + question separately. Only the last is end-to-end visual QA. Hold out relation combinations. |
+| [GSM8K](https://huggingface.co/datasets/openai/gsm8k) | OpenAI card lists MIT. Preserve notice. | Text and arithmetic. Score supplied structured expressions separately from raw question interpretation. Keep worked solutions evaluator-only. |
+| [DocLayNet](https://huggingface.co/datasets/ds4sd/DocLayNet) | Data card lists CDLA-Permissive-1.0. Retain notices and check document rights before sharing. | M4 region proposals and R1 observation identity. Group pages by document. Layout boxes do not establish transcription accuracy. |
+| [SCAN](https://github.com/brendenlake/SCAN/blob/master/LICENSE) | Repository BSD terms. Preserve applicable notices. | A3 held-out command compositions. Compare explicit mappings with retrieval on the same split. |
+| [ARC-AGI-2](https://github.com/arcprize/ARC-AGI-2) | Public repository Apache-2.0. Keep licence and applicable notices. Check competition terms separately. | A4 grid abstraction. Keep public evaluation tasks outside development memory. |
+
+### Conditional and deferred candidates
+
+| Source | Rights screen and fit |
+| --- | --- |
+| [ChartQA](https://huggingface.co/datasets/ahmed-masry/ChartQA) | Card lists GPL-3.0. Verify source chart rights before use. E4.2 chart arithmetic with table-assisted and pixels-only arms. |
+| [TextVQA](https://huggingface.co/datasets/facebook/textvqa) and [TextOCR](https://textvqa.org/textocr/dataset/) | TextVQA card lists CC BY 4.0. Check upstream photo rights and privacy. Hold TextOCR pending separate annotation terms. Group shared images across both. |
+| [GQA](https://cs.stanford.edu/people/dorarad/gqa/download.html), [COCO-Text](https://bgshih.github.io/cocotext/), [DocVQA](https://www.docvqa.org/datasets/docvqa), [ICDAR](https://rrc.cvc.uab.es/) | Hold for image, annotation and challenge-specific terms. Later scene graph, OCR and document QA transfer. |
+| [AI2D](https://registry.opendata.aws/allenai-diagrams/) and [DROP](https://huggingface.co/datasets/ucinlp/drop) | Registry lists CC BY-SA for diagrams, DROP card CC BY-SA 4.0. Verify versions, underlying material and share-alike scope. Diagram graphs and numerical reading. |
+| [SVHN](https://ufldl.stanford.edu/housenumbers/), [FUNSD](https://guillaumejaume.github.io/FUNSD/work/index.html), [UFPR-ADMR](https://web.inf.ufpr.br/vri/databases/ufpr-admr/) | SVHN non-commercial only. FUNSD non-commercial research and education. UFPR requires approval and agreement. Useful for digits, forms and analogue calibration respectively. Static samples cannot validate independent second looks. |
+| [MNIST](https://huggingface.co/datasets/ylecun/mnist), [Moving MNIST](https://www.cs.toronto.edu/~nitish/unsupervised_video/) | MNIST card lists MIT. Verify source digits and separate sequence terms before temporal reuse. Compare correlated frames with genuinely new evidence. |
+| [ProofWriter](https://allenai.org/data/proofwriter), [CLUTRR](https://github.com/facebookresearch/clutrr/blob/main/LICENSE) | Hold ProofWriter pending an explicit release grant. CLUTRR repository CC BY-NC 4.0. Verify story terms. Test deduction depth and kinship transfer. |
+| [MATH](https://github.com/hendrycks/math), [FinQA](https://github.com/czyssrs/FinQA) | MIT repositories. Hold underlying contest problems and financial reports for separate review. Evaluate multistep program coverage. |
+| [SuiteSparse](https://sparse.tamu.edu/Pajek), [SNAP](https://snap.stanford.edu/data/) | Approve individual matrices and networks only. Pajek defaults to CC BY-NC-SA 2.5 unless specified otherwise. Check graph provenance, privacy, size and sparse support before selection. Report induced subgraphs separately. |
+| [KITTI](https://www.cvlibs.net/datasets/kitti/), [nuScenes](https://www.nuscenes.org/data-format) | KITTI CC BY-NC-SA 3.0. nuScenes free access requires registration for non-commercial use. Later sensor selection and temporal grounding. |
+| [TUM RGB-D](https://cvg.cit.tum.de/data/datasets/rgbd-dataset), [EuRoC](https://doi.org/10.3929/ethz-b-000690084), [DAVIS](https://davischallenge.org/) | Hold until exact sequence and annotation terms are recorded. Pose, sensor fusion and segmentation are separate tasks. |
+| [HumanEval](https://github.com/openai/human-eval), [SWE-bench](https://github.com/SWE-bench/SWE-bench), [Terminal-Bench 2](https://github.com/harbor-framework/terminal-bench-2) | G only. Repositories list MIT, MIT and Apache-2.0 respectively. Check each task, dependency, repository snapshot and image before isolated execution. |
+
+For [E4.2](e42-design.md), compare identical input privileges and output contracts. Record model residency, effective offload, quality, abstentions, cold start, latency and separately observable energy. Measure retrieval and preparation. Never impute GPU energy from package counters.

@@ -43,6 +43,27 @@ A5 · **Scaling and ecological evaluation.** Coordinate with E below. Test wheth
 
 Existing evidence motivates this track. [M3.3.1](m3.3.1-review.md) found clock calls and path allocation could dominate short paths; [M3.3.3](m3.3.3-review.md) found selective scheduling missed late shocks. [M3.3.5](m3.3.5-review.md) showed stable reuse could amortise work but was not a decisive win over compilation. In the [M3.6.1 monitoring study](m3.6.1-review.md), monitoring, edge processing and tracing accounted for 59.2% of the mean simulated M3.5 complete-arm loss; this was a modeled charge, **not a measured percentage of CPU runtime or energy**. Risk sampling improved on every-eighth-call checks but missed faults, and event-only monitoring returned errors. Resource telemetry and correctness checks must be studied separately.
 
+#### Resource awareness as replaceable modules
+
+Use the same [typed ports and versioned contracts](architecture.md) for reasoning about AMI's own execution as for reasoning about external observations. The following roles can share an implementation. A cheap operation need not incur six module calls.
+
+| Role | Inputs | Output |
+| --- | --- | --- |
+| Resource observer | Runtime counter samples and execution identity | Measured values with units, scope and sampling window, or a reason the measurement is unavailable |
+| Resource memory | Observations and revision-scoped workload keys | Bounded profile snapshots with sample count, age and validity domain |
+| Resource predictor | Candidate plan, workload descriptors and a profile snapshot | Estimated cost by metric, uncertainty and applicable range, or unknown |
+| Drift detector | Profile, context changes and fresh observations | Retain, expire or recalibrate the affected profile, with a reason |
+| Monitoring controller | Drift signal, uncertainty, monitoring budget and audit override | A bounded schedule for detailed observation, including suspension and resampling |
+| Resource optimiser | Admissible candidates, cost estimates and task objectives | A ranking with reasons, or a recommendation to use the existing planner |
+
+**Runtime boundary.** The runtime owns access to clocks and counters, enforces hard limits and preserves mandatory checks, errors and provenance. The planner retains final authority over dispatch. A prediction can rank feasible routes. It cannot certify a hard limit, admit an incompatible route or turn missing energy data into measured joules. Start with a lookup table or simple regression and compare replacements under the same contracts.
+
+**Bounded self-observation.** Take one immutable profile snapshot per planning decision. Give resource reasoning a finite work budget and prevent its calls from triggering another planning or profiling cycle within that decision. Account for its own cost at the enclosing batch boundary and make updates available to later decisions. On budget exhaustion or missing evidence, use the fixed planner and its normal refusal rules. For cheap, stable operations, allow direct execution of an already admissible route when prediction costs more than it can save.
+
+**Experimental checks.** E1 measures the cost of observation and dispatch separately against direct execution. E2 tests whether simple profiles, prediction bypass and recalibration improve lifetime cost. E3 replaces the predictor and controller independently, injects stale profiles and budget exhaustion, and verifies bounded calls, unchanged protected outcomes and fallback behaviour. Charge every policy for its own overhead. Retain the simpler policy when adaptation fails to recover its cost.
+
+#### Experiments
+
 E1 · **Measure the observer.** Isolate actual runtime and energy cost of clock calls, tracing, allocation, logging/serialization, scheduling, resource counters and validation using release builds. Compare full, bounded sampled and disabled resource instrumentation with external or batch-level measurement, independent correctness checks and identical task inputs. Measure overhead across cheap scalar, numerical vector, composed and M4 CPU-perception workloads. Report CPU time, wall time, memory and measured joules when a suitable meter exists; do not infer energy from simulated ticks. Include the meter's own scope and possible perturbation.
 
 E2 · **Adaptive resource observability.** Build an opt-in cost-profile lifecycle keyed by module and endpoint revision, composition, input shape/workload regime, execution backend and relevant hardware/environment. Begin with full or bounded calibration; fit the simplest adequate cost heuristic (including uncertainty and validity domain). When stable, transition to sparse or dormant detailed resource telemetry. Estimate cost from the profile without repeatedly timing/logging each operation. Allow explicit diagnostic or audit override, bounded randomized sentinel sampling, profile expiry, and low-cost aggregate or event checks. Recalibrate when revisions, routing, dimensions, workload regime, hardware, resource budget, performance drift, or estimate uncertainty change materially. Unknown or stale profiles cannot satisfy hard resource budgets without an admissible conservative bound or fresh evidence. Preserve a distinction between measured, estimated and missing costs.

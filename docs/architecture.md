@@ -1,5 +1,7 @@
 # Architecture and port contracts
 
+[Visual region contracts](m4.4.1.md) extend RGB observations with source-scoped polygon proposals, reversible coordinate mappings, derived frames and bounded OCR evidence. The original fixed-row routes remain available.
+
 ## M4 perception
 
 The [observation architecture](m4-architecture.md) defines device, stream, capture, bundle and derived representation identities. The Rust perception module validates typed joins, plans and interval arithmetic. Local OpenCV and Tesseract adapters feed the same worker for desktop, CLI and replay. Physical controls and privacy are described in the [operator guide](m4.md).

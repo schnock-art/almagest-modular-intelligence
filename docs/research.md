@@ -1,5 +1,16 @@
 # Research roadmap and experiments
 
+## Intermediate perception milestones
+
+- [M4.4.1](m4.4.1.md) implements visual grounding and selective perception. [Independent pilot](m4.4.1-review.md) remains inconclusive.
+- M4.4.2 proposes general scene text detection and recognition with punctuation and sign controls.
+- M4.4.3 proposes general object detection and segmentation with mask provenance.
+- M4.4.4 proposes task-directed visual attention under matched budgets.
+- M4.4.5 proposes perceptual uncertainty calibration and evidence acquisition.
+- M4.4.6 proposes specialised model distillation and efficiency at matched fidelity.
+
+Only M4.4.1 is implemented in this sequence. The subsequent M4.5 through M4.8 plans remain below.
+
 ## M4 perception roadmap
 
 The [pilot record](m4-measurements.md) separates engineering checks from confirmation under the [M3 design](m3-synthesis.md). M4.0 through M4.4 have working CPU implementations. Physical evidence remains outstanding. No later stage has been implemented.

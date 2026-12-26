@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## M4.4.1 visual grounding
+
+Launch `target/release/ami vision app`, choose **ground**, select a file or camera and press **Start / Apply**. Use Explore for proposals, Inspect for a manual crop or four corners, and Ask for a supported question. Try `target/release/ami vision run .\panel.png --module ground -q 'B above 25 C'`. [Guide](docs/m4.4.1.md) and [pilot limitations](docs/m4.4.1-review.md).
+
 ## M4 perception lab
 
 **M4.0 through M4.4 are available for local pilots.** Read labelled digital panels from an image, folder, recording, replay or explicitly enabled RGB camera. A frozen CPU OCR module supplies readings to the Rust planner. Inspect the raw text and units before trusting an answer. This controlled two-row reader has not been validated on real instruments.

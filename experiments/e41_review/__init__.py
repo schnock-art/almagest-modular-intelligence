@@ -5,7 +5,7 @@ from statistics import median, mean
 import numpy as np
 from m314_store import read, atomic, digest, encode
 from e41_online import RULES, PROFILES
-from e41_scene import POLICIES, play
+
 
 
 def ci(x,y=None,primary=False):
@@ -113,6 +113,7 @@ def economics(lives):
 
 
 def vision(d):
+    from e41_scene import POLICIES, play
     out={}
     metrics={}
     for p in POLICIES:
@@ -214,4 +215,3 @@ def report(path,action,index):
                     history_fields=["reason","expected gross jobs","use alternative","drift"],
                     **rule,never_ns=x["rules"]["never"]["total"])
     print(json.dumps(result))
-

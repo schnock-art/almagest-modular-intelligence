@@ -28,3 +28,14 @@ class Online(unittest.TestCase):
     def test_brief_demand(self):
         s=search("information",[((100,1),(100,1),True)],2,.9,1,1)
         self.assertEqual(s["trials"],0)
+
+    def test_cluster_resampling(self):
+        from e41_review import ci
+        self.assertEqual(ci([1,3,4],[2,6,8],primary=True),[.5,.5,.5])
+
+    def test_independent_margins(self):
+        from e41_review import local
+        q=dict(rank=["b","a"],blocks=[dict(base=100,a=20,b=80)]*2)
+        self.assertEqual(local(q)[0],"a")
+        q["blocks"][1]["a"]=120
+        self.assertIsNone(local(q)[0])

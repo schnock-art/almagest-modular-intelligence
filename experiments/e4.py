@@ -112,6 +112,7 @@ def physical(jobs,procs,meter,b):
 
 
 def run(path):
+    path.mkdir(parents=True,exist_ok=True)
     import a11
     start=now()
     coverage,allocations=a11.preflight()

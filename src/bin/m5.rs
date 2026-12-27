@@ -208,7 +208,9 @@ fn lifetime(r: &Request, jobs: &[Job], log: &mut Vec<Value>) -> (Stats, f64) {
         let mut event = if consult { "miss" } else { "bypass" };
         if let Some(i) = pos {
             let e = &mut store[i];
-            result = if p == Policy::Copy {
+            result = if p == Policy::Expiry && t - e.born >= 24 {
+                None
+            } else if p == Policy::Copy {
                 let copy = Entry {
                     dep: e.dep,
                     state: match &e.state {
@@ -223,7 +225,7 @@ fn lifetime(r: &Request, jobs: &[Job], log: &mut Vec<Value>) -> (Stats, f64) {
             } else {
                 e.transfer(j)
             };
-            if result.is_some() && !(p == Policy::Expiry && t - e.born >= 24) {
+            if result.is_some() {
                 e.last = t;
                 e.hits += 1;
                 s.hits += 1;
@@ -261,7 +263,23 @@ fn lifetime(r: &Request, jobs: &[Job], log: &mut Vec<Value>) -> (Stats, f64) {
                 Policy::Frequency => prior >= 1,
                 _ => true,
             };
-            if consult && accept && size <= r.bytes {
+            let ranked = matches!(p, Policy::Adaptive | Policy::Density | Policy::Cost);
+            let can_fit = || {
+                let mut available = r.bytes - bytes;
+                let mut slots = r.cap - store.len();
+                for old in &store {
+                    if score(p, old, t) <= score(p, &e, t) {
+                        available += old.bytes();
+                        slots += 1;
+                    }
+                }
+                available >= size && slots > 0
+            };
+            if consult
+                && accept
+                && size <= r.bytes
+                && (!ranked || (store.len() < r.cap && bytes + size <= r.bytes) || can_fit())
+            {
                 while store.len() >= r.cap || bytes + size > r.bytes {
                     let i = if p == Policy::Random {
                         (rng >> 32) as usize % store.len()

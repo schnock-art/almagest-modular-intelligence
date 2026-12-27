@@ -35,3 +35,21 @@ class Language(unittest.TestCase):
 
     def test_scan(self):
         self.assertEqual(scan("walk after jump twice"),["I_JUMP","I_JUMP","I_WALK"])
+
+    def test_wire(self):
+        from l_interface import respond,strict
+        self.assertRaises(ValueError,strict,'{"op":"count","op":"exist"}')
+        self.assertRaises(ValueError,respond,"Are there all red objects?",self.doc,"execute")
+        self.assertRaises(ValueError,respond,"Count red objects",self.doc,"validate")
+        g=parse("Count red things")
+        self.assertEqual(respond(json.dumps(g),self.doc,"validate")["status"],"valid")
+        self.assertNotIn("answer",respond("Convert 1 m to cm",None,"interpret")["goal"])
+
+    def test_graph(self):
+        from l_graph import graph
+        s=evidence(self.doc)
+        p=[("scene",[],[]),("count",[0],[])]
+        self.assertEqual(graph(p,s,"integer"),"4")
+        for bad in [p+[("unique",[1],[])],p+[("exist",[2],[])],p+[("shell",[1],[])]]:
+            self.assertRaises(ValueError,graph,bad,s,"integer")
+        self.assertRaises(ValueError,graph,p,s,"truth")

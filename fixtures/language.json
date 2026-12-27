@@ -1,0 +1,11 @@
+{
+  "schema": "ami.scene.v1",
+  "observation": "synthetic-1",
+  "frame": "table",
+  "objects": [
+    {"id":"Ada","color":"red","shape":"cube","x":1,"y":1},
+    {"id":"Bo","color":"red","shape":"cylinder","x":2,"y":0},
+    {"id":"Cy","color":"blue","shape":"sphere","x":3,"y":2},
+    {"id":"Di","color":"green","shape":"cube","x":4,"y":3}
+  ]
+}

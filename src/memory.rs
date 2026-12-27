@@ -30,6 +30,12 @@ pub struct Scope {
 #[derive(Clone, Serialize, Deserialize, PartialEq, Eq, Debug)]
 #[serde(rename_all = "snake_case", deny_unknown_fields)]
 pub enum Experience {
+    Association {
+        recipe: crate::transfer::Recipe,
+        shape: [usize; 3],
+        tag: String,
+        accepted: bool,
+    },
     Procedure {
         task: Task,
     },

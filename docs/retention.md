@@ -2,7 +2,13 @@
 
 **Memory should preserve enough of an experience to allow its interpretation to change.** [R2 results](a3-review.md) show that replacing the store can redirect execution. Each association retains a procedure reference, structural signature, descriptive tag, acceptance status, scope, provenance and cost. Source arguments and answers stay outside the store. This supports reranking but cannot reconstruct arbitrary lost context or reassess the original observation without separate evidence. M5 and R3 should compare these receipts against richer evidence and a bounded cache under changed demand.
 
-R1 evaluated, later stages proposed · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)
+R1 through R3 evaluated · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)
+
+## R3 decision
+
+[M5 + R3](m5-review.md) separates validity, utility, value of rechecking and value of retention. A valid scalar entry could evict a valuable factor. Revisiting an inactive alternative could recover missed savings but also incur more probe cost. Keep fixed LRU and fresh execution in subsequent studies. Track which evidence arose through the system's own choices. Check against equal exposure before generalising from a high support count.
+
+Eviction releases a reconstructible working copy. Reacquisition rebuilds it from retained inputs. The study never deletes protected evidence, mutates an originating capability or promotes an online policy. Irreversible deletion and distributed exchange require separate permissions and protocols.
 
 **Question.** When does retaining experience improve future decisions enough to justify writing, retrieving, validating and sometimes forgetting it? Start with explicit typed access and lifecycle rules. Test whether useful associations and retention policies emerge through experience. Keep the existing component stores until a shared interface demonstrates a benefit.
 

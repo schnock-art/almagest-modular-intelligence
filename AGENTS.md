@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## State and forgetting
+
+Read the [M5 registration](docs/m5-protocol.md) and [review](docs/m5-review.md). Use fresh run numbers after a build change. Run the M4 interpreter on `experiments/m5_audit.py N` before `ami m5 review N`. Keep stage clocks separate from primary timings, retain fresh and fixed-cache controls and distinguish simulated support updates from executed checkpoint probes. The M5 DocLayNet validation groups have been consulted. Keep model states private and require explicit compatibility before reuse.
+
 ## External evaluation and retention
 
 Read the [release boundaries](docs/b1-review.md) and [memory contracts](docs/retention.md). Keep raw inputs, group manifests and snapshots local. Do not silently change release pins, score privileged inputs as autonomous interpretation or reuse consulted milestone panels as fresh evidence. Test offline with synthetic controls. Keep evaluation labels and future costs outside online policies. Run the independent R1 accounting check on new local study records. Never enable cross-namespace transfer by default.

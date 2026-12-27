@@ -4,7 +4,13 @@
 
 **Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** [E4](e4-review.md) located 9/10 resolved bottlenecks and abstained on three ambiguous queues. Simple timings tied. Four bounded changes paid at 100 jobs, but changed demand defeated the fifth. [E4.1](e41-review.md) improved service forecasts but did not establish the value of adaptive investigation. Binding second-look budgets compromised quality. Keep simple timing and one-shot trials as A3 controls. Reserve [E4.2](e42-design.md) for a separate hardware comparison and preserve acquisition research after transfer. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
 
-### Research plan after A3 and R2
+### Research plan after M5 and R3
+
+[State transfer and forgetting](m5-review.md) supported validated reuse and a simple preliminary gate. Adaptive replacement failed and demand-aware refresh remains inconclusive. Test A4 + R4 with controlled exposure, provenance and independent evidence. Keep E4.2 separate. Preserve the original cross-model M5 question until a supported pair exists.
+
+[L, language and semantic grounding](language.md) is a proposed parallel branch. Test compact CPU translation to typed requests independently of supplied programs, execution and perception. No language component has been added.
+
+### Earlier plan after A3 and R2
 
 [A3 and R2](a3-review.md) found portable strategy differences within supplied relations. Specialist divergence beyond random histories remains inconclusive. Proceed to M5 and R3 to test the lifetime cost of retaining state when work is expensive enough to repay retrieval.
 
@@ -111,7 +117,8 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 4b | [Benchmark panels](benchmarks.md) + [R1](retention.md) · Evaluated | Can AMI safely remember a rejected trial and recognise when evidence no longer applies? |
 | Separate | [E4.2](e42-design.md) · Design only | Compare hardware-optimised inference at matched quality and evidence access independently of A3. |
 | 5 | [A3 + R2](a3-review.md) · Evaluated | Structural search improved hits. Retrieval lost to compilation. Discovery across unseen semantic families remains open. |
-| 5a | M5 + R3 · State transfer | Which retained state earns its storage cost under changing demand? |
+| 5a | [M5 + R3](m5-review.md) · Evaluated | Reuse expensive factors. Keep cheap direct execution and conventional caches as controls. |
+| Proposed | [L](language.md) · Semantic grounding | Can compact translation preserve meaning and delegate execution to typed modules? |
 | 6 | A4 + R4 · Abstraction formation | Can AMI extract a reusable capability that earns back discovery and validation costs while preserving existing behaviour? |
 | 6a | M6 + R5 · Acquisition and consolidation | Can a new procedure preserve prior capabilities and repay discovery costs? |
 | 6b | R6 · Exchange | Can another instance validate and reuse permitted experience more cheaply than acquiring it independently? |

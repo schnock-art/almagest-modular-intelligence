@@ -2,7 +2,13 @@
 
 **Memory should preserve enough of an experience to allow its interpretation to change.** [R2 results](a3-review.md) show that replacing the store can redirect execution. Each association retains a procedure reference, structural signature, descriptive tag, acceptance status, scope, provenance and cost. Source arguments and answers stay outside the store. This supports reranking but cannot reconstruct arbitrary lost context or reassess the original observation without separate evidence. M5 and R3 should compare these receipts against richer evidence and a bounded cache under changed demand.
 
-R1 through R3 evaluated · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)
+R1 through R4 evaluated · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)
+
+## R4 decision
+
+[R4](a4-review.md) distinguishes a compressed rule, its supporting version space, the original archive and the live index. Keep source references and the right to revoke. A list of survivors supported adding evidence but cannot reconstruct previously eliminated explanations after withdrawal. Rebuild from remaining episodes. Preserve contradictions in the audit history even after a revision succeeds.
+
+Count each declared independent root once. Exclude replays, derived outcomes, predictions and consequences of prior choices from confirmation. Independently measuring an outcome at a selected input is admissible but can bias coverage. Test ties, missing regimes and competing explanations. Keep empirical status distinct from eligibility for execution. No R4 policy is enabled by default.
 
 ## R3 decision
 

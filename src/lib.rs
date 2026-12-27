@@ -1,4 +1,5 @@
 use serde::{Deserialize, Serialize};
+pub mod abstraction;
 pub mod consolidation;
 pub mod experience;
 pub mod m2;
@@ -9,6 +10,7 @@ pub mod m311;
 pub mod m31_data;
 pub mod m31_model;
 pub mod reuse;
+pub mod semantic;
 
 /// Versioned representation identities used for compatibility, independently of display text.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]

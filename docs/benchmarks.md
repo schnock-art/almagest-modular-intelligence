@@ -1,5 +1,7 @@
 # External benchmark plan
 
+[A4](a4-review.md) excluded the 480 previously selected CLEVR image groups and consulted 64 new colour-count source groups and 192 shape-count target groups. Reconstruct the selection from the frozen A4 controller and exclude these 256 groups in future fresh panels. This ordinal annotation task does not measure question interpretation. Keep supplied counts, source labels and target scores separate.
+
 [M5 follow-up](m5-supplement.md) consumed the remaining 64 pinned DocLayNet validation document names after excluding B1 regression and all test groups. The [balanced result](m5-review.md) is a designated point containment test on supplied annotations. Treat all currently pinned DocLayNet groups as consulted. New confirmation requires fresh groups. Keep full-page recognition and naturally distributed questions separate.
 
 The [A3 follow-up](a3-review.md) uses disjoint groups from the prepared B1 caches, seed 98410. Keep unsupported CLEVR questions in the denominator and separate supplied programs from question interpretation. Check label balance before interpreting accuracy. All 97 DocLayNet centre tests were negative. Future panels need both classes, independent groups and an explicit constant baseline.

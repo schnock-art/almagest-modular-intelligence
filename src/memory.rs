@@ -16,6 +16,7 @@ pub enum Space {
     Regression,
     Confirmatory,
     Transfer,
+    Semantic,
 }
 
 #[derive(Clone, Serialize, Deserialize, PartialEq, Eq, Debug)]
@@ -30,6 +31,12 @@ pub struct Scope {
 #[derive(Clone, Serialize, Deserialize, PartialEq, Eq, Debug)]
 #[serde(rename_all = "snake_case", deny_unknown_fields)]
 pub enum Experience {
+    OrdinalSource {
+        validation: bool,
+    },
+    OrdinalRule {
+        rule: crate::abstraction::Rule,
+    },
     Association {
         recipe: crate::transfer::Recipe,
         shape: [usize; 3],
@@ -101,6 +108,12 @@ pub struct Store {
     rows: BTreeMap<String, Entry>,
 }
 impl Record {
+    fn belongs(&self, space: Space) -> bool {
+        matches!(
+            self.data,
+            Experience::OrdinalRule { .. } | Experience::OrdinalSource { .. }
+        ) == (space == Space::Semantic)
+    }
     fn valid(&self) -> bool {
         !self.id.is_empty()
             && !self.source.is_empty()
@@ -111,6 +124,9 @@ impl Record {
             && self.created < self.expires
             && !self.dependencies.contains_key(&self.id)
             && match &self.data {
+                Experience::OrdinalRule { rule } => {
+                    self.dependencies.len() >= 10 && crate::abstraction::catalogue().contains(rule)
+                }
                 Experience::Percept {
                     observation,
                     correlation,
@@ -189,6 +205,9 @@ impl Store {
     }
     pub fn put(&mut self, space: Space, r: Record, previous: Option<u64>) -> Result<u64> {
         self.access(space)?;
+        if !r.belongs(space) {
+            return Err(Status::Incompatible);
+        }
         if !r.valid() {
             return Err(Status::Incompatible);
         }
@@ -295,6 +314,7 @@ impl Store {
         for (id, e) in &s.rows {
             let r = &e.record;
             if id != &r.id
+                || !r.belongs(space)
                 || !r.valid()
                 || !s.links(r)
                 || e.revision == 0

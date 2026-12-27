@@ -1,5 +1,22 @@
 # Architecture and port contracts
 
+## M5 local state boundaries
+
+The [M5 worker](../src/bin/m5.rs) is an opt-in release experiment. Its process owns typed numerical factors with no export or cross-namespace grants. A caller supplies a bounded deterministic coefficient generator key, revision, dimension and RHS seed. The immutable coefficient identity includes observation revision, local frame and unit IDs, implementation, positive-definiteness assumption and tolerance. Only the RHS may vary freely. This identity is sufficient for this closed generator. Arbitrary external matrices would require verified content or an authoritative revision source. No untrusted state deserialization is offered.
+
+Borrowed and copied factors must match the complete dependency and pass a finite componentwise absolute residual check at 1e-9 on the current request. A failed transfer discards the entry and reconstructs locally. A failed fresh check stops the experiment. The generator guarantees strictly diagonally dominant symmetric matrices. There is no continuation after a failed guard. Approximation risk is checked per solve. Previous solution vectors are never fed into later solves. Timing and ownership data live in local receipts. They cannot authorise a transfer.
+
+|Existing state|Permitted reuse and boundary|
+|---|---|
+|A1 values and operation graphs, A2 templates|Reuse immutable representations and plans under their own binding rules. Rebind current observations.|
+|M3 search, scores, solver internals|Keep private unless a module supplies complete invalidation rules. M5 uses nalgebra factors across RHS instances and directed reachability across insertions. Rebuild after deletion.|
+|M3.1 hidden activations|Borrow locally inside a single validated model and input. An in-process byte round trip is a conversion control. No model-to-model or sensor bridge.|
+|M4 perception, calibration and observation state|Keep tied to frame, source, model revision, uncertainty and consent. No M5 camera access or reuse of private snapshots.|
+|E4 profiles, intervention evidence and R1 episodes|Reprice evidence under current demand. Treat performance changes separately from semantic invalidity. R1 dependency revisions invalidate descendants.|
+|A3 procedures and R2 associations|Retain references under Transfer scope. M5 materialises bounded support at checkpoints and executes the existing protected planner.|
+
+M3.5 distinguished simulated savings from elapsed time. A2 measured template savings under stable context. A3 still rebuilt the graph after retrieval. M5 asks whether an intermediate removes expensive work. The [review](m5-review.md) separates measured CPU lifetimes, replayed policy bills and physical windows. The CLI adds only the m5 command family.
+
 ## B1 and R1 trust boundaries
 
 The B1 release CLI delegates to a local registry and stateless scorers. The acquisition layer verifies pinned bytes before decoding and freezes group manifests. Only an explicit prepare request with --download can fetch data. The evaluator owns target labels and GSM8K solutions. CLEVR execution takes objects, relations and an ordered supplied program. No R1 handle crosses this boundary. See [evidence limits](b1-review.md).

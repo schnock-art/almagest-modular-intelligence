@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## M5 state transfer and R3 forgetting
+
+Validated factor reuse saved 67% on stable systems. A simple consultation gate saved 51% on the mixed stream. Adaptive replacement failed its comparison with conventional caches. See the [review and CLI](docs/m5-review.md), [protocol](docs/m5-protocol.md) and [proposed language research](docs/language.md). Use `cargo build --release` and `target/release/ami m5 pilot` with the M4 environment. Execution defaults are unchanged.
+
 ## A3 transfer and R2 associative retrieval
 
 Frozen history changed the selected procedure. Indexed reuse cost about 3.17 times as much as fresh compilation on the shared tasks. Keep current defaults. See the [study and replay commands](docs/a3-review.md) and [protocol](docs/a3-protocol.md). After `cargo build --release`, try `target/release/ami a3 pilot` with the M4 environment.

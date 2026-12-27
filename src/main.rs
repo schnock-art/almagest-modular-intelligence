@@ -480,7 +480,8 @@ fn main() {
         });
     let r1 = args.get(1).is_some_and(|x| x == "r1");
     let e41 = env::args().nth(1).as_deref() == Some("e41");
-    let e4 = a3 || b1 || r1 || e41 || env::args().nth(1).as_deref() == Some("e4");
+    let m5 = env::args().nth(1).as_deref() == Some("m5");
+    let e4 = m5 || a3 || b1 || r1 || e41 || env::args().nth(1).as_deref() == Some("e4");
     if e4
         || env::args().nth(1).as_deref() == Some("a11")
             && env::args().nth(2).as_deref() == Some("experiment")
@@ -491,7 +492,9 @@ fn main() {
                 .into_os_string()
         });
         match process::Command::new(python)
-            .arg(root.join(if a3 {
+            .arg(root.join(if m5 {
+                "experiments/m5.py"
+            } else if a3 {
                 "experiments/a3.py"
             } else if b1 {
                 "experiments/b1.py"

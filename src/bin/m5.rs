@@ -502,4 +502,38 @@ mod tests {
         }
         assert_eq!(v, [15, 14, 12, 8]);
     }
+
+    #[test]
+    fn damaged_diagonal_requires_reconstruction() {
+        let job = Job::new([2, 0, 24, 17]);
+        let State::Factor(factor) = State::build(&job) else {
+            panic!()
+        };
+        let mut damaged = factor.unpack();
+        damaged[(0, 0)] *= 1.01;
+        let e = Entry {
+            dep: job.dep,
+            state: State::Factor(Cholesky::pack_dirty(damaged)),
+            born: 0,
+            last: 0,
+            hits: 0,
+        };
+        assert!(e.transfer(&job).is_none());
+        assert!(job.check(&State::build(&job).solve(&job)));
+    }
+
+    #[test]
+    fn changed_topology_requires_rebuilding_closure() {
+        let mut current = [1, 2, 4, 8];
+        for e in [[0, 1], [1, 2], [2, 3]] {
+            insert(&mut current, e)
+        }
+        let mut rebuilt = [1, 2, 4, 8];
+        for e in [[0, 1], [2, 3]] {
+            insert(&mut rebuilt, e)
+        }
+        assert_eq!(current[0], 15);
+        assert_eq!(rebuilt[0], 3);
+        assert_eq!(rebuilt[1], 2);
+    }
 }

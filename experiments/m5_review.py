@@ -82,7 +82,19 @@ def summary(blocks,extra,histories):
                     *[mean(x[k] for x in points) for k in ("solve","ns","explored","forgotten","bytes")],
                     *[mean(x["choices"][k]/x["t"] for x in points) for k in range(4)]])
     trajectory={k:np.reshape(v,(len(histories),4,-1)).mean(axis=0).tolist() for k,v in trajectories.items()}
+    avoided=[]
+    for b in blocks:
+        prior={}
+        value=0
+        for x in b["traces"]["stable"]:
+            key=x["dependency"]["key"]
+            if x["event"]=="hit":
+                value+=prior[key]
+            else:
+                prior[key]=x["ns"][3]
+        avoided.append(value)
     return dict(primary=primary,cells=results,phases=phases,metadata_bytes=blocks[0]["memory"],
+        stable_prior_build_projection_ns=mean(avoided),
         refresh={p:{k:float(x.mean()) for k,x in costs.items()} for p,costs in refresh.items()},
         regimes=regimes,a3={p:median(b["a3"][p] for b in blocks) for p in blocks[0]["a3"]},
         physical=energy,graphs=graphs,latent=latent,trajectory=trajectory)
@@ -103,11 +115,32 @@ def report(path,args):
         print(json.dumps(blocks[args.block]["cells"][args.kind],indent=2))
     elif args.action=="history":
         row=histories[args.block][args.index]
+        if row["env"]!=args.kind:
+            raise SystemExit("Choose the matching environment for this history index (see docs/m5-review.md)")
         for x in row["points"]:
             x["support"]=Counter(k for _,k in x.pop("members"))
         print(json.dumps(row,indent=2))
     else:
-        x=blocks[args.block]["traces"][args.kind][args.index]
+        b=blocks[args.block]
+        rows=b["traces"][args.kind]
+        x=dict(rows[args.index])
         x.pop("result")
+        policy={"stable":"lru","mixed":"threshold","drift":"adaptive"}[args.kind]
+        d=x["dependency"]
+        x["policy"]=policy
+        x["representation"]="scalar" if d["n"]==1 else "lower Cholesky factor"
+        x["reason"]={
+            "hit":"dependency matched and residual passed",
+            "invalidate":"revision mismatch or failed residual, rebuild",
+            "bypass":"below dimension gate" if d["n"]==1 else "small, not recent, outside periodic sample",
+            "miss":"no resident entry"
+        }[x["event"]]
+        if x["evicted"]:
+            x["eviction_rule"]="minimum age-discounted dimension times capped support"
+        if x["event"] in ("invalidate","miss") and not x["admitted"]:
+            x["retention"]="insufficient space among entries ranked at or below candidate"
+        builds=[z["ns"][3] for z in rows[:args.index] if z["dependency"]==d and z["event"]!="hit"]
+        x["retrospective_prior_build_ns"]=median(builds) if builds else None
+        x["observed_lifetime_saving_ns"]=median(b["cells"][args.kind]["never"]["times"])-median(b["cells"][args.kind][policy]["times"])
         x["phases"]=["route","lookup","transfer and check","build","solve and check","maintenance"]
         print(json.dumps(x,indent=2))

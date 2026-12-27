@@ -2,7 +2,13 @@
 
 **Memory should preserve enough of an experience to allow its interpretation to change.** [R2 results](a3-review.md) show that replacing the store can redirect execution. Each association retains a procedure reference, structural signature, descriptive tag, acceptance status, scope, provenance and cost. Source arguments and answers stay outside the store. This supports reranking but cannot reconstruct arbitrary lost context or reassess the original observation without separate evidence. M5 and R3 should compare these receipts against richer evidence and a bounded cache under changed demand.
 
-R1 through R4 evaluated · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)
+R1 through R4.1 evaluated · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)
+
+## R4.1 decision
+
+[Epistemic independence](a41-review.md) distinguishes provenance, domain coverage and unresolved alternatives. Repeated or derived information cannot certify its own premise. Shared signal patterns justify a warning. Independent quantised observations can be identical. Unavailable provenance can prevent support, while falsely unique roots can produce false support.
+
+Retain contradictory observations with their scope and source. Under a shift, prioritising distinct contradictions helped. A single corruption made contradiction-only retention unreliable. Compact masks preserved every clean rank but lost the ability to adjudicate conflicting labels. Preserve original evidence outside the payload budget. A change in scope needs an explicit decision and validation. Restore only in the earlier scope. Record changes and superseded evidence even if a new rule fits.
 
 ## R4 decision
 

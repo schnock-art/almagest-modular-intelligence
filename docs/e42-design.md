@@ -11,6 +11,12 @@ Inventory actual adapters, dedicated and shared memory, available VRAM under loa
 
 ## Matched evaluation
 
+### Proposed text-only baseline for L1 and L2
+
+In both CPU-only and hardware-optimised conditions, give each system the same structured scene serialised as text and the original natural-language question. Withhold images, reference programs, answers and evaluation traces. Freeze the scene schema, object order controls, prompt, answer format, token bounds and refusal criteria before testing. Score exact answers, unsupported questions, invalid outputs, group-level coverage, latency, memory and energy including serialisation and parsing. Record direct answer and typed-program generation separately where supported. Charge downstream validation and execution. A system without a translator may abstain. A supplied-program control measures execution separately.
+
+Use fresh groups after all previous campaigns, with template and paraphrase splits where available. Keep those groups separate from subsequent L training and reserve independent replication groups before viewing answers. Test ties, negation and relation direction. Later compare against L1 and L2 at matched scene access. L3 introduces perceptual uncertainty separately. Design only.
+
 Freeze synthetic instrument families, unseen values, ambiguous inputs, correlated repeats, confidence faults and transitions by group. Separate exact transcription from interval decisions and protected provenance. Give both sides identical images and constraints, score against independent labels and charge any parser, adapter, validator and retry. No ground truth in prompts. Refusal is an outcome. Report accuracy, false confident claims, coverage and cost per correct decision. Require matched error and coverage margins with clustered intervals before claiming efficiency superiority.
 
 Tune backend, thread count, context, GPU placement, quantisation, resolution, crop strategy, output format, prompt length and batching on development only. Verify quantised variants retain the same quality contract. Record image dimensions, visual token count where exposed, text input and generated tokens, encoder, prefill, decode, copies, transport, startup, queue time and total latency. Keep unavailable stages unknown. Measure cold loads separately from warm persistent sessions. Randomise paired blocks, vary demand and batch size, monitor thermal drift, include sustained and intermittent sessions and report p50/p95, throughput and break-even.

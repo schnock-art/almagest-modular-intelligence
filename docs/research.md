@@ -4,7 +4,11 @@
 
 **Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** [E4](e4-review.md) located 9/10 resolved bottlenecks and abstained on three ambiguous queues. Simple timings tied. Four bounded changes paid at 100 jobs, but changed demand defeated the fifth. [E4.1](e41-review.md) improved service forecasts but did not establish the value of adaptive investigation. Binding second-look budgets compromised quality. Keep simple timing and one-shot trials as A3 controls. Reserve [E4.2](e42-design.md) for a separate hardware comparison and preserve acquisition research after transfer. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
 
-### Research plan after A4 and R4
+### Research plan after A4.1 and R4.1
+
+[A4.1 and R4.1](a41-review.md) found fewer acquisitions with disagreement search and stronger recovery from distinct counterexamples in clean streams. Corruption and repeated identical goals changed the recommendation. The sequence below is provisional. Reassess each transition against measured coverage, error, resource cost and evidence quality.
+
+### Earlier plan after A4 and R4
 
 [A4 + R4](a4-review.md) demonstrated bounded ordinal program discovery. Empirically validated rules failed on omitted boundaries. The stricter release test avoided errors while losing correct coverage to ranked episodes. The richer record did not materially improve on a minimal compiled rule. Test unfamiliar operators, changed provenance and independent task authorship before promotion. Keep M6 + R5 responsible for subsequent acquisition and integration, R6 for exchange and A5 + E5 for scaling. E4.2 and L remain separate.
 
@@ -119,14 +123,17 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 4 | [E4 results](e4-review.md) · CPU benchmarks | At matched quality and coverage, which compositions justify their costs on ordinary hardware? Use these measurements as a baseline for transfer experiments. |
 | 4a | [E4.1](e41-review.md) · Evaluated | Adaptive forecasts improved. Paid investigation remains inconclusive. Binding second-look budgets failed quality gates. |
 | 4b | [Benchmark panels](benchmarks.md) + [R1](retention.md) · Evaluated | Can AMI safely remember a rejected trial and recognise when evidence no longer applies? |
-| Separate | [E4.2](e42-design.md) · Design only | Compare hardware-optimised inference at matched quality and evidence access independently of A3. |
 | 5 | [A3 + R2](a3-review.md) · Evaluated | Structural search improved hits. Retrieval lost to compilation. Discovery across unseen semantic families remains open. |
 | 5a | [M5 + R3](m5-review.md) · Evaluated | Reuse expensive factors. Keep cheap direct execution and conventional caches as controls. |
-| Proposed | [L](language.md) · Semantic grounding | Can compact translation preserve meaning and delegate execution to typed modules? |
 | 6 | [A4 + R4](a4-review.md) · Bounded study evaluated | A rule can be inferred within a supplied grammar. Open-ended invention, hierarchy and economic benefit over compilation remain unestablished. |
-| 6a | M6 + R5 · Acquisition and consolidation | Can a new procedure preserve prior capabilities and repay discovery costs? |
-| 6b | R6 · Exchange | Can another instance validate and reuse permitted experience more cheaply than acquiring it independently? |
-| 7 | A5 + E5 · Scaling | As verified coverage grows, how do acquisition cost, recurring cost and total resource use change? Test linear and sublinear growth against simpler baselines. |
+| 6a | [A4.1 + R4.1](a41-review.md) · Evaluated | Distinguish evidence quality, representability and economical investigation. |
+| Next 1 | [E4.2](e42-design.md) · Proposed | CPU-only and hardware-optimised comparisons, including a structured-scene text-only baseline. |
+| Next 2 | [L1 + L2](language.md) | Language contracts and compact translation into typed requests. |
+| Next 3 | L3 | Ground language in perception and test changes of reference. |
+| Next 4 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
+| Next 5 | L4 | Evaluate language reuse and abstraction with changing context. |
+| Next 6 | R6 | Validate distributed memory and capability exchange. |
+| Next 7 | A5 + E5 | Test ecological scaling of verified coverage, acquisition and recurring costs. |
 
 Use A1 and A2 as reference paths. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.
 

@@ -1,5 +1,13 @@
 # Architecture and port contracts
 
+## A4.1 and R4.1 investigation interface
+
+The [study](a41-review.md) uses the A4 worker to execute every canonical ordered triple through A1 before replay. Integer masks represent truth tables for this finite grammar. A version space contains every rule consistent with the admitted labels. A repeated rank with conflicting outcomes signals an inconsistent projection. An empty set without such a clash establishes incompatibility within the tested grammar. Neither diagnoses missing context, noise or a particular operator. Unavailable observations, budget limits and insufficient verification remain visible.
+
+The [selector](../experiments/a41_core.py) sees surviving candidates, available probes, prior inputs, optional goal and calibration prices. The evaluator reveals the outcome only after selection. A known origin and a diverse sample answer different questions. Signed feature cuts constrain use of a prior answer based on observed agreement. They cannot override units, frames, permission boundaries or mandatory validation. Extrapolation beyond training ranges assumes continuing monotonicity.
+
+R4.1 adds local revision receipts referencing earlier digests and observation archives. R4 scoped indices still require protected validation. Parent candidates are recomputed after removing a child. A controller-level Boolean join has no registry or deployment authority. Only the opt-in a41 CLI invokes this investigation. No changes to A3 dispatch, default retention or A1 contracts.
+
 ## A4 and R4 local semantic records
 
 [A4](a4-review.md) extends M3 bounded discovery with a small comparison grammar. M3 consolidation motivates retaining alternatives. A1 and A1.1 supply rational order and three-valued logic. A2 keeps binding distinct from the plan. A3 demonstrated that a procedure can be selected without eliminating work. M5 motivates both a compiled baseline and tests of self-selected evidence. E4 and E4.1 motivate charging trials and retaining a direct path.

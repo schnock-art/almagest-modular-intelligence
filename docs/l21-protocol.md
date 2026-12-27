@@ -1,5 +1,7 @@
 # L2.1 run 1 | Confirmatory registration
 
+Run 2 mechanical amendment before score inspection. Run 1 stopped on missing material in a predicted filter on a synthetic input. Refuse unavailable filter and query fields before B1, retaining the failure in the denominator. Regenerate exactly the same panel and refit under the same seeds in a separate directory. Keep run 1 excluded and check panel equality separately.
+
 Freeze sources and rank rules before opening fresh questions. L2 did not persist fitted optional classifiers. Reconstruct from the original recipe once, require all three 64-prediction vectors byte-equivalent after canonical serialization, then freeze arrays for new inference. Preserve the historical closed seed 17, lexical comparator and E4.2 records. No training or memory transfer from evaluation data. Pilot uses generated phrases only. Seal panel checksum before confirmatory fitting. No human panel available. All new paraphrases here are synthetic.
 
 ## Independent units

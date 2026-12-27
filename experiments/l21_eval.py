@@ -70,6 +70,11 @@ def one(c,translate,diagnose=False):
         chain,conf=translate(c["q"])
         mid=now()
         pred=compile_chain(chain)
+        required={k for attrs in chain[1] for k in attrs}
+        if chain[0] not in ("count","exist"):
+            required.add(chain[0])
+        if any(not required.issubset(o) for o in c["s"]["objects"]):
+            raise ValueError("missing_evidence")
         y=graph(pred,c["s"],chain_sort(chain))
         reason="issued"
     except ValueError as e:

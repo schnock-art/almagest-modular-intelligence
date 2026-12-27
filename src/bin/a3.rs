@@ -30,6 +30,11 @@ fn main() {
                 let ns = start.elapsed().as_nanos();
                 json!({"answers":answers,"ns":ns,"stats":bank.stats()})
             }
+            "limit" => {
+                let (bytes, ns) = serde_json::from_value(data).unwrap();
+                bank = bank.limited(bytes, ns);
+                json!(bank.stats())
+            }
             "save" => {
                 let data_key = data.as_u64().unwrap();
                 let start = Instant::now();

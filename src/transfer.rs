@@ -441,6 +441,23 @@ impl Bank {
         }
         Ok(Self { store, index })
     }
+    /// Source-only ablation, greedily admit a key-ordered prefix up to a common ceiling.
+    pub fn limited(&self, bytes: usize, ns: u64) -> Self {
+        let mut bank = Self::new();
+        let mut spent = 0u64;
+        for id in self.store.ids(NS).unwrap() {
+            let r = &self.store.inspect(NS, id).unwrap().record;
+            if bank.stats()[1] + r.size() > bytes || spent.saturating_add(r.cost_ns) > ns {
+                break;
+            }
+            if let Experience::Association { shape, .. } = r.data {
+                bank.store.put(NS, r.clone(), None).unwrap();
+                bank.index.entry(shape).or_default().push(id.to_string());
+                spent += r.cost_ns;
+            }
+        }
+        bank
+    }
     pub fn discover(&self, c: &Clause, how: Method) -> Res<Vec<Candidate>> {
         if matches!(how, Method::Compiler | Method::Authored | Method::Economy) {
             return Ok(vec![]);

@@ -1,5 +1,7 @@
 # External benchmark plan
 
+[L1](l1-review.md) and [L2](l2-review.md) retire **1,839 CLEVR images cumulatively**. Remove the 1,136 earlier groups first. Sort remaining keys by SHA256 of compact JSON ["L12", key]. Retire the first 417 plus the next 286 inspected for the optional attribute replication, including skipped questions and images. For SCAN add-jump retire the first 128 L12-ranked test commands after excluding training and B1 milestone. See [the sampler](../experiments/l_data.py) and [replication](../experiments/l_open.py). Preserve official splits, separate repeated question families, and exclude the procedural training and control forms from new paraphrase claims.
+
 [E4.2 run 2](e42-review.md) retired the next 80 CLEVR validation images after 1,056 prior exclusions. Sort remaining keys by digest of compact JSON ["e42", key]. Retire the first 16 normalized GSM8K test groups in that order after excluding training and B1 milestone groups. Reconstruct using [the sampler](../experiments/e42_data.py). Secondary questions and controls are part of those exclusions. No unseen-template guarantee.
 
 [A4.1](a41-review.md) excluded 736 prior CLEVR groups and consulted the next 320 groups by digest of ["a41", image key]. Exclude the whole set, including unused pool members, from future fresh evaluation. Reconstruct from [the frozen adapter](../experiments/a41_extra.py). Shape counts and a manually sought equality are privileged. Keep the E4.2 natural-question arm separate from this comparison.

@@ -1,5 +1,16 @@
 # Almagest Modular Intelligence
 
+## L1 and L2 | Ask Almagest
+
+With the [M4 environment](docs/m4.md), try a local question against supplied evidence.
+
+```powershell
+cargo build --release
+target/release/ami ask "How many red objects are left of the sphere?" --scene fixtures/language.json
+```
+
+The answer is 2. The trace shows the interpretation, source digest, object bindings and B1 execution. See [L1 examples](docs/l1-review.md) and [L2 research](docs/l2-review.md). Compact optional fields and an expanded lexical parser tied on a narrow transfer panel. Both remain experimental.
+
 ## E4.2 | Local inference and delegation
 
 GPU Gemma transcribed six paired displays about 26 times faster than the corrected CPU configuration. Exact interval execution helped on displays. Generated scene programs usually failed semantic validation. See the [review and commands](docs/e42-review.md), [protocol](docs/e42-protocol.md) and [measurement record](docs/e42-results.json). With the M4 environment and a release build, try `target/release/ami e42 hardware` for the recorded inventory. Local model inference is opt-in.

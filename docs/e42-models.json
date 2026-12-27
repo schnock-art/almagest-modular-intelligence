@@ -1,0 +1,156 @@
+{
+  "version": {
+    "version": "0.40.15"
+  },
+  "models": {
+    "qwen2.5-coder:0.5b": {
+      "digest": "4ff64a7f502a08b7616edb8ca0a79eb1853fc363d842b7df4b46915d11a3fb09",
+      "bytes": 397821516,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "494.03M",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 896,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools",
+        "insert"
+      ],
+      "parameters": 494032768,
+      "context": 32768,
+      "licence": "Apache License"
+    },
+    "longwayxu/xiaomi-ocr-0:bf16": {
+      "digest": "e66e0eaee51ab17ba40a642ccf8f731bfa181a7c647de05020d6a67c26b21e52",
+      "bytes": 1765009575,
+      "details": {
+        "parent_model": "xiaomi-ocr-0-bf16.gguf",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "772.85M",
+        "quantization_level": "BF16",
+        "context_length": 262144,
+        "embedding_length": 1024,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "tools",
+        "thinking",
+        "completion",
+        "vision"
+      ],
+      "parameters": 772845888,
+      "context": 262144,
+      "licence": null
+    },
+    "qwen2.5-coder:latest": {
+      "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+      "bytes": 4683087561,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 3584,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools",
+        "insert"
+      ],
+      "parameters": 7615616512,
+      "context": 32768,
+      "licence": "Apache License"
+    },
+    "nemotron-3-nano:30b": {
+      "digest": "b725f11174073334edd0c2ff396b8d4e66d7dab22a5a63717ccad5a08a270cf1",
+      "bytes": 24271934866,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nemotron_h_moe",
+        "families": [
+          "nemotron_h_moe"
+        ],
+        "parameter_size": "31.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 1048576,
+        "embedding_length": 2688,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking"
+      ],
+      "parameters": 31577940288,
+      "context": 1048576,
+      "licence": "NVIDIA Open Model License Agreement"
+    },
+    "gemma3:4b": {
+      "digest": "a2af6cc3eb7fa8be8504abaf9b04e88f17a119ec3f04a3addf55f92841195f5a",
+      "bytes": 3338801804,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "gemma3",
+        "families": [
+          "gemma3"
+        ],
+        "parameter_size": "4.3B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "vision"
+      ],
+      "parameters": 4299915632,
+      "context": 131072,
+      "licence": "Gemma Terms of Use "
+    },
+    "llama3.1:8b": {
+      "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "bytes": 4920753328,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "8.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 4096,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ],
+      "parameters": 8030261312,
+      "context": 131072,
+      "licence": "LLAMA 3.1 COMMUNITY LICENSE AGREEMENT"
+    }
+  }
+}

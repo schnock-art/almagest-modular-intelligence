@@ -1,6 +1,8 @@
 # External benchmark plan
 
-[A4.1](a41-review.md) excluded 736 prior CLEVR groups and consulted the next 320 groups by digest of ["a41", image key]. Exclude the whole set, including unused pool members, from future fresh evaluation. Reconstruct from [the frozen adapter](../experiments/a41_extra.py). Shape counts and a manually sought equality are privileged. Keep the proposed E4.2 natural-question arm separate from this comparison.
+[E4.2 run 2](e42-review.md) retired the next 80 CLEVR validation images after 1,056 prior exclusions. Sort remaining keys by digest of compact JSON ["e42", key]. Retire the first 16 normalized GSM8K test groups in that order after excluding training and B1 milestone groups. Reconstruct using [the sampler](../experiments/e42_data.py). Secondary questions and controls are part of those exclusions. No unseen-template guarantee.
+
+[A4.1](a41-review.md) excluded 736 prior CLEVR groups and consulted the next 320 groups by digest of ["a41", image key]. Exclude the whole set, including unused pool members, from future fresh evaluation. Reconstruct from [the frozen adapter](../experiments/a41_extra.py). Shape counts and a manually sought equality are privileged. Keep the E4.2 natural-question arm separate from this comparison.
 
 [A4](a4-review.md) excluded the 480 previously selected CLEVR image groups and consulted 64 new colour-count source groups and 192 shape-count target groups. Reconstruct the selection from the frozen A4 controller and exclude these 256 groups in future fresh panels. This ordinal annotation task does not measure question interpretation. Keep supplied counts, source labels and target scores separate.
 

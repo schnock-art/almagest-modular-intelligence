@@ -1,4 +1,6 @@
-# Proposed E4.2 | Matched local inference
+# E4.2 | Original design for matched local inference
+
+The [registered study](e42-protocol.md) and [completed review](e42-review.md) supersede this proposal. The original wishlist below includes measurements that remained unavailable.
 
 Design only. No campaign or model loading in E4.1. Register exact model digests, backend versions, operating points, budgets, sampling and decision thresholds after a disjoint engineering pilot. E4's two completed CPU pairs are feasibility evidence. Do not use them as a representative model baseline.
 

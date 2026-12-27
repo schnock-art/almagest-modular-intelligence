@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## E4.2 experimental interface
+
+The [local study](e42-review.md) adds an explicit e42 command. The controller uses the M4 Python environment, private loopback inference, E1 package readings, NVML and atomic local records. A model can supply data only. Strict JSON fields, operation and token bounds, typed stack checks and unique references precede B1 scene execution. Decimal arithmetic uses bounded rational parsing. Neither interface grants tools, shell access, target selection or trusted evidence status. Type safety leaves semantic intent unresolved.
+
+A separate release worker accepts two ordered text readings and applies A1 interval and three-valued predicates. It makes no M4 identity or A2 receipt. Native controls retain M4 and A2 contracts. Precomputed labels and supplied programs belong to evaluation. Existing planners, scheduling, memory and defaults are unchanged.
+
 ## A4.1 and R4.1 investigation interface
 
 The [study](a41-review.md) uses the A4 worker to execute every canonical ordered triple through A1 before replay. Integer masks represent truth tables for this finite grammar. A version space contains every rule consistent with the admitted labels. A repeated rank with conflicting outcomes signals an inconsistent projection. An empty set without such a clash establishes incompatibility within the tested grammar. Neither diagnoses missing context, noise or a particular operator. Unavailable observations, budget limits and insufficient verification remain visible.

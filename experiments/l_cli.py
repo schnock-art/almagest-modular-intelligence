@@ -3,7 +3,13 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command=="l21":
+    if command=="ask" and "--image" in args:
+        from l3_ground import main
+        main(args)
+    elif command in ("l22","l3"):
+        from l23 import main
+        main(command,args)
+    elif command=="l21":
         from l21 import main
         main(args)
     elif command=="language" and args[:1] in (["compare"],["trace"]):

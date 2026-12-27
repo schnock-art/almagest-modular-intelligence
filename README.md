@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## A4 abstraction and R4 semantic memory
+
+AMI discovered ordinal rules from examples and released 174 of 192 tasks without a wrong released answer. Ranked episodic retrieval answered more queries correctly overall. See the [review, limitations and commands](docs/a4-review.md) and [registration](docs/a4-protocol.md). Build with `cargo build --release` and try `target/release/ami a4 pilot` with the M4 environment. The study is opt-in.
+
 ## M5 state transfer and R3 forgetting
 
 Validated factor reuse saved 67% on stable systems. A simple consultation gate saved 51% on the mixed stream. Adaptive replacement failed its comparison with conventional caches. See the [review and CLI](docs/m5-review.md), [protocol](docs/m5-protocol.md) and [proposed language research](docs/language.md). Use `cargo build --release` and `target/release/ami m5 pilot` with the M4 environment. Execution defaults are unchanged.

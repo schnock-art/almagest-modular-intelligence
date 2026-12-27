@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## A4 and R4
+
+Read the [protocol](docs/a4-protocol.md) and [review](docs/a4-review.md). Keep source outcomes, independent validation and unseen targets separate. Preserve root identity across replay and derivation. A validation label used for revision becomes training evidence. Use new checks before reuse. Empirical agreement alone cannot authorise a semantic index. Verify new runs with the M4 interpreter running `experiments/a4_audit.py N`, then `ami a4 review N` and the separate `experiments/a4_ledger.py N`. Do not reuse A4 CLEVR groups as fresh evidence.
+
 ## State and forgetting
 
 Read the [M5 registration](docs/m5-protocol.md) and [review](docs/m5-review.md). Use fresh run numbers after a build change. Run the M4 interpreter on `experiments/m5_audit.py N` before `ami m5 review N`. Keep stage clocks separate from primary timings, retain fresh and fixed-cache controls and distinguish simulated support updates from executed checkpoint probes. The M5 DocLayNet validation groups have been consulted. Keep model states private and require explicit compatibility before reuse.

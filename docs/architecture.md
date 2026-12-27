@@ -1,5 +1,17 @@
 # Architecture and port contracts
 
+## A4 and R4 local semantic records
+
+[A4](a4-review.md) extends M3 bounded discovery with a small comparison grammar. M3 consolidation motivates retaining alternatives. A1 and A1.1 supply rational order and three-valued logic. A2 keeps binding distinct from the plan. A3 demonstrated that a procedure can be selected without eliminating work. M5 motivates both a compiled baseline and tests of self-selected evidence. E4 and E4.1 motivate charging trials and retaining a direct path.
+
+An Input declares an observation, three integer positions, permutation, units, frames, revision and ordinal scope. Slots are supplied correspondences. Check the frame, units, declared scope, permutation, revision, integer products and bounds. The search never sees domain labels. A Rule consists of one or two directed comparisons and optionally a Boolean join. A1 executes typed rational inputs with explicit argument indices and checks observation identity. Only Boolean results are supported. The mathematical catalogue and A2 binding policy are unchanged.
+
+An Episode names its root, origin, split, input and observed outcome. A fitting Record links training IDs, checks, excluded IDs, roots, failed checks and alternative catalogue indices. A test probe maximises the smaller side of a prediction split. IDs are local to a task and a frozen catalogue revision. Survivor count measures unresolved alternatives within that grammar. It is not a calibrated probability.
+
+Study commands delegate to a local Python controller. The Rust worker can evaluate untrusted hypotheses in isolation for falsification. A worker prediction confers no permission to persist or dispatch. The separate R4 Index runs its own provenance-aware fit and requires validation and uniqueness. Each private R1 Semantic store has one task scope and one generation. Source references address an external immutable archive. One rule depends on exact source revisions. Removal revokes the rule through R1. Rebuild a new generation after revision. The index has no snapshot import or distributed access. The caller must establish task identity and evidence provenance. The type system cannot detect a dishonest root or an incorrectly declared physical meaning.
+
+Candidate enumeration is quadratic in the number of atoms before finite-table deduplication. Fitting is bounded by 512 episodes, 116 classes and 27 probe assignments. This internal research representation applies only to ordinal channels. Graph topology, sensor meaning, text interpretation and capability installation remain separate.
+
 ## M5 local state boundaries
 
 The [M5 worker](../src/bin/m5.rs) is an opt-in release experiment. Its process owns typed numerical factors with no export or cross-namespace grants. A caller supplies a bounded deterministic coefficient generator key, revision, dimension and RHS seed. The immutable coefficient identity includes observation revision, local frame and unit IDs, implementation, positive-definiteness assumption and tolerance. Only the RHS may vary freely. This identity is sufficient for this closed generator. Arbitrary external matrices would require verified content or an authoritative revision source. No untrusted state deserialization is offered.

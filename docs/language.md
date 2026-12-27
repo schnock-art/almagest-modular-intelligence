@@ -1,5 +1,7 @@
 # L | Language and semantic grounding
 
+The [current roadmap](research.md) places L1 and L2 after the proposed [E4.2 text-only baseline](e42-design.md), L3 before M6 + R5 and L4 after consolidation. Keep every consulted B1, A3, A4, A4.1 and E4.2 group outside future fresh claims. Preserve direct nonlinguistic paths.
+
 **Proposed only.** [A3](a3-review.md) answered 1,920/1,920 CLEVR questions with supplied programs and 2/1,920 from unfamiliar text with supplied scenes. The gap includes restrictive grammar, vocabulary, grounding and decomposition. It does not isolate model size or failure of mathematical execution.
 
 Can a compact CPU module turn a question into typed references, predicates, quantities, units, relations and composition requests? Keep the original text spans, ambiguity, provenance and permissible observation scope. Delegate mathematical and logical execution to AMI. Refuse unsupported or ambiguous requests. Preserve direct nonlinguistic paths.

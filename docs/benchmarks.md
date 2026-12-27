@@ -1,5 +1,7 @@
 # External benchmark plan
 
+[A4.1](a41-review.md) excluded 736 prior CLEVR groups and consulted the next 320 groups by digest of ["a41", image key]. Exclude the whole set, including unused pool members, from future fresh evaluation. Reconstruct from [the frozen adapter](../experiments/a41_extra.py). Shape counts and a manually sought equality are privileged. Keep the proposed E4.2 natural-question arm separate from this comparison.
+
 [A4](a4-review.md) excluded the 480 previously selected CLEVR image groups and consulted 64 new colour-count source groups and 192 shape-count target groups. Reconstruct the selection from the frozen A4 controller and exclude these 256 groups in future fresh panels. This ordinal annotation task does not measure question interpretation. Keep supplied counts, source labels and target scores separate.
 
 [M5 follow-up](m5-supplement.md) consumed the remaining 64 pinned DocLayNet validation document names after excluding B1 regression and all test groups. The [balanced result](m5-review.md) is a designated point containment test on supplied annotations. Treat all currently pinned DocLayNet groups as consulted. New confirmation requires fresh groups. Keep full-page recognition and naturally distributed questions separate.

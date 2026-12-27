@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## A4.1 and R4.1
+
+Read the [registration](docs/a41-protocol.md) and [review](docs/a41-review.md). Preserve common stopping rules and distinguish a first guess, uniqueness after pruning, complete identification and goal agreement. Never pass hidden origin, target or evaluation labels to query selection. Run the M4 interpreter on `experiments/a41_audit.py N` before `ami a41 review N`. Keep the revision and sensitivity controls separate. Retire all 320 A4.1 CLEVR groups. E4.2 and L remain proposals.
+
 ## A4 and R4
 
 Read the [protocol](docs/a4-protocol.md) and [review](docs/a4-review.md). Keep source outcomes, independent validation and unseen targets separate. Preserve root identity across replay and derivation. A validation label used for revision becomes training evidence. Use new checks before reuse. Empirical agreement alone cannot authorise a semantic index. Verify new runs with the M4 interpreter running `experiments/a4_audit.py N`, then `ami a4 review N` and the separate `experiments/a4_ledger.py N`. Do not reuse A4 CLEVR groups as fresh evidence.

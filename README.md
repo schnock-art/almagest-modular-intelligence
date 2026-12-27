@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## A4.1 and R4.1 | Evidence and applicability
+
+Disagreement saved observations under a shared stopping rule. Cheap queries favoured simpler schedules. Missing variables can remain invisible even with complete ordinal coverage. See the [review and CLI](docs/a41-review.md) and [registration](docs/a41-protocol.md). Build with `cargo build --release` and try `target/release/ami a41 pilot` using the M4 environment.
+
 ## A4 abstraction and R4 semantic memory
 
 AMI discovered ordinal rules from examples and released 174 of 192 tasks without a wrong released answer. Ranked episodic retrieval answered more queries correctly overall. See the [review, limitations and commands](docs/a4-review.md) and [registration](docs/a4-protocol.md). Build with `cargo build --release` and try `target/release/ami a4 pilot` with the M4 environment. The study is opt-in.

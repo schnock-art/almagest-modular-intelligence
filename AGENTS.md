@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## L2.1
+
+Read the [registration](docs/l21-protocol.md), [review](docs/l21-review.md) and [commands](docs/l21.md). Preserve run 2 and the failed run 1. Retire 3,887 cumulative CLEVR images. Keep submissions, labels, weights and traces private. Verify with the M4 interpreter running experiments/l21_audit.py 2. Keep canonical fidelity distinct from answer matches and compare incorrect acceptances as well as coverage. Never route ask through an experimental translator by default.
+
 ## Language
 
 Read [L1](docs/l1-review.md), [L2](docs/l2-review.md) and the separate [optional attribute protocol](docs/l-open-protocol.md). Keep CLI guards separate from frozen experiments. Preserve source scope, unknowns, alternatives and refusal. Never use the external reference program for translation or select an answer using an evaluation label. Retire all inspected groups per [benchmarks](docs/benchmarks.md). Use new panels and registrations for new claims. Keep training local in its own environment. Verify with the M4 interpreter on experiments/l_audit.py 1 and experiments/l_verify.py after the corresponding reviews. Keep raw evidence, models and prompts under target.

@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## L2.1 experimental language comparison
+
+[The study](l21-review.md) preserves the L1 execution boundary. Optional heads and deterministic routes propose field dictionaries and a chain of up to three typed links. A compiler builds backward B1 references. The graph evaluator checks sorts, scope and uniqueness. Missing evidence refuses before evaluation. The comparison controller stores private checkpoints per model and arm, with separate scoring and an independent replay. Interpretation confidence does not bind evidence. The experimental clarification token binds both observation and alternatives. Neither a plausible goal nor agreement on a current answer authorizes later reuse.
+
+Use [the blind interface](l21.md) for independently supplied data. Keep reference labels outside inference. The study does not add production routes, learned memory, remote calls or camera access.
+
 ## Language input and typed goals
 
 [Language v1](l1-review.md) adds opt-in ask and language commands beside the existing nonlinguistic routes. They accept an explicit scene path relative to the caller. The deterministic parser produces a declarative goal. Validation binds a single supplied observation with a frame and digest. A compiler maps attributes, ordered spatial edges and the expected answer sort to B1 steps. Ambiguity returns scoped alternatives and a clarification request. A separate display-text adapter invokes only the checked E4.2 A1 worker. No inferred evidence crosses into M4, A2 or retained memory.

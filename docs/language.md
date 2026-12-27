@@ -1,5 +1,7 @@
 # L | Language and semantic grounding
 
+**[L2.1 evaluated](l21-review.md).** Controlled single-link accuracy did not extend to broad questions. Test explicit scope, joins and missing evidence before increasing feature capacity again. Limit L3 to a grounding diagnostic with matched symbolic and perceptual evidence, an independent panel and a gate on wrong acceptance. Preserve the original L2 historical rationale below.
+
 The [current roadmap](research.md) places L1 and L2 after the evaluated [E4.2 baseline](e42-review.md), L3 before M6 + R5 and L4 after consolidation. Keep every consulted B1, A3, A4, A4.1 and E4.2 group outside future fresh claims. Preserve direct nonlinguistic paths.
 
 **[L1](l1-review.md) and [L2](l2-review.md) evaluated.** One relation covered only 11/128 broad supplied programs. Optional attribute binding matched a strong rule baseline on 64 selected questions. Before L3, replicate on independently authored compositions and test refusal under missing evidence. No automatic promotion.

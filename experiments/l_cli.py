@@ -6,6 +6,9 @@ if __name__=="__main__":
     if command=="l21":
         from l21 import main
         main(args)
+    elif command=="language" and args[:1] in (["compare"],["trace"]):
+        from l21_trace import compare
+        compare(args[1:])
     elif command in ("ask","language"):
         l_interface.main((["execute"] if command=="ask" else [])+args)
     else:

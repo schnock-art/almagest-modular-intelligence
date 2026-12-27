@@ -1,5 +1,7 @@
 # External benchmark plan
 
+The [A3 follow-up](a3-review.md) uses disjoint groups from the prepared B1 caches, seed 98410. Keep unsupported CLEVR questions in the denominator and separate supplied programs from question interpretation. Check label balance before interpreting accuracy. All 97 DocLayNet centre tests were negative. Future panels need both classes, independent groups and an explicit constant baseline.
+
 B1 implemented after [E4.1](e41-review.md) · [Roadmap](research.md) · [Memory experiments](retention.md)
 
 Use generated controls to isolate a mechanism and external problems to test whether it travels. First freeze a small CLEVR reasoning set, a GSM8K text set and a DocLayNet layout set. Start with the task AMI can actually execute. An unsupported interface is a coverage gap. The [B1 release registry](../experiments/b1_registry.py) enables four local evaluation paths. See [release pins, usage and results](b1-review.md). No automatic downloads or scheduled runs.

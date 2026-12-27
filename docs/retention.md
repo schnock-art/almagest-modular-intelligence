@@ -1,5 +1,7 @@
 # R · Retention, memory and experience
 
+**Memory should preserve enough of an experience to allow its interpretation to change.** [R2 results](a3-review.md) show that replacing the store can redirect execution. Each association retains a procedure reference, structural signature, descriptive tag, acceptance status, scope, provenance and cost. Source arguments and answers stay outside the store. This supports reranking but cannot reconstruct arbitrary lost context or reassess the original observation without separate evidence. M5 and R3 should compare these receipts against richer evidence and a bounded cache under changed demand.
+
 R1 evaluated, later stages proposed · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)
 
 **Question.** When does retaining experience improve future decisions enough to justify writing, retrieving, validating and sometimes forgetting it? Start with explicit typed access and lifecycle rules. Test whether useful associations and retention policies emerge through experience. Keep the existing component stores until a shared interface demonstrates a benefit.

@@ -128,12 +128,14 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 6 | [A4 + R4](a4-review.md) · Bounded study evaluated | A rule can be inferred within a supplied grammar. Open-ended invention, hierarchy and economic benefit over compilation remain unestablished. |
 | 6a | [A4.1 + R4.1](a41-review.md) · Evaluated | Distinguish evidence quality, representability and economical investigation. |
 | 6b | [E4.2](e42-review.md) · Evaluated | GPU placement passed the paired speed gate. Coverage and scene delegation failed. Replicate arithmetic separately. |
-| Next 1 | [L1 + L2](language.md) | Language contracts and compact translation into typed requests. |
-| Next 2 | L3 | Ground language in perception and test changes of reference. |
-| Next 3 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
-| Next 4 | L4 | Evaluate language reuse and abstraction with changing context. |
-| Next 5 | R6 | Validate distributed memory and capability exchange. |
-| Next 6 | A5 + E5 | Test ecological scaling of verified coverage, acquisition and recurring costs. |
+| 7 | [L1](l1-review.md) and [L2](l2-review.md) evaluated | Preserve the failed broad ceiling and closed-slot test. Replicate optional binding on new families before grounding. |
+| Next 1 | L3 | Ground language in perception and test changes of reference. |
+| Next 2 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
+| Next 3 | L4 | Evaluate language reuse and abstraction with changing context. |
+| Next 4 | R6 | Validate distributed memory and capability exchange. |
+| Next 5 | A5 + E5 | Test ecological scaling of verified coverage, acquisition and recurring costs. |
+
+The [language plan](language.md) reserves L5 for specialised distillation, L6 for native typed and latent ports and L7 for bidirectional interaction. Coordinate their evidence requirements with R6 and A5 + E5.
 
 Use A1 and A2 as reference paths. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.
 

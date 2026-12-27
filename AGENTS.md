@@ -2,13 +2,17 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## Language
+
+Read [L1](docs/l1-review.md), [L2](docs/l2-review.md) and the separate [optional attribute protocol](docs/l-open-protocol.md). Keep CLI guards separate from frozen experiments. Preserve source scope, unknowns, alternatives and refusal. Never use the external reference program for translation or select an answer using an evaluation label. Retire all inspected groups per [benchmarks](docs/benchmarks.md). Use new panels and registrations for new claims. Keep training local in its own environment. Verify with the M4 interpreter on experiments/l_audit.py 1 and experiments/l_verify.py after the corresponding reviews. Keep raw evidence, models and prompts under target.
+
 ## E4.2
 
 Read the [protocol](docs/e42-protocol.md) and [review](docs/e42-review.md). Preserve run 2 and the partial attempt. Use new numbers after changes. Run `ami e42 review N` then the M4 interpreter on `experiments/e42_audit.py N`. Keep raw observations, model logs and checkpoints out of Git. Retire all 80 new CLEVR scenes and 16 normalized GSM8K groups before future language work. Keep placement verification, explicit refusal and independent semantic checks. Never pass model output as authenticated M4 evidence.
 
 ## A4.1 and R4.1
 
-Read the [registration](docs/a41-protocol.md) and [review](docs/a41-review.md). Preserve common stopping rules and distinguish a first guess, uniqueness after pruning, complete identification and goal agreement. Never pass hidden origin, target or evaluation labels to query selection. Run the M4 interpreter on `experiments/a41_audit.py N` before `ami a41 review N`. Keep the revision and sensitivity controls separate. Retire all 320 A4.1 CLEVR groups. L remains proposed.
+Read the [registration](docs/a41-protocol.md) and [review](docs/a41-review.md). Preserve common stopping rules and distinguish a first guess, uniqueness after pruning, complete identification and goal agreement. Never pass hidden origin, target or evaluation labels to query selection. Run the M4 interpreter on `experiments/a41_audit.py N` before `ami a41 review N`. Keep the revision and sensitivity controls separate. Retire all 320 A4.1 CLEVR groups. L1 and L2 were subsequently evaluated.
 
 ## A4 and R4
 

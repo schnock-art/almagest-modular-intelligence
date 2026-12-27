@@ -485,6 +485,25 @@ fn main() {
         .get(1)
         .is_some_and(|x| matches!(x.as_str(), "a4" | "semantic" | "abstraction"));
     let a41 = env::args().nth(1).as_deref() == Some("a41");
+    if let Some(command @ ("ask" | "language" | "l1" | "l2")) = env::args().nth(1).as_deref() {
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+        let python = env::var_os("AMI_PYTHON").unwrap_or_else(|| {
+            root.join("target/m4-env/Scripts/python.exe")
+                .into_os_string()
+        });
+        let status = process::Command::new(python)
+            .arg(root.join("experiments/l_cli.py"))
+            .arg(command)
+            .args(env::args_os().skip(2))
+            .status();
+        process::exit(status.map_or_else(
+            |e| {
+                eprintln!("{e}");
+                1
+            },
+            |s| s.code().unwrap_or(1),
+        ));
+    }
     let e42 = env::args().nth(1).as_deref() == Some("e42");
     let e4 = e42
         || a41

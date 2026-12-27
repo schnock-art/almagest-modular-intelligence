@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## Language input and typed goals
+
+[Language v1](l1-review.md) adds opt-in ask and language commands beside the existing nonlinguistic routes. They accept an explicit scene path relative to the caller. The deterministic parser produces a declarative goal. Validation binds a single supplied observation with a frame and digest. A compiler maps attributes, ordered spatial edges and the expected answer sort to B1 steps. Ambiguity returns scoped alternatives and a clarification request. A separate display-text adapter invokes only the checked E4.2 A1 worker. No inferred evidence crosses into M4, A2 or retained memory.
+
+The [learned study](l2-review.md) keeps training and privileged evaluators separate from production. Goals express roles independently of implementation names. The verified graph ceiling is evaluator-only. Classifier scores, evidence uncertainty, type validity and semantic fidelity are distinct. No implicit planner changes or latent cross-module transfer.
+
 ## E4.2 experimental interface
 
 The [local study](e42-review.md) adds an explicit e42 command. The controller uses the M4 Python environment, private loopback inference, E1 package readings, NVML and atomic local records. A model can supply data only. Strict JSON fields, operation and token bounds, typed stack checks and unique references precede B1 scene execution. Decimal arithmetic uses bounded rational parsing. Neither interface grants tools, shell access, target selection or trusted evidence status. Type safety leaves semantic intent unresolved.

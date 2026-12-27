@@ -30,7 +30,7 @@ def tasks(tag):
                     for a in (["ocr","joint"] if key=="g" and mode=="gpu" else ["ocr"]))
     if key!="x":
         for i in range(8 if mode=="cpu" else 88):
-            name="scene"+str(i) if i<64 else "control"+str(i) if i<80 else "follow"+str(i-80) if i<88 else "word"+str(i-88)
+            name="scene"+str(i) if i<64 else "control"+str(i-64) if i<80 else "follow"+str(i-80)
             arms=["direct","typed","program"]
             if mode=="gpu" and i<16:
                 arms+=["full","compact","free"]
@@ -124,6 +124,9 @@ def run(path):
         cases.update({"panel"+str(i):picture(i)[1] for i in range(48)})
         save(data,key,cases)
     cases=read(data,key)
+    for tag in BLOCKS:
+        if any(name not in cases for name,_ in tasks(tag)):
+            raise ValueError("incomplete schedule")
     atomic(path/"key",key.encode())
     meter=Meter()
     try:
@@ -143,7 +146,7 @@ def run(path):
 if __name__=="__main__":
     cli=argparse.ArgumentParser()
     cli.add_argument("action",choices="hardware models verify pilot run trace review compare".split())
-    cli.add_argument("run",nargs="?",default=1,type=int)
+    cli.add_argument("run",nargs="?",default=2,type=int)
     cli.add_argument("--case",default="scene0")
     a=cli.parse_args()
     if a.run<1:

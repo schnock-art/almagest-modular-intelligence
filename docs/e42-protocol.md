@@ -1,5 +1,7 @@
 # E4.2 run 1 preregistration
 
+Mechanical amendment for run 2, before inspecting any outcomes. Run 1 stopped at control72 during gpu-g after native and cpu-s. Generator names are zero-based. Subtract 64 from the schedule control index, preflight all names, keep identical data, order, gates and prompts. Restart in a separate directory with a new signature. Discard the partial attempt from analysis. Extra startup, file cache and thermal effects are possible.
+
 Frozen after synthetic engineering pilots only. See 9abaa74 for exact code, prompts, grammar, digests and order. Use release ami e42 run 1 on this balanced Windows laptop, local Ollama 0.40.15, no external inference, training, camera or production policy changes. All raw artifacts stay under target/experiments/e42. Changes require a new run with disclosure. Allow mechanical fixes before outcomes with a recorded amendment.
 
 ## Design

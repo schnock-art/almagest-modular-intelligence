@@ -484,7 +484,9 @@ fn main() {
     let a4 = args
         .get(1)
         .is_some_and(|x| matches!(x.as_str(), "a4" | "semantic" | "abstraction"));
-    let e4 = a4 || m5 || a3 || b1 || r1 || e41 || env::args().nth(1).as_deref() == Some("e4");
+    let a41 = env::args().nth(1).as_deref() == Some("a41");
+    let e4 =
+        a41 || a4 || m5 || a3 || b1 || r1 || e41 || env::args().nth(1).as_deref() == Some("e4");
     if e4
         || env::args().nth(1).as_deref() == Some("a11")
             && env::args().nth(2).as_deref() == Some("experiment")
@@ -495,7 +497,9 @@ fn main() {
                 .into_os_string()
         });
         match process::Command::new(python)
-            .arg(root.join(if a4 {
+            .arg(root.join(if a41 {
+                "experiments/a41.py"
+            } else if a4 {
                 "experiments/a4.py"
             } else if m5 {
                 "experiments/m5.py"

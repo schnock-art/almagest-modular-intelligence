@@ -7,7 +7,7 @@ from a41_core import DOMAIN,bit,compatible,decide,evidence,investigate,permits,r
 
 POLICIES="passive random stratified rotate diverse confirm boundary pool counter".split()
 RETENTION="random representative support contradiction boundary rare strategic".split()
-ORIGINS="independent duplicate near shared sensor event derived prediction replay multipath narrow invisible".split()
+ORIGINS="independent duplicate near shared sensor event derived prediction replay multipath narrow invisible quantized".split()
 VISIBILITY="explicit partial absent false".split()
 
 
@@ -86,6 +86,8 @@ def quality(seed,table):
             if kind=="sensor":
                 y=bit(target,i)^(DOMAIN[i][0]==DOMAIN[i][1])
                 signal=root*4
+            if kind=="quantized":
+                signal=(j%3)*4
             if kind=="narrow":
                 i=limited[j%len(limited)]
                 y=bit(target,i)
@@ -140,7 +142,7 @@ def absence(seed,table):
                 if name=="unseen":
                     y=(a<b)^(a>10)
                 rows.append([i,int(y),len(rows),"observation",len(rows)*4])
-        out[name]=evidence(rows,table)
+        out[name]=dict(evidence(rows,table),rows=rows)
     return out
 
 
@@ -171,7 +173,7 @@ def retention(seed,table):
     return dict(old=old,target=true,future=future,results=results)
 
 
-def histories(seed,table):
+def histories(seed,table,execute):
     rng=random.Random(seed)
     target=next(j for j,m in enumerate(table) if all(bit(m,i)==(a<=b) for i,(a,b,c) in enumerate(DOMAIN)))
     order=rng.sample(range(13),13)
@@ -189,4 +191,14 @@ def histories(seed,table):
             out[label]["keep"+pop]=solve("counter",pop)
         out[label]["reverse"]=solve("confirm",reverse=True)
         out[label]["clone"]=solve("confirm")
+        # A smaller live replicate acquires each requested label through A1.
+        for policy in ("counter","confirm"):
+            out[label]["live_"+policy]=investigate(table,rows,order,policy,lambda i:execute(target,i),[1]*13,limit=4)
+        # Inject the same future contradiction opportunities after early stopping.
+        future=sorted(order,key=lambda i:DOMAIN[i][0]!=DOMAIN[i][1])
+        for path in out[label].values():
+            ids=path["ids"].copy()
+            for i in future:
+                ids=[j for j in ids if bit(table[j],i)==bit(table[target],i)]
+            path["after_forced"]=ids
     return dict(target=target,groups=out)

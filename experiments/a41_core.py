@@ -46,6 +46,7 @@ def evidence(rows,table):
     roots=set()
     used=[]
     signatures=set()
+    sensors=Counter()
     flags=Counter()
     for i,y,root,origin,signal in rows:
         if origin!="observation":
@@ -60,6 +61,7 @@ def evidence(rows,table):
             roots.add(root)
         # Quantised signal similarity is only a reason for caution.
         fingerprint=(i,signal//4)
+        sensors[signal//4]+=1
         if fingerprint in signatures:
             flags["similar"]+=1
         signatures.add(fingerprint)
@@ -74,7 +76,8 @@ def evidence(rows,table):
     elif len(keep)==1:
         status="supported" if len(covered)>=10 and len(roots)>=10 and len(signatures)>=10 else "insufficient"
     return dict(status=status,keep=keep,covered=covered,missing=sorted(set(range(13))-set(covered)),
-                roots=len(roots),flags=dict(flags),clusters=len(signatures))
+                roots=len(roots),flags=dict(flags),clusters=len(signatures),
+                dependence_warning=max(sensors.values(),default=0)>=4 or flags["repeat"]>0 or flags["derivative"]>0)
 
 
 def restrict(rows):

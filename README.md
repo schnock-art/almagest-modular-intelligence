@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## E4.2 | Local inference and delegation
+
+GPU Gemma transcribed six paired displays about 26 times faster than the corrected CPU configuration. Exact interval execution helped on displays. Generated scene programs usually failed semantic validation. See the [review and commands](docs/e42-review.md), [protocol](docs/e42-protocol.md) and [measurement record](docs/e42-results.json). With the M4 environment and a release build, try `target/release/ami e42 hardware` for the recorded inventory. Local model inference is opt-in.
+
 ## A4.1 and R4.1 | Evidence and applicability
 
 Disagreement saved observations under a shared stopping rule. Cheap queries favoured simpler schedules. Missing variables can remain invisible even with complete ordinal coverage. See the [review and CLI](docs/a41-review.md) and [registration](docs/a41-protocol.md). Build with `cargo build --release` and try `target/release/ami a41 pilot` using the M4 environment.

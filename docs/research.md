@@ -2,7 +2,7 @@
 
 ## Cross-cutting research branches: foundational abstractions, ecological intelligence and memory
 
-**Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** [E4](e4-review.md) located 9/10 resolved bottlenecks and abstained on three ambiguous queues. Simple timings tied. Four bounded changes paid at 100 jobs, but changed demand defeated the fifth. [E4.1](e41-review.md) improved service forecasts but did not establish the value of adaptive investigation. Binding second-look budgets compromised quality. Keep simple timing and one-shot trials as A3 controls. Reserve [E4.2](e42-design.md) for a separate hardware comparison and preserve acquisition research after transfer. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
+**Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** [E4](e4-review.md) located 9/10 resolved bottlenecks and abstained on three ambiguous queues. Simple timings tied. Four bounded changes paid at 100 jobs, but changed demand defeated the fifth. [E4.1](e41-review.md) improved service forecasts but did not establish the value of adaptive investigation. Binding second-look budgets compromised quality. Keep simple timing and one-shot trials as A3 controls. Use [E4.2](e42-review.md) as the local hardware baseline and preserve acquisition research after transfer. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
 
 ### Research plan after A4.1 and R4.1
 
@@ -24,7 +24,7 @@
 
 ### Earlier plan after E4.1
 
-[B1](b1-review.md) froze four external panels. [R1](r1-review.md) found that summary evidence supports repricing when demand changes. Rechecking inactive alternatives reduced missed improvements at additional overall cost. Proceed to A3 + R2 with disjoint source and target groups, a frozen permission list, deceptive near matches and a no-transfer control. E4.2 remains an independent hardware study and can proceed once matched panels are ready.
+[B1](b1-review.md) froze four external panels. [R1](r1-review.md) found that summary evidence supports repricing when demand changes. Rechecking inactive alternatives reduced missed improvements at additional overall cost. Proceed to A3 + R2 with disjoint source and target groups, a frozen permission list, deceptive near matches and a no-transfer control. E4.2 has since evaluated fresh panels.
 
 ### Earlier questions after A1.1
 
@@ -127,13 +127,13 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 5a | [M5 + R3](m5-review.md) · Evaluated | Reuse expensive factors. Keep cheap direct execution and conventional caches as controls. |
 | 6 | [A4 + R4](a4-review.md) · Bounded study evaluated | A rule can be inferred within a supplied grammar. Open-ended invention, hierarchy and economic benefit over compilation remain unestablished. |
 | 6a | [A4.1 + R4.1](a41-review.md) · Evaluated | Distinguish evidence quality, representability and economical investigation. |
-| Next 1 | [E4.2](e42-design.md) · Proposed | CPU-only and hardware-optimised comparisons, including a structured-scene text-only baseline. |
-| Next 2 | [L1 + L2](language.md) | Language contracts and compact translation into typed requests. |
-| Next 3 | L3 | Ground language in perception and test changes of reference. |
-| Next 4 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
-| Next 5 | L4 | Evaluate language reuse and abstraction with changing context. |
-| Next 6 | R6 | Validate distributed memory and capability exchange. |
-| Next 7 | A5 + E5 | Test ecological scaling of verified coverage, acquisition and recurring costs. |
+| 6b | [E4.2](e42-review.md) · Evaluated | GPU placement passed the paired speed gate. Coverage and scene delegation failed. Replicate arithmetic separately. |
+| Next 1 | [L1 + L2](language.md) | Language contracts and compact translation into typed requests. |
+| Next 2 | L3 | Ground language in perception and test changes of reference. |
+| Next 3 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
+| Next 4 | L4 | Evaluate language reuse and abstraction with changing context. |
+| Next 5 | R6 | Validate distributed memory and capability exchange. |
+| Next 6 | A5 + E5 | Test ecological scaling of verified coverage, acquisition and recurring costs. |
 
 Use A1 and A2 as reference paths. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.
 

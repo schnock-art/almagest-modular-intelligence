@@ -1,8 +1,10 @@
 # L | Language and semantic grounding
 
-The [current roadmap](research.md) places L1 and L2 after the proposed [E4.2 text-only baseline](e42-design.md), L3 before M6 + R5 and L4 after consolidation. Keep every consulted B1, A3, A4, A4.1 and E4.2 group outside future fresh claims. Preserve direct nonlinguistic paths.
+The [current roadmap](research.md) places L1 and L2 after the evaluated [E4.2 baseline](e42-review.md), L3 before M6 + R5 and L4 after consolidation. Keep every consulted B1, A3, A4, A4.1 and E4.2 group outside future fresh claims. Preserve direct nonlinguistic paths.
 
-**Proposed only.** [A3](a3-review.md) answered 1,920/1,920 CLEVR questions with supplied programs and 2/1,920 from unfamiliar text with supplied scenes. The gap includes restrictive grammar, vocabulary, grounding and decomposition. It does not isolate model size or failure of mathematical execution.
+**L1 and L2 remain proposed.** E4.2 found a real separation between constrained extraction and relational interpretation. Preserve CPU small Qwen and GPU 7B direct controls. L1 should specify answer sorts, canonical predicates, reference scope, ambiguity and refusal independently of learnability. L2 should compare compact, grammar-constrained translators with equal access and scratch budgets on fresh template families. Use counterfactual scenes and contrastive invalid requests before trusting reusable translations. No minimum model capacity has been established.
+
+[A3](a3-review.md) answered 1,920/1,920 CLEVR questions with supplied programs and 2/1,920 from unfamiliar text with supplied scenes. The gap includes restrictive grammar, vocabulary, grounding and decomposition. It does not isolate model size or failure of mathematical execution.
 
 Can a compact CPU module turn a question into typed references, predicates, quantities, units, relations and composition requests? Keep the original text spans, ambiguity, provenance and permissible observation scope. Delegate mathematical and logical execution to AMI. Refuse unsupported or ambiguous requests. Preserve direct nonlinguistic paths.
 

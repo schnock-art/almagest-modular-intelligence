@@ -2,9 +2,13 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## E4.2
+
+Read the [protocol](docs/e42-protocol.md) and [review](docs/e42-review.md). Preserve run 2 and the partial attempt. Use new numbers after changes. Run `ami e42 review N` then the M4 interpreter on `experiments/e42_audit.py N`. Keep raw observations, model logs and checkpoints out of Git. Retire all 80 new CLEVR scenes and 16 normalized GSM8K groups before future language work. Keep placement verification, explicit refusal and independent semantic checks. Never pass model output as authenticated M4 evidence.
+
 ## A4.1 and R4.1
 
-Read the [registration](docs/a41-protocol.md) and [review](docs/a41-review.md). Preserve common stopping rules and distinguish a first guess, uniqueness after pruning, complete identification and goal agreement. Never pass hidden origin, target or evaluation labels to query selection. Run the M4 interpreter on `experiments/a41_audit.py N` before `ami a41 review N`. Keep the revision and sensitivity controls separate. Retire all 320 A4.1 CLEVR groups. E4.2 and L remain proposals.
+Read the [registration](docs/a41-protocol.md) and [review](docs/a41-review.md). Preserve common stopping rules and distinguish a first guess, uniqueness after pruning, complete identification and goal agreement. Never pass hidden origin, target or evaluation labels to query selection. Run the M4 interpreter on `experiments/a41_audit.py N` before `ami a41 review N`. Keep the revision and sensitivity controls separate. Retire all 320 A4.1 CLEVR groups. L remains proposed.
 
 ## A4 and R4
 
@@ -20,7 +24,7 @@ Read the [release boundaries](docs/b1-review.md) and [memory contracts](docs/ret
 
 ## Efficiency research
 
-For E4.1 read the [registration](docs/e41-protocol.md) and [review](docs/e41-review.md). Preserve the separation of physical windows, replayed lifetimes and evaluation-only outcomes. Resample complete recipes and scene groups. Run experiments/audit_e41.py under the M4 environment with the local run number after review. E4.2 is design only.
+For E4.1 read the [registration](docs/e41-protocol.md) and [review](docs/e41-review.md). Preserve the separation of physical windows, replayed lifetimes and evaluation-only outcomes. Resample complete recipes and scene groups. Run experiments/audit_e41.py under the M4 environment with the local run number after review.
 
 Read the [E4 protocol](docs/e4-protocol.md) and [review](docs/e4-review.md). Separate calibration and held-out blocks. Keep task labels and evaluation outcomes out of the selector. Omitted stages are attribution controls only. Verify protected outcomes, charge failed trials, use new run numbers for changed builds and keep raw checkpoints local. The optional local model supplement requires an already installed model.
 

@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## A3 transfer and R2 associative retrieval
+
+Frozen history changed the selected procedure. Indexed reuse cost about 3.17 times as much as fresh compilation on the shared tasks. Keep current defaults. See the [study and replay commands](docs/a3-review.md) and [protocol](docs/a3-protocol.md). After `cargo build --release`, try `target/release/ami a3 pilot` with the M4 environment.
+
 ## B1 external problems and R1 memory
 
 See [benchmark compatibility](docs/b1-review.md) and [retention results](docs/r1-review.md). Build with `cargo build --release`. Use `target/release/ami bench list`, `target/release/ami memory stats` or `target/release/ami r1 pilot`. Benchmark and study commands use the M4 interpreter or AMI_PYTHON. Datasets require explicit preparation. The opt-in memory scratchpad starts empty. No production retention policy changed.

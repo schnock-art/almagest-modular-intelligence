@@ -4,7 +4,11 @@
 
 **Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** [E4](e4-review.md) located 9/10 resolved bottlenecks and abstained on three ambiguous queues. Simple timings tied. Four bounded changes paid at 100 jobs, but changed demand defeated the fifth. [E4.1](e41-review.md) improved service forecasts but did not establish the value of adaptive investigation. Binding second-look budgets compromised quality. Keep simple timing and one-shot trials as A3 controls. Reserve [E4.2](e42-design.md) for a separate hardware comparison and preserve acquisition research after transfer. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
 
-### Research plan after E4.1
+### Research plan after A3 and R2
+
+[A3 and R2](a3-review.md) found portable strategy differences within supplied relations. Specialist divergence beyond random histories remains inconclusive. Proceed to M5 and R3 to test the lifetime cost of retaining state when work is expensive enough to repay retrieval.
+
+### Earlier plan after E4.1
 
 [B1](b1-review.md) froze four external panels. [R1](r1-review.md) found that summary evidence supports repricing when demand changes. Rechecking inactive alternatives reduced missed improvements at additional overall cost. Proceed to A3 + R2 with disjoint source and target groups, a frozen permission list, deceptive near matches and a no-transfer control. E4.2 remains an independent hardware study and can proceed once matched panels are ready.
 
@@ -106,7 +110,7 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 4a | [E4.1](e41-review.md) · Evaluated | Adaptive forecasts improved. Paid investigation remains inconclusive. Binding second-look budgets failed quality gates. |
 | 4b | [Benchmark panels](benchmarks.md) + [R1](retention.md) · Evaluated | Can AMI safely remember a rejected trial and recognise when evidence no longer applies? |
 | Separate | [E4.2](e42-design.md) · Design only | Compare hardware-optimised inference at matched quality and evidence access independently of A3. |
-| 5 | A3 + R2 · Cross-domain transfer | Can AMI discover useful mappings on unseen task families? Include state transfer or capability acquisition where the task requires it and measure their separate contributions. |
+| 5 | [A3 + R2](a3-review.md) · Evaluated | Structural search improved hits. Retrieval lost to compilation. Discovery across unseen semantic families remains open. |
 | 5a | M5 + R3 · State transfer | Which retained state earns its storage cost under changing demand? |
 | 6 | A4 + R4 · Abstraction formation | Can AMI extract a reusable capability that earns back discovery and validation costs while preserving existing behaviour? |
 | 6a | M6 + R5 · Acquisition and consolidation | Can a new procedure preserve prior capabilities and repay discovery costs? |

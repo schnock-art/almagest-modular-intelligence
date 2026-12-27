@@ -12,6 +12,10 @@ For E4.1 read the [registration](docs/e41-protocol.md) and [review](docs/e41-rev
 
 Read the [E4 protocol](docs/e4-protocol.md) and [review](docs/e4-review.md). Separate calibration and held-out blocks. Keep task labels and evaluation outcomes out of the selector. Omitted stages are attribution controls only. Verify protected outcomes, charge failed trials, use new run numbers for changed builds and keep raw checkpoints local. The optional local model supplement requires an already installed model.
 
+## Transfer studies
+
+Memory should preserve enough of an experience to allow its interpretation to change. Read [A3 and R2](docs/a3-review.md) before altering transfer. Keep source evidence independent of target labels. Use new run numbers, preserve the frozen protocol and verify with both `ami a3 review N` and the M4 interpreter running `experiments/a3_audit.py N`. Compare with fresh compilation and random histories. Keep raw records local.
+
 ## Extended mathematics
 
 For work on the extended mathematical ports, see [A1.1](docs/a11.md) and the [repertoire study](docs/a11-review.md). Use `ami a11 list` and `ami a11 inspect ID` before authoring a request. Preserve the existing A1 planner and A2 binding checks. Extend the typed port tests and independent examples for new entries. Treat the catalogue study's exact levels and coverage expectations as a frozen research design. Use new run numbers for changes. Keep private evidence and raw measurements out of Git.

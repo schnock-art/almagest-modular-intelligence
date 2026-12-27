@@ -130,14 +130,18 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 6b | [E4.2](e42-review.md) · Evaluated | GPU placement passed the paired speed gate. Coverage and scene delegation failed. Replicate arithmetic separately. |
 | 7 | [L1](l1-review.md) and [L2](l2-review.md) evaluated | Preserve the failed broad ceiling and closed-slot test. Replicate optional binding on new families before grounding. |
 | 7a | [L2.1](l21-review.md) evaluated | None of four gates passed. Preserve rules as a comparator. Test unsupported operators and wrong acceptance before widening grounding. |
+| Next 1 | [L2.2 + bounded L3](language.md) | Can richer goals preserve meaning under changes in evidence, frame and reference? |
+| Next 2 | [O1](output.md) | Can a verified result support multiple faithful outputs with explicit effect limits? |
+| Next 3 | L4 | Reuse linguistic structure while rebinding evidence, destination and context. |
+| Next 4 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
+| Next 5 | L5 + L6 | Compare specialised distillation with native typed and latent ports. |
+| Next 6 | O2 + O3 | Test isolated software effects and bounded planning. |
+| Next 7 | L7 | Test faithful bidirectional interaction over available interfaces. |
+| Next 8 | R6 | Validate distributed memory and capability exchange. |
+| Later | O4–O6 | Simulate environmental interaction before considering separate physical trials and adaptive action selection. |
+| Scaling | A5 + E5 | Account for acquisition, verification, delivery and recurring costs as coverage grows. |
 
-| Next 1 | L3 | Ground language in perception and test changes of reference. |
-| Next 2 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
-| Next 3 | L4 | Evaluate language reuse and abstraction with changing context. |
-| Next 4 | R6 | Validate distributed memory and capability exchange. |
-| Next 5 | A5 + E5 | Test ecological scaling of verified coverage, acquisition and recurring costs. |
-
-The [language plan](language.md) reserves L5 for specialised distillation, L6 for native typed and latent ports and L7 for bidirectional interaction. Coordinate their evidence requirements with R6 and A5 + E5.
+This sequence is provisional. L4 first tests reuse of existing structures. Acquiring new capabilities stays with M6 + R5. The [output plan](output.md) separates the requested result, its representation, the available interface and permission to change the environment.
 
 Use A1 and A2 as reference paths. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.
 

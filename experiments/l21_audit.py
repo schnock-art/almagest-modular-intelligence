@@ -49,7 +49,11 @@ def audit(path,key):
     check(len({c["group"] for c in ext})==2048)
     check(len({c["group"] for c in stress})==512)
     check(all(interpret(c["s"],c["p"])==c["gold"] for c in cases))
-    check((path/"panel").read_bytes()[64:]==(path.parent/"1/panel").read_bytes()[64:])
+    original=path.parent/"1/panel"
+    if original.exists():
+        check((path/"panel").read_bytes()[64:]==original.read_bytes()[64:])
+    else:
+        check(digest(encode([ext,stress,amb]))==json.loads((ROOT/"docs/l21-results.json").read_bytes())["panel_sha"])
     subprocess.run([PY,__file__,"predict",path.name,key],input=encode([c["q"] for c in cases]),check=True)
     r=read(path/"replay",key)
     summary={}

@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## L2.1 | Linguistic generalisation
+
+[Results](docs/l21-review.md) and [reproduction](docs/l21.md) cover frozen translation, matched scaling, ambiguity and changed-world verification. With the local research checkpoints try `target/release/ami l21 trace 2 --case 2057` to examine a correct answer produced by an incorrect interpretation. The original ask command remains available without trained models.
+
 ## L1 and L2 | Ask Almagest
 
 With the [M4 environment](docs/m4.md), try a local question against supplied evidence.

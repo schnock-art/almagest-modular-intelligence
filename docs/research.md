@@ -129,6 +129,8 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 6a | [A4.1 + R4.1](a41-review.md) · Evaluated | Distinguish evidence quality, representability and economical investigation. |
 | 6b | [E4.2](e42-review.md) · Evaluated | GPU placement passed the paired speed gate. Coverage and scene delegation failed. Replicate arithmetic separately. |
 | 7 | [L1](l1-review.md) and [L2](l2-review.md) evaluated | Preserve the failed broad ceiling and closed-slot test. Replicate optional binding on new families before grounding. |
+| 7a | [L2.1](l21-review.md) evaluated | None of four gates passed. Preserve rules as a comparator. Test unsupported operators and wrong acceptance before widening grounding. |
+
 | Next 1 | L3 | Ground language in perception and test changes of reference. |
 | Next 2 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
 | Next 3 | L4 | Evaluate language reuse and abstraction with changing context. |

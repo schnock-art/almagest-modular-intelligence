@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command in ("o1","draw","output") or command=="ask" and "--out" in args:
+    if command in ("imagine","i1","i2") or command=="draw" and args[:1]==["--selected"]:
+        from i_cli import main
+        main(command,args)
+    elif command in ("o1","draw","output") or command=="ask" and "--out" in args:
         if command in ("ask","draw") and args and args[0].lower().startswith("highlight "):
             from art_overlay import overlay
             try:

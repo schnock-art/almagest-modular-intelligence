@@ -1,5 +1,9 @@
 # Working on Almagest Modular Intelligence
 
+## A1.2 and A1.3
+
+Keep [the registration](docs/a12-protocol.md), run 1 and both legacy schemas intact. See [contracts](docs/a12.md) and [review](docs/a12-review.md). Use a fresh run number after build changes. Verify with M4 Python on experiments/a12.py review N, experiments/audit_a12.py N, experiments/a12_examples.py and experiments/a12_gallery.py. The gallery checker reconstructs trusted bytes before rasterisation. Never promote a graded score to validity or probability.
+
 ## I3.2
 
 Preserve run 1, [registration](docs/i32-protocol.md), d32_trial and upstream pins. After ami development review 1 run M4 Python on experiments/audit_d32.py 1 and experiments/d32_supplement.py 1. Keep histories local. The development command dispatches only to d32_cli. Preserve the separate older development.py experiment.

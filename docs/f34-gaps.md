@@ -1,0 +1,5 @@
+# F3 + F4 integration gaps
+
+Base f86daaa includes A4.3/A4.4. Include the documentation-only PR 39. The L1–3 translators answer scene questions. Their trained heads have no constructive output type. Keep ask unchanged. O1 owns passive marks, rasterisation and local publication. F1/F2 supply degrees, seeded streams and candidate ranking. A4.1 and A4.2 permit an answer when alternatives share a witness. A4.3 showed that unanimity can miss an unavailable predicate. I1–4 give preview and readback controls. Retain edit ancestry like R and separate local verification from transmitted descriptions like K1.
+
+Add a small text-independent goal and a mandatory audit of unmatched text. Test count, marker palette, layout, context-relative span and observable symbol class separately. Preserve unknown requirements even on partial output. Use final pixel observation and a separate scoring implementation. Keep feedback local. No new learned model, default routing, external actions or aesthetic authority.

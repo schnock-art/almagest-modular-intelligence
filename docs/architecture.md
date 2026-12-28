@@ -1,5 +1,7 @@
 # Architecture and port contracts
 
+K1 adds an opt-in [local experiment](k1.md) for independently educated encoders. The recipient validates an ordered binding and can restore its private solver. M3.7, the planner and normal execution remain separate.
+
 ## A4.2 | Rooted correspondence
 
 [Contracts](a42.md) ? [Measured limits](a42-review.md). The opt-in analogy launcher uses the M4 Python controller and frozen A1.2 Rust worker. A source skill holds one typed scene, goal and value-free recipe. Projection, necessary filters, bounded assignment, bidirectional validation, rebinding and independent scoring are distinct. Similarity may order candidates. Only a checked witness can bind a procedure. An unobserved internal role requires agreement across alternatives or additional evidence. Preserve separate statuses for no witness, incomplete search and unavailable semantics. No production routing or persistence policy changed.

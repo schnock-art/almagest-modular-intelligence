@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+<rect id="m0" x="0" y="0" width="256" height="256" fill="#192d50" stroke="none" stroke-width="0"/>
+<circle id="m1" cx="128" cy="128" r="36" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m2" cx="128" cy="128" r="72" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m3" cx="128" cy="128" r="108" fill="none" stroke="#244bc0" stroke-width="1"/>
+<line id="m4" x1="128.0" y1="118.0" x2="128.0" y2="18.0" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m5" cx="128.0" cy="13.0" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<line id="m6" x1="133.0" y1="119.3397" x2="183.0" y2="32.7372" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m7" cx="185.5" cy="28.4071" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<line id="m8" x1="136.6603" y1="123.0" x2="223.2628" y2="73.0" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m9" cx="227.5929" cy="70.5" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<line id="m10" x1="138.0" y1="128.0" x2="238.0" y2="128.0" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m11" cx="243.0" cy="128.0" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<line id="m12" x1="136.6603" y1="133.0" x2="223.2628" y2="183.0" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m13" cx="227.5929" cy="185.5" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<line id="m14" x1="133.0" y1="136.6603" x2="183.0" y2="223.2628" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m15" cx="185.5" cy="227.5929" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<line id="m16" x1="128.0" y1="138.0" x2="128.0" y2="238.0" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m17" cx="128.0" cy="243.0" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<line id="m18" x1="123.0" y1="136.6603" x2="73.0" y2="223.2628" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m19" cx="70.5" cy="227.5929" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<line id="m20" x1="119.3397" y1="133.0" x2="32.7372" y2="183.0" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m21" cx="28.4071" cy="185.5" r="3" fill="#d32748" stroke="none" stroke-width="0"/>
+<line id="m22" x1="118.0" y1="128.0" x2="18.0" y2="128.0" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m23" cx="13.0" cy="128.0" r="3" fill="#d32748" stroke="none" stroke-width="0"/>
+<line id="m24" x1="119.3397" y1="123.0" x2="32.7372" y2="73.0" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m25" cx="28.4071" cy="70.5" r="3" fill="#d32748" stroke="none" stroke-width="0"/>
+<line id="m26" x1="123.0" y1="119.3397" x2="73.0" y2="32.7372" fill="none" stroke="#244bc0" stroke-width="1"/>
+<circle id="m27" cx="70.5" cy="28.4071" r="3" fill="#d32748" stroke="none" stroke-width="0"/>
+<polyline id="m28" points="128.0 99.0738 179.2558 39.2223 174.9619 100.8865 166.6069 128.0 206.9513 173.5825 149.9596 166.0351 128.0 172.9997 97.3515 181.0847 81.7577 154.698 80.8002 128.0 74.1476 96.9083 103.1962 85.0385 128.0 99.0738" fill="none" stroke="#ffffff" stroke-width="2"/>
+<circle id="m29" cx="128.0" cy="99.0738" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m30" cx="179.2558" cy="39.2223" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m31" cx="174.9619" cy="100.8865" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m32" cx="166.6069" cy="128.0" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m33" cx="206.9513" cy="173.5825" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m34" cx="149.9596" cy="166.0351" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m35" cx="128.0" cy="172.9997" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m36" cx="97.3515" cy="181.0847" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m37" cx="81.7577" cy="154.698" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m38" cx="80.8002" cy="128.0" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m39" cx="74.1476" cy="96.9083" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m40" cx="103.1962" cy="85.0385" r="5" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polyline id="m41" points="128.0 75.4381 161.2849 70.3489 170.9481 103.2039 183.7633 128.0 186.9271 162.0216 150.3866 166.7748 128.0 173.8786 83.9533 204.2911 93.5187 147.9078 73.1428 128.0 39.068 76.6551 113.8344 103.4644 128.0 75.4381" fill="none" stroke="#efa929" stroke-width="2"/>
+<circle id="m42" cx="128.0" cy="75.4381" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m43" cx="161.2849" cy="70.3489" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m44" cx="170.9481" cy="103.2039" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m45" cx="183.7633" cy="128.0" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m46" cx="186.9271" cy="162.0216" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m47" cx="150.3866" cy="166.7748" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m48" cx="128.0" cy="173.8786" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m49" cx="83.9533" cy="204.2911" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m50" cx="93.5187" cy="147.9078" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m51" cx="73.1428" cy="128.0" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m52" cx="39.068" cy="76.6551" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<circle id="m53" cx="113.8344" cy="103.4644" r="3" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m54" points="135.0 128.0 128.0 135.0 121.0 128.0 128.0 121.0" fill="#d32748" stroke="none" stroke-width="0"/>
+</svg>

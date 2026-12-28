@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## K1 | Sharing reference observations
+
+After a release build with the M4 environment, try `target/release/ami knowledge explain` and `target/release/ami knowledge gallery`. Eight paired observations yielded 89.81% mean primary accuracy. At 64 the affine adapter beat cosine by 5.15 points. [Commands](docs/k1.md) ? [Review and ninth exhibition](docs/k1-review.md).
+
 ## A4.2 | One relationship, many manifestations
 
 [Results and eighth exhibition](docs/a42-review.md) ? [Replay and contracts](docs/a42.md). With the M4 and O1 setup, inspect a grove-to-pipeline transfer and a failed analogy.

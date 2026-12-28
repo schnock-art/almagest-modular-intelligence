@@ -1,5 +1,7 @@
 # F · Graded concepts, variation and generative exploration
 
+[K1](k1-review.md) found high geometric agreement alongside functional losses. For F1 preserve exact vetoes and measure calibration under shift. F2 should charge screening, refitting and local diagnostics against a fixed prefix.
+
 [A4.2](a42-review.md) found different correspondence rankings under minimum and product. Mean and product tied for top-one library hits in crosswake. Keep an unweighted baseline and test retrieval separately from semantic authorisation in F1.
 
 [A1.3 results and exhibition](a12-review.md) ? [Typed operators](a12.md). F1 should compare operator choices against independent objectives with crisp and mean controls. Keep missing membership, numerical error and uncertainty distinct. F3 must check hard constraints separately. F4 should preserve competing scopes and calibrate each modifier before judging the construction.

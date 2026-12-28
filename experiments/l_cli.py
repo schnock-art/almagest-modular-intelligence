@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command=="analogy":
+    if command=="knowledge":
+        from k1_cli import main
+        main(args)
+    elif command=="analogy":
         from a42_cli import main
         main(args)
     elif command=="development":

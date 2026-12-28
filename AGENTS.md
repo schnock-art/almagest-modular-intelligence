@@ -1,5 +1,9 @@
 # Working on Almagest Modular Intelligence
 
+## K1
+
+Preserve [registration](docs/k1-protocol.md), [review](docs/k1-review.md), run 1 and k1_core, k1_port and k1_trial. Use ami knowledge review 1 then M4 Python on experiments/audit_k1.py 1 and ami knowledge gallery. Keep M3.7 separate. Retire all 4,911 consulted CLEVR groups. Keep transfer temporary and retain the local route.
+
 ## A4.2
 
 Preserve the [registration](docs/a42-protocol.md), [follow-up](docs/a42-followup.md), [review](docs/a42-review.md) and local run 1. Keep analog, analog_world and a42_study frozen. Verify with ami analogy review 1 then M4 Python on experiments/audit_a42.py 1 and ami analogy gallery. Use the [archived A1.2 replay](docs/a42.md) when the CLI binary differs. Never count independent construction as transfer or treat budget exhaustion as absence.

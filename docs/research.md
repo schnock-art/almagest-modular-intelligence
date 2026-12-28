@@ -1,8 +1,8 @@
 # Research roadmap and experiments
 
-## Current sequence after A4.2
+## Current sequence after K1
 
-[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. Proceed to **K1** on fresh independently encoded anchors with counterexamples for direction, hidden role, scale and capacity. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
+[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. Proceed to **F1 + F2**. Compare graded rules under shift and charge active exploration against fixed controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
 
 | Order | Campaign | Question to answer |
 |---|---|---|
@@ -53,7 +53,7 @@ Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 spe
 
 ## K · Knowledge transfer and ecological learning
 
-**Proposed research direction. K1 follows A4.2.** Can independently developed Nodians share a capability more cheaply than learning it separately while preserving reliability and useful specialisation? Build transfer into the design of capability interfaces. Each recipient decides whether to adopt, adapt or reject an import.
+**K1 evaluated after A4.2.** Can independently developed Nodians share a capability more cheaply than learning it separately while preserving reliability and useful specialisation? Build transfer into the design of capability interfaces. Each recipient decides whether to adopt, adapt or reject an import.
 
 A transferable capability should identify its version independently of its host and declare its dependencies, port semantics, representation assumptions, provenance and limits of validity. Keep the donor's evidence separate from local validation. Test imports in isolation, retain the original state and verify rollback. A compatible socket alone cannot establish that two encoders assign the same meaning to their outputs.
 
@@ -64,7 +64,7 @@ A transferable capability should identify its version independently of its host 
 | K3 · Cultural learning | Exchange strategies, shortcuts or investigation histories independently of the modules that acquired them. | Compare no exchange, unrelated histories and full state transfer. Under matched evidence and subsequent free investigation, measure which decisions and requests follow the transferred component. |
 | K4 · Ecological adaptation | Give initially matched populations different specialist curricula, then introduce unfamiliar conditions and a shared environmental shift. | Compare isolated learners, selective exchange and universal adoption at matched population budgets. Measure collective success, specialist retention, correlated errors and time to recover. |
 
-Start K1 with a bounded local experiment. Use the [A4.2 missing-role controls](a42-review.md) to distinguish ambiguous anchor identity from goal agreement. The [anchor and relation contracts](a12.md) require caller-supplied identities and do not authenticate correspondence. Shared anchors are one candidate mechanism. K2 builds on [capability identity and reversible consolidation](m3.5-review.md). K3 extends [A3 + R2](a3-review.md) and the [I3.1b history controls](i31b-review.md). Use the [I3.2 component swaps](i32-review.md) and compare against unrelated high-rate donors at matched cost. Coordinate distributed exchange with [R6](retention.md) and population scaling with A5 + E5.
+[K1](k1.md) tested local exchange. Retain affine and ridge controls in future work. Use the [A4.2 missing-role controls](a42-review.md) to distinguish ambiguous anchor identity from goal agreement. The [anchor and relation contracts](a12.md) require caller-supplied identities and do not authenticate correspondence. Shared anchors are one candidate mechanism. K2 builds on [capability identity and reversible consolidation](m3.5-review.md). K3 extends [A3 + R2](a3-review.md) and the [I3.1b history controls](i31b-review.md). Use the [I3.2 component swaps](i32-review.md) and compare against unrelated high-rate donors at matched cost. Coordinate distributed exchange with [R6](retention.md) and population scaling with A5 + E5.
 
 **Ecological learning efficiency.** For the same population, workload and time horizon, divide the total cost of independent acquisition and use by the total cost with exchange. Count donor discovery once, then include packaging, communication, adaptation, local validation, rejected imports, rollback and execution wherever incurred. Report CPU time and measured energy separately, alongside cost per verified success and the break-even population. Compare at matched correctness and coverage. Report abstentions, calibration and failures by recipient so a population average cannot hide harm to a specialist.
 

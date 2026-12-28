@@ -1,5 +1,13 @@
 # Architecture and port contracts
 
+## L2.2 and L3 | Separate intent, evidence and consequence
+
+[L2.2](l22-review.md) adds an opt-in research compiler for ami.semantic.v2. Text is parsed into a bounded graph, checked for backward edges and result sorts, then shared subexpressions are interned. Complete supplied observer scenes and known attributes are explicit assumptions. B1 evaluates existing operators. The bounded extension defines set difference, subset quantification and Boolean scope. Neither a model nor a graph can select arbitrary code. A privileged graph is a ceiling control only.
+
+[L3](l3-review.md) adds an explicit --image route to ask, keeping supplied-scene and direct nonlinguistic paths intact. Its separate grammar requests required evidence before acquisition. Fixed-row M4 or a limited glyph adapter produces evidence bound to source bytes and image coordinates. Receipts expose text and span, goal, interpretation, revision, row confidence or component geometry, alternatives, interval or unit, declared assumptions and costs. Unknown, refusal and clarification are distinct. Local image age, completeness and identity cannot be independently authenticated. Reacquire or fail when revision, coverage or frame is incompatible. Never count crops sharing a source as independent corroboration.
+
+Review [future interaction contracts](output.md) before connecting any result to another modality. Computation, delivery and physical authority remain separate.
+
 ## L2.1 experimental language comparison
 
 [The study](l21-review.md) preserves the L1 execution boundary. Optional heads and deterministic routes propose field dictionaries and a chain of up to three typed links. A compiler builds backward B1 references. The graph evaluator checks sorts, scope and uniqueness. Missing evidence refuses before evaluation. The comparison controller stores private checkpoints per model and arm, with separate scoring and an independent replay. Interpretation confidence does not bind evidence. The experimental clarification token binds both observation and alternatives. Neither a plausible goal nor agreement on a current answer authorizes later reuse.

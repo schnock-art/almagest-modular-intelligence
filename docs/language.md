@@ -2,7 +2,21 @@
 
 **[L2.1 evaluated](l21-review.md).** Controlled single-link accuracy did not extend to broad questions. Test explicit scope, joins and missing evidence before increasing feature capacity again. Limit L3 to a grounding diagnostic with matched symbolic and perceptual evidence, an independent panel and a gate on wrong acceptance. Preserve the original L2 historical rationale below.
 
-The [current roadmap](research.md) places L1 and L2 after the evaluated [E4.2 baseline](e42-review.md), L3 before M6 + R5 and L4 after consolidation. Keep every consulted B1, A3, A4, A4.1 and E4.2 group outside future fresh claims. Preserve direct nonlinguistic paths.
+The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by [O1](output.md). Preserve direct nonlinguistic paths.
+
+## Evaluated outcomes
+
+[L2.2](l22-review.md) recovered 393/768 faithful external goals with expanded rules, with no new weights. Learned fallback added three faithful results alongside 33 incorrect answers. [L3](l3-review.md) supported image questions on two restricted tasks. Evidence checks failed the clean coverage gate. Preserve typed unknowns and alternatives before O1. Collect new language families and matched evidence, especially natural ambiguity and incorrect high-confidence readings, before increasing deployment scope.
+
+## Original campaign · L2.2 and L3
+
+**L2.2.** Extend the linear contract with two independently bound sets, union, intersection, count and attribute comparisons, scoped negation and quantifiers. Define empty-set, missing-attribute and ambiguous-reference behaviour. Retain text spans and evidence dependencies. First measure which reference goals can be expressed with a supplied program. Then measure interpretation from text with labels and programs withheld. Use independent execution and minimal pairs that change the answer when scope or binding is wrong.
+
+**L3.** Pair the same requests across a supplied scene, controlled evidence degradation and genuine outputs from an existing perception route on a supported task. Report unsupported routes explicitly. Vary reference ambiguity, absent objects, stale evidence and coordinate frames. Keep simulated and observed errors separate. When readings agree on a count but disagree on object identity, preserve the unresolved binding. A later object-specific instruction requires a fresh check.
+
+**Evaluation.** Freeze the linear parser, rules and learned fallback as controls. Retire all previously consulted examples, including the 3,887 cumulative CLEVR images through L2.1. Hold out scene and linguistic families. Seal independently contributed wording before implementation access. Report missing human evaluation if unavailable. Preregister paired quality, wrong-acceptance and clarification gates before confirmation. Count every request, including refusal. Report faithful interpretations, answer matches, counterfactual failures, latency and cost separately. Keep learned routing experimental.
+
+## Earlier results and programme
 
 **[L1](l1-review.md) and [L2](l2-review.md) evaluated.** One relation covered only 11/128 broad supplied programs. Optional attribute binding matched a strong rule baseline on 64 selected questions. Before L3, replicate on independently authored compositions and test refusal under missing evidence. No automatic promotion.
 
@@ -21,6 +35,6 @@ Can a compact CPU module turn a question into typed references, predicates, quan
 6. **L6, native typed and learned latent language ports.** Distinguish bounded interpretable heads from latent representation exchange. Require compatibility, drift detection and fallback before reuse.
 7. **L7, bidirectional language generation and interaction.** Test faithful explanations, clarification and dialogue against grounded evidence and alternative interpretations.
 
-M6 + R5 owns acquisition and consolidation before L4. R6 governs later distributed memory exchange. A5 + E5 should charge training, verification and communication under scaling. None is enabled by L1 or L2.
+L4 tests reuse of existing procedures before M6 + R5 takes on acquisition and consolidation. L7 can supply written or spoken renderings through [O](output.md) when supported and permitted. R6 governs later distributed memory exchange. A5 + E5 should charge training, verification and communication under scaling. None is enabled by L1 or L2.
 
 Use B1 manifests and E4.2 resource controls. Preregister each gate before evaluation. Never infer general language understanding from end answers alone.

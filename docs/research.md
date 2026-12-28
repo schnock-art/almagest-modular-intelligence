@@ -2,9 +2,13 @@
 
 ## O1 | First constructive output study completed
 
-[Run 1](o1-review.md) supports bounded digital creation. Fresh reconstruction beat local feedback on transient errors. Retain both controls. Next test O1.6d symmetry, tessellation and bounded recursion under persistent faults, then O1.6e colour and composition and O1.6f mathematical and procedural art. Preserve artistic specialisation as a separate future experiment comparing matched budgets, identical briefs and blinded style judgments after varied experience histories. Defer learned aesthetics and studio integration.
+[Run 1](o1-review.md) supports bounded digital creation. Fresh reconstruction beat local feedback on transient errors. Retain both controls. Next pair [I1 and I2](imagination.md) with O1.6d symmetry, tessellation and bounded recursion, a small O1.6e colour and layering study, and O1.6g correction. O1.6f procedural art remains open. Preserve artistic specialisation as a separate future experiment comparing matched budgets, identical briefs and blinded style judgments after varied experience histories. Defer learned aesthetics and studio integration.
 
 Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 specialised language, O2 + O3 isolated actions and planning, R6 distributed exchange, O4–O6 environmental interaction and A5 + E5 ecological scaling open. O1 authorises no expansion of effects.
+
+## I · Imagination, simulation and counterfactual intelligence
+
+**Approved direction, experiments pending.** Can AMI anticipate the consequences of alternatives before committing to one? Record the intended outcome, predicted outcome and independent observation separately. [The research plan](imagination.md) starts with a digital studio. I1 isolates the cost of previewing in memory. I2 tests whether comparing alternatives improves the first delivered result. I3–I4 study prediction errors and the cost of looking ahead. I5–I7 extend the question to planning, learned models and transfer into authorised environments. Revisit each stage on evidence.
 
 ## Cross-cutting research branches: foundational abstractions, ecological intelligence and memory
 
@@ -137,8 +141,8 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 7 | [L1](l1-review.md) and [L2](l2-review.md) evaluated | Preserve the failed broad ceiling and closed-slot test. Replicate optional binding on new families before grounding. |
 | 7a | [L2.1](l21-review.md) evaluated | None of four gates passed. Preserve rules as a comparator. Test unsupported operators and wrong acceptance before widening grounding. |
 | 7b | [L2.2](l22-review.md) and [L3](l3-review.md) evaluated | Expanded graph coverage and clarification passed. Clean grounding coverage failed. Limit O1 to typed results with preserved uncertainty and explicit consequences. |
-| Next 1 | [O1.1–O1.5](output.md) · Typed digital artefacts | Freeze the interaction contract first. Can AMI compose and independently verify new output routes while preserving units, uncertainty and permissions? |
-| Next 1, visual track | [O1.6 · Art curriculum](output.md#art-curriculum) | Use SVG first. Can AMI draw from geometric constraints, inspect the rendered pixels and repair a failed composition within budget? |
+| 7c | [O1](o1-review.md) evaluated | Preserve bounded delivery, independent verification and reconstruction controls. |
+| Next 1 | [I1 + I2](imagination.md) with [O1.6d/e/g](output.md#art-curriculum) | When do private previews and counterfactual choice repay their cost under persistent faults? |
 | Parallel follow-up | M4.5 · Perception reliability | Keep physical OCR work separate. Test coverage and unflagged errors before using perceptual evidence to guide environmental actions. |
 | Next 2 | L4 | Reuse linguistic structure while rebinding evidence, destination and context. |
 | Next 3 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
@@ -149,7 +153,7 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | Later | O4–O6 | Simulate environmental interaction before considering separate physical trials and adaptive action selection. |
 | Scaling | A5 + E5 | Account for acquisition, verification, delivery and recurring costs as coverage grows. |
 
-Use [diverse output benchmarks](benchmarks.md#output-transfer) for O1. The two instruments and the red objects remain historical regression fixtures. Judge transfer on unseen combinations of domains and outputs. Start with O1.6a–c and a bounded O1.6g feedback experiment. Later artistic work can progress independently of L4.
+Use [diverse output benchmarks](benchmarks.md#output-transfer) for O1. The two instruments and the red objects remain historical regression fixtures. Judge transfer on unseen combinations of domains and outputs. Retire O1 run 1 families and gallery examples for fresh claims. Later artistic work can progress independently of L4.
 
 This sequence is provisional. L4 first tests reuse of existing structures. Acquiring new capabilities stays with M6 + R5. The [output plan](output.md) separates the requested result, its representation, the available interface and permission to change the environment.
 

@@ -1,0 +1,55 @@
+# I · Imagination, simulation and counterfactual intelligence
+
+[Roadmap](research.md) · [Art curriculum](output.md#art-curriculum) · [Evidence and splits](benchmarks.md) · [O1 findings](o1-review.md)
+
+**Approved research direction. No implementation or additional permissions.** Here imagination means constructing and comparing possible outcomes before an external effect. Moving a renderer into RAM can save time. Whether the resulting observations help AMI choose a better construction is a separate experimental question.
+
+## Three records for one decision
+
+| Record | Available when | What it contains |
+| --- | --- | --- |
+| Intention | Before planning | Immutable goal, hard constraints, acceptable variation, units, tolerance, budget and permitted effects |
+| Prediction | Before selecting and delivering | Candidate and parent IDs, changed variables, simulator revision, expected properties, uncertainty, resource estimate and failure reasons |
+| Observation | After delivery | Actual delivered bytes and revision, independently measured properties, missing evidence, measurement uncertainty and cost |
+
+Preserve the prediction before observing the outcome. Compare intention with prediction to choose a plan, prediction with observation to check the simulator, and intention with observation to judge success. Use per-property errors such as seam gap, symmetry residual, visible count and minimum contrast. Keep incompatible units separate. A perfectly predicted failure still fails the goal. Unknown evidence stays unknown.
+
+Simulated observations inherit their source dependencies. Label them as hypothetical in memory. Never count them as independent external support or permission to act. Discarding a candidate must leave no user-facing artefact. A frozen evaluation trace may retain bounded summaries under the study contract.
+
+## Programme
+
+| Stage | Question | Decisive comparison |
+| --- | --- | --- |
+| I1 · Internal simulation | Can AMI inspect an unpublished candidate economically? | Same render, checks and attempt sequence through memory versus a fully persisted control |
+| I2 · Counterfactual choice | Can AMI choose a better alternative before delivery? | Selection with predictions versus first, random, geometric and direct construction controls |
+| I3 · Prediction calibration | When does a simulated consequence diverge from observation? | Frozen versus recalibrated forecasts under unseen renderer, scale or environment changes |
+| I4 · Simulation budgets | How many alternatives are worth evaluating? | Fixed budgets, no simulation and adaptive stopping including selection overhead |
+| I5 · Multi-step planning | When does looking several steps ahead improve an outcome? | One-step versus bounded rollouts at matched resources, with compounding error recorded |
+| I6 · Learned predictive models | Can a learned approximation replace expensive simulation? | Held-out fidelity, calibration, inference and training break-even against explicit simulation |
+| I7 · Transfer to action | Which predictions survive changes of environment? | Staged transfer into separately authorised test environments with independent verification, fallback and stop controls |
+
+I1 and I2 are next. Keep I3–I7 provisional. E supplies resource accounting, R maintains provenance and validity, A4.1 motivates disagreement tests, and O governs delivery. I5 connects to O3 planning. I7 begins in O4 simulation. Physical work would require a separate O5 study.
+
+## First campaign · A digital studio
+
+### I1 · Isolate the cost of persistence
+
+[O1](o1-review.md) persisted every attempt. Rebuilding recovered all 192 transient failures. A repeat might behave differently when a fault survives reconstruction.
+
+Replay identical candidate sequences with the same SVG encoder, rasteriser, observer and checks. Compare full per-attempt file publication and readback against memory buffers for intermediate previews. Both routes must publish the final SVG under the same disposable-directory contract, reopen it and independently verify its structure and pixels. Report any divergence in verdicts, bytes or visible output. Retain the existing passive SVG restrictions. Time encoding, I/O, rasterisation, observation, verification and audit separately. Measure peak memory and aggregate duty-cycle energy where counters support it.
+
+### I2 · Does imagining alternatives improve a decision?
+
+Start with a brief such as a seamless band of alternating mirrored tiles with a minimum visible gap. Two admissible constructions may differ in spacing, rotation, stroke or layer order. Hold the goal fixed. Predict the visible consequences of changing one property, choose a candidate and commit the choice before the evaluator reveals results. Compare candidate rankings with independently evaluated alternatives. Do not use evaluator labels to tune the selector.
+
+- Use fresh rotational and reflection motifs, tiling boundaries, bounded recursion, contrasting colours and overlapping layers. Include multiple valid solutions, impossible goals and cases where the first proposal already works.
+- Share candidate pools and budgets for selection comparisons. Include first candidate, seeded random choice, geometry-only ranking, pixel previews and combined ranking. Compare direct reconstruction and local feedback as separate end-to-end controls. Report the best attainable candidate in the pool as an evaluation ceiling.
+- Separate clean construction, transient faults, persistent faulty parameters and discrepancies hidden from the preview. Apply a persistent transformation consistently across retries. Include correctable and uncorrectable cases. Record what each policy could observe. A same-renderer replay tests consistency. Use a withheld scale or independent consumer to test robustness and document shared dependencies.
+- Freeze first-delivery success before correction. Record later recovery separately. Compare local edits, fresh reconstruction, blind retries and stopping under matched budgets. Track regressions of individual constraints as well as damage to initially valid drawings.
+- Count planning, previews, rejected alternatives, edits, final verification and failures. Compare time and energy per verified output at matched quality. Score independent constraint satisfaction and violations separately from aesthetic preference. Exclude evaluator-only replay costs from operational comparisons and disclose them.
+
+Preregister primary outcomes, practical margins, sample sizes, fault persistence, stopping rules and paired analysis before held-out evaluation. Preserve O1 runs and exclude consulted briefs. A useful result can identify where a single direct construction wins.
+
+## Evidence to inspect
+
+Keep one replayable trace from brief to competing predictions, chosen plan, final observation and discrepancies. Include a rejected option that looked plausible, a case where reconstruction wins and any failed prediction. Publish only authorised final examples and clearly labelled research comparisons. Never present an unselected preview as an observed external outcome.

@@ -1,5 +1,15 @@
 # Architecture and port contracts
 
+## Limits of agreement
+
+> Agreement among every available explanation does not establish that an adequate explanation exists.
+
+A unique surviving rule establishes uniqueness only within the vocabulary searched. In [A4.3 and A4.4](a43-review.md), all 48 tasks outside that vocabulary produced unique but incorrect explanations. Independent checks rejected all 48, yet the follow-up showed how a rare exception could escape a finite check.
+
+Record which properties the system can express, which requirements remain unresolved and what independent evidence supports the claim. If every interpretation omits the same requirement, agreement cannot justify reporting that requirement as satisfied.
+
+## Experimental interfaces
+
 The [A4.3/A4.4 lab](a43.md) adds an opt-in invariant command. A scoped claim retains observations and a provisional explanation. The controller can request one intervention at a time. Independent validation and finite audits stay outside the proposal interface. No planner change.
 
 [F1 + F2](f12.md) add opt-in concept and variation commands through the experiment bridge. Typed readings with error and provenance yield membership intervals. Validate mandatory constraints independently before ranking. Hierarchical I3.1b roles isolate local procedural edits. O1 observation judges the final visible result. No new default planner behaviour.

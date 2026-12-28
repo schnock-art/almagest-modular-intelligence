@@ -1,0 +1,254 @@
+{
+  "goal": [
+    "square",
+    5,
+    8
+  ],
+  "policy": "combined",
+  "fault": "stroke",
+  "steps": [
+    {
+      "scene": [
+        [
+          "rect",
+          [
+            18,
+            18,
+            220,
+            220
+          ],
+          "#ffffff",
+          "#244bc0",
+          4
+        ],
+        [
+          "circle",
+          [
+            40.0,
+            40.0,
+            8
+          ],
+          "#d32748",
+          "#d32748",
+          52
+        ],
+        [
+          "circle",
+          [
+            128.0,
+            40.0,
+            8
+          ],
+          "#d32748",
+          "none",
+          0
+        ],
+        [
+          "circle",
+          [
+            216.0,
+            40.0,
+            8
+          ],
+          "#d32748",
+          "none",
+          0
+        ],
+        [
+          "circle",
+          [
+            40.0,
+            216.0,
+            8
+          ],
+          "#d32748",
+          "none",
+          0
+        ],
+        [
+          "circle",
+          [
+            128.0,
+            216.0,
+            8
+          ],
+          "#d32748",
+          "none",
+          0
+        ]
+      ],
+      "file": "before.svg",
+      "sha": "6f15294f1865e2ed2b22263b858b5b7b27ba91a13cd5d97fa76fe0e57b8cb9a0",
+      "size": 635,
+      "observation": [
+        [
+          39.976117103235744,
+          39.994607087827426,
+          68,
+          68
+        ],
+        [
+          40.0,
+          40.0,
+          16,
+          16
+        ],
+        [
+          128.0,
+          40.0,
+          16,
+          16
+        ],
+        [
+          216.0,
+          40.0,
+          16,
+          16
+        ],
+        [
+          40.0,
+          216.0,
+          16,
+          16
+        ],
+        [
+          128.0,
+          216.0,
+          16,
+          16
+        ]
+      ],
+      "geometry": false,
+      "pixels": true,
+      "pass": false
+    },
+    {
+      "scene": [
+        [
+          "rect",
+          [
+            18,
+            18,
+            220,
+            220
+          ],
+          "#ffffff",
+          "#244bc0",
+          4
+        ],
+        [
+          "circle",
+          [
+            40.0,
+            40.0,
+            8
+          ],
+          "#d32748",
+          "none",
+          0
+        ],
+        [
+          "circle",
+          [
+            128.0,
+            40.0,
+            8
+          ],
+          "#d32748",
+          "none",
+          0
+        ],
+        [
+          "circle",
+          [
+            216.0,
+            40.0,
+            8
+          ],
+          "#d32748",
+          "none",
+          0
+        ],
+        [
+          "circle",
+          [
+            40.0,
+            216.0,
+            8
+          ],
+          "#d32748",
+          "none",
+          0
+        ],
+        [
+          "circle",
+          [
+            128.0,
+            216.0,
+            8
+          ],
+          "#d32748",
+          "none",
+          0
+        ]
+      ],
+      "file": "after.svg",
+      "sha": "45b3d9c5399ed5744a0de9d1c2eef207e206be754c800ef784235efa50d0af08",
+      "size": 631,
+      "observation": [
+        [
+          40.0,
+          40.0,
+          16,
+          16
+        ],
+        [
+          128.0,
+          40.0,
+          16,
+          16
+        ],
+        [
+          216.0,
+          40.0,
+          16,
+          16
+        ],
+        [
+          40.0,
+          216.0,
+          16,
+          16
+        ],
+        [
+          128.0,
+          216.0,
+          16,
+          16
+        ]
+      ],
+      "geometry": false,
+      "pixels": false,
+      "pass": true
+    }
+  ],
+  "cost": {
+    "construct": 30900,
+    "encode": 63300,
+    "deliver": 16768500,
+    "raster": 4557000,
+    "observe": 6920100,
+    "check": 38100,
+    "repair": 26000,
+    "external": 5795900
+  },
+  "intent": "Draw five red circles inside a blue square without overlapping.",
+  "controlled": true,
+  "gallery": [
+    "motif.svg",
+    "star.svg",
+    "network.svg",
+    "rings.svg",
+    "plot.svg"
+  ]
+}

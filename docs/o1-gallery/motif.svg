@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+<polygon id="m0" points="128.0 20.0 150.0 74.0 128.0 116.0 106.0 74.0" fill="#244bc0" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m1" points="182.0 34.4693 174.0526 92.2346 134.0 117.6077 135.9474 70.2346" fill="#d32748" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m2" points="221.5307 74.0 185.7654 120.0526 138.3923 122.0 163.7654 81.9474" fill="#efa929" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m3" points="236.0 128.0 182.0 150.0 140.0 128.0 182.0 106.0" fill="#244bc0" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m4" points="221.5307 182.0 163.7654 174.0526 138.3923 134.0 185.7654 135.9474" fill="#d32748" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m5" points="182.0 221.5307 135.9474 185.7654 134.0 138.3923 174.0526 163.7654" fill="#efa929" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m6" points="128.0 236.0 106.0 182.0 128.0 140.0 150.0 182.0" fill="#244bc0" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m7" points="74.0 221.5307 81.9474 163.7654 122.0 138.3923 120.0526 185.7654" fill="#d32748" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m8" points="34.4693 182.0 70.2346 135.9474 117.6077 134.0 92.2346 174.0526" fill="#efa929" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m9" points="20.0 128.0 74.0 106.0 116.0 128.0 74.0 150.0" fill="#244bc0" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m10" points="34.4693 74.0 92.2346 81.9474 117.6077 122.0 70.2346 120.0526" fill="#d32748" stroke="#ffffff" stroke-width="2"/>
+<polygon id="m11" points="74.0 34.4693 120.0526 70.2346 122.0 117.6077 81.9474 92.2346" fill="#efa929" stroke="#ffffff" stroke-width="2"/>
+</svg>

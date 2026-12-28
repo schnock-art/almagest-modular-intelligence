@@ -2,6 +2,8 @@
 
 Proposed research programme · [Roadmap](research.md) · [Language](language.md)
 
+**O1 evaluated in a bounded synthetic environment.** See the [registration](o1-protocol.md), [commands, gallery and findings](o1-review.md). The broader programme below remains prospective. Preserve a reconstruction control and evaluate the editable graph separately from the visible image. Future tests should vary failure persistence, source acquisition and the cost of rebuilding.
+
 The input channel does not determine the requested outcome. A spoken question might request a file. A structured observation might call for a spoken warning. A generated script and its execution are separate outcomes.
 
 ## Evidence from L3 and a proposed interaction contract

@@ -1,5 +1,18 @@
 # Almagest Modular Intelligence
 
+## O1 | The Nodians at art school
+
+See the [editable gallery and research report](docs/o1-review.md). With the [M4 environment](docs/m4.md) and a release build, install the local rasterizer once. Use a fresh filename for each creation under target/o1.
+
+```powershell
+uv pip install --python target/m4-env/Scripts/python.exe --target target/o1-lib resvg-py==0.6.0
+target/release/ami ask "Draw five red circles inside a blue square without overlapping." --out school.svg
+target/release/ami output verify "Draw five red circles inside a blue square without overlapping." --out school.svg
+target/release/ami o1 gallery 10
+```
+
+Only explicit O1 commands and ask with --out opt into the synthetic output environment. Existing image and supplied-scene requests remain read-only.
+
 ## L2.2 and L3 | Ask about a local image
 
 With the [M4 environment](docs/m4.md) and a release build, try these synthetic examples in PowerShell.

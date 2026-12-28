@@ -37,6 +37,28 @@ Do not silently sample an expensive run down or describe a subset as a leaderboa
 
 **Memory boundary.** Start independent evaluations with a clean store. Isolate development, calibration, trial and evaluation namespaces. A declared transfer arm may load a frozen source snapshot. Target labels, answer keys, oracle programs, cached outputs and future observations stay outside that snapshot. Reset between groups unless a registered online task explicitly carries state forward. Log reads, writes and invalidations. Report cold and warm costs separately.
 
+<a id="output-transfer"></a>
+
+## O1 · Output transfer
+
+Keep the L3 panel and two-red-objects scene as regressions. Make the unit of generalisation a new source family or combination of input, goal and output. Hold out entire templates and converter combinations before development. Test each primitive separately on development data. A changed colour or filename alone does not create a new family.
+
+| Source | Example requested result | Check |
+| --- | --- | --- |
+| Instrument readings | CSV with readings, difference and uncertainty | Units, interval arithmetic, revision and row identity |
+| Geometric scene | Annotated SVG | Grounded object selection and aligned overlays |
+| Mathematical expression | Function plot | Domain gaps, axis scale and sampled values |
+| Graph | Network diagram | Node identity, edge direction and connectivity |
+| Table | Statistical chart | Aggregation, labels and scale |
+| Spatial constraints | Original drawing | Count, containment, separation and visibility |
+| Numerical sequence | Procedural artwork | Deterministic construction and bounded complexity |
+| Document annotations | Structured JSON | Page identity, coordinate frames and missing fields |
+| Computational telemetry | Performance summary | Denominators, missing counters and measurement scope |
+
+Select a feasible subset across multiple domains for the first campaign. Include novel target schemas, unsupported requests and malformed or conflicting evidence. Use nested development and regression panels as above. Reserve fresh milestone groups and a final evaluator outside the feedback loop. Keep raw contributions local and respect release terms.
+
+Compare supplied goals with natural-language requests on matched evidence. Record whether the route was authored, retrieved or independently composed. Score first-pass and final validity on all attempts, correction among initial failures, damage to valid outputs, incorrect delivery, refusals and cost per verified artefact. Report clean and injected-fault populations separately. See the [SVG study](output.md#art-curriculum).
+
 ## Candidate register and licence screen
 
 Links point to release pages, data cards or repositories. These are planning decisions. Before enabling any source, pin the exact artefact, verify its terms for the intended use, record attribution and check images, annotations, derived features, redistribution and model training separately. A code licence alone does not clear third-party content. Keep restricted sources optional and out of default CI. Hold means permission or scope is unresolved.

@@ -131,7 +131,9 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 7 | [L1](l1-review.md) and [L2](l2-review.md) evaluated | Preserve the failed broad ceiling and closed-slot test. Replicate optional binding on new families before grounding. |
 | 7a | [L2.1](l21-review.md) evaluated | None of four gates passed. Preserve rules as a comparator. Test unsupported operators and wrong acceptance before widening grounding. |
 | 7b | [L2.2](l22-review.md) and [L3](l3-review.md) evaluated | Expanded graph coverage and clarification passed. Clean grounding coverage failed. Limit O1 to typed results with preserved uncertainty and explicit consequences. |
-| Next 1 | [O1](output.md) | Can a verified result support multiple faithful outputs with explicit effect limits? |
+| Next 1 | [O1.1–O1.5](output.md) · Typed digital artefacts | Freeze the interaction contract first. Can AMI compose and independently verify new output routes while preserving units, uncertainty and permissions? |
+| Next 1, visual track | [O1.6 · Art curriculum](output.md#art-curriculum) | Use SVG first. Can AMI draw from geometric constraints, inspect the rendered pixels and repair a failed composition within budget? |
+| Parallel follow-up | M4.5 · Perception reliability | Keep physical OCR work separate. Test coverage and unflagged errors before using perceptual evidence to guide environmental actions. |
 | Next 2 | L4 | Reuse linguistic structure while rebinding evidence, destination and context. |
 | Next 3 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
 | Next 4 | L5 + L6 | Compare specialised distillation with native typed and latent ports. |
@@ -140,6 +142,8 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | Next 7 | R6 | Validate distributed memory and capability exchange. |
 | Later | O4–O6 | Simulate environmental interaction before considering separate physical trials and adaptive action selection. |
 | Scaling | A5 + E5 | Account for acquisition, verification, delivery and recurring costs as coverage grows. |
+
+Use [diverse output benchmarks](benchmarks.md#output-transfer) for O1. The two instruments and the red objects remain historical regression fixtures. Judge transfer on unseen combinations of domains and outputs. Start with O1.6a–c and a bounded O1.6g feedback experiment. Later artistic work can progress independently of L4.
 
 This sequence is provisional. L4 first tests reuse of existing structures. Acquiring new capabilities stays with M6 + R5. The [output plan](output.md) separates the requested result, its representation, the available interface and permission to change the environment.
 

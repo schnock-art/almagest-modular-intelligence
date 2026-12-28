@@ -1,0 +1,5 @@
+# A4.3 / A4.4 preflight
+
+Base d4b930b. A1.2 provides typed Boolean operations, A1.3 separates evidence and degree. A3/R2 warn that a translated plan can cost more than fresh work. A4/R4 retains contradictory roots but provenance did not expose selection bias. A4.1 already distinguishes consensus from identification. A4.2 checks role-preserving graph bindings, not arbitrary interventions. F1/F2 and I1–4 provide deterministic variation, visual observation and an economic reason to keep direct geometry. I3.2 motivates preserving histories. K1 shows that validation can expire.
+
+Add an isolated finite symbolic learner, a one-query-at-a-time controller, independent physical descriptions of synthetic worlds, deliberate confounding, complete influence tests, and separate scope/revision histories. Use Boolean masks for the finite fragment, F2 streams and O1 marks, A4.2 reference graphs where applicable, M3.14 storage and E1 measurement. Never infer a causal primitive from an unobserved variable, or authorise transfer from successful analogy. Separate closed grammar, finite world and unbounded claims. Production stays unchanged.

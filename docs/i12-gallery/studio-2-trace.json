@@ -1,0 +1,317 @@
+{
+  "goal": {
+    "schema": "ami.i.v1",
+    "kind": "wheel",
+    "n": 12,
+    "seed": 100,
+    "count": 12,
+    "min_radius": 5,
+    "frame": "256px down",
+    "revision": 1,
+    "preferences": "maximise bright area then minimise marks",
+    "required": "regular repeated cells with centred separate gold or red cores on navy",
+    "id": "0da6af00a8f9a38f7bbdc243bc685c5811bc94886cc93c2dac763bc0572e1ac9"
+  },
+  "predictions": [
+    {
+      "state": "hypothetical",
+      "root": "0da6af00a8f9a38f7bbdc243bc685c5811bc94886cc93c2dac763bc0572e1ac9",
+      "candidate": {
+        "radius": 5,
+        "ink": "#d32748",
+        "front": true,
+        "angle": 0,
+        "sides": 8,
+        "offset": 0
+      },
+      "revision": 1,
+      "engine": "resvg 256 white",
+      "uncertainty": "other consumers untested",
+      "geometry": true,
+      "pixels": true,
+      "valid": true,
+      "observables": {
+        "count": 12,
+        "area": 916,
+        "width": 10
+      },
+      "marks": 26,
+      "bytes": 4032,
+      "sha": "91efaff95eb2e9ed7ecfda5c6bd51b03820bb25463bf5b060caf0be2a21ac585",
+      "ns": 12575500
+    },
+    {
+      "state": "hypothetical",
+      "root": "0da6af00a8f9a38f7bbdc243bc685c5811bc94886cc93c2dac763bc0572e1ac9",
+      "candidate": {
+        "radius": 7,
+        "ink": "#244bc0",
+        "front": true,
+        "angle": 0,
+        "sides": 8,
+        "offset": 0
+      },
+      "revision": 1,
+      "engine": "resvg 256 white",
+      "uncertainty": "other consumers untested",
+      "geometry": true,
+      "pixels": false,
+      "valid": false,
+      "observables": {
+        "count": 0,
+        "area": 0,
+        "width": 0
+      },
+      "marks": 26,
+      "bytes": 4032,
+      "sha": "d381130c25317945ea39ee517aa9d35131419af15af8271b645d33f114c126f0",
+      "ns": 6287000
+    },
+    {
+      "state": "hypothetical",
+      "root": "0da6af00a8f9a38f7bbdc243bc685c5811bc94886cc93c2dac763bc0572e1ac9",
+      "candidate": {
+        "radius": 4,
+        "ink": "#efa929",
+        "front": true,
+        "angle": 0.7853981633974483,
+        "sides": 4,
+        "offset": 0
+      },
+      "revision": 1,
+      "engine": "resvg 256 white",
+      "uncertainty": "other consumers untested",
+      "geometry": false,
+      "pixels": false,
+      "valid": false,
+      "observables": {
+        "count": 12,
+        "area": 620,
+        "width": 8
+      },
+      "marks": 26,
+      "bytes": 3346,
+      "sha": "3d1d832b349b1442ac3de5e68aebc48e893be48e292c6c50430517d39d3120af",
+      "ns": 5322500
+    },
+    {
+      "state": "hypothetical",
+      "root": "0da6af00a8f9a38f7bbdc243bc685c5811bc94886cc93c2dac763bc0572e1ac9",
+      "candidate": {
+        "radius": 9,
+        "ink": "#244bc0",
+        "front": true,
+        "angle": 0.7853981633974483,
+        "sides": 4,
+        "offset": 0
+      },
+      "revision": 1,
+      "engine": "resvg 256 white",
+      "uncertainty": "other consumers untested",
+      "geometry": true,
+      "pixels": false,
+      "valid": false,
+      "observables": {
+        "count": 0,
+        "area": 0,
+        "width": 0
+      },
+      "marks": 26,
+      "bytes": 3346,
+      "sha": "55c15a861b8a9ad12666075fba60d6eda4493ddb830e2ad4db17a0d3e63716ba",
+      "ns": 5483100
+    },
+    {
+      "state": "hypothetical",
+      "root": "0da6af00a8f9a38f7bbdc243bc685c5811bc94886cc93c2dac763bc0572e1ac9",
+      "candidate": {
+        "radius": 6,
+        "ink": "#efa929",
+        "front": true,
+        "angle": 0,
+        "sides": 4,
+        "offset": 0
+      },
+      "revision": 1,
+      "engine": "resvg 256 white",
+      "uncertainty": "other consumers untested",
+      "geometry": true,
+      "pixels": true,
+      "valid": true,
+      "observables": {
+        "count": 12,
+        "area": 1384,
+        "width": 12
+      },
+      "marks": 26,
+      "bytes": 3200,
+      "sha": "2cea21ad2cb8025c7cf1b54a284128ee1d3b17e461f82c03e433ac581ec974cc",
+      "ns": 5602400
+    },
+    {
+      "state": "hypothetical",
+      "root": "0da6af00a8f9a38f7bbdc243bc685c5811bc94886cc93c2dac763bc0572e1ac9",
+      "candidate": {
+        "radius": 6,
+        "ink": "#d32748",
+        "front": true,
+        "angle": 0,
+        "sides": 6,
+        "offset": 0
+      },
+      "revision": 1,
+      "engine": "resvg 256 white",
+      "uncertainty": "other consumers untested",
+      "geometry": true,
+      "pixels": true,
+      "valid": true,
+      "observables": {
+        "count": 12,
+        "area": 1328,
+        "width": 12
+      },
+      "marks": 26,
+      "bytes": 3646,
+      "sha": "70ba6a0516860c4014de8fad029e13be1ba0e04a5820762768ec27821cff41d2",
+      "ns": 6028300
+    },
+    {
+      "state": "hypothetical",
+      "root": "0da6af00a8f9a38f7bbdc243bc685c5811bc94886cc93c2dac763bc0572e1ac9",
+      "candidate": {
+        "radius": 7,
+        "ink": "#244bc0",
+        "front": true,
+        "angle": 0.7853981633974483,
+        "sides": 4,
+        "offset": 0
+      },
+      "revision": 1,
+      "engine": "resvg 256 white",
+      "uncertainty": "other consumers untested",
+      "geometry": true,
+      "pixels": false,
+      "valid": false,
+      "observables": {
+        "count": 0,
+        "area": 0,
+        "width": 0
+      },
+      "marks": 26,
+      "bytes": 3346,
+      "sha": "3b212a728036609214b48eefd11707d199b345fccb8344429d48a49361bc271a",
+      "ns": 4787200
+    },
+    {
+      "state": "hypothetical",
+      "root": "0da6af00a8f9a38f7bbdc243bc685c5811bc94886cc93c2dac763bc0572e1ac9",
+      "candidate": {
+        "radius": 10,
+        "ink": "#244bc0",
+        "front": true,
+        "angle": 0,
+        "sides": 4,
+        "offset": 0
+      },
+      "revision": 1,
+      "engine": "resvg 256 white",
+      "uncertainty": "other consumers untested",
+      "geometry": true,
+      "pixels": false,
+      "valid": false,
+      "observables": {
+        "count": 0,
+        "area": 0,
+        "width": 0
+      },
+      "marks": 26,
+      "bytes": 3212,
+      "sha": "d669bfa581e13e805d1ee91f32ed57530442bb664d2dbdabf25e9d74cc80803a",
+      "ns": 5993600
+    }
+  ],
+  "selected": 4,
+  "reason": "lexicographic validity, visible area, fewer marks",
+  "support": 0,
+  "observed": {
+    "state": "readback",
+    "file": "studio-2-chosen.svg",
+    "sha": "2cea21ad2cb8025c7cf1b54a284128ee1d3b17e461f82c03e433ac581ec974cc",
+    "verdict": {
+      "valid": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "count": 12,
+      "area": 1152,
+      "consumer": "native"
+    },
+    "discrepancies": {
+      "intended_minus_predicted": 0,
+      "observed_minus_predicted": 0,
+      "intended_minus_observed": 0,
+      "area_delta": -232
+    }
+  },
+  "controlled_layer_example": [
+    {
+      "name": "before",
+      "candidate": {
+        "radius": 7,
+        "ink": "#efa929",
+        "front": false,
+        "angle": 0,
+        "sides": 8,
+        "offset": 0
+      },
+      "obs": {
+        "count": 0,
+        "area": 0,
+        "width": 0
+      },
+      "verification": {
+        "valid": false,
+        "checks": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "count": 0,
+        "area": 0,
+        "consumer": "native"
+      }
+    },
+    {
+      "name": "after",
+      "candidate": {
+        "radius": 7,
+        "ink": "#efa929",
+        "front": true,
+        "angle": 0,
+        "sides": 8,
+        "offset": 0
+      },
+      "obs": {
+        "count": 12,
+        "area": 1872,
+        "width": 14
+      },
+      "verification": {
+        "valid": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "count": 12,
+        "area": 1596,
+        "consumer": "native"
+      }
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "token": "14d89d416d89a160d837989121e79eb74991f62534e097f2fe499b11bca45644",
+  "files": 1464,
+  "warm_peak": 940468,
+  "all": {
+    "selection": {
+      "first": 15,
+      "random": 10,
+      "cheap": 7,
+      "geometry": 12,
+      "pixels": 24,
+      "combined": 24,
+      "budget": 16,
+      "selective": 24,
+      "oracle": 24
+    },
+    "reuse": {
+      "cold": 2061100,
+      "hit": 95564600,
+      "validation": 4055600,
+      "fresh": 104328700,
+      "transfer": 5644
+    },
+    "disk_ms": 1987.3043,
+    "memory_ms": 1145.4576
+  },
+  "families": {
+    "wheel": {
+      "selection": {
+        "first": 5,
+        "random": 2,
+        "cheap": 2,
+        "geometry": 3,
+        "pixels": 6,
+        "combined": 6,
+        "budget": 5,
+        "selective": 6,
+        "oracle": 6
+      },
+      "reuse": {
+        "cold": 572700,
+        "hit": 29485200,
+        "validation": 1040800,
+        "fresh": 30587000,
+        "transfer": 2047
+      },
+      "disk_ms": 565.4671,
+      "memory_ms": 319.6842
+    },
+    "mirror": {
+      "selection": {
+        "first": 4,
+        "random": 1,
+        "cheap": 2,
+        "geometry": 3,
+        "pixels": 6,
+        "combined": 6,
+        "budget": 4,
+        "selective": 6,
+        "oracle": 6
+      },
+      "reuse": {
+        "cold": 560200,
+        "hit": 27627400,
+        "validation": 1061200,
+        "fresh": 28585000,
+        "transfer": 1053
+      },
+      "disk_ms": 483.8147,
+      "memory_ms": 309.2038
+    },
+    "tiles": {
+      "selection": {
+        "first": 3,
+        "random": 4,
+        "cheap": 1,
+        "geometry": 1,
+        "pixels": 6,
+        "combined": 6,
+        "budget": 4,
+        "selective": 6,
+        "oracle": 6
+      },
+      "reuse": {
+        "cold": 305000,
+        "hit": 11496800,
+        "validation": 722300,
+        "fresh": 11948100,
+        "transfer": 1490
+      },
+      "disk_ms": 477.9206,
+      "memory_ms": 260.2809
+    },
+    "gasket": {
+      "selection": {
+        "first": 3,
+        "random": 3,
+        "cheap": 2,
+        "geometry": 5,
+        "pixels": 6,
+        "combined": 6,
+        "budget": 3,
+        "selective": 6,
+        "oracle": 6
+      },
+      "reuse": {
+        "cold": 623200,
+        "hit": 26955200,
+        "validation": 1231300,
+        "fresh": 33208600,
+        "transfer": 1054
+      },
+      "disk_ms": 460.1019,
+      "memory_ms": 256.2887
+    }
+  },
+  "costs": {
+    "disk": {
+      "ms": 1987.3043,
+      "median": 84.20855,
+      "p95": 99.2881,
+      "cpu": 1.484375,
+      "peak": 84922368,
+      "joules": 61.9223200092,
+      "stages_ms": {
+        "generation": 0.7234,
+        "build": 8.8358,
+        "encode": 10.7248,
+        "publication": 1108.6155,
+        "raster": 357.7307,
+        "sense": 35.0255,
+        "verify": 411.26
+      }
+    },
+    "memory": {
+      "ms": 1145.4576,
+      "median": 47.665949999999995,
+      "p95": 60.9195,
+      "cpu": 1.015625,
+      "peak": 84922368,
+      "joules": 35.6931129996,
+      "stages_ms": {
+        "generation": 0.6598,
+        "build": 7.8844,
+        "encode": 10.3983,
+        "raster": 346.8713,
+        "sense": 33.4522,
+        "verify": 404.4576,
+        "publication": 288.6077
+      }
+    },
+    "shadow": {
+      "ms": 4105.7109,
+      "median": 176.5737,
+      "p95": 229.1075,
+      "cpu": 4.484375,
+      "peak": 85188608,
+      "joules": 137.13989499,
+      "stages_ms": {}
+    },
+    "first": {
+      "ms": 334.4571,
+      "median": 12.7393,
+      "p95": 17.8503,
+      "cpu": 0.375,
+      "peak": 84922368,
+      "joules": 9.6049379988,
+      "stages_ms": {
+        "generation": 0.6767,
+        "trigger": 0.0042,
+        "build": 2.2877,
+        "encode": 2.8146,
+        "publication": 220.3159,
+        "verify": 107.8779
+      }
+    },
+    "combined": {
+      "ms": 1211.5579,
+      "median": 52.1665,
+      "p95": 62.5925,
+      "cpu": 1.125,
+      "peak": 84992000,
+      "joules": 38.5368720012,
+      "stages_ms": {
+        "generation": 0.6535,
+        "trigger": 0.0063,
+        "simulation": 780.8941,
+        "choice": 0.1309,
+        "build": 1.7194,
+        "encode": 2.5275,
+        "publication": 313.4779,
+        "verify": 111.2599
+      }
+    },
+    "selective": {
+      "ms": 994.362,
+      "median": 42.6024,
+      "p95": 66.4626,
+      "cpu": 1.046875,
+      "peak": 85057536,
+      "joules": 30.885947002800002,
+      "stages_ms": {
+        "generation": 0.6619,
+        "trigger": 0.0128,
+        "simulation": 592.7683,
+        "choice": 0.0981,
+        "build": 1.8227,
+        "encode": 2.4904,
+        "publication": 287.7256,
+        "verify": 108.1113
+      }
+    }
+  },
+  "controls": {
+    "alternative": {
+      "totals": {
+        "ms": 6109.1214,
+        "median": 259.39635,
+        "p95": 301.7188,
+        "cpu": 5.46875,
+        "peak": 85188608,
+        "joules": 188.5136679864,
+        "stages_ms": {
+          "work": 3139.0583,
+          "encode": 23.4759,
+          "publication": 2034.3479,
+          "geometry": 5.4701,
+          "view": 821.9705,
+          "observe": 74.782,
+          "audit": 927.7036
+        }
+      },
+      "by_fault": {
+        "clean": {
+          "initial": 24,
+          "final": 24,
+          "attempts": 24,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.2063
+        },
+        "transient": {
+          "initial": 0,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 786.0956
+        },
+        "shift": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 1,
+          "work_ms": 783.7417
+        },
+        "layer": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 1,
+          "work_ms": 782.5045
+        },
+        "mono": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 1,
+          "work_ms": 784.5102
+        }
+      }
+    },
+    "geometry": {
+      "totals": {
+        "ms": 2073.8794,
+        "median": 84.70025,
+        "p95": 113.2218,
+        "cpu": 1.453125,
+        "peak": 85188608,
+        "joules": 66.1671270072,
+        "stages_ms": {
+          "work": 10.3498,
+          "encode": 19.1683,
+          "publication": 1346.6665,
+          "geometry": 3.9647,
+          "view": 627.5005,
+          "observe": 58.3681,
+          "audit": 711.4217
+        }
+      },
+      "by_fault": {
+        "clean": {
+          "initial": 24,
+          "final": 24,
+          "attempts": 24,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.2118
+        },
+        "transient": {
+          "initial": 0,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.0676
+        },
+        "shift": {
+          "initial": 0,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.0702
+        },
+        "layer": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 24,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 1.9905
+        },
+        "mono": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 24,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.0097
+        }
+      }
+    },
+    "combined": {
+      "totals": {
+        "ms": 2614.1564,
+        "median": 106.67269999999999,
+        "p95": 134.7519,
+        "cpu": 1.828125,
+        "peak": 85188608,
+        "joules": 85.7620350108,
+        "stages_ms": {
+          "work": 10.351,
+          "encode": 24.6712,
+          "publication": 1686.4045,
+          "geometry": 5.0958,
+          "view": 807.5527,
+          "observe": 72.0439,
+          "audit": 918.6633
+        }
+      },
+      "by_fault": {
+        "clean": {
+          "initial": 24,
+          "final": 24,
+          "attempts": 24,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.2316
+        },
+        "transient": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 1.9695
+        },
+        "shift": {
+          "initial": 0,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.1132
+        },
+        "layer": {
+          "initial": 0,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.0265
+        },
+        "mono": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.0102
+        }
+      }
+    },
+    "pixels": {
+      "totals": {
+        "ms": 2208.0012,
+        "median": 89.91415,
+        "p95": 102.6285,
+        "cpu": 1.765625,
+        "peak": 85188608,
+        "joules": 76.3200889884,
+        "stages_ms": {
+          "work": 10.5187,
+          "encode": 21.9089,
+          "publication": 1378.1363,
+          "geometry": 4.4344,
+          "view": 721.1771,
+          "observe": 63.9543,
+          "audit": 812.0683
+        }
+      },
+      "by_fault": {
+        "clean": {
+          "initial": 24,
+          "final": 24,
+          "attempts": 24,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.3917
+        },
+        "transient": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 1.9639
+        },
+        "shift": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 24,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 1.9888
+        },
+        "layer": {
+          "initial": 0,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.0
+        },
+        "mono": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 2.1743
+        }
+      }
+    },
+    "blind": {
+      "totals": {
+        "ms": 3286.8299,
+        "median": 137.2491,
+        "p95": 162.4864,
+        "cpu": 2.328125,
+        "peak": 85188608,
+        "joules": 105.2488509912,
+        "stages_ms": {
+          "work": 20.5865,
+          "encode": 27.1287,
+          "publication": 2240.7965,
+          "geometry": 6.1195,
+          "view": 901.2149,
+          "observe": 81.6648,
+          "audit": 1016.043
+        }
+      },
+      "by_fault": {
+        "clean": {
+          "initial": 24,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 4.2606
+        },
+        "transient": {
+          "initial": 0,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 4.098
+        },
+        "shift": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 3.9327
+        },
+        "layer": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 4.1463
+        },
+        "mono": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 4.1489
+        }
+      }
+    },
+    "fresh": {
+      "totals": {
+        "ms": 2823.7328,
+        "median": 118.8903,
+        "p95": 133.6334,
+        "cpu": 2.1875,
+        "peak": 85188608,
+        "joules": 85.5557329968,
+        "stages_ms": {
+          "work": 20.1239,
+          "encode": 26.7318,
+          "publication": 1784.7817,
+          "geometry": 5.434,
+          "view": 897.3224,
+          "observe": 80.8962,
+          "audit": 1018.3528
+        }
+      },
+      "by_fault": {
+        "clean": {
+          "initial": 24,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 24,
+          "work_ms": 4.1389
+        },
+        "transient": {
+          "initial": 0,
+          "final": 24,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 0,
+          "work_ms": 4.0142
+        },
+        "shift": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 24,
+          "work_ms": 3.9852
+        },
+        "layer": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 24,
+          "work_ms": 4.0839
+        },
+        "mono": {
+          "initial": 0,
+          "final": 0,
+          "attempts": 48,
+          "broken": 0,
+          "repeated": 24,
+          "work_ms": 3.9017
+        }
+      }
+    }
+  },
+  "transfer": {
+    "native": {
+      "confusion": {
+        "11": 76,
+        "00": 112,
+        "10": 4
+      },
+      "selected": 24,
+      "oracle": 24
+    },
+    "thumbnail": {
+      "confusion": {
+        "10": 80,
+        "00": 112
+      },
+      "selected": 0,
+      "oracle": 0
+    },
+    "crop": {
+      "confusion": {
+        "11": 28,
+        "00": 112,
+        "10": 52
+      },
+      "selected": 9,
+      "oracle": 9
+    },
+    "mono": {
+      "confusion": {
+        "10": 80,
+        "00": 112
+      },
+      "selected": 0,
+      "oracle": 0
+    }
+  },
+  "nested": {
+    "1": 15,
+    "2": 16,
+    "4": 19,
+    "8": 24
+  },
+  "operations": {
+    "first": {
+      "simulations": 0,
+      "discarded_ms": 0.0,
+      "clean_ms": 204.3019
+    },
+    "combined": {
+      "simulations": 192,
+      "discarded_ms": 678.0761,
+      "clean_ms": 785.9612
+    },
+    "selective": {
+      "simulations": 144,
+      "discarded_ms": 515.3492,
+      "clean_ms": 597.0979
+    }
+  }
+}

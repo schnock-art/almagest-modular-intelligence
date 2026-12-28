@@ -1,5 +1,7 @@
 # R · Retention, memory and experience
 
+[A4.3/A4.4 revision](a43-review.md) preserves old interpretations under their original scopes. Retain experimental roots for reassessment. A procedure descriptor alone cannot recover the original observations.
+
 [K1](k1.md) bindings expire on incompatible revision. Preserve the ordered references, task convention, source and independent checks for any future K2 revalidation. Keep private heads recoverable.
 
 [A4.2](a42-review.md) separated exact storage, A3 shape, structural certification and reusable recipes. A cached role proof may be worth keeping when a certificate is required. Preserve source and target contracts, orientation, context, root identity, task and observation revision. Recheck dependent evidence on change. A missing isomorphism need not prevent fresh solution construction.

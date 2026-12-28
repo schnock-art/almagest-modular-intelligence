@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## A4.3 and A4.4 | Theseus? Garden
+
+[Eleventh exhibition and findings](docs/a43-review.md) ? [Reproduction](docs/a43.md). Try `target/release/ami invariant trace` and `target/release/ami invariant gallery`. Bounded investigation recovered all 336 expressible tasks. Every parity case also produced a unique explanation, rejected by independent checks.
+
 ## F1 + F2 | Between Order and Wildness
 
 [Visit the tenth exhibition and study](docs/f12-review.md) or [replay it locally](docs/f12.md). Try `target/release/ami concept evaluate` and `target/release/ami variation continuum`. Context and branch identities helped. Direct service scoring and geometry remain strong baselines.

@@ -4,7 +4,11 @@
 
 The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by [O1](output.md). Preserve direct nonlinguistic paths.
 
-## Next campaign · L2.2 and L3
+## Evaluated outcomes
+
+[L2.2](l22-review.md) recovered 393/768 faithful external goals with expanded rules, with no new weights. Learned fallback added three faithful results alongside 33 incorrect answers. [L3](l3-review.md) supported image questions on two restricted tasks. Evidence checks failed the clean coverage gate. Preserve typed unknowns and alternatives before O1. Collect new language families and matched evidence, especially natural ambiguity and incorrect high-confidence readings, before increasing deployment scope.
+
+## Original campaign · L2.2 and L3
 
 **L2.2.** Extend the linear contract with two independently bound sets, union, intersection, count and attribute comparisons, scoped negation and quantifiers. Define empty-set, missing-attribute and ambiguous-reference behaviour. Retain text spans and evidence dependencies. First measure which reference goals can be expressed with a supplied program. Then measure interpretation from text with labels and programs withheld. Use independent execution and minimal pairs that change the answer when scope or binding is wrong.
 

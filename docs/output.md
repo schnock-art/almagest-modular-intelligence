@@ -4,6 +4,14 @@ Proposed research programme · [Roadmap](research.md) · [Language](language.md)
 
 The input channel does not determine the requested outcome. A spoken question might request a file. A structured observation might call for a spoken warning. A generated script and its execution are separate outcomes.
 
+## Evidence from L3 and a proposed interaction contract
+
+[L3](l3-review.md) showed how a count can be justified while a unique binding remains unavailable. In a common image frame, horizontal left-of sets are nested, so equal counts imply equal membership. The example below requires distinct local orientations or another explicit change of frame. L3 tests opposite headings in a symbolic probe. It grants no output capability.
+
+Before O1 freeze a versioned, immutable interaction manifest with a content digest and separately trusted authorization. Specify schema digests, allowed input sources, audiences and output modalities, read-only capabilities, resource limits, permitted effects, destinations, environment and dependency pins. Default to no effects. Validate compatibility before execution and again at delivery, pin source revisions and refuse when qualifiers cannot survive a conversion. Record the manifest, evidence dependencies, choices, unresolved alternatives and verification in the audit trail. Updating a model, route or cached plan inside that envelope must never expand its permissions. An explicit migration requires a new manifest, review, compatibility tests, replay of negative cases and invalidation of old permissions.
+
+For O2 compare a disposable VM, restricted container and a sandbox manager such as OpenShell against the same threat model. Evaluate process, file, network, credential and device boundaries, CPU and memory ceilings, denial auditing, reproducible images, interrupted effects and recovery. Test denied egress and writes, stale authority and cross-run leakage in isolated fixtures before considering any action interface. Product choice and isolation guarantees remain open. No sandbox infrastructure, renderer or external action is introduced here.
+
 ## O1 · Typed results and digital artefacts
 
 Begin with an existing verified result. Keep these decisions separate.

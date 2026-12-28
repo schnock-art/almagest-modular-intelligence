@@ -1,5 +1,17 @@
 # Almagest Modular Intelligence
 
+## L2.2 and L3 | Ask about a local image
+
+With the [M4 environment](docs/m4.md) and a release build, try these synthetic examples in PowerShell.
+
+```powershell
+.\target\release\ami.exe l3 demo
+.\target\release\ami.exe ask "What is the temperature difference between the two instruments?" --image target/l3-demo/panel.png
+.\target\release\ami.exe ask "How many red objects are left of the sphere?" --image target/l3-demo/scene.png
+```
+
+The demonstration returns 19,400 milliC and two red objects. Use only tightly framed Celsius panels or separated glyphs on white. These experimental readings can be wrong. See the [L3 limits](docs/l3-review.md) and [L2.2 graph comparison](docs/l22-review.md).
+
 ## L2.1 | Linguistic generalisation
 
 [Results](docs/l21-review.md) and [reproduction](docs/l21.md) cover frozen translation, matched scaling, ambiguity and changed-world verification. With the local research checkpoints try `target/release/ami l21 trace 2 --case 2057` to examine a correct answer produced by an incorrect interpretation. The original ask command remains available without trained models.

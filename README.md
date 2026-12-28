@@ -1,5 +1,17 @@
 # Almagest Modular Intelligence
 
+## I3.2 | The sixth exhibition
+
+[Two schools, one changing display](docs/i32-review.md). Follow the same pair through free investigation, forced evidence and restoration with the M4 and O1 setup. Use a new run number for fresh local checkpoints.
+
+```powershell
+cargo build --release
+target/release/ami development schools
+target/release/ami development run 1
+target/release/ami development trace 1
+target/release/ami development review 1
+```
+
 ## I3.1b | The fifth exhibition
 
 Read [the persistence study](docs/i31b-review.md). With the O1 setup, check the public gallery without private data. Drift and curiosity use local persistence run 1.

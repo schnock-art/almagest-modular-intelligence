@@ -1,5 +1,7 @@
 # R · Retention, memory and experience
 
+[I3.2](i32-review.md) reconstructed adaptive state from ordered later observations. Resetting the school counts left a small mediated difference. Retain gaps and missingness for replay. A short trail alone cannot reconstruct the decayed statistics. For K3 validate behaviour on independent recipient experience and preserve rollback.
+
 [I3.1b](i31b-review.md) retains a bounded diagnostic trail and decayed history statistics. A contradiction may reflect reference bias, a transient outlier or a genuine transition. Store cluster identity and timing before reinterpreting repeated evidence. A restored history must replay its decisions. Timing noise is excluded from behavioural identity.
 
 [I3.1](i31-review.md) tested task-local calibration snapshots and one-reference lookup. A matching cue can recover the wrong context. Preserve the reference, remaining uncertainty, scope and acquisition time separately. Repeated simulation or a cache hit cannot independently revalidate a snapshot.

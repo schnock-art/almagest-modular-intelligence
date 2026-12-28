@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## I3.2 | Local development records
+
+The opt-in development CLI uses the M4 interpreter and the unchanged adaptive controller. Commands schools, run, review, compare, profile, trace, release and transplant take an optional positive run number (default 1). Run resumes compatible local checkpoints. Trace verifies the first art panel before display. Other demonstrations read that panel. No production import or policy change.
+
+The internal development.v1 payload is [version, domain, block-school origin, events, exposure, action, last accepted tick] with a compact JSON checksum. Only trusted in-process records at the same 512-tick boundary within the pinned study are eligible. Install checks integrity, version, domain, origin presence and ranges before mutation. The caller supplies phase compatibility, fresh coupled coins and shared reliability bins. This is neither authentication nor a portable capability contract. [Evidence](i32-review.md).
+
 ## I3.1b | Replayable fallible evidence
 
 [Experiment](i31b-review.md). The synthetic driver owns task, process, reference and post-observation delivery tapes. Only requested clusters and task type reach the investigation rule. Cluster updates retain at most five timestamped estimates. Confidence combines a calibration table by age and a decayed estimate of observed revision frequency. Its lifetime interpretation remains provisional because sparse observations hide reversals. Replay checks environmental digests, acquisition decisions and estimated actions. Only readback controls use the O1 publication contract.

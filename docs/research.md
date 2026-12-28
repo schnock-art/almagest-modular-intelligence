@@ -4,6 +4,10 @@
 
 [Active investigation](i31-review.md) worked in two synthetic domains with a common finite hypothesis structure. Replicate with noisy references, unknown drift timing, different channel structures and a simple dependency lookup control before moving to I5. I3.2 remains proposed developmental research. Test whether matched exposure and forced contradictory observations erase differences induced by contrasting initial histories.
 
+## F · Graded concepts, variation and generative exploration
+
+The [F programme](graded-concepts.md) starts with typed graded constraints (F1) and reproducible variation (F2) after the noisy I3.1 replication. Test their contributions separately in procedural art (F3) and language (F4). Later studies cover novelty (F5), learned membership functions (F6) and artistic style across developmental histories (F7). Keep I3.2 independent of these studies.
+
 ## O1 | First constructive output study completed
 
 [Run 1](o1-review.md) supports bounded digital creation. Fresh reconstruction beat local feedback on transient errors. Retain both controls. [I1 and I2 run 1](i12-review.md) evaluated O1.6d symmetry, tessellation and bounded recursion, a small O1.6e colour and layering study, and O1.6g correction. [I3 and bounded I4](i34-review.md) evaluated calibration and allocation in O1.6f. I3.1 subsequently tested hidden shifts in a reference channel. Keep broader I4 economics, I5 planning, I6 learned world models and I7 simulated transfer open. Preserve artistic specialisation as a separate future experiment comparing matched budgets, identical briefs and blinded style judgments after varied experience histories. Defer learned aesthetics and studio integration.

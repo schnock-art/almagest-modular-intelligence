@@ -1,0 +1,40 @@
+# F · Graded concepts, variation and generative exploration
+
+Approved research direction. All seven studies are proposed. The [roadmap](research.md) keeps the noisy I3.1 replication next. F1 and F2 can proceed independently after that replication. Neither is a prerequisite for I3.2.
+
+Can AMI interpret a request like “draw five slightly irregular flowers near the centre” while preserving an exact count, generating different arrangements and explaining which properties each arrangement satisfies?
+
+## Programme
+
+| Study | Question | Decisive comparison |
+|---|---|---|
+| F1 · Graded constraints | Can a typed degree of membership express “near”, “dense” or “almost symmetric” across scales? | Compare crisp thresholds, ordinary continuous penalties and fuzzy rules on held-out boundary cases. Test units, monotonicity and sensitivity to the choice of membership function. |
+| F2 · Reproducible variation | Which sources of variation yield distinct valid constructions? | Compare deterministic parameter sweeps, seeded independent draws and correlated perturbations at matched candidate budgets. Record generator version, seed, stream and parameters for replay. |
+| F3 · Artistic composition | Does graded selection improve fidelity as variation increases? | Cross F1 scoring methods with F2 generators. Compare selections on identical candidate pools and measure diversity among valid outputs. |
+| F4 · Linguistic vagueness | Can modifiers and context change a graded goal without corrupting reference or scope? | Compare typed goals with [language](language.md) interpretations on unfamiliar paraphrases, relative scales and ambiguous attachments. Score clarification separately. |
+| F5 · Novelty and exploration | Can search find structurally unfamiliar solutions while retaining the brief? | Compare random, novelty-guided and fidelity-only search under equal evaluation budgets. Check for trivial colour, noise or coordinate changes. |
+| F6 · Learning membership functions | Can observed judgements improve the interpretation of graded terms? | Compare frozen authored functions with fitted functions on held-out contexts and judges. Keep disagreement visible. |
+| F7 · Development and style | Can different educational histories yield recognisable preferences on unfamiliar subjects? | Connect I3.2 histories to the blinded attribution study below. Test restoration and transplantation of preferences separately from construction skills. |
+
+## Keep the meanings separate
+
+A flower can meet the definition of “near the centre” to degree 0.8. That value alone says nothing about the probability that its centre was measured correctly, whether the evidence is sufficient or how much the user values central placement. Record the property, scale, reference frame, function, evidence and preference weight separately. Missing evidence stays unknown.
+
+Keep exact constraints, permissions and delivery checks mandatory. A high soft score cannot compensate for a missing flower. Preserve competing interpretations when the phrase “with a red border” could modify either of two objects. Use the [A4.1](a41-review.md) sufficiency test where applicable. If the distinction affects the result and evidence cannot resolve it, request clarification.
+
+## First experiment in the studio
+
+Start with [passive SVG output](output.md) and typed briefs. Vary one graded property at a time before combining them. Include crisp controls, infeasible goals and pairs differing only in a modifier. Hold out complete construction families and freeze evaluation criteria before the final run.
+
+1. Generate paired pools for each brief and budget. Include a deterministic sweep so stochastic search must demonstrate a benefit. Keep generation, selection and evaluation seeds independent.
+2. Apply each selector to the same pools. Report whether a valid option existed, which option was chosen and whether the independently observed delivery satisfied the hard constraints.
+3. Use independent geometric checks and, where available, blinded ratings for subjective terms. A selector scoring its own choices cannot establish agreement with human interpretation. Keep the [imagination](imagination.md) distinction between a preview and a delivered observation.
+4. Report validity, graded agreement, diversity, refusal, time and energy per verified result separately. Count failed proposals and controller costs. Pair comparisons by brief and cluster repeated variants together.
+
+A useful outcome could be that ordinary continuous penalties perform equally well. Adopt extra machinery only where evidence supports its cost or interpretability.
+
+## Could we recognise the artist?
+
+Give multiple initially identical instances different curricula, such as botanical growth or geometric tiling. Balance resources, task counts and feedback opportunities. Include different seeds within each curriculum and identical histories across instances. Freeze a common set of unfamiliar briefs, including “draw a garden”.
+
+Remove filenames, metadata and generator identifiers. Randomise presentation and test attribution on unseen subjects and fresh seeds. Compare blinded judges or classifiers against chance and simple palette and motif baselines. Repeat with shared palettes and primitives. Report curriculum recognition separately from identification of an individual within a school. Then equalise recent evidence, swap preference history and restore it. Track whether attribution follows the history while construction competence remains intact.

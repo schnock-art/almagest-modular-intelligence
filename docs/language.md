@@ -4,6 +4,8 @@
 
 The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by [O1](output.md). Preserve direct nonlinguistic paths.
 
+[F4](graded-concepts.md) will distinguish graded terms such as “slightly off-centre” from ambiguous references. Preserve competing interpretations and test whether clarification changes the answer. Keep membership, confidence and preference separate.
+
 ## Evaluated outcomes
 
 [L2.2](l22-review.md) recovered 393/768 faithful external goals with expanded rules, with no new weights. Learned fallback added three faithful results alongside 33 incorrect answers. [L3](l3-review.md) supported image questions on two restricted tasks. Evidence checks failed the clean coverage gate. Preserve typed unknowns and alternatives before O1. Collect new language families and matched evidence, especially natural ambiguity and incorrect high-confidence readings, before increasing deployment scope.

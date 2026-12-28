@@ -63,6 +63,8 @@ Give the planner typed primitives for selection, projection, encoding and valida
 
 ## O1.6 · Art curriculum
 
+The [F programme](graded-concepts.md) will compare seeded variation with deterministic exploration and fuzzy selection with continuous scoring. Keep exact constraints and independent readback in every arm. F7 asks whether a blinded observer can recognise a school or an individual artist on unfamiliar briefs.
+
 **First studio exercise.** Draw five separate red circles entirely inside a blue square outline. Many layouts are valid. Specify whether contact counts, the minimum gap, visible stroke extent, coordinate frame, canvas bounds and tolerances. The goal provides constraints. Leave placement to the solver. Include impossible requests and give the solver a bounded way to report uncertainty or infeasibility.
 
 Use a typed scene graph with stable object IDs, geometry, transforms, style and draw order. Keep scene units distinct from viewport pixels. Emit portable, deterministic, editable SVG with an explicit viewBox. Restrict it to a passive allowlist of local geometry and styles. Exclude executable content, embedded documents, external resources and unbounded expansion. Rasterise locally for inspection. Keep SVG as the primary visual deliverable.

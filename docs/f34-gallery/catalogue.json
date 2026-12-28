@@ -1,0 +1,2044 @@
+{
+  "world0": {
+    "request": {
+      "source": "Draw a garden with five mostly warm flowers.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "garden",
+          "kind",
+          "flowers"
+        ],
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": [
+        "ring"
+      ]
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "mostly warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 188.47247392924885,
+        "y": 97.85130842482994,
+        "warm": true,
+        "phase": 1.4611881041189194
+      },
+      {
+        "x": 178.42883427667354,
+        "y": 175.6494248182068,
+        "warm": false,
+        "phase": 4.993340855514622
+      },
+      {
+        "x": 100.92481857876773,
+        "y": 190.21938525141246,
+        "warm": true,
+        "phase": 2.803229872415182
+      },
+      {
+        "x": 63.06834226543184,
+        "y": 120.11833365257954,
+        "warm": true,
+        "phase": 1.5719999703035692
+      },
+      {
+        "x": 117.17576890739075,
+        "y": 63.972368519809855,
+        "warm": true,
+        "phase": 3.3485006200345584
+      }
+    ],
+    "seed": 6000000,
+    "mode": 0,
+    "selected": 0,
+    "scores": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "reading": 0,
+    "digest": "6abf61a641bdf4780f90bb7e6adf255a4ce3fe01dddeae8559c3dcf992a1fa66",
+    "visible": true
+  },
+  "world1": {
+    "request": {
+      "source": "Draw a garden with five mostly warm flowers.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "garden",
+          "kind",
+          "flowers"
+        ],
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": [
+        "ring"
+      ]
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "mostly warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 194.07386816839042,
+        "y": 142.24443761331756,
+        "warm": true,
+        "phase": 0.23415938787780313
+      },
+      {
+        "x": 134.60625785170814,
+        "y": 195.42017002915398,
+        "warm": false,
+        "phase": 5.283446963146761
+      },
+      {
+        "x": 64.78081805513243,
+        "y": 155.64939821680937,
+        "warm": true,
+        "phase": 5.191983842567185
+      },
+      {
+        "x": 81.09393329812137,
+        "y": 76.93109075456573,
+        "warm": true,
+        "phase": 2.3133655433481595
+      },
+      {
+        "x": 161.0014327772582,
+        "y": 68.41563807785406,
+        "warm": true,
+        "phase": 0.26450566171137196
+      }
+    ],
+    "seed": 6000001,
+    "mode": 1,
+    "selected": 0,
+    "scores": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "reading": 0,
+    "digest": "42fa6e9a0d1ac5528e7bdba0c2d1995097317b190c01e01707452f643dfbf437",
+    "visible": true
+  },
+  "world2": {
+    "request": {
+      "source": "Draw a garden with five mostly warm flowers.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "garden",
+          "kind",
+          "flowers"
+        ],
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": [
+        "ring"
+      ]
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "mostly warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 195.3266765536661,
+        "y": 114.66243937073142,
+        "warm": true,
+        "phase": 2.484768528989834
+      },
+      {
+        "x": 160.44847124984977,
+        "y": 185.94597018803705,
+        "warm": true,
+        "phase": 0.17956224588277148
+      },
+      {
+        "x": 82.34813677201765,
+        "y": 173.6069942859657,
+        "warm": true,
+        "phase": 0.08308549095140179
+      },
+      {
+        "x": 68.95768083579848,
+        "y": 95.8054695362561,
+        "warm": true,
+        "phase": 3.935551373492919
+      },
+      {
+        "x": 138.78225842018935,
+        "y": 60.68190330035902,
+        "warm": false,
+        "phase": 5.925754268188
+      }
+    ],
+    "seed": 6000002,
+    "mode": 2,
+    "selected": 0,
+    "scores": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "reading": 0,
+    "digest": "406198f063287d15c52c612ba877cf794f155ca66e55b9f05ea014177fc1b388",
+    "visible": true
+  },
+  "heat0": {
+    "request": {
+      "source": "Draw five mostly cool flowers in a ring.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly cool",
+          "tone",
+          "mostly cool"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ],
+        [
+          "in a ring",
+          "layout",
+          "ring"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly cool",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": []
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "mostly cool",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 202.65730014935613,
+        "y": 128.73771827700668,
+        "warm": false,
+        "phase": 1.724327594390562
+      },
+      {
+        "x": 149.3696277522168,
+        "y": 197.56613260785048,
+        "warm": false,
+        "phase": 3.507647037761382
+      },
+      {
+        "x": 67.10999834879334,
+        "y": 168.6673517416588,
+        "warm": true,
+        "phase": 3.000735911592527
+      },
+      {
+        "x": 69.55842387264677,
+        "y": 80.84053110242415,
+        "warm": false,
+        "phase": 5.425841242511951
+      },
+      {
+        "x": 153.33126346873436,
+        "y": 55.763518961984296,
+        "warm": false,
+        "phase": 4.727883579080311
+      }
+    ],
+    "seed": 6000010,
+    "mode": 0,
+    "selected": 0,
+    "scores": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "reading": 0,
+    "digest": "fab70f0284a71e69ffa2373667b9f9f3ddde326e1ef172e0d089642af0485c1d",
+    "visible": true
+  },
+  "heat1": {
+    "request": {
+      "source": "Draw five mostly warm flowers in a ring.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ],
+        [
+          "in a ring",
+          "layout",
+          "ring"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": []
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "mostly warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 202.65730014935613,
+        "y": 128.73771827700668,
+        "warm": true,
+        "phase": 1.724327594390562
+      },
+      {
+        "x": 149.3696277522168,
+        "y": 197.56613260785048,
+        "warm": false,
+        "phase": 3.507647037761382
+      },
+      {
+        "x": 67.10999834879334,
+        "y": 168.6673517416588,
+        "warm": true,
+        "phase": 3.000735911592527
+      },
+      {
+        "x": 69.55842387264677,
+        "y": 80.84053110242415,
+        "warm": true,
+        "phase": 5.425841242511951
+      },
+      {
+        "x": 153.33126346873436,
+        "y": 55.763518961984296,
+        "warm": true,
+        "phase": 4.727883579080311
+      }
+    ],
+    "seed": 6000010,
+    "mode": 0,
+    "selected": 0,
+    "scores": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+    ],
+    "reading": 0,
+    "digest": "e34eeff4072b783930711144d4526171a258d0af254127aa9f51e9f193c73672",
+    "visible": true
+  },
+  "heat2": {
+    "request": {
+      "source": "Draw five warm flowers in a ring.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "warm",
+          "tone",
+          "warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ],
+        [
+          "in a ring",
+          "layout",
+          "ring"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside",
+            "tone"
+          ],
+          "graded": [],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": []
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 202.65730014935613,
+        "y": 128.73771827700668,
+        "warm": true,
+        "phase": 1.724327594390562
+      },
+      {
+        "x": 149.3696277522168,
+        "y": 197.56613260785048,
+        "warm": true,
+        "phase": 3.507647037761382
+      },
+      {
+        "x": 67.10999834879334,
+        "y": 168.6673517416588,
+        "warm": true,
+        "phase": 3.000735911592527
+      },
+      {
+        "x": 69.55842387264677,
+        "y": 80.84053110242415,
+        "warm": true,
+        "phase": 5.425841242511951
+      },
+      {
+        "x": 153.33126346873436,
+        "y": 55.763518961984296,
+        "warm": true,
+        "phase": 4.727883579080311
+      }
+    ],
+    "seed": 6000010,
+    "mode": 0,
+    "selected": 0,
+    "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reading": 0,
+    "digest": "d0f821dca5cc21ae973fefa61764c432e1ad1027a1338b63e1a63087a917ab21",
+    "visible": true
+  },
+  "edit0": {
+    "request": {
+      "source": "Draw a garden with five mostly warm flowers.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "garden",
+          "kind",
+          "flowers"
+        ],
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": [
+        "ring"
+      ]
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "mostly warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 199.46109666492725,
+        "y": 154.4799266615404,
+        "warm": false,
+        "phase": 1.6881890658680623
+      },
+      {
+        "x": 127.06594297016397,
+        "y": 201.91555762040161,
+        "warm": true,
+        "phase": 0.14577376186347843
+      },
+      {
+        "x": 58.22707006326432,
+        "y": 147.23962636491785,
+        "warm": true,
+        "phase": 2.1677307519525972
+      },
+      {
+        "x": 88.07746055432929,
+        "y": 68.07466457388557,
+        "warm": true,
+        "phase": 2.7216650205835586
+      },
+      {
+        "x": 175.36488936216378,
+        "y": 67.30471943957475,
+        "warm": true,
+        "phase": 4.206796833201335
+      }
+    ],
+    "seed": 6000020,
+    "mode": 1,
+    "history": [],
+    "locked": [],
+    "digest": "879d0ea16982837d481896f620a71b4a372db8221c261a8dd21fd31a6b922e3d",
+    "visible": true
+  },
+  "edit1": {
+    "request": {
+      "source": "Draw a garden with five mostly warm flowers.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "garden",
+          "kind",
+          "flowers"
+        ],
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": [
+        "ring"
+      ]
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 199.46109666492725,
+        "y": 154.4799266615404,
+        "warm": true,
+        "phase": 1.6881890658680623
+      },
+      {
+        "x": 127.06594297016397,
+        "y": 201.91555762040161,
+        "warm": true,
+        "phase": 0.14577376186347843
+      },
+      {
+        "x": 58.22707006326432,
+        "y": 147.23962636491785,
+        "warm": true,
+        "phase": 2.1677307519525972
+      },
+      {
+        "x": 88.07746055432929,
+        "y": 68.07466457388557,
+        "warm": true,
+        "phase": 2.7216650205835586
+      },
+      {
+        "x": 175.36488936216378,
+        "y": 67.30471943957475,
+        "warm": true,
+        "phase": 4.206796833201335
+      }
+    ],
+    "seed": 6000020,
+    "mode": 1,
+    "history": [
+      "Make the flowers warmer."
+    ],
+    "locked": [],
+    "digest": "68fe07340b92ef0925910df8b10ec78a2dc1fc05e314bbae1d9de5e647675bff",
+    "visible": true
+  },
+  "edit2": {
+    "request": {
+      "source": "Draw a garden with five mostly warm flowers.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "garden",
+          "kind",
+          "flowers"
+        ],
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": [
+        "ring"
+      ]
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 199.46109666492725,
+        "y": 154.4799266615404,
+        "warm": true,
+        "phase": 1.6881890658680623
+      },
+      {
+        "x": 127.06594297016397,
+        "y": 201.91555762040161,
+        "warm": true,
+        "phase": 0.14577376186347843
+      },
+      {
+        "x": 58.22707006326432,
+        "y": 147.23962636491785,
+        "warm": true,
+        "phase": 2.1677307519525972
+      },
+      {
+        "x": 88.07746055432929,
+        "y": 68.07466457388557,
+        "warm": true,
+        "phase": 2.7216650205835586
+      },
+      {
+        "x": 170.36488936216378,
+        "y": 67.30471943957475,
+        "warm": true,
+        "phase": 4.206796833201335
+      }
+    ],
+    "seed": 6000020,
+    "mode": 1,
+    "history": [
+      "Make the flowers warmer.",
+      "Move the tallest flower slightly to the left."
+    ],
+    "locked": [],
+    "digest": "bda46932e0f6ffe7438169722793a38ba91de790ed188544da6f5673e38f7327",
+    "visible": true
+  },
+  "edit3": {
+    "request": {
+      "source": "Draw a garden with five mostly warm flowers.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "garden",
+          "kind",
+          "flowers"
+        ],
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": [
+        "ring"
+      ]
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 199.46109666492725,
+        "y": 154.4799266615404,
+        "warm": true,
+        "phase": 1.6881890658680623
+      },
+      {
+        "x": 127.06594297016397,
+        "y": 201.91555762040161,
+        "warm": true,
+        "phase": 0.14577376186347843
+      },
+      {
+        "x": 58.22707006326432,
+        "y": 147.23962636491785,
+        "warm": true,
+        "phase": 2.1677307519525972
+      },
+      {
+        "x": 88.07746055432929,
+        "y": 68.07466457388557,
+        "warm": true,
+        "phase": 2.7216650205835586
+      },
+      {
+        "x": 170.36488936216378,
+        "y": 67.30471943957475,
+        "warm": true,
+        "phase": 4.206796833201335
+      }
+    ],
+    "seed": 6000020,
+    "mode": 1,
+    "history": [
+      "Make the flowers warmer.",
+      "Move the tallest flower slightly to the left.",
+      "Keep the tallest flower unchanged."
+    ],
+    "locked": [
+      4
+    ],
+    "digest": "bda46932e0f6ffe7438169722793a38ba91de790ed188544da6f5673e38f7327",
+    "visible": true
+  },
+  "edit4": {
+    "request": {
+      "source": "Draw a garden with five mostly warm flowers.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "garden",
+          "kind",
+          "flowers"
+        ],
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": [
+        "ring"
+      ]
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 199.46109666492725,
+        "y": 160.4799266615404,
+        "warm": true,
+        "phase": 1.6881890658680623
+      },
+      {
+        "x": 127.06594297016397,
+        "y": 201.91555762040161,
+        "warm": true,
+        "phase": 0.14577376186347843
+      },
+      {
+        "x": 58.22707006326432,
+        "y": 147.23962636491785,
+        "warm": true,
+        "phase": 2.1677307519525972
+      },
+      {
+        "x": 88.07746055432929,
+        "y": 68.07466457388557,
+        "warm": true,
+        "phase": 2.7216650205835586
+      },
+      {
+        "x": 170.36488936216378,
+        "y": 67.30471943957475,
+        "warm": true,
+        "phase": 4.206796833201335
+      }
+    ],
+    "seed": 6000020,
+    "mode": 1,
+    "history": [
+      "Make the flowers warmer.",
+      "Move the tallest flower slightly to the left.",
+      "Keep the tallest flower unchanged.",
+      "Make the arrangement slightly less symmetrical."
+    ],
+    "locked": [
+      4
+    ],
+    "digest": "f16d860ee0f6b9ff8e7683d5328238c0dc395a3997da8eafc7bc1b280e2e8d0b",
+    "visible": true
+  },
+  "edit5": {
+    "request": {
+      "source": "Draw a garden with five mostly warm flowers.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "garden",
+          "kind",
+          "flowers"
+        ],
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": [
+        "ring"
+      ]
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "mostly warm",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 199.46109666492725,
+        "y": 154.4799266615404,
+        "warm": false,
+        "phase": 1.6881890658680623
+      },
+      {
+        "x": 127.06594297016397,
+        "y": 201.91555762040161,
+        "warm": true,
+        "phase": 0.14577376186347843
+      },
+      {
+        "x": 58.22707006326432,
+        "y": 147.23962636491785,
+        "warm": true,
+        "phase": 2.1677307519525972
+      },
+      {
+        "x": 88.07746055432929,
+        "y": 68.07466457388557,
+        "warm": true,
+        "phase": 2.7216650205835586
+      },
+      {
+        "x": 175.36488936216378,
+        "y": 67.30471943957475,
+        "warm": true,
+        "phase": 4.206796833201335
+      }
+    ],
+    "seed": 6000020,
+    "mode": 1,
+    "history": [
+      "Make the flowers warmer.",
+      "Move the tallest flower slightly to the left.",
+      "Keep the tallest flower unchanged.",
+      "Make the arrangement slightly less symmetrical.",
+      "Restore the original."
+    ],
+    "locked": [],
+    "digest": "879d0ea16982837d481896f620a71b4a372db8221c261a8dd21fd31a6b922e3d",
+    "visible": true
+  },
+  "scope0": {
+    "request": {
+      "source": "Draw four cool flowers in a row or a ring.",
+      "status": "ambiguous",
+      "bindings": [
+        [
+          "four",
+          "count",
+          4
+        ],
+        [
+          "cool",
+          "tone",
+          "cool"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ],
+        [
+          "in a row or a ring",
+          "layout",
+          [
+            "row",
+            "ring"
+          ]
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [
+        "Which layout? ('row', 'ring')"
+      ],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 4,
+            "tone": "cool",
+            "layout": "row",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside",
+            "tone"
+          ],
+          "graded": [],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        },
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 4,
+            "tone": "cool",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside",
+            "tone"
+          ],
+          "graded": [],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": []
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 4,
+      "tone": "cool",
+      "layout": "row",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 36.60207128631919,
+        "y": 130.7593939696651,
+        "warm": false,
+        "phase": 3.7954525790558318
+      },
+      {
+        "x": 97.64437832424797,
+        "y": 129.91413172581935,
+        "warm": false,
+        "phase": 3.432114915748602
+      },
+      {
+        "x": 158.68668536217675,
+        "y": 130.52652906395318,
+        "warm": false,
+        "phase": 4.718247273088297
+      },
+      {
+        "x": 219.72899240010554,
+        "y": 129.51647448358133,
+        "warm": false,
+        "phase": 0.48828199386767457
+      }
+    ],
+    "seed": 6000030,
+    "mode": 2,
+    "selected": 0,
+    "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reading": 0,
+    "digest": "97e6631bdaf6e9fd16dc95c9ffb2092f60c216e67066ef6ef677b4207307696d",
+    "visible": true
+  },
+  "scope1": {
+    "request": {
+      "source": "Draw four cool flowers in a row or a ring.",
+      "status": "ambiguous",
+      "bindings": [
+        [
+          "four",
+          "count",
+          4
+        ],
+        [
+          "cool",
+          "tone",
+          "cool"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ],
+        [
+          "in a row or a ring",
+          "layout",
+          [
+            "row",
+            "ring"
+          ]
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [
+        "Which layout? ('row', 'ring')"
+      ],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 4,
+            "tone": "cool",
+            "layout": "row",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside",
+            "tone"
+          ],
+          "graded": [],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        },
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 4,
+            "tone": "cool",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside",
+            "tone"
+          ],
+          "graded": [],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": []
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 4,
+      "tone": "cool",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 191.2558546141884,
+        "y": 138.50049793626954,
+        "warm": false,
+        "phase": 3.7954525790558318
+      },
+      {
+        "x": 120.42442787660795,
+        "y": 193.00445449679538,
+        "warm": false,
+        "phase": 3.432114915748602
+      },
+      {
+        "x": 65.07520907223633,
+        "y": 122.78542509734878,
+        "warm": false,
+        "phase": 4.718247273088297
+      },
+      {
+        "x": 135.90663580981678,
+        "y": 66.42615171260532,
+        "warm": false,
+        "phase": 0.48828199386767457
+      }
+    ],
+    "seed": 6000030,
+    "mode": 2,
+    "selected": 0,
+    "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reading": 1,
+    "digest": "26313d8912f4147a4976d66918e6cf48af4c62c98c1a4a866efa9ccb6906de84",
+    "visible": true
+  },
+  "winter": {
+    "request": {
+      "source": "Draw five melancholic flowers in a ring.",
+      "status": "unsupported",
+      "bindings": [
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ],
+        [
+          "in a ring",
+          "layout",
+          "ring"
+        ]
+      ],
+      "unsupported": [
+        "melancholic"
+      ],
+      "conflicts": [],
+      "questions": [
+        "Which observable condition should represent 'melancholic'?"
+      ],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "any",
+            "layout": "ring",
+            "span": "any"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [],
+          "free": [
+            "rotation within layout",
+            "ornament",
+            "tone",
+            "span"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": []
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "any",
+      "layout": "ring",
+      "span": "any"
+    },
+    "parts": [
+      {
+        "x": 186.76272672503873,
+        "y": 151.80356698141694,
+        "warm": false,
+        "phase": 3.6395270453267985
+      },
+      {
+        "x": 123.91865527862194,
+        "y": 191.1410706197166,
+        "warm": false,
+        "phase": 5.7936134571517055
+      },
+      {
+        "x": 66.9684519351594,
+        "y": 142.50366601806206,
+        "warm": false,
+        "phase": 0.25164540986977674
+      },
+      {
+        "x": 94.61536204909841,
+        "y": 74.33280474573915,
+        "warm": true,
+        "phase": 5.9231583692554715
+      },
+      {
+        "x": 168.6522955268885,
+        "y": 78.9016157356717,
+        "warm": true,
+        "phase": 2.8679321562315674
+      }
+    ],
+    "seed": 6000040,
+    "mode": 0,
+    "selected": 0,
+    "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reading": 0,
+    "digest": "879027b6a252545cdd13a0507853212053e655d05a53c4b21110dd998168244f",
+    "visible": true
+  },
+  "sender": {
+    "request": {
+      "source": "Draw five mostly warm flowers in a ring far apart.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "five",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ],
+        [
+          "in a ring",
+          "layout",
+          "ring"
+        ],
+        [
+          "far apart",
+          "span",
+          "wide"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "wide"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone",
+            "span"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": []
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "mostly warm",
+      "layout": "ring",
+      "span": "wide"
+    },
+    "parts": [
+      {
+        "x": 209.19536660554036,
+        "y": 86.82515509969906,
+        "warm": true,
+        "phase": 3.574164801489855
+      },
+      {
+        "x": 189.64859852016576,
+        "y": 195.14239382408846,
+        "warm": true,
+        "phase": 4.8033709318608535
+      },
+      {
+        "x": 83.96712940641454,
+        "y": 205.25076314958733,
+        "warm": true,
+        "phase": 5.258945778197113
+      },
+      {
+        "x": 38.19915759846865,
+        "y": 111.4027129766717,
+        "warm": true,
+        "phase": 3.169643679555688
+      },
+      {
+        "x": 115.59446453876232,
+        "y": 37.924020605216995,
+        "warm": false,
+        "phase": 0.4285667680448517
+      }
+    ],
+    "seed": 6000050,
+    "mode": 0,
+    "wire": "Place 5 mostly warm flowers in a ring far apart.",
+    "digest": "51bada8c242018e3b01e65509a06e832ad66c9c3afd88f3da49e4ac65cd8c05c",
+    "visible": true
+  },
+  "receiver": {
+    "request": {
+      "source": "Place 5 mostly warm flowers in a ring far apart.",
+      "status": "interpreted",
+      "bindings": [
+        [
+          "5",
+          "count",
+          5
+        ],
+        [
+          "mostly warm",
+          "tone",
+          "mostly warm"
+        ],
+        [
+          "flowers",
+          "kind",
+          "flowers"
+        ],
+        [
+          "in a ring",
+          "layout",
+          "ring"
+        ],
+        [
+          "far apart",
+          "span",
+          "wide"
+        ]
+      ],
+      "unsupported": [],
+      "conflicts": [],
+      "questions": [],
+      "goals": [
+        {
+          "schema": "ami.f34.v1",
+          "requirements": {
+            "kind": "flowers",
+            "count": 5,
+            "tone": "mostly warm",
+            "layout": "ring",
+            "span": "wide"
+          },
+          "mandatory": [
+            "kind",
+            "count",
+            "layout",
+            "separate",
+            "inside"
+          ],
+          "graded": [
+            "tone",
+            "span"
+          ],
+          "free": [
+            "rotation within layout",
+            "ornament"
+          ],
+          "frame": "square, relative span",
+          "evidence": "visible silhouette and core pixels",
+          "permission": "local preview only"
+        }
+      ],
+      "defaults": []
+    },
+    "goal": {
+      "kind": "flowers",
+      "count": 5,
+      "tone": "mostly warm",
+      "layout": "ring",
+      "span": "wide"
+    },
+    "parts": [
+      {
+        "x": 210.30041691066234,
+        "y": 132.8743250378875,
+        "warm": true,
+        "phase": 5.278336495929716
+      },
+      {
+        "x": 147.0356387685832,
+        "y": 208.5374564381042,
+        "warm": true,
+        "phase": 4.090157401952598
+      },
+      {
+        "x": 55.57459844071902,
+        "y": 171.8867265538224,
+        "warm": true,
+        "phase": 3.9820350983386614
+      },
+      {
+        "x": 62.31334501375327,
+        "y": 73.54189266972709,
+        "warm": false,
+        "phase": 0.8571555773926741
+      },
+      {
+        "x": 157.93915976532452,
+        "y": 49.75691187164712,
+        "warm": true,
+        "phase": 4.4542004753143765
+      }
+    ],
+    "seed": 6000060,
+    "mode": 2,
+    "wire": "Place 5 mostly warm flowers in a ring far apart.",
+    "digest": "c2e1e3d8dcae443deea7da8581704610af8e5ef006ab3a0a7961fe9429b37bb4",
+    "visible": true
+  },
+  "ship0": {
+    "instruction": "Keep the original.",
+    "state": 127,
+    "mask": 0,
+    "source": "a43_demo",
+    "parent": null,
+    "digest": "3d70f1d0a1e792f939d56b7a5fb5e33d7afeba484c9038868bcaa74faeb0c1e8",
+    "visible": true
+  },
+  "ship1": {
+    "instruction": "Change the palette.",
+    "state": 119,
+    "mask": 8,
+    "source": "a43_demo",
+    "parent": 0,
+    "digest": "0a40a17efde897e2c6c0145609fed8788618cad335b7fff2c6a0c8c614ae1595",
+    "visible": true
+  },
+  "ship2": {
+    "instruction": "Turn the ring.",
+    "state": 87,
+    "mask": 32,
+    "source": "a43_demo",
+    "parent": 1,
+    "digest": "a296211a9de5587226202566792e5fb955fb77465a2675fb11f158ed57774379",
+    "visible": true
+  },
+  "ship3": {
+    "instruction": "Reconnect the neighbours.",
+    "state": 71,
+    "mask": 16,
+    "source": "a43_demo",
+    "parent": 2,
+    "digest": "b72835ebb8f82fcd686840c2f04568a663db7c7c549ab93dce6ff69581598161",
+    "visible": true
+  }
+}

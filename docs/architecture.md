@@ -1,5 +1,7 @@
 # Architecture and port contracts
 
+The opt-in [F3/F4 interface](f34.md) records phrase bindings, residual text, goal alternatives and output scope. Selection can proceed on a common witness only within covered meanings. Partial drawings retain unmet clauses. An independent pixel reader checks actual deliveries. Neither visible agreement nor parser coverage confers external permission.
+
 ## Limits of agreement
 
 > Agreement among every available explanation does not establish that an adequate explanation exists.

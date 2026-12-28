@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## F3 and F4 | An Intention, Many Worlds
+
+[Twelfth exhibition and scientific review](docs/f34-review.md) | [Try the local commands](docs/f34.md). After release build with O1, try `target/release/ami composition draw "Draw a garden with five mostly warm flowers."` or `target/release/ami intention trace "Draw five melancholic flowers."`. The latter keeps the unresolved request visible.
+
 ## A4.3 and A4.4 | Theseus? Garden
 
 [Eleventh exhibition and findings](docs/a43-review.md) ? [Reproduction](docs/a43.md). Try `target/release/ami invariant trace` and `target/release/ami invariant gallery`. Bounded investigation recovered all 336 expressible tasks. Every parity case also produced a unique explanation, rejected by independent checks.

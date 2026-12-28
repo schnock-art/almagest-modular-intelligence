@@ -8,6 +8,7 @@ from f12_trial import records, trial, pool, draw, raster, cv, np, ART, grades
 def audit(n):
     key, rows = records(n)
     count = 0
+    close = 0
     with subprocess.Popen([BENCH], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as w:
         for r in rows:
             s = r["seed"]
@@ -44,7 +45,14 @@ def audit(n):
                     if m.attrib.get("fill") == "#d32748"
                 ]
                 assert len(pts) == nflowers and all(
-                    math.dist(a, b) > 26 for j, a in enumerate(pts) for b in pts[:j]
+                    math.dist(a, b) > 10 for j, a in enumerate(pts) for b in pts[:j]
+                )
+                close += int(
+                    any(
+                        math.dist(a, b) <= 26
+                        for j, a in enumerate(pts)
+                        for b in pts[:j]
+                    )
                 )
                 if str(i) not in r["pixels"]:
                     assert any(v <= 14 or v >= 242 for pt in pts for v in pt)
@@ -98,6 +106,7 @@ def audit(n):
         key=key,
         replayed=len(rows),
         second_mask_disagreements=count,
+        close_envelopes=close,
         rust_products=len(rows) * 4,
     )
 

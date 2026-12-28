@@ -22,7 +22,7 @@ def judge(goal, image):
             # Sample white support in an annulus, distinguishing solid silhouettes from separated petals.
             well = image[int(y) - 15 : int(y) + 16, int(x) - 15 : int(x) + 16]
             yy, xx = np.indices(well.shape[:2])
-            rr = (xx + int(x) + 0.5 - x) ** 2 + (yy + int(y) + 0.5 - y) ** 2
+            rr = (xx - 15 + int(x) + 0.5 - x) ** 2 + (yy - 15 + int(y) + 0.5 - y) ** 2
             white = well.min(axis=2) > 220
             outer = white & (rr >= 12**2)
             kind = (

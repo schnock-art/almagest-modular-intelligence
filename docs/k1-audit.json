@@ -1,0 +1,6 @@
+{
+  "pairs": 128,
+  "compact_decisions": 65536,
+  "compact_disagreement": 0,
+  "max_error": 2.220446049250313e-15
+}

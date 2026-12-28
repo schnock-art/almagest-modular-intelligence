@@ -1,5 +1,7 @@
 # I · Imagination, simulation and counterfactual intelligence
 
+[A4.3/A4.4](a43-review.md) found that resolving one requested answer can take fewer probes than learning the whole rule. Retain the unresolved alternatives and independent readback under changed conditions.
+
 [K1](k1-review.md) uses prediction disagreement to request paired observations. A simulated prediction supplies no validation authority. Preserve a fixed acquisition control.
 
 [I3.2](i32-review.md) found transferable investigation rates with narrow path dependence after count reset. Keep I5 deferred. F7 still requires an independent creative identity test.

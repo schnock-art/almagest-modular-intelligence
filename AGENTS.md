@@ -1,5 +1,9 @@
 # Working on Almagest Modular Intelligence
 
+## A4.3 and A4.4
+
+Keep [registration](docs/a43-protocol.md), [review](docs/a43-review.md), a43_learn, a43_world, a43_trial and run 1 intact. Use ami invariant review 1, M4 Python on experiments/audit_a43.py 1 and ami invariant gallery. Keep hidden permutations and evaluation labels out of investigation. Preserve scope, refusal and the distinction between unique fits and finite verification.
+
 ## F1 and F2
 
 Preserve [freeze](docs/f12-protocol.md), f12_core, f12_trial and local run 1. Run ami variation review 1 then M4 Python on experiments/audit_f12.py 1 and ami variation gallery. Compare trusted gallery bytes before rendering. Keep exhibition seeds and post-hoc controls separate from new evidence. See [replay](docs/f12.md).

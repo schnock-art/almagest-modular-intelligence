@@ -18,6 +18,23 @@ Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 spe
 
 **Approved direction, experiments pending.** Can AMI anticipate the consequences of alternatives before committing to one? Record the intended outcome, predicted outcome and independent observation separately. [The research plan](imagination.md) starts with a digital studio. I1 isolates the cost of previewing in memory. I2 tests whether comparing alternatives improves the first delivered result. I3–I4 study prediction errors and the cost of looking ahead. I5–I7 extend the question to planning, learned models and transfer into authorised environments. Revisit each stage on evidence.
 
+## K · Knowledge transfer and ecological learning
+
+**Proposed research direction. I3.2 remains next.** Can independently developed Nodians share a capability more cheaply than learning it separately while preserving reliability and useful specialisation? Build transfer into the design of capability interfaces. Each recipient decides whether to adopt, adapt or reject an import.
+
+A transferable capability should identify its version independently of its host and declare its dependencies, port semantics, representation assumptions, provenance and limits of validity. Keep the donor's evidence separate from local validation. Test imports in isolation, retain the original state and verify rollback. A compatible socket alone cannot establish that two encoders assign the same meaning to their outputs.
+
+| Stage | Experiment | Decisive comparison |
+| --- | --- | --- |
+| K1 · Representational interoperability | Freeze two independently trained encoders. Train a solver on the donor's similarities to shared reference observations. Run it on the recipient's similarities in the same anchor order. | Compare against direct connections where dimensions permit, a fitted linear adapter and local training. Vary anchor count and selection. Shuffle correspondence as a negative control. Keep evaluation examples out of anchor selection and fitting. |
+| K2 · Capability transplantation | Move a versioned module between heterogeneous hosts. Vary dependencies and deliberately include incompatible imports. | Compare local acquisition, direct reuse and adapted reuse. Check existing tasks for regressions, measure rejection errors and replay after rollback. |
+| K3 · Cultural learning | Exchange strategies, shortcuts or investigation histories independently of the modules that acquired them. | Compare no exchange, unrelated histories and full state transfer. Under matched evidence and subsequent free investigation, measure which decisions and requests follow the transferred component. |
+| K4 · Ecological adaptation | Give initially matched populations different specialist curricula, then introduce unfamiliar conditions and a shared environmental shift. | Compare isolated learners, selective exchange and universal adoption at matched population budgets. Measure collective success, specialist retention, correlated errors and time to recover. |
+
+Start K1 with a bounded local experiment. Shared anchors are one candidate mechanism. K2 builds on [capability identity and reversible consolidation](m3.5-review.md). K3 extends [A3 + R2](a3-review.md) and the [I3.1b history controls](i31b-review.md). Use I3.2 to separate retained expectations from the effects of choosing future observations. Coordinate distributed exchange with [R6](retention.md) and population scaling with A5 + E5.
+
+**Ecological learning efficiency.** For the same population, workload and time horizon, divide the total cost of independent acquisition and use by the total cost with exchange. Count donor discovery once, then include packaging, communication, adaptation, local validation, rejected imports, rollback and execution wherever incurred. Report CPU time and measured energy separately, alongside cost per verified success and the break-even population. Compare at matched correctness and coverage. Report abstentions, calibration and failures by recipient so a population average cannot hide harm to a specialist.
+
 ## Cross-cutting research branches: foundational abstractions, ecological intelligence and memory
 
 **Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** [E4](e4-review.md) located 9/10 resolved bottlenecks and abstained on three ambiguous queues. Simple timings tied. Four bounded changes paid at 100 jobs, but changed demand defeated the fifth. [E4.1](e41-review.md) improved service forecasts but did not establish the value of adaptive investigation. Binding second-look budgets compromised quality. Keep simple timing and one-shot trials as A3 controls. Use [E4.2](e42-review.md) as the local hardware baseline and preserve acquisition research after transfer. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.
@@ -157,7 +174,7 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | Next 4 | L5 + L6 | Compare specialised distillation with native typed and latent ports. |
 | Next 5 | O2 + O3 | Test isolated software effects and bounded planning. |
 | Next 6 | L7 | Test faithful bidirectional interaction over available interfaces. |
-| Next 7 | R6 | Validate distributed memory and capability exchange. |
+| Next 7 | R6 | Validate distributed memory and capability exchange. Coordinate recipient and population studies with [K](#k--knowledge-transfer-and-ecological-learning). |
 | Later | O4–O6 | Simulate environmental interaction before considering separate physical trials and adaptive action selection. |
 | Scaling | A5 + E5 | Account for acquisition, verification, delivery and recurring costs as coverage grows. |
 

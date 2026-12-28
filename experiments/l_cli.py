@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command=="ask" and "--image" in args:
+    if command in ("o1","draw","output") or command=="ask" and "--out" in args:
+        from o1_cli import main
+        main(command,args)
+    elif command=="ask" and "--image" in args:
         from l3_ground import main
         main(args)
     elif command in ("l22","l3"):

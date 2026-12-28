@@ -39,6 +39,10 @@ Do not silently sample an expensive run down or describe a subset as a leaderboa
 
 <a id="output-transfer"></a>
 
+## I1 and I2 · Preview and choice
+
+See the [imagination plan](imagination.md). Reserve fresh motif families, scene seeds and delivery conditions. Keep all variants of one brief together across splits and paired policies. Report uncertainty over independent families, never over hypothetical options as independent tasks. Include clean, transient, persistent and preview-mismatch conditions. Cross simple and costly constructions with these conditions in a small stratified design. Freeze near-tie rules and tolerances before confirmation. Keep withheld outcomes for discarded alternatives in the evaluator only and report their audit cost separately.
+
 ## O1 · Output transfer
 
 Run 1 consumed all six report families crossed with CSV, JSON and text and four layout families crossed with the registered fault panel. Retire these combinations and the development gallery for fresh claims. Preserve [the registration](o1-protocol.md) and [review](o1-review.md). For future transfer, hold out input adapters as well as goal combinations. Require persistent rendering faults and independently authored language. Measure editable structure and visible effect separately.

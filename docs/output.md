@@ -71,7 +71,7 @@ Use a typed scene graph with stable object IDs, geometry, transforms, style and 
 | O1.6f | Mathematical and procedural art | Explore parametric curves, Fourier drawings, Voronoi partitions, L-systems and fractals with fixed seeds and complexity limits. |
 | O1.6g | Perception and correction | Detect and repair a visible constraint violation while preserving satisfied constraints. |
 
-Begin with a small subset of a–c plus g. Treat d–f as subsequent studies. Score satisfaction of the expressed constraints separately from aesthetic preference. Exact agreement with one reference image would penalise other valid compositions.
+O1 tested a subset of a–c and g. Next, combine d, selected e tasks and g with [I1 and I2](imagination.md). Compare a fully persisted trace with in-memory previews. Test choosing among hypothetical arrangements before delivery separately from repairing an observed failure. Preserve independent verification of the final bytes. Defer f and broader style work. Score satisfaction of the expressed constraints separately from aesthetic preference. Exact agreement with one reference image would penalise other valid compositions.
 
 ### Draw, observe, revise
 

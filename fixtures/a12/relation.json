@@ -1,0 +1,66 @@
+{
+  "schema": "ami.math.v1",
+  "observation": "relation",
+  "inputs": [
+    {
+      "relation": [
+        1,
+        2,
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    {
+      "relation": [
+        2,
+        3,
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "set": [
+        1,
+        1
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "op": "compose_relation",
+      "args": [
+        0,
+        1
+      ]
+    },
+    {
+      "op": "image",
+      "args": [
+        2,
+        3
+      ]
+    },
+    {
+      "op": "cardinality",
+      "args": [
+        4
+      ]
+    }
+  ]
+}

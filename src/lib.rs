@@ -418,6 +418,7 @@ pub mod shortcut;
 
 pub mod a1;
 pub mod a2;
+pub mod foundations;
 pub mod memory;
 pub mod perception;
 pub mod transfer;

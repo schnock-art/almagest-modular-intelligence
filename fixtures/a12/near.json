@@ -1,0 +1,59 @@
+{
+  "schema": "ami.math.v1",
+  "observation": "near",
+  "inputs": [
+    {
+      "reading": [
+        {
+          "unit": "pixel",
+          "frame": 1
+        },
+        3
+      ]
+    },
+    {
+      "curve": [
+        {
+          "unit": "pixel",
+          "frame": 1
+        },
+        {
+          "triangle": [
+            -10,
+            0,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 0.8
+    },
+    {
+      "truth": "true"
+    }
+  ],
+  "steps": [
+    {
+      "op": "membership",
+      "args": [
+        0,
+        1
+      ]
+    },
+    {
+      "op": "product",
+      "args": [
+        4,
+        2
+      ]
+    },
+    {
+      "op": "eligible",
+      "args": [
+        3,
+        5
+      ]
+    }
+  ]
+}

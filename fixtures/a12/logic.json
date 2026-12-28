@@ -1,0 +1,39 @@
+{
+  "schema": "ami.math.v1",
+  "observation": "logic",
+  "inputs": [
+    {
+      "evidence": [
+        "true",
+        "unknown",
+        "true"
+      ]
+    },
+    {
+      "count": 2
+    }
+  ],
+  "steps": [
+    {
+      "op": "at_least",
+      "args": [
+        0,
+        1
+      ]
+    },
+    {
+      "op": "exactly",
+      "args": [
+        0,
+        1
+      ]
+    },
+    {
+      "op": "either",
+      "args": [
+        2,
+        3
+      ]
+    }
+  ]
+}

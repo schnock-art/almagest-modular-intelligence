@@ -341,10 +341,60 @@ fn a1_command(args: &[String], extended: bool) -> Result<Value, Error> {
     }
     Ok(out)
 }
+fn foundations(args: &[String]) -> Result<Value, Error> {
+    use ami::foundations::{PORTS, Program, combine, find};
+    use std::io::Read;
+    let failure = |s| fail(s, "See docs/a12.md for contracts".into());
+    match args {
+        [cmd] if cmd == "families" => Ok(json!(
+            PORTS
+                .iter()
+                .map(|e| e.family)
+                .collect::<std::collections::BTreeSet<_>>()
+        )),
+        [cmd] if cmd == "list" => Ok(json!(PORTS)),
+        [cmd, id] if cmd == "inspect" || cmd == "properties" => {
+            let e = find(id).map_err(failure)?;
+            Ok(
+                json!({"schema":"ami.math.v1","entry":e,"compatible":ami::foundations::candidates(e.inputs,e.property).collect::<Vec<_>>(),"limits":[64,32],"details":"docs/a12.md"}),
+            )
+        }
+        [cmd, a, b] if cmd == "compare" => {
+            let parse = |s: &String| s.parse::<f64>().map_err(|_| failure("invalid"));
+            let (x, y) = (parse(a)?, parse(b)?);
+            let mut out = json!({});
+            for id in [
+                "minimum", "product", "luk_and", "maximum", "sum_or", "luk_or", "residuum",
+            ] {
+                out[id] = json!(combine(id, x, y).map_err(failure)?);
+            }
+            Ok(out)
+        }
+        [cmd, path] if matches!(cmd.as_str(), "compose" | "trace" | "evaluate" | "quantify") => {
+            let mut bytes = Vec::new();
+            fs::File::open(path)
+                .and_then(|f| f.take(65537).read_to_end(&mut bytes))
+                .map_err(|_| failure("invalid"))?;
+            if bytes.len() > 65536 {
+                return Err(failure("exhausted"));
+            }
+            let p: Program =
+                serde_json::from_slice(&bytes).map_err(|e| fail("invalid", e.to_string()))?;
+            let values = p.plan().and_then(|plan| plan.execute()).map_err(failure)?;
+            if cmd == "trace" {
+                Ok(json!({"request":p,"values":values}))
+            } else {
+                Ok(json!({"answer":values.last(),"observation":p.observation}))
+            }
+        }
+        _ => Err(failure("unsupported")),
+    }
+}
 fn command() -> Result<Value, Error> {
     let args: Vec<String> = env::args().skip(1).collect();
     let registry = Registry::default();
     match args.as_slice() {
+        [cmd,rest @ ..] if matches!(cmd.as_str(),"math"|"logic"|"fuzzy")=>foundations(rest),
         [cmd,rest @ ..] if cmd=="a2"=>a2_command(rest),
         [cmd,rest @ ..] if cmd=="a1"=>a1_command(rest,false),
         [cmd,rest @ ..] if cmd=="a11"=>a1_command(rest,true),

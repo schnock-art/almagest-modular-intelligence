@@ -1,5 +1,7 @@
 # O · Output, action and environmental interaction
 
+[Second exhibition and controlled study](i12-review.md) covers O1.6d, a limited O1.6e palette and occlusion experiment, and O1.6g persistent correction. Keep reconstruction for dropped geometry and measure causal diagnosis before local repair. Colour preference learning, general gradients, procedural art research and artistic specialisation remain open.
+
 Proposed research programme · [Roadmap](research.md) · [Language](language.md)
 
 **O1 evaluated in a bounded synthetic environment.** See the [registration](o1-protocol.md), [commands, gallery and findings](o1-review.md). The broader programme below remains prospective. Preserve a reconstruction control and evaluate the editable graph separately from the visible image. Future tests should vary failure persistence, source acquisition and the cost of rebuilding.

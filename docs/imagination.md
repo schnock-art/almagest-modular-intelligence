@@ -1,5 +1,7 @@
 # I · Imagination, simulation and counterfactual intelligence
 
+**First campaign evaluated.** [Review and second exhibition](i12-review.md) · [Registered gates](i12-protocol.md). Preview selection improved the first delivery against taking the first proposal. An exploratory parameter check later matched that success more cheaply. Establish whether preview adds information beyond static constraints before expanding simulation budgets. Test a second consumer and partial transfer under I3. Keep the remaining programme prospective.
+
 [Roadmap](research.md) · [Art curriculum](output.md#art-curriculum) · [Evidence and splits](benchmarks.md) · [O1 findings](o1-review.md)
 
 **Approved research direction. No implementation or additional permissions.** Here imagination means constructing and comparing possible outcomes before an external effect. Moving a renderer into RAM can save time. Whether the resulting observations help AMI choose a better construction is a separate experimental question.

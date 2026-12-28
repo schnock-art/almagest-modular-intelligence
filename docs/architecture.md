@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## I1 and I2 | Hypotheses in the digital studio
+
+[Run 1](i12-review.md) adds an opt-in adapter beside O1. The brief fixes type, seed, revision, count, frame, minimum radius and preference. Its root identifies the derivation. A candidate records construction parameters, simulated observables, uncertainty, bytes digest and elapsed time. Distinct candidates and repeated renders share the same source. The ranked set identifies the selected revision. Rejected candidates have zero independent support. Cache keys describe layout and order only. Colours, orientation and visibility are recomputed. No cross-namespace promotion or durable action rights.
+
+The CLI recomputes a deterministic selection on explicit delivery. The gallery additionally authorises a bounded comparison export. Only exact bytes returned by the sealed publisher go to the file consumer. Its checks compare measured layout, size, visibility and frame against the frozen goal. Readback records measurement deltas separately from prediction flags. Corrections retain the initial file and a later attempt under distinct experimental names. The simulation uses the same rasterizer as O1, with separate analysis code. Hypothetical planning, real file readback and counterfactual evaluation remain distinct.
+
 ## O1 | A result, a plan and permission have different lifetimes
 
 The [study](o1-review.md) adds a Python reference adapter beside the Rust registry. A report carries schema, goal, resolution, frame, source digest and revision, provenance, restrictions, assumptions and alternatives. Ordered rows bind IDs to JSON values, units, closed intervals or null and relationships. Exact serialized numbers retain source precision. The goal and units determine dimension. This adapter has no general dimensional inference. A drawing goal carries layout, count and radius. Its scene uses ordered passive marks with positional layer IDs, pixel coordinates from top left, positive y down, centred strokes and four decimal place serialization. An SVG alone cannot reconstruct its intention. Keep its trace.

@@ -54,3 +54,20 @@ class Graded(unittest.TestCase):
         rgb = raster(draw(5, ART))
         self.assertTrue(inspect(rgb, 5)[0])
         self.assertFalse(inspect(rgb, 6)[0])
+
+
+@unittest.skipUnless(importlib.util.find_spec("cv2"), "O1 environment")
+class Controls(unittest.TestCase):
+    def test_no_implicit_coercion(self):
+        from f12_controls import Scalar, Kind, aggregate, decision, Grade
+
+        for k in Kind:
+            with self.assertRaises(TypeError):
+                aggregate([Scalar(k, 0.8)], "product")
+        self.assertEqual(decision(False, None), "veto")
+        self.assertEqual(decision(True, None), "missing")
+        self.assertEqual(decision(True, (Grade(0.4), Grade(0.6))), "ambiguous")
+        self.assertEqual(decision(True, (Grade(0.6), Grade(0.9))), "pass")
+        a, b = Grade(0.9), Grade(0.1)
+        self.assertEqual(aggregate([aggregate([a, b], "min"), b], "max"), b)
+        self.assertEqual(aggregate([a, b], "mean"), Grade(0.5))

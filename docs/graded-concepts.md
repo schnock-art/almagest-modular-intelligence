@@ -1,5 +1,7 @@
 # F · Graded concepts, variation and generative exploration
 
+[F3 and F4 evaluated](f34-review.md) with a shared typed goal, a corrected independent pixel test and explicit partial delivery. Preserve the [measurement correction](f34-correction.md). Direct construction remains the baseline for further novelty studies.
+
 [Theseus? Garden](a43-review.md) distinguishes pixel resemblance, lineage and functional identity. F3 should challenge inferred properties under renderer changes. F4 should keep competing interpretations when the intended equivalence is unclear.
 
 [F1 and F2 evaluated](f12-review.md) ? [Experimental contracts](f12.md). Keep direct scoring, regular sweeps, addressed streams and independent delivery checks. Follow A4.3 and A4.4 with F3 rendering shifts and F4 modifier judgements. For F5 test novelty after factoring out rotations and irrelevant appearance changes.

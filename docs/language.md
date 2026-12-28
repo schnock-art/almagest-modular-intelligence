@@ -1,5 +1,7 @@
 # L | Language and semantic grounding
 
+[F4](f34-review.md) uses a separate constructive grammar. Reordered supported phrases succeeded, passive constructions failed. Preserve uncovered clauses, defaults, independent human paraphrases and source scope before extending translation.
+
 **[L2.1 evaluated](l21-review.md).** Controlled single-link accuracy did not extend to broad questions. Test explicit scope, joins and missing evidence before increasing feature capacity again. Limit L3 to a grounding diagnostic with matched symbolic and perceptual evidence, an independent panel and a gate on wrong acceptance. Preserve the original L2 historical rationale below.
 
 The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by [O1](output.md). Preserve direct nonlinguistic paths.

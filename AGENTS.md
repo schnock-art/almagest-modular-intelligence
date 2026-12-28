@@ -1,5 +1,9 @@
 # Working on Almagest Modular Intelligence
 
+## F3 and F4
+
+Preserve [protocol](docs/f34-protocol.md), [measurement correction](docs/f34-correction.md), [review](docs/f34-review.md), attempts 1 and 2 and corrected run 3. Run ami composition review 3, M4 Python on experiments/audit_f34.py 3 and ami composition gallery. Keep ask unchanged, reconstruction before rasterisation and all unresolved clauses through partial delivery. Keep human judgements separate.
+
 ## A4.3 and A4.4
 
 Keep [registration](docs/a43-protocol.md), [review](docs/a43-review.md), a43_learn, a43_world, a43_trial and run 1 intact. Use ami invariant review 1, M4 Python on experiments/audit_a43.py 1 and ami invariant gallery. Keep hidden permutations and evaluation labels out of investigation. Preserve scope, refusal and the distinction between unique fits and finite verification.

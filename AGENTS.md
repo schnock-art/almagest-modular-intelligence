@@ -1,5 +1,9 @@
 # Working on Almagest Modular Intelligence
 
+## I3.2
+
+Preserve run 1, [registration](docs/i32-protocol.md), d32_trial and upstream pins. After ami development review 1 run M4 Python on experiments/audit_d32.py 1 and experiments/d32_supplement.py 1. Keep histories local. The development command dispatches only to d32_cli. Preserve the separate older development.py experiment.
+
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
 ## I3.1b

@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command=="environment" and args and args[0] in ("persistence","drift","curiosity","history"):
+    if command=="development":
+        from d32_cli import main
+        main(args)
+    elif command=="environment" and args and args[0] in ("persistence","drift","curiosity","history"):
         from b31_cli import main
         main(args[1:] if args[0]=="persistence" else args)
     elif command=="environment":

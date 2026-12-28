@@ -1,12 +1,16 @@
 # Research roadmap and experiments
 
+## I3.2 | Developmental history evaluated
+
+[Registered results and sixth exhibition](i32-review.md). Coupled state replay explained the measured differences. Start K1 locally with independent recipient validation. Keep I5 and broad identity claims deferred.
+
 ## I3.1b | Persistence replication evaluated
 
 [Results](i31b-review.md) support bounded I3.2 with forced evidence and matched recent histories. Preserve fixed periodic comparisons and test whether request differences survive equal evidence and explicit prior reset. F1 and full F2 remain independent future studies. Only the minimal seeded stream component was introduced. Keep I5 deferred until persistence estimates and costs transfer to unfamiliar channels.
 
 ## I3.1 | Environmental uncertainty
 
-[Active investigation](i31-review.md) worked in two synthetic domains with a common finite hypothesis structure. Replicate with noisy references, unknown drift timing, different channel structures and a simple dependency lookup control before moving to I5. I3.2 remains proposed developmental research. Test whether matched exposure and forced contradictory observations erase differences induced by contrasting initial histories.
+[Active investigation](i31-review.md) worked in two synthetic domains with a common finite hypothesis structure. Replicate with noisy references, unknown drift timing, different channel structures and a simple dependency lookup control before moving to I5. I3.2 has since been evaluated. Test whether matched exposure and forced contradictory observations erase differences induced by contrasting initial histories.
 
 ## F · Graded concepts, variation and generative exploration
 
@@ -24,7 +28,7 @@ Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 spe
 
 ## K · Knowledge transfer and ecological learning
 
-**Proposed research direction. I3.2 remains next.** Can independently developed Nodians share a capability more cheaply than learning it separately while preserving reliability and useful specialisation? Build transfer into the design of capability interfaces. Each recipient decides whether to adopt, adapt or reject an import.
+**Proposed research direction. K1 is recommended next.** Can independently developed Nodians share a capability more cheaply than learning it separately while preserving reliability and useful specialisation? Build transfer into the design of capability interfaces. Each recipient decides whether to adopt, adapt or reject an import.
 
 A transferable capability should identify its version independently of its host and declare its dependencies, port semantics, representation assumptions, provenance and limits of validity. Keep the donor's evidence separate from local validation. Test imports in isolation, retain the original state and verify rollback. A compatible socket alone cannot establish that two encoders assign the same meaning to their outputs.
 
@@ -35,7 +39,7 @@ A transferable capability should identify its version independently of its host 
 | K3 · Cultural learning | Exchange strategies, shortcuts or investigation histories independently of the modules that acquired them. | Compare no exchange, unrelated histories and full state transfer. Under matched evidence and subsequent free investigation, measure which decisions and requests follow the transferred component. |
 | K4 · Ecological adaptation | Give initially matched populations different specialist curricula, then introduce unfamiliar conditions and a shared environmental shift. | Compare isolated learners, selective exchange and universal adoption at matched population budgets. Measure collective success, specialist retention, correlated errors and time to recover. |
 
-Start K1 with a bounded local experiment. Shared anchors are one candidate mechanism. K2 builds on [capability identity and reversible consolidation](m3.5-review.md). K3 extends [A3 + R2](a3-review.md) and the [I3.1b history controls](i31b-review.md). Use I3.2 to separate retained expectations from the effects of choosing future observations. Coordinate distributed exchange with [R6](retention.md) and population scaling with A5 + E5.
+Start K1 with a bounded local experiment. Shared anchors are one candidate mechanism. K2 builds on [capability identity and reversible consolidation](m3.5-review.md). K3 extends [A3 + R2](a3-review.md) and the [I3.1b history controls](i31b-review.md). Use the [I3.2 component swaps](i32-review.md) and compare against unrelated high-rate donors at matched cost. Coordinate distributed exchange with [R6](retention.md) and population scaling with A5 + E5.
 
 **Ecological learning efficiency.** For the same population, workload and time horizon, divide the total cost of independent acquisition and use by the total cost with exchange. Count donor discovery once, then include packaging, communication, adaptation, local validation, rejected imports, rollback and execution wherever incurred. Report CPU time and measured energy separately, alongside cost per verified success and the break-even population. Compare at matched correctness and coverage. Report abstentions, calibration and failures by recipient so a population average cannot hide harm to a specialist.
 

@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## O1
+
+Read [the freeze](docs/o1-protocol.md) and [review](docs/o1-review.md). Preserve run 1, pilots 1–3 and gallery histories. Use the M4 interpreter with target/o1-lib resvg-py 0.6.0. Run ami o1 review 1 then experiments/audit_o1.py 1. The run key covers experiments/o1_*.py. Keep new studies separate. Never rasterise untrusted external SVG or reuse a plan as authority. Preserve blind pixel observation, external scoring and fresh reconstruction controls. Keep raw trials local.
+
 ## L2.2 and L3
 
 Read the [registration](docs/l23-protocol.md), [semantic review](docs/l22-review.md) and [grounding review](docs/l3-review.md). Preserve both run 1 directories. Retire 4,655 cumulative CLEVR images. Use new registrations and groups for new claims. Review both stages before running the M4 interpreter on experiments/l23_audit.py 1. Keep learned comparisons offline. Never treat the image adapter as an authenticated observation, a decision as permission, or matching counts as general reference equivalence. Preserve the supplied-scene fixture and both generated image demos.

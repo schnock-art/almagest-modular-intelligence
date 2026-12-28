@@ -1,5 +1,11 @@
 # Research roadmap and experiments
 
+## O1 | First constructive output study completed
+
+[Run 1](o1-review.md) supports bounded digital creation. Fresh reconstruction beat local feedback on transient errors. Retain both controls. Next test O1.6d symmetry, tessellation and bounded recursion under persistent faults, then O1.6e colour and composition and O1.6f mathematical and procedural art. Preserve artistic specialisation as a separate future experiment comparing matched budgets, identical briefs and blinded style judgments after varied experience histories. Defer learned aesthetics and studio integration.
+
+Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 specialised language, O2 + O3 isolated actions and planning, R6 distributed exchange, O4–O6 environmental interaction and A5 + E5 ecological scaling open. O1 authorises no expansion of effects.
+
 ## Cross-cutting research branches: foundational abstractions, ecological intelligence and memory
 
 **Status: [E1](e1-review.md), [E2](e2-review.md), [A1](a1-review.md), [A2](a2-review.md) and [A1.1](a11-review.md) evaluated on one CPU.** [E4](e4-review.md) located 9/10 resolved bottlenecks and abstained on three ambiguous queues. Simple timings tied. Four bounded changes paid at 100 jobs, but changed demand defeated the fifth. [E4.1](e41-review.md) improved service forecasts but did not establish the value of adaptive investigation. Binding second-look budgets compromised quality. Keep simple timing and one-shot trials as A3 controls. Use [E4.2](e42-review.md) as the local hardware baseline and preserve acquisition research after transfer. Retain the handwritten pipeline and batch accounting controls. Reopen E before E3 if short-history accuracy or drift sensitivity becomes operationally important.

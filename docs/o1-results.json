@@ -1,0 +1,391 @@
+{
+  "resources": {
+    "outputs": {
+      "seconds": 0.5936002,
+      "cpu": 0.453125,
+      "peak": 83443712,
+      "joules": 18.5505879996,
+      "valid_windows": 12
+    },
+    "trials": {
+      "seconds": 24.1664579,
+      "cpu": 13.9375,
+      "peak": 83443712,
+      "joules": 699.5751450012,
+      "valid_windows": 24
+    }
+  },
+  "allocation": 1536864,
+  "reports": {
+    "ok": 36,
+    "fixed": 0,
+    "equal": {
+      "search": 36,
+      "adapt": 36,
+      "cache": 36,
+      "authored": 36
+    },
+    "bytes": 23929,
+    "faults": {
+      "value": 36,
+      "unit": 36,
+      "frame": 36,
+      "id": 36,
+      "missing": 36,
+      "duplicate": 36,
+      "truncate": 36,
+      "sign": 18,
+      "interval": 6
+    },
+    "false_accept": 0,
+    "ms": {
+      "source": 2.8515,
+      "search": 0.295,
+      "direct": 1.0577,
+      "searchExec": 0.5893,
+      "adaptExec": 0.4973,
+      "cacheExec": 0.5114,
+      "authoredExec": 0.4547,
+      "delivery": 495.461,
+      "consumer": 2.7534
+    },
+    "median_ns": {
+      "search": 2401.25,
+      "adapt": 2074.0,
+      "cache": 682.0,
+      "authored": 364.5
+    }
+  },
+  "language": 12,
+  "variant_ms": {
+    "language": 1.1275,
+    "authored": 0.1948,
+    "explicit": 0.2606,
+    "compose": 0.5557,
+    "solve": 0.4809
+  },
+  "variants": {
+    "authored": 24,
+    "explicit": 24,
+    "compose": 24,
+    "solve": 24
+  },
+  "windows": {
+    "single": {
+      "seconds": 1.7530772,
+      "cpu": 0.984375,
+      "peak": 83443712,
+      "joules": 48.8243389968,
+      "valid_windows": 24
+    },
+    "geometry": {
+      "seconds": 2.5079824,
+      "cpu": 1.578125,
+      "peak": 83443712,
+      "joules": 72.8175910104,
+      "valid_windows": 24
+    },
+    "pixels": {
+      "seconds": 4.2755341,
+      "cpu": 2.78125,
+      "peak": 83443712,
+      "joules": 125.5638030048,
+      "valid_windows": 24
+    },
+    "combined": {
+      "seconds": 4.2338915,
+      "cpu": 3.125,
+      "peak": 83443712,
+      "joules": 133.2448010028,
+      "valid_windows": 24
+    },
+    "blind": {
+      "seconds": 6.7986455,
+      "cpu": 3.046875,
+      "peak": 83443712,
+      "joules": 192.837103992,
+      "valid_windows": 24
+    },
+    "fresh": {
+      "seconds": 3.5484894,
+      "cpu": 2.0,
+      "peak": 83443712,
+      "joules": 98.83762899839999,
+      "valid_windows": 24
+    }
+  },
+  "policies": {
+    "single": {
+      "first": 24,
+      "final": 24,
+      "damaged": 0,
+      "changed_valid": 0,
+      "attempts": 216,
+      "bytes": 166790,
+      "ms": {
+        "construct": 4.4101,
+        "encode": 6.3335,
+        "deliver": 1564.7457,
+        "check": 2.2822,
+        "external": 451.0648
+      }
+    },
+    "geometry": {
+      "first": 24,
+      "final": 144,
+      "damaged": 0,
+      "changed_valid": 0,
+      "attempts": 336,
+      "bytes": 259455,
+      "ms": {
+        "construct": 4.392,
+        "encode": 9.9534,
+        "deliver": 2224.9806,
+        "check": 3.7899,
+        "repair": 1.2975,
+        "external": 824.3346
+      }
+    },
+    "pixels": {
+      "first": 24,
+      "final": 190,
+      "damaged": 0,
+      "changed_valid": 0,
+      "attempts": 408,
+      "bytes": 317220,
+      "ms": {
+        "construct": 4.4893,
+        "encode": 12.0775,
+        "deliver": 2895.1344,
+        "raster": 832.6479,
+        "observe": 150.4119,
+        "check": 6.0121,
+        "repair": 4.0139,
+        "external": 1029.2919
+      }
+    },
+    "combined": {
+      "first": 24,
+      "final": 214,
+      "damaged": 0,
+      "changed_valid": 0,
+      "attempts": 408,
+      "bytes": 315062,
+      "ms": {
+        "construct": 4.5608,
+        "encode": 12.3591,
+        "deliver": 2854.6068,
+        "raster": 836.0755,
+        "observe": 151.0128,
+        "check": 6.464,
+        "repair": 4.0145,
+        "external": 1063.4019
+      }
+    },
+    "blind": {
+      "first": 24,
+      "final": 24,
+      "damaged": 0,
+      "changed_valid": 24,
+      "attempts": 648,
+      "bytes": 500370,
+      "ms": {
+        "construct": 4.9643,
+        "encode": 20.6524,
+        "deliver": 6229.8358,
+        "check": 7.8376,
+        "repair": 0.7663,
+        "external": 1344.706
+      }
+    },
+    "fresh": {
+      "first": 24,
+      "final": 216,
+      "damaged": 0,
+      "changed_valid": 24,
+      "attempts": 432,
+      "bytes": 333614,
+      "ms": {
+        "construct": 4.3969,
+        "encode": 12.7338,
+        "deliver": 3182.7057,
+        "check": 5.1108,
+        "repair": 3.3267,
+        "external": 1136.0535
+      }
+    }
+  },
+  "families": {
+    "row": {
+      "single": 6,
+      "geometry": 36,
+      "pixels": 47,
+      "combined": 53,
+      "blind": 6,
+      "fresh": 54
+    },
+    "column": {
+      "single": 6,
+      "geometry": 36,
+      "pixels": 47,
+      "combined": 53,
+      "blind": 6,
+      "fresh": 54
+    },
+    "grid": {
+      "single": 6,
+      "geometry": 36,
+      "pixels": 48,
+      "combined": 54,
+      "blind": 6,
+      "fresh": 54
+    },
+    "orbit": {
+      "single": 6,
+      "geometry": 36,
+      "pixels": 48,
+      "combined": 54,
+      "blind": 6,
+      "fresh": 54
+    }
+  },
+  "detection": {
+    "clean": [
+      24,
+      24,
+      0,
+      0,
+      0
+    ],
+    "outside": [
+      24,
+      0,
+      24,
+      24,
+      24
+    ],
+    "stroke": [
+      24,
+      0,
+      0,
+      24,
+      24
+    ],
+    "collision": [
+      24,
+      0,
+      24,
+      24,
+      24
+    ],
+    "hidden": [
+      24,
+      0,
+      24,
+      24,
+      24
+    ],
+    "faint": [
+      24,
+      0,
+      0,
+      24,
+      24
+    ],
+    "hue": [
+      24,
+      0,
+      0,
+      24,
+      24
+    ],
+    "missing": [
+      24,
+      0,
+      24,
+      24,
+      24
+    ],
+    "clip": [
+      24,
+      0,
+      24,
+      24,
+      24
+    ]
+  },
+  "faults": {
+    "clean": {
+      "single": 24,
+      "geometry": 24,
+      "pixels": 24,
+      "combined": 24,
+      "blind": 24,
+      "fresh": 24
+    },
+    "outside": {
+      "single": 0,
+      "geometry": 24,
+      "pixels": 24,
+      "combined": 24,
+      "blind": 0,
+      "fresh": 24
+    },
+    "stroke": {
+      "single": 0,
+      "geometry": 0,
+      "pixels": 22,
+      "combined": 22,
+      "blind": 0,
+      "fresh": 24
+    },
+    "collision": {
+      "single": 0,
+      "geometry": 24,
+      "pixels": 24,
+      "combined": 24,
+      "blind": 0,
+      "fresh": 24
+    },
+    "hidden": {
+      "single": 0,
+      "geometry": 24,
+      "pixels": 0,
+      "combined": 24,
+      "blind": 0,
+      "fresh": 24
+    },
+    "faint": {
+      "single": 0,
+      "geometry": 0,
+      "pixels": 24,
+      "combined": 24,
+      "blind": 0,
+      "fresh": 24
+    },
+    "hue": {
+      "single": 0,
+      "geometry": 0,
+      "pixels": 24,
+      "combined": 24,
+      "blind": 0,
+      "fresh": 24
+    },
+    "missing": {
+      "single": 0,
+      "geometry": 24,
+      "pixels": 24,
+      "combined": 24,
+      "blind": 0,
+      "fresh": 24
+    },
+    "clip": {
+      "single": 0,
+      "geometry": 24,
+      "pixels": 24,
+      "combined": 24,
+      "blind": 0,
+      "fresh": 24
+    }
+  }
+}

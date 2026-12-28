@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## O1 | A result, a plan and permission have different lifetimes
+
+The [study](o1-review.md) adds a Python reference adapter beside the Rust registry. A report carries schema, goal, resolution, frame, source digest and revision, provenance, restrictions, assumptions and alternatives. Ordered rows bind IDs to JSON values, units, closed intervals or null and relationships. Exact serialized numbers retain source precision. The goal and units determine dimension. This adapter has no general dimensional inference. A drawing goal carries layout, count and radius. Its scene uses ordered passive marks with positional layer IDs, pixel coordinates from top left, positive y down, centred strokes and four decimal place serialization. An SVG alone cannot reconstruct its intention. Keep its trace.
+
+Separate requested sink and local audience from semantic data. Search over report projections and compatible encoders, then recheck the route. A cache holds no destination authority. The [frozen manifest](o1-protocol.md) is internal. Compare its digest with the registered pin on review. A CLI filename authorises one create-only publication. Check the name, source revision and contract again before linking a flushed temporary file into the private directory. Readback precedes acceptance. Failed verification can leave an inspectable rejected file. A crash can leave an unlinked staging name. This assumes a trusted checkout, libraries and local directory. It provides neither adversarial isolation nor a general action API.
+
 ## L2.2 and L3 | Separate intent, evidence and consequence
 
 [L2.2](l22-review.md) adds an opt-in research compiler for ami.semantic.v2. Text is parsed into a bounded graph, checked for backward edges and result sorts, then shared subexpressions are interned. Complete supplied observer scenes and known attributes are explicit assumptions. B1 evaluates existing operators. The bounded extension defines set difference, subset quantification and Boolean scope. Neither a model nor a graph can select arbitrary code. A privileged graph is a ceiling control only.

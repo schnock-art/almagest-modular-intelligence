@@ -41,6 +41,8 @@ Do not silently sample an expensive run down or describe a subset as a leaderboa
 
 ## O1 · Output transfer
 
+Run 1 consumed all six report families crossed with CSV, JSON and text and four layout families crossed with the registered fault panel. Retire these combinations and the development gallery for fresh claims. Preserve [the registration](o1-protocol.md) and [review](o1-review.md). For future transfer, hold out input adapters as well as goal combinations. Require persistent rendering faults and independently authored language. Measure editable structure and visible effect separately.
+
 Keep the L3 panel and two-red-objects scene as regressions. Make the unit of generalisation a new source family or combination of input, goal and output. Hold out entire templates and converter combinations before development. Test each primitive separately on development data. A changed colour or filename alone does not create a new family.
 
 | Source | Example requested result | Check |

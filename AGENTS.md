@@ -1,5 +1,9 @@
 # Working on Almagest Modular Intelligence
 
+## A4.2
+
+Preserve the [registration](docs/a42-protocol.md), [follow-up](docs/a42-followup.md), [review](docs/a42-review.md) and local run 1. Keep analog, analog_world and a42_study frozen. Verify with ami analogy review 1 then M4 Python on experiments/audit_a42.py 1 and ami analogy gallery. Use the [archived A1.2 replay](docs/a42.md) when the CLI binary differs. Never count independent construction as transfer or treat budget exhaustion as absence.
+
 ## A1.2 and A1.3
 
 Keep [the registration](docs/a12-protocol.md), run 1 and both legacy schemas intact. See [contracts](docs/a12.md) and [review](docs/a12-review.md). Use a fresh run number after build changes. Verify with M4 Python on experiments/a12.py review N, experiments/audit_a12.py N, experiments/a12_examples.py and experiments/a12_gallery.py. The gallery checker reconstructs trusted bytes before rasterisation. Never promote a graded score to validity or probability.

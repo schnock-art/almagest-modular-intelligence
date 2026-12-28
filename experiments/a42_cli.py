@@ -72,6 +72,43 @@ def counterexample(w):
     )
 
 
+def crosswake(w):
+    # Retrospective selection by panel only. No donor index passed to search.
+    result = []
+    for seed, mode in [(970706, 1), (970707, 2)]:
+        bank, t, g, origins = wake(seed, "pipeline", mode)
+        first, records, work = retrieve(bank, t, g)
+        out = dict(
+            seed=seed,
+            goal=g,
+            target=asdict(t),
+            selection=first,
+            work=work,
+            donors=len(bank),
+            transferred=None,
+        )
+        if "goal" in first:
+            i = first["goal"]
+            witness = records[i]["witness"]
+            p = transfer(bank[i], t, g, witness)
+            out.update(
+                origin=origins[i],
+                source=asdict(bank[i]),
+                mapping=witness,
+                program=p,
+                transferred=execute(w, p),
+            )
+        else:
+            out["reason"] = (
+                "exhausted" if work.get("cuts") else "no eligible rooted correspondence"
+            )
+        out["independent"] = direct(t, g)
+        if out["transferred"] is not None and out["transferred"] != out["independent"]:
+            raise ValueError("failed replay")
+        result.append(out)
+    return result
+
+
 def main(args):
     if not __debug__:
         raise SystemExit("enable assertions")
@@ -99,6 +136,8 @@ def main(args):
         ) as w:
             if op == "counterexample":
                 out = counterexample(w)
+            elif op == "crosswake":
+                out = crosswake(w)
             else:
                 modes = dict(
                     compare="source target goal mapping",

@@ -1,0 +1,56 @@
+{
+  "ablations": {
+    "tricky": {
+      "source_replays": 1152,
+      "semantics_hits": 96,
+      "semantics_picks": 96,
+      "semantics_available": 96,
+      "prefilter_hits": 96,
+      "prefilter_picks": 96,
+      "prefilter_available": 96,
+      "fresh_correct": 96,
+      "same_recipe_without_map": 0,
+      "correct_without_donor": 0
+    },
+    "wake": {
+      "source_replays": 3456,
+      "semantics_hits": 22,
+      "semantics_picks": 192,
+      "semantics_available": 1165,
+      "prefilter_hits": 60,
+      "prefilter_picks": 60,
+      "prefilter_available": 105,
+      "fresh_correct": 288,
+      "same_recipe_without_map": 132,
+      "correct_without_donor": 228
+    }
+  },
+  "hub": {
+    "random": 4,
+    "typed": 4,
+    "shape": 4,
+    "exact": 48,
+    "goal": 48,
+    "minimum": 5,
+    "product": 5,
+    "weighted": 5,
+    "mean": 5,
+    "attribute": 5
+  },
+  "composed": {
+    "ops": [
+      "closure",
+      "image",
+      "image",
+      "difference",
+      "cardinality"
+    ],
+    "extra": 2
+  },
+  "overflow": [
+    32,
+    {
+      "Err": "exhausted"
+    }
+  ]
+}

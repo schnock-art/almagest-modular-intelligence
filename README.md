@@ -1,5 +1,17 @@
 # Almagest Modular Intelligence
 
+## A4.2 | One relationship, many manifestations
+
+[Results and eighth exhibition](docs/a42-review.md) ? [Replay and contracts](docs/a42.md). With the M4 and O1 setup, inspect a grove-to-pipeline transfer and a failed analogy.
+
+```powershell
+cargo build --release
+target/release/ami analogy crosswake
+target/release/ami analogy counterexample
+target/release/ami analogy trace
+target/release/ami analogy gallery
+```
+
 ## A1.2 + A1.3 | Seventh exhibition and mathematical ports
 
 [Five flowers near the centre](docs/a12-review.md) ? [Catalogue and examples](docs/a12.md). The experimental companion adds 52 typed operations beside the 98 existing entries. Run from the repository root.

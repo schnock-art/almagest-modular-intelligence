@@ -1,5 +1,9 @@
 # Architecture and port contracts
 
+## A4.2 | Rooted correspondence
+
+[Contracts](a42.md) ? [Measured limits](a42-review.md). The opt-in analogy launcher uses the M4 Python controller and frozen A1.2 Rust worker. A source skill holds one typed scene, goal and value-free recipe. Projection, necessary filters, bounded assignment, bidirectional validation, rebinding and independent scoring are distinct. Similarity may order candidates. Only a checked witness can bind a procedure. An unobserved internal role requires agreement across alternatives or additional evidence. Preserve separate statuses for no witness, incomplete search and unavailable semantics. No production routing or persistence policy changed.
+
 ## A1.2 + A1.3 | Observation-local mathematical companion
 
 [Program and catalogue](a12.md) ? [Evaluation](a12-review.md). The opt-in Rust foundations module separates finite carriers, graded and logical operators, and numerical library calls. The shared table checks ordered kinds before execution. Value-dependent checks remain mandatory inside the kernels. Successful traces bind observation, inputs, explicit argument indices and intermediate results. Never reinterpret missing membership as zero or use a grade to bypass an independent validity check.

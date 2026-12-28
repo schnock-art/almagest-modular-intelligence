@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command=="development":
+    if command=="analogy":
+        from a42_cli import main
+        main(args)
+    elif command=="development":
         from d32_cli import main
         main(args)
     elif command=="environment" and args and args[0] in ("persistence","drift","curiosity","history"):

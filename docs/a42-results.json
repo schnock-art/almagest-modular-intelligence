@@ -1,0 +1,277 @@
+{
+  "key": "d3d655a1eca5d493416932a753c7821265d11496684a825918f4dbc80abdcce7",
+  "n": 96,
+  "wall_ns": 685345700,
+  "primary": {
+    "F01": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "F02": [
+      0.8854166666666666,
+      0.78125,
+      0.9583333333333334
+    ],
+    "F03": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "F10": [
+      27.333736663721368,
+      26.77846790890269,
+      28.04259807497032
+    ]
+  },
+  "cases": {
+    "partial": 96,
+    "exact": 96
+  },
+  "F06": 1.0,
+  "multiple": 10,
+  "trap": {
+    "near": {
+      "raw": {
+        "accepted": 96,
+        "correct": 96
+      },
+      "guarded": {
+        "accepted": 96,
+        "correct": 96
+      }
+    },
+    "spread": {
+      "raw": {
+        "accepted": 96,
+        "correct": 0
+      },
+      "guarded": {
+        "accepted": 0,
+        "correct": 0
+      }
+    }
+  },
+  "misleading": {
+    "n": 96,
+    "available": 96,
+    "slots": 1152,
+    "work": {
+      "whole": 12985,
+      "typed": 1152,
+      "filtered": 96,
+      "goal": 898
+    },
+    "retrieval_ns": 686200.0,
+    "arms": {
+      "goal": {
+        "picks": 96,
+        "valid": 96,
+        "executed": 96,
+        "correct": 96,
+        "no_source_declines": 0
+      },
+      "random": {
+        "picks": 96,
+        "valid": 11,
+        "executed": 11,
+        "correct": 11,
+        "no_source_declines": 0
+      },
+      "typed": {
+        "picks": 96,
+        "valid": 11,
+        "executed": 11,
+        "correct": 11,
+        "no_source_declines": 0
+      },
+      "identity": {
+        "picks": 0,
+        "valid": 0,
+        "executed": 0,
+        "correct": 0,
+        "no_source_declines": 0
+      },
+      "shape": {
+        "picks": 96,
+        "valid": 0,
+        "executed": 0,
+        "correct": 0,
+        "no_source_declines": 0
+      },
+      "attribute": {
+        "picks": 96,
+        "valid": 10,
+        "executed": 10,
+        "correct": 10,
+        "no_source_declines": 0
+      },
+      "exact": {
+        "picks": 96,
+        "valid": 0,
+        "executed": 0,
+        "correct": 0,
+        "no_source_declines": 0
+      },
+      "mean": {
+        "picks": 96,
+        "valid": 75,
+        "executed": 75,
+        "correct": 75,
+        "no_source_declines": 0
+      },
+      "minimum": {
+        "picks": 96,
+        "valid": 66,
+        "executed": 66,
+        "correct": 66,
+        "no_source_declines": 0
+      },
+      "product": {
+        "picks": 96,
+        "valid": 72,
+        "executed": 72,
+        "correct": 72,
+        "no_source_declines": 0
+      },
+      "weighted": {
+        "picks": 96,
+        "valid": 89,
+        "executed": 89,
+        "correct": 89,
+        "no_source_declines": 0
+      }
+    }
+  },
+  "F09": {
+    "disagree": 33,
+    "minimum": 63,
+    "product": 96
+  },
+  "F11": [
+    0.720898431050314,
+    0.7188174648916879,
+    0.7273618028905038
+  ],
+  "stages": {
+    "fresh": 38525.0,
+    "fresh_cpu": 0.0,
+    "new": 1351.5625,
+    "new_cpu": 0.0,
+    "hit": 10473.4375,
+    "hit_cpu": 0.0,
+    "worker": 51250.0,
+    "verify": 6600.0
+  },
+  "wake": {
+    "n": 288,
+    "available": 60,
+    "slots": 3456,
+    "work": {
+      "typed": 1749,
+      "filtered": 105,
+      "goal": 666,
+      "whole": 40
+    },
+    "retrieval_ns": 338150.0,
+    "arms": {
+      "goal": {
+        "picks": 60,
+        "valid": 60,
+        "executed": 60,
+        "correct": 60,
+        "no_source_declines": 228
+      },
+      "random": {
+        "picks": 288,
+        "valid": 11,
+        "executed": 11,
+        "correct": 11,
+        "no_source_declines": 0
+      },
+      "typed": {
+        "picks": 288,
+        "valid": 22,
+        "executed": 22,
+        "correct": 22,
+        "no_source_declines": 0
+      },
+      "identity": {
+        "picks": 0,
+        "valid": 0,
+        "executed": 0,
+        "correct": 0,
+        "no_source_declines": 228
+      },
+      "shape": {
+        "picks": 9,
+        "valid": 0,
+        "executed": 0,
+        "correct": 0,
+        "no_source_declines": 224
+      },
+      "attribute": {
+        "picks": 288,
+        "valid": 9,
+        "executed": 9,
+        "correct": 9,
+        "no_source_declines": 0
+      },
+      "exact": {
+        "picks": 4,
+        "valid": 0,
+        "executed": 0,
+        "correct": 0,
+        "no_source_declines": 227
+      },
+      "mean": {
+        "picks": 288,
+        "valid": 37,
+        "executed": 37,
+        "correct": 37,
+        "no_source_declines": 0
+      },
+      "minimum": {
+        "picks": 288,
+        "valid": 32,
+        "executed": 32,
+        "correct": 32,
+        "no_source_declines": 0
+      },
+      "product": {
+        "picks": 288,
+        "valid": 37,
+        "executed": 37,
+        "correct": 37,
+        "no_source_declines": 0
+      },
+      "weighted": {
+        "picks": 288,
+        "valid": 37,
+        "executed": 37,
+        "correct": 37,
+        "no_source_declines": 0
+      }
+    }
+  },
+  "sources": {
+    "grove->pipeline": 22,
+    "grove->transit": 15,
+    "transit->pipeline": 9,
+    "pipeline->transit": 14
+  },
+  "by_mode": {
+    "near": [
+      59,
+      59
+    ],
+    "spread": [
+      1,
+      1
+    ],
+    "strict": [
+      0,
+      0
+    ]
+  }
+}

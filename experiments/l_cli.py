@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command=="knowledge":
+    if command in ("concept","variation"):
+        from f12_cli import main
+        main(command,args)
+    elif command=="knowledge":
         from k1_cli import main
         main(args)
     elif command=="analogy":

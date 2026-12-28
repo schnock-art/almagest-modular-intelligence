@@ -58,6 +58,7 @@ def send(g, b):
 def route(g, disk):
     cost = {}
     records = []
+    obs, s = {"count": 0}, []
     candidates = timed(cost, "generation", pool, g)[:3]
     for i in range(4):
         c = (
@@ -114,6 +115,7 @@ def correction(g, f, p):
     base = dict(pool(g)[0], front=True, ink=GOLD, radius=7)
     steps = []
     proposal = []
+    index = x = y = r = 0
     dx = 0
     missing = False
     for i in range(2):

@@ -1,5 +1,7 @@
 # I · Imagination, simulation and counterfactual intelligence
 
+[I3.1](i31-review.md) investigated environmental assumptions with bounded diagnostic procedures. Matched pairs showed perfect recovery under the simple identifiable model and complete blindness to delivery-only changes. Next replicate with noisy, partially informative evidence and channels that have different dependencies. Proposed I3.2 would independently vary prior history and opportunities to gather disconfirming evidence. Compare identical final evidence and budgets before attributing persistent differences to development.
+
 [I3 and bounded I4](i34-review.md) improved aggregate calibration but failed to anticipate hidden viewing changes. A stronger analytical rule tied the eight-proposal ceiling. Prioritise prospective shift detection and an analytical baseline with ambiguous layers before I5. Keep I6 and I7 prospective.
 
 **First campaign evaluated.** [Review and second exhibition](i12-review.md) · [Registered gates](i12-protocol.md). Preview selection improved the first delivery against taking the first proposal. An exploratory parameter check later matched that success more cheaply. Establish whether preview adds information beyond static constraints before expanding simulation budgets. Test a second consumer and partial transfer under I3. Keep the remaining programme prospective.

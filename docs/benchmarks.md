@@ -1,5 +1,7 @@
 # External benchmark plan
 
+[I3.1](i31-protocol.md) used synthetic paired channels. Retire the 410000 development, 420001 calibration and 430000 + 100i evaluation seeds including offsets, plus the 450000 exhibition examples. Both domains share a latent structure and matched histories. Preserve whole blocks and do not treat the timing repetitions, alternate domains or replays as independent evidence.
+
 Retire the [I3 calibration and evaluation panels](i34-protocol.md), pilot seeds and exhibition seed 190031. Preserve familiar regression status for I1 layouts. Vine and knot are consulted combinations. Hold out new interaction mechanisms as well as seed ranges next time. Historical outcomes and counterfactual alternatives cannot become independent calibration observations.
 
 The [I1/I2 study](i12-review.md) consumed seeds 73000–73005, 73010–73015, 73020–73025 and 73030–73035 plus seed 100 development and exhibition examples. Retire the wheel, paired polygon, tiled core and triangular cluster combinations. Treat alternate views, retries and analytical replay as paired within brief. Keep the O1 exclusions. Future tests need independent briefs, unseen rendering conditions, a prospective analytical baseline and meaningful successful alternatives under mismatch.

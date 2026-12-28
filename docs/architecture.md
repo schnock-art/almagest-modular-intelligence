@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## I3.1 | Separate task uncertainty from channel uncertainty
+
+The [reference experiment](i31-review.md) gives the controller an ami.env.v1 task, a finite prior, optional public evidence and a bounded reference callback. It groups weighted hypotheses by the action they imply. Each candidate test partitions those hypotheses by predicted response. Expected increase in the probability mass of the most likely answer guides acquisition. A new response filters the survivors. Empty support causes refusal. One remaining action permits stopping even if several states survive.
+
+The lab owns hidden parameters and the final consumer. Only the callback and declared task fields supply new evidence. The driver records the decision digest before final execution. A synthetic callback result is an observation inside the experiment. It never supplies M4 authority, persistent semantic support or permission. Separate sequence policies retain only calibration values, acquisition index and task root. Age, contradiction and expired evidence are distinct. Posterior certainty is conditional on the supplied channel remaining stable.
+
 ## I3 and bounded I4 | Confidence belongs to a prediction
 
 [Digital garden study](i34-review.md). A derived brief pins layout, design and viewing contract. Candidate zero is the calibration target. Preview records contain the root, exact SVG digest, broad colour features, analytical eligibility, margins and simulation time. Only persisted calibration readbacks update the frequency tables. Table entries count unique roots in nested contexts. They are correlated summaries of the same evidence. Namespace and profile compatibility must be explicit before real transfer. No R-store promotion occurs.

@@ -1,5 +1,15 @@
 # Almagest Modular Intelligence
 
+## I3.1 | Active investigation
+
+See the [fourth exhibition, paired experiments and limits](docs/i31-review.md). Use the O1 setup. Public gallery replay requires no private checkpoints. Traces use the prior from local run 1.
+
+```powershell
+target/m4-env/Scripts/python.exe experiments/check_compass.py
+target/release/ami environment trace measure relative
+target/release/ami environment trace art hidden
+```
+
 ## I3 and I4 | Third Nodian exhibition
 
 Explore the [gallery and calibration findings](docs/i34-review.md). With the O1 setup, verify the public drawings without any study data. The budget example requires local calibration run 1.

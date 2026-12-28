@@ -1,5 +1,7 @@
 # R · Retention, memory and experience
 
+[K1](k1.md) bindings expire on incompatible revision. Preserve the ordered references, task convention, source and independent checks for any future K2 revalidation. Keep private heads recoverable.
+
 [A4.2](a42-review.md) separated exact storage, A3 shape, structural certification and reusable recipes. A cached role proof may be worth keeping when a certificate is required. Preserve source and target contracts, orientation, context, root identity, task and observation revision. Recheck dependent evidence on change. A missing isomorphism need not prevent fresh solution construction.
 
 [I3.2](i32-review.md) reconstructed adaptive state from ordered later observations. Resetting the school counts left a small mediated difference. Retain gaps and missingness for replay. A short trail alone cannot reconstruct the decayed statistics. For K3 validate behaviour on independent recipient experience and preserve rollback.

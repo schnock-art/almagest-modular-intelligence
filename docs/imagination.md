@@ -1,5 +1,7 @@
 # I · Imagination, simulation and counterfactual intelligence
 
+[K1](k1-review.md) uses prediction disagreement to request paired observations. A simulated prediction supplies no validation authority. Preserve a fixed acquisition control.
+
 [I3.2](i32-review.md) found transferable investigation rates with narrow path dependence after count reset. Keep I5 deferred. F7 still requires an independent creative identity test.
 
 [I3.1b](i31b-review.md) found that continued sampling prevented some stale commitments. Periodic acquisition beat random acquisition at the registered equal budget. A confidence floor improved loss, with smaller incremental value from persistence modelling. I3.2 subsequently tested selection.

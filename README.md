@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## F1 + F2 | Between Order and Wildness
+
+[Visit the tenth exhibition and study](docs/f12-review.md) or [replay it locally](docs/f12.md). Try `target/release/ami concept evaluate` and `target/release/ami variation continuum`. Context and branch identities helped. Direct service scoring and geometry remain strong baselines.
+
 ## K1 | Sharing reference observations
 
 After a release build with the M4 environment, try `target/release/ami knowledge explain` and `target/release/ami knowledge gallery`. Eight paired observations yielded 89.81% mean primary accuracy. At 64 the affine adapter beat cosine by 5.15 points. [Commands](docs/k1.md) ? [Review and ninth exhibition](docs/k1-review.md).

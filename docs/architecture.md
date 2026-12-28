@@ -1,5 +1,7 @@
 # Architecture and port contracts
 
+[F1 + F2](f12.md) add opt-in concept and variation commands through the experiment bridge. Typed readings with error and provenance yield membership intervals. Validate mandatory constraints independently before ranking. Hierarchical I3.1b roles isolate local procedural edits. O1 observation judges the final visible result. No new default planner behaviour.
+
 K1 adds an opt-in [local experiment](k1.md) for independently educated encoders. The recipient validates an ordered binding and can restore its private solver. M3.7, the planner and normal execution remain separate.
 
 ## A4.2 | Rooted correspondence

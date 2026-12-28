@@ -1,5 +1,7 @@
 # R · Retention, memory and experience
 
+[I3.1](i31-review.md) tested task-local calibration snapshots and one-reference lookup. A matching cue can recover the wrong context. Preserve the reference, remaining uncertainty, scope and acquisition time separately. Repeated simulation or a cache hit cannot independently revalidate a snapshot.
+
 **Memory should preserve enough of an experience to allow its interpretation to change.** [R2 results](a3-review.md) show that replacing the store can redirect execution. Each association retains a procedure reference, structural signature, descriptive tag, acceptance status, scope, provenance and cost. Source arguments and answers stay outside the store. This supports reranking but cannot reconstruct arbitrary lost context or reassess the original observation without separate evidence. M5 and R3 should compare these receipts against richer evidence and a bounded cache under changed demand.
 
 R1 through R4.1 evaluated · [Roadmap](research.md) · [External benchmark plan](benchmarks.md)

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+<rect id="m0" x="0" y="0" width="256" height="256" fill="#192d50" stroke="none" stroke-width="0"/>
+<polygon id="m1" points="116.0 110.0 101.3929 73.9386 116.0 16.0 130.6071 73.9386" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m2" points="116.0 99.0 106.5453 72.8039 116.0 29.0 125.4547 72.8039" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m3" cx="116.0" cy="54.0" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m4" points="116.0 84.0 121.0 89.0 116.0 94.0 111.0 89.0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m5" points="126.5801 113.4377 135.9591 75.6776 181.8319 37.3901 159.5939 92.8493" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m6" points="133.0458 104.5385 140.7945 77.7881 174.1907 47.9073 156.0924 88.9027" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m7" cx="159.4961" cy="68.1327" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m8" points="141.8626 92.4033 142.9687 99.3873 135.9847 100.4934 134.8785 93.5094" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m9" points="133.119 122.4377 162.9016 97.4019 222.5183 93.3901 171.9293 125.1863" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m10" points="143.5806 119.0385 165.573 101.9515 210.1546 97.4073 171.4163 119.9354" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m11" cx="186.3782" cy="105.1327" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m12" points="157.8465 114.4033 154.6363 120.7036 148.3359 117.4934 151.5461 111.1931" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m13" points="133.119 133.5623 171.9293 130.8137 222.5183 162.6099 162.9016 158.5981" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m14" points="143.5806 136.9615 171.4163 136.0646 210.1546 158.5927 165.573 154.0485" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m15" cx="186.3782" cy="150.8673" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m16" points="157.8465 141.5967 151.5461 144.8069 148.3359 138.5066 154.6363 135.2964" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m17" points="126.5801 142.5623 159.5939 163.1507 181.8319 218.6099 135.9591 180.3224" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m18" points="133.0458 151.4615 156.0924 167.0973 174.1907 208.0927 140.7945 178.2119" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m19" cx="159.4961" cy="187.8673" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m20" points="141.8626 163.5967 134.8785 162.4906 135.9847 155.5066 142.9687 156.6127" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m21" points="116.0 146.0 130.6071 182.0614 116.0 240.0 101.3929 182.0614" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m22" points="116.0 157.0 125.4547 183.1961 116.0 227.0 106.5453 183.1961" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m23" cx="116.0" cy="202.0" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m24" points="116.0 172.0 111.0 167.0 116.0 162.0 121.0 167.0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m25" points="105.4199 142.5623 96.0409 180.3224 50.1681 218.6099 72.4061 163.1507" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m26" points="98.9542 151.4615 91.2055 178.2119 57.8093 208.0927 75.9076 167.0973" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m27" cx="72.5039" cy="187.8673" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m28" points="90.1374 163.5967 89.0313 156.6127 96.0153 155.5066 97.1215 162.4906" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m29" points="98.881 133.5623 69.0984 158.5981 9.4817 162.6099 60.0707 130.8137" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m30" points="88.4194 136.9615 66.427 154.0485 21.8454 158.5927 60.5837 136.0646" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m31" cx="45.6218" cy="150.8673" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m32" points="74.1535 141.5967 77.3637 135.2964 83.6641 138.5066 80.4539 144.8069" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m33" points="98.881 122.4377 60.0707 125.1863 9.4817 93.3901 69.0984 97.4019" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m34" points="88.4194 119.0385 60.5837 119.9354 21.8454 97.4073 66.427 101.9515" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m35" cx="45.6218" cy="105.1327" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m36" points="74.1535 114.4033 80.4539 111.1931 83.6641 117.4934 77.3637 120.7036" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m37" points="105.4199 113.4377 72.4061 92.8493 50.1681 37.3901 96.0409 75.6776" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m38" points="98.9542 104.5385 75.9076 88.9027 57.8093 47.9073 91.2055 77.7881" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m39" cx="72.5039" cy="68.1327" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m40" points="90.1374 92.4033 97.1215 93.5094 96.0153 100.4934 89.0313 99.3873" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m41" cx="116" cy="128" r="19" fill="#244bc0" stroke="#ffffff" stroke-width="2"/>
+</svg>

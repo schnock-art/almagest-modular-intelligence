@@ -1,0 +1,50 @@
+{
+  "art-zero": {
+    "seconds": 5.6621351,
+    "cpu": 6.09375,
+    "peak": 81731584,
+    "valid": 32,
+    "joules": 164.8820240028,
+    "ok": 416,
+    "probes": 576,
+    "max_bytes": 75,
+    "return_ok": 96,
+    "failed_hits": 64
+  },
+  "art-span": {
+    "seconds": 5.4528751,
+    "cpu": 5.9375,
+    "peak": 81805312,
+    "valid": 32,
+    "joules": 154.5575909904,
+    "ok": 384,
+    "probes": 544,
+    "max_bytes": 49,
+    "return_ok": 96,
+    "failed_hits": 96
+  },
+  "measure-zero": {
+    "seconds": 0.01783303,
+    "cpu": 0.03046875,
+    "peak": 81805312,
+    "valid": 32,
+    "joules": 0.40160264976000004,
+    "ok": 416,
+    "probes": 576,
+    "max_bytes": 81,
+    "return_ok": 96,
+    "failed_hits": 64
+  },
+  "measure-span": {
+    "seconds": 0.018295935,
+    "cpu": 0.03203125,
+    "peak": 81805312,
+    "valid": 32,
+    "joules": 0.44601065046,
+    "ok": 384,
+    "probes": 544,
+    "max_bytes": 57,
+    "return_ok": 96,
+    "failed_hits": 96
+  }
+}

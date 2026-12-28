@@ -1,8 +1,12 @@
 # Research roadmap and experiments
 
+## I3.1 | Environmental uncertainty
+
+[Active investigation](i31-review.md) worked in two synthetic domains with a common finite hypothesis structure. Replicate with noisy references, unknown drift timing, different channel structures and a simple dependency lookup control before moving to I5. I3.2 remains proposed developmental research. Test whether matched exposure and forced contradictory observations erase differences induced by contrasting initial histories.
+
 ## O1 | First constructive output study completed
 
-[Run 1](o1-review.md) supports bounded digital creation. Fresh reconstruction beat local feedback on transient errors. Retain both controls. [I1 and I2 run 1](i12-review.md) evaluated O1.6d symmetry, tessellation and bounded recursion, a small O1.6e colour and layering study, and O1.6g correction. [I3 and bounded I4](i34-review.md) evaluated calibration and allocation in O1.6f. Test hidden shifts and matched ranking controls next. Keep broader I4 economics, I5 planning, I6 learned world models and I7 simulated transfer open. Preserve artistic specialisation as a separate future experiment comparing matched budgets, identical briefs and blinded style judgments after varied experience histories. Defer learned aesthetics and studio integration.
+[Run 1](o1-review.md) supports bounded digital creation. Fresh reconstruction beat local feedback on transient errors. Retain both controls. [I1 and I2 run 1](i12-review.md) evaluated O1.6d symmetry, tessellation and bounded recursion, a small O1.6e colour and layering study, and O1.6g correction. [I3 and bounded I4](i34-review.md) evaluated calibration and allocation in O1.6f. I3.1 subsequently tested hidden shifts in a reference channel. Keep broader I4 economics, I5 planning, I6 learned world models and I7 simulated transfer open. Preserve artistic specialisation as a separate future experiment comparing matched budgets, identical briefs and blinded style judgments after varied experience histories. Defer learned aesthetics and studio integration.
 
 Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 specialised language, O2 + O3 isolated actions and planning, R6 distributed exchange, O4–O6 environmental interaction and A5 + E5 ecological scaling open. O1 authorises no expansion of effects.
 

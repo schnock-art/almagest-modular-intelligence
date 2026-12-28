@@ -1,0 +1,713 @@
+{
+  "clean": {
+    "schema": "ami.environment.v1",
+    "intention": {
+      "schema": "ami.env.v1",
+      "domain": "art",
+      "kind": "absolute",
+      "unit": "px",
+      "order": 8,
+      "tolerance": 1
+    },
+    "prior": [
+      0.8584905660377359,
+      0.02830188679245283,
+      0.018867924528301886,
+      0.03773584905660377,
+      0.02830188679245283,
+      0.02830188679245283
+    ],
+    "assumptions": "stable transfer between references and delivery, six discrete states",
+    "dependencies": [
+      "shift",
+      "channel order"
+    ],
+    "tests": [
+      "zero",
+      "span",
+      "blank"
+    ],
+    "decision": {
+      "goal": "7494f1a270a633dd68832797d20ce8b03a3e5e8f974836532a5214f54caecc02",
+      "before": {
+        "action": [
+          0,
+          "#d32748"
+        ],
+        "confidence": 0.8584905660377359,
+        "entropy": 0.9121282398030881
+      },
+      "tests": [
+        {
+          "source": "observed synthetic reference",
+          "test": "zero",
+          "predicted_gains": {
+            "zero": 0.06603773584905659,
+            "span": 0.037735849056603765,
+            "blank": 0.0
+          },
+          "value": 0,
+          "ns": 3478900,
+          "survivors": 2
+        },
+        {
+          "source": "observed synthetic reference",
+          "test": "span",
+          "predicted_gains": {
+            "span": 0.03191489361702127,
+            "blank": 0.0
+          },
+          "value": 0,
+          "ns": 1914600,
+          "survivors": 1
+        }
+      ],
+      "action": [
+        0,
+        "#d32748"
+      ],
+      "confidence": 1.0,
+      "compatible": [
+        [
+          0,
+          0
+        ]
+      ],
+      "information": 0.9121282398030881,
+      "probe_ns": 5393500,
+      "controller_ns": 1431600
+    },
+    "verification": {
+      "ok": true,
+      "visible": 9,
+      "structure": true,
+      "file": null,
+      "sha": "85128229363cd035977aab58193698d1e766ccd54748dfe8a415f6c512a585a5",
+      "accepted": true
+    },
+    "elapsed_ns": 19414500,
+    "scope": "synthetic in-memory consumer",
+    "file": "compass-1-clean.svg"
+  },
+  "shift": {
+    "schema": "ami.environment.v1",
+    "intention": {
+      "schema": "ami.env.v1",
+      "domain": "art",
+      "kind": "absolute",
+      "unit": "px",
+      "order": 8,
+      "tolerance": 1
+    },
+    "prior": [
+      0.8584905660377359,
+      0.02830188679245283,
+      0.018867924528301886,
+      0.03773584905660377,
+      0.02830188679245283,
+      0.02830188679245283
+    ],
+    "assumptions": "stable transfer between references and delivery, six discrete states",
+    "dependencies": [
+      "shift",
+      "channel order"
+    ],
+    "tests": [
+      "zero",
+      "span",
+      "blank"
+    ],
+    "decision": {
+      "goal": "7494f1a270a633dd68832797d20ce8b03a3e5e8f974836532a5214f54caecc02",
+      "before": {
+        "action": [
+          0,
+          "#d32748"
+        ],
+        "confidence": 0.8584905660377359,
+        "entropy": 0.9121282398030881
+      },
+      "tests": [
+        {
+          "source": "observed synthetic reference",
+          "test": "zero",
+          "predicted_gains": {
+            "zero": 0.06603773584905659,
+            "span": 0.037735849056603765,
+            "blank": 0.0
+          },
+          "value": 12,
+          "ns": 2873800,
+          "survivors": 2
+        },
+        {
+          "source": "observed synthetic reference",
+          "test": "span",
+          "predicted_gains": {
+            "span": 0.5,
+            "blank": 0.0
+          },
+          "value": 1,
+          "ns": 1755400,
+          "survivors": 1
+        }
+      ],
+      "action": [
+        -12,
+        "#244bc0"
+      ],
+      "confidence": 1.0,
+      "compatible": [
+        [
+          12,
+          1
+        ]
+      ],
+      "information": 0.9121282398030881,
+      "probe_ns": 4629200,
+      "controller_ns": 153600
+    },
+    "verification": {
+      "ok": true,
+      "visible": 9,
+      "structure": true,
+      "file": null,
+      "sha": "8a79a2c237da624889e088ac98c6119753f562c57a884e3ac0697cf49eb7b7bf",
+      "accepted": true
+    },
+    "elapsed_ns": 15812100,
+    "scope": "synthetic in-memory consumer",
+    "file": "compass-1-shift.svg"
+  },
+  "hidden": {
+    "schema": "ami.environment.v1",
+    "intention": {
+      "schema": "ami.env.v1",
+      "domain": "art",
+      "kind": "absolute",
+      "unit": "px",
+      "order": 8,
+      "tolerance": 1
+    },
+    "prior": [
+      0.8584905660377359,
+      0.02830188679245283,
+      0.018867924528301886,
+      0.03773584905660377,
+      0.02830188679245283,
+      0.02830188679245283
+    ],
+    "assumptions": "stable transfer between references and delivery, six discrete states",
+    "dependencies": [
+      "shift",
+      "channel order"
+    ],
+    "tests": [
+      "zero",
+      "span",
+      "blank"
+    ],
+    "decision": {
+      "goal": "7494f1a270a633dd68832797d20ce8b03a3e5e8f974836532a5214f54caecc02",
+      "before": {
+        "action": [
+          0,
+          "#d32748"
+        ],
+        "confidence": 0.8584905660377359,
+        "entropy": 0.9121282398030881
+      },
+      "tests": [
+        {
+          "source": "observed synthetic reference",
+          "test": "zero",
+          "predicted_gains": {
+            "zero": 0.06603773584905659,
+            "span": 0.037735849056603765,
+            "blank": 0.0
+          },
+          "value": 0,
+          "ns": 5244100,
+          "survivors": 2
+        },
+        {
+          "source": "observed synthetic reference",
+          "test": "span",
+          "predicted_gains": {
+            "span": 0.03191489361702127,
+            "blank": 0.0
+          },
+          "value": 0,
+          "ns": 4450800,
+          "survivors": 1
+        }
+      ],
+      "action": [
+        0,
+        "#d32748"
+      ],
+      "confidence": 1.0,
+      "compatible": [
+        [
+          0,
+          0
+        ]
+      ],
+      "information": 0.9121282398030881,
+      "probe_ns": 9694900,
+      "controller_ns": 212300
+    },
+    "verification": {
+      "ok": false,
+      "visible": 0,
+      "structure": true,
+      "file": null,
+      "sha": "85128229363cd035977aab58193698d1e766ccd54748dfe8a415f6c512a585a5",
+      "accepted": true
+    },
+    "elapsed_ns": 24353400,
+    "scope": "synthetic in-memory consumer",
+    "file": "compass-1-hidden.svg"
+  },
+  "relative": {
+    "schema": "ami.environment.v1",
+    "intention": {
+      "schema": "ami.env.v1",
+      "domain": "art",
+      "kind": "relative",
+      "unit": "px",
+      "order": 8,
+      "tolerance": 14
+    },
+    "prior": [
+      0.8584905660377359,
+      0.02830188679245283,
+      0.018867924528301886,
+      0.03773584905660377,
+      0.02830188679245283,
+      0.02830188679245283
+    ],
+    "assumptions": "stable transfer between references and delivery, six discrete states",
+    "dependencies": [
+      "shift",
+      "channel order"
+    ],
+    "tests": [
+      "zero",
+      "span",
+      "blank"
+    ],
+    "decision": {
+      "goal": "3de1f3f011647f259f2ca5a94f2576d0a76cab2c3cc5efcf11670209ef07613d",
+      "before": {
+        "action": [
+          0,
+          "#d32748"
+        ],
+        "confidence": 0.9056603773584906,
+        "entropy": 0.45079138835466503
+      },
+      "tests": [
+        {
+          "source": "observed synthetic reference",
+          "test": "span",
+          "predicted_gains": {
+            "zero": 0.018867924528301883,
+            "span": 0.09433962264150941,
+            "blank": 0.0
+          },
+          "value": 1,
+          "ns": 1991000,
+          "survivors": 3
+        }
+      ],
+      "action": [
+        0,
+        "#244bc0"
+      ],
+      "confidence": 1.0,
+      "compatible": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "information": 0.45079138835466503,
+      "probe_ns": 1991000,
+      "controller_ns": 151500
+    },
+    "verification": {
+      "ok": true,
+      "visible": 9,
+      "structure": true,
+      "file": null,
+      "sha": "f9a2dee345882d3dea4fd0b3a932038713a8bb69c1f5b93b73ea8a2f45000a26",
+      "accepted": true
+    },
+    "elapsed_ns": 14328800,
+    "scope": "synthetic in-memory consumer",
+    "file": "compass-1-relative.svg"
+  },
+  "5": {
+    "schema": "ami.environment.v1",
+    "intention": {
+      "schema": "ami.env.v1",
+      "domain": "art",
+      "kind": "absolute",
+      "unit": "px",
+      "order": 5,
+      "tolerance": 1
+    },
+    "prior": [
+      0.8584905660377359,
+      0.02830188679245283,
+      0.018867924528301886,
+      0.03773584905660377,
+      0.02830188679245283,
+      0.02830188679245283
+    ],
+    "assumptions": "stable transfer between references and delivery, six discrete states",
+    "dependencies": [
+      "shift",
+      "channel order"
+    ],
+    "tests": [
+      "zero",
+      "span",
+      "blank"
+    ],
+    "decision": {
+      "goal": "4ca27f5dbef18f4a288572d2b5678e2dd3aded4cb01f69919353151ceeadccc8",
+      "before": {
+        "action": [
+          0,
+          "#d32748"
+        ],
+        "confidence": 0.8584905660377359,
+        "entropy": 0.9121282398030881
+      },
+      "tests": [
+        {
+          "source": "observed synthetic reference",
+          "test": "zero",
+          "predicted_gains": {
+            "zero": 0.06603773584905659,
+            "span": 0.037735849056603765,
+            "blank": 0.0
+          },
+          "value": 12,
+          "ns": 3056800,
+          "survivors": 2
+        },
+        {
+          "source": "observed synthetic reference",
+          "test": "span",
+          "predicted_gains": {
+            "span": 0.5,
+            "blank": 0.0
+          },
+          "value": 1,
+          "ns": 1723700,
+          "survivors": 1
+        }
+      ],
+      "action": [
+        -12,
+        "#244bc0"
+      ],
+      "confidence": 1.0,
+      "compatible": [
+        [
+          12,
+          1
+        ]
+      ],
+      "information": 0.9121282398030881,
+      "probe_ns": 4780500,
+      "controller_ns": 172700
+    },
+    "verification": {
+      "ok": true,
+      "visible": 6,
+      "structure": true,
+      "file": null,
+      "sha": "ea378dcc5f47cc4a35b5047c17175cd489a6c357b7088d9f0f208b52603798c4",
+      "accepted": true
+    },
+    "elapsed_ns": 16615500,
+    "scope": "synthetic in-memory consumer",
+    "file": "compass-1-order-5.svg"
+  },
+  "8": {
+    "schema": "ami.environment.v1",
+    "intention": {
+      "schema": "ami.env.v1",
+      "domain": "art",
+      "kind": "absolute",
+      "unit": "px",
+      "order": 8,
+      "tolerance": 1
+    },
+    "prior": [
+      0.8584905660377359,
+      0.02830188679245283,
+      0.018867924528301886,
+      0.03773584905660377,
+      0.02830188679245283,
+      0.02830188679245283
+    ],
+    "assumptions": "stable transfer between references and delivery, six discrete states",
+    "dependencies": [
+      "shift",
+      "channel order"
+    ],
+    "tests": [
+      "zero",
+      "span",
+      "blank"
+    ],
+    "decision": {
+      "goal": "7494f1a270a633dd68832797d20ce8b03a3e5e8f974836532a5214f54caecc02",
+      "before": {
+        "action": [
+          0,
+          "#d32748"
+        ],
+        "confidence": 0.8584905660377359,
+        "entropy": 0.9121282398030881
+      },
+      "tests": [
+        {
+          "source": "observed synthetic reference",
+          "test": "zero",
+          "predicted_gains": {
+            "zero": 0.06603773584905659,
+            "span": 0.037735849056603765,
+            "blank": 0.0
+          },
+          "value": 12,
+          "ns": 3042100,
+          "survivors": 2
+        },
+        {
+          "source": "observed synthetic reference",
+          "test": "span",
+          "predicted_gains": {
+            "span": 0.5,
+            "blank": 0.0
+          },
+          "value": 1,
+          "ns": 2635400,
+          "survivors": 1
+        }
+      ],
+      "action": [
+        -12,
+        "#244bc0"
+      ],
+      "confidence": 1.0,
+      "compatible": [
+        [
+          12,
+          1
+        ]
+      ],
+      "information": 0.9121282398030881,
+      "probe_ns": 5677500,
+      "controller_ns": 169700
+    },
+    "verification": {
+      "ok": true,
+      "visible": 9,
+      "structure": true,
+      "file": null,
+      "sha": "8a79a2c237da624889e088ac98c6119753f562c57a884e3ac0697cf49eb7b7bf",
+      "accepted": true
+    },
+    "elapsed_ns": 17675300,
+    "scope": "synthetic in-memory consumer",
+    "file": "compass-1-order-8.svg"
+  },
+  "10": {
+    "schema": "ami.environment.v1",
+    "intention": {
+      "schema": "ami.env.v1",
+      "domain": "art",
+      "kind": "absolute",
+      "unit": "px",
+      "order": 10,
+      "tolerance": 1
+    },
+    "prior": [
+      0.8584905660377359,
+      0.02830188679245283,
+      0.018867924528301886,
+      0.03773584905660377,
+      0.02830188679245283,
+      0.02830188679245283
+    ],
+    "assumptions": "stable transfer between references and delivery, six discrete states",
+    "dependencies": [
+      "shift",
+      "channel order"
+    ],
+    "tests": [
+      "zero",
+      "span",
+      "blank"
+    ],
+    "decision": {
+      "goal": "b833538f562c9305b382a19778306dc074d4c3b9a3a7c210b01f00f9e956671d",
+      "before": {
+        "action": [
+          0,
+          "#d32748"
+        ],
+        "confidence": 0.8584905660377359,
+        "entropy": 0.9121282398030881
+      },
+      "tests": [
+        {
+          "source": "observed synthetic reference",
+          "test": "zero",
+          "predicted_gains": {
+            "zero": 0.06603773584905659,
+            "span": 0.037735849056603765,
+            "blank": 0.0
+          },
+          "value": 12,
+          "ns": 4139200,
+          "survivors": 2
+        },
+        {
+          "source": "observed synthetic reference",
+          "test": "span",
+          "predicted_gains": {
+            "span": 0.5,
+            "blank": 0.0
+          },
+          "value": 1,
+          "ns": 4335100,
+          "survivors": 1
+        }
+      ],
+      "action": [
+        -12,
+        "#244bc0"
+      ],
+      "confidence": 1.0,
+      "compatible": [
+        [
+          12,
+          1
+        ]
+      ],
+      "information": 0.9121282398030881,
+      "probe_ns": 8474300,
+      "controller_ns": 214500
+    },
+    "verification": {
+      "ok": true,
+      "visible": 11,
+      "structure": true,
+      "file": null,
+      "sha": "69f2ea82d4e01bfe6d5973c032300a9b87e0da5ffd9024036a822187c9b64ee3",
+      "accepted": true
+    },
+    "elapsed_ns": 30249900,
+    "scope": "synthetic in-memory consumer",
+    "file": "compass-1-order-10.svg"
+  },
+  "marker": "compass-1-marker.svg",
+  "patch": "compass-1-patch.svg",
+  "measurement": {
+    "schema": "ami.environment.v1",
+    "intention": {
+      "schema": "ami.env.v1",
+      "domain": "measure",
+      "kind": "relative",
+      "unit": "ms",
+      "raw": [
+        76,
+        154
+      ],
+      "tolerance": 0.01
+    },
+    "prior": [
+      0.8584905660377359,
+      0.02830188679245283,
+      0.018867924528301886,
+      0.03773584905660377,
+      0.02830188679245283,
+      0.02830188679245283
+    ],
+    "assumptions": "stable transfer between references and delivery, six discrete states",
+    "dependencies": [
+      "zero",
+      "scale"
+    ],
+    "tests": [
+      "zero",
+      "span",
+      "blank"
+    ],
+    "decision": {
+      "goal": "cd9d5b255ec67cd26920bf520d1e852e4606a811b9326c16f485850f8e890555",
+      "before": {
+        "action": 78.0,
+        "confidence": 0.9056603773584906,
+        "entropy": 0.45079138835466503
+      },
+      "tests": [
+        {
+          "source": "observed synthetic reference",
+          "test": "span",
+          "predicted_gains": {
+            "zero": 0.018867924528301883,
+            "span": 0.09433962264150941,
+            "blank": 0.0
+          },
+          "value": 1.0,
+          "ns": 3400,
+          "survivors": 3
+        }
+      ],
+      "action": 39.0,
+      "confidence": 1.0,
+      "compatible": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "information": 0.45079138835466503,
+      "probe_ns": 3400,
+      "controller_ns": 132000
+    },
+    "verification": {
+      "ok": true,
+      "error": 0.0,
+      "file": null,
+      "sha": "2aeb078ab26e5e3dd96d1301a3446f8cdd067ab6ad44215deba41f5e5f6e2351",
+      "accepted": true
+    },
+    "elapsed_ns": 4464500,
+    "scope": "synthetic in-memory consumer"
+  }
+}

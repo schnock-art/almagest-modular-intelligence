@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+<rect id="m0" x="0" y="0" width="256" height="256" fill="#192d50" stroke="none" stroke-width="0"/>
+<polygon id="m1" points="116.0 110.0 97.8606 75.0192 116.0 16.0 134.1394 75.0192" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m2" points="116.0 99.0 104.2136 73.2544 116.0 29.0 127.7864 73.2544" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m3" cx="116.0" cy="54.0" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m4" points="116.0 84.0 121.0 89.0 116.0 94.0 111.0 89.0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m5" points="128.7279 115.2721 140.6366 77.7105 195.196 48.804 166.2895 103.3634" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m6" points="136.5061 107.4939 146.3767 80.9548 186.0036 57.9964 163.0452 97.6233" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m7" cx="168.3259" cy="75.6741" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m8" points="147.1127 96.8873 147.1127 103.9584 140.0416 103.9584 140.0416 96.8873" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m9" points="134.0 128.0 168.9808 109.8606 228.0 128.0 168.9808 146.1394" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m10" points="145.0 128.0 170.7456 116.2136 215.0 128.0 170.7456 139.7864" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m11" cx="190.0" cy="128.0" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m12" points="160.0 128.0 155.0 133.0 150.0 128.0 155.0 123.0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m13" points="128.7279 140.7279 166.2895 152.6366 195.196 207.196 140.6366 178.2895" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m14" points="136.5061 148.5061 163.0452 158.3767 186.0036 198.0036 146.3767 175.0452" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m15" cx="168.3259" cy="180.3259" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m16" points="147.1127 159.1127 140.0416 159.1127 140.0416 152.0416 147.1127 152.0416" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m17" points="116.0 146.0 134.1394 180.9808 116.0 240.0 97.8606 180.9808" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m18" points="116.0 157.0 127.7864 182.7456 116.0 227.0 104.2136 182.7456" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m19" cx="116.0" cy="202.0" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m20" points="116.0 172.0 111.0 167.0 116.0 162.0 121.0 167.0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m21" points="103.2721 140.7279 91.3634 178.2895 36.804 207.196 65.7105 152.6366" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m22" points="95.4939 148.5061 85.6233 175.0452 45.9964 198.0036 68.9548 158.3767" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m23" cx="63.6741" cy="180.3259" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m24" points="84.8873 159.1127 84.8873 152.0416 91.9584 152.0416 91.9584 159.1127" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m25" points="98.0 128.0 63.0192 146.1394 4.0 128.0 63.0192 109.8606" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m26" points="87.0 128.0 61.2544 139.7864 17.0 128.0 61.2544 116.2136" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m27" cx="42.0" cy="128.0" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m28" points="72.0 128.0 77.0 123.0 82.0 128.0 77.0 133.0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polygon id="m29" points="103.2721 115.2721 65.7105 103.3634 36.804 48.804 91.3634 77.7105" fill="#ffffff" stroke="#192d50" stroke-width="1"/>
+<polygon id="m30" points="95.4939 107.4939 68.9548 97.6233 45.9964 57.9964 85.6233 80.9548" fill="#192d50" stroke="#192d50" stroke-width="1"/>
+<circle id="m31" cx="63.6741" cy="75.6741" r="9" fill="#244bc0" stroke="none" stroke-width="0"/>
+<polygon id="m32" points="84.8873 96.8873 91.9584 96.8873 91.9584 103.9584 84.8873 103.9584" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle id="m33" cx="116" cy="128" r="19" fill="#244bc0" stroke="#ffffff" stroke-width="2"/>
+</svg>

@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## I3.1
+
+Preserve [the freeze](docs/i31-protocol.md), [review](docs/i31-review.md), pilots 1–2 and run 1 including supplemental replays. Keep env_lab, env_policy, env_trial and upstream keys frozen. Run ami environment review 1, then M4 Python on experiments/audit_env.py 1 and experiments/check_compass.py. Preserve the hidden pairs and the distinction between simulated channel observations and real sensor evidence. Never pass evaluator feedback or future state to the investigating policy.
+
 ## I3 and I4
 
 Read [the registration](docs/i34-protocol.md) and [report](docs/i34-review.md). Preserve run 1, pilot1 and margin1. Keep j_trial, j_policy, j_observer and j_garden frozen. Use ami i3 review 1 and M4 Python on experiments/audit_i34.py 1 after the separate j_extra.py replay. Verify public artwork with experiments/check_garden.py. Do not fit on the evaluation panel or equate simulated examples with independent readbacks.

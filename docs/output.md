@@ -1,5 +1,7 @@
 # O · Output, action and environmental interaction
 
+[Fifth exhibition](i31b-review.md) separates the submitted eight-marker design from its transformed appearance and a decorative F2 illustration. The consumer checks warm marker geometry. It does not certify whole-image fidelity.
+
 The [fourth exhibition](i31-review.md) separates submitted SVGs from observed contact sheets. A cooler submitted colour can satisfy a warm appearance goal after a channel reversal. A delivery-only change can defeat every preflight check. Keep final readback and observation.
 
 [O1.6f controlled procedural art](i34-review.md) adds wave, knot and winding overlays and a third digital exhibition under the original passive contract. Require whole-composition visibility checks. Keep decorative demonstrations separate from the calibrated repeated-core tasks and any future artistic specialisation study.

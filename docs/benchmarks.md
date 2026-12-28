@@ -1,5 +1,7 @@
 # External benchmark plan
 
+Retire [I3.1b](i31b-protocol.md) seeds and all derived tapes for new claims. Resample complete trajectories or balanced blocks. Do not count repeated timing windows, correlated reference triples, alternate policies or controls as additional independent cases. Compare random and deterministic schedules at equal acquisition counts.
+
 [I3.1](i31-protocol.md) used synthetic paired channels. Retire the 410000 development, 420001 calibration and 430000 + 100i evaluation seeds including offsets, plus the 450000 exhibition examples. Both domains share a latent structure and matched histories. Preserve whole blocks and do not treat the timing repetitions, alternate domains or replays as independent evidence.
 
 Retire the [I3 calibration and evaluation panels](i34-protocol.md), pilot seeds and exhibition seed 190031. Preserve familiar regression status for I1 layouts. Vine and knot are consulted combinations. Hold out new interaction mechanisms as well as seed ranges next time. Historical outcomes and counterfactual alternatives cannot become independent calibration observations.

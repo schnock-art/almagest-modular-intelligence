@@ -1,5 +1,15 @@
 # Almagest Modular Intelligence
 
+## I3.1b | The fifth exhibition
+
+Read [the persistence study](docs/i31b-review.md). With the O1 setup, check the public gallery without private data. Drift and curiosity use local persistence run 1.
+
+```powershell
+target/m4-env/Scripts/python.exe experiments/check_seasons.py
+target/release/ami environment drift
+target/release/ami environment curiosity
+```
+
 ## I3.1 | Active investigation
 
 See the [fourth exhibition, paired experiments and limits](docs/i31-review.md). Use the O1 setup. Public gallery replay requires no private checkpoints. Traces use the prior from local run 1.

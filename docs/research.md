@@ -1,8 +1,33 @@
 # Research roadmap and experiments
 
+## Current sequence after I3.2
+
+Start with **A1.2 + A1.3**, including fuzzy logic. Prioritise reusable operations needed by the next studies. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
+
+| Order | Campaign | Question to answer |
+|---|---|---|
+| 1 | A1.2 + A1.3 · Mathematical and logical foundations | Can shared typed operations express new relational and graded tasks while preserving exact constraints and existing execution costs? |
+| 2 | A4.2 · Analogy and structural correspondence | Can AMI map roles across unfamiliar domains and reject plausible mappings that break a required relation? |
+| 3 | K1 · Representational interoperability | Can a recipient independently validate transfer through shared anchors against direct, adapted and locally trained routes? |
+| 4 | [F1 + F2](graded-concepts.md) · Graded concepts and variation | When do fuzzy rules improve on crisp thresholds or continuous penalties? What does seeded variation add over deterministic exploration? |
+| 5 | A4.3 + A4.4 · Invariants and limits of abstraction | Can AMI infer what survives a change of representation and find counterexamples to overgeneralisation? |
+| 6 | F3 + F4 · Art and language | Can one graded goal guide both interpretation of an unfamiliar brief and selection of a valid composition? |
+| 7 | K2 + K3 · Capability and cultural transfer | Which procedures or histories help a recipient after local validation, and can rejected changes be rolled back? |
+| 8 | Integration campaign | Freeze the architecture and test unfamiliar tasks combining language, mathematics, perception, retention and output. Compare with earlier snapshots and component ablations on a protected longitudinal panel. |
+
+Keep A4.5 hierarchical concept composition and A4.6 consolidation as later options. Coordinate with M6 + R5 on acquisition. Preserve A5 + E5 for scaling. A complete mathematical catalogue is unnecessary for K1.
+
+### First campaign scope
+
+**A1.2** starts from the [98-entry catalogue](a11.md) and its [measured discovery costs](a11-review.md). Map the needs of A4.2, K1 and F to existing capabilities before extending them. Prioritise finite sets, relations, graph and geometric operations, linear algebra and similarity. Reuse established Rust libraries. Record units, shapes, preconditions, failure modes and preservation properties where relevant. Benchmark registry discovery separately from checked and cached execution.
+
+**A1.3** composes predicates, finite quantifiers and constraints with explicit unknowns. Introduce typed fuzzy membership and named operators for conjunction, disjunction and negation. Specify domains, boundary behaviour, missing evidence and hard constraints. Keep membership separate from probability, confidence, preference and numerical uncertainty. Check crisp endpoints and operator-specific laws with independent examples.
+
+For example, “exactly five flowers near the centre” requires an exact count and a graded spatial predicate. An attractive group of four fails. An unobserved position gives unknown proximity. A1.3 supplies the mathematics, F1 evaluates alternative interpretations of “near”, F3 chooses a layout and F4 interprets the phrase in context. Use typed fixtures now and reserve unfamiliar artistic and linguistic families for those later tests.
+
 ## I3.2 | Developmental history evaluated
 
-[Registered results and sixth exhibition](i32-review.md). Coupled state replay explained the measured differences. Start K1 locally with independent recipient validation. Keep I5 and broad identity claims deferred.
+[Registered results and sixth exhibition](i32-review.md). Coupled state replay explained the measured differences. The K1 study will require independent recipient validation after A4.2. Keep I5 and broad identity claims deferred.
 
 ## I3.1b | Persistence replication evaluated
 
@@ -14,7 +39,7 @@
 
 ## F · Graded concepts, variation and generative exploration
 
-The [F programme](graded-concepts.md) starts with typed graded constraints (F1) and reproducible variation (F2) after the noisy I3.1 replication. Test their contributions separately in procedural art (F3) and language (F4). Later studies cover novelty (F5), learned membership functions (F6) and artistic style across developmental histories (F7). Keep I3.2 independent of these studies.
+The [F programme](graded-concepts.md) will evaluate A1.3 graded constraints (F1) and extend the seeded streams from I3.1b (F2) after K1. Test their contributions separately in procedural art (F3) and language (F4). Later studies cover novelty (F5), learned membership functions (F6) and artistic style across developmental histories (F7).
 
 ## O1 | First constructive output study completed
 
@@ -28,7 +53,7 @@ Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 spe
 
 ## K · Knowledge transfer and ecological learning
 
-**Proposed research direction. K1 is recommended next.** Can independently developed Nodians share a capability more cheaply than learning it separately while preserving reliability and useful specialisation? Build transfer into the design of capability interfaces. Each recipient decides whether to adopt, adapt or reject an import.
+**Proposed research direction. K1 follows A4.2.** Can independently developed Nodians share a capability more cheaply than learning it separately while preserving reliability and useful specialisation? Build transfer into the design of capability interfaces. Each recipient decides whether to adopt, adapt or reject an import.
 
 A transferable capability should identify its version independently of its host and declare its dependencies, port semantics, representation assumptions, provenance and limits of validity. Keep the donor's evidence separate from local validation. Test imports in isolation, retain the original state and verify rollback. A compatible socket alone cannot establish that two encoders assign the same meaning to their outputs.
 
@@ -89,7 +114,7 @@ The first catalogue is a proposal, not a mandatory monolithic library. Use versi
 
 | Family | Initial scope and later questions |
 | --- | --- |
-| Logic | Typed predicates, Boolean and three-valued decisions, constraints, entailment and explicit unknowns; later study temporal, modal, probabilistic, fuzzy, non-monotonic and contradiction-tolerant reasoning with distinct semantics. |
+| Logic | Typed predicates, Boolean and three-valued decisions, constraints, entailment and explicit unknowns. Add fuzzy operators in A1.3. Later study temporal, modal, probabilistic, non-monotonic and contradiction-tolerant reasoning with distinct semantics. |
 | Geometry | Distances, transformations, frames, intersections and constraints; later explore shapes, configuration spaces, semantic geometries and solution landscapes only when their metric assumptions are valid. |
 | Topology and graph reasoning | Connectivity, paths, cycles and structural invariants; later study transferable graph structures and more general topological properties. |
 | Algebra | Expressions, equivalence, transformations and simplification under declared domains and exactness requirements. |

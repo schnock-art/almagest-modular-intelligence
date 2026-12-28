@@ -1,5 +1,9 @@
 # Working on Almagest Modular Intelligence
 
+## F1 and F2
+
+Preserve [freeze](docs/f12-protocol.md), f12_core, f12_trial and local run 1. Run ami variation review 1 then M4 Python on experiments/audit_f12.py 1 and ami variation gallery. Compare trusted gallery bytes before rendering. Keep exhibition seeds and post-hoc controls separate from new evidence. See [replay](docs/f12.md).
+
 ## K1
 
 Preserve [registration](docs/k1-protocol.md), [review](docs/k1-review.md), run 1 and k1_core, k1_port and k1_trial. Use ami knowledge review 1 then M4 Python on experiments/audit_k1.py 1 and ami knowledge gallery. Keep M3.7 separate. Retire all 4,911 consulted CLEVR groups. Keep transfer temporary and retain the local route.

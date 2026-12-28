@@ -1,10 +1,12 @@
 # F · Graded concepts, variation and generative exploration
 
+[F1 and F2 evaluated](f12-review.md) ? [Experimental contracts](f12.md). Keep direct scoring, regular sweeps, addressed streams and independent delivery checks. Follow A4.3 and A4.4 with F3 rendering shifts and F4 modifier judgements. For F5 test novelty after factoring out rotations and irrelevant appearance changes.
+
 [K1](k1-review.md) found high geometric agreement alongside functional losses. For F1 preserve exact vetoes and measure calibration under shift. F2 should charge screening, refitting and local diagnostics against a fixed prefix.
 
 [A4.2](a42-review.md) found different correspondence rankings under minimum and product. Mean and product tied for top-one library hits in crosswake. Keep an unweighted baseline and test retrieval separately from semantic authorisation in F1.
 
-[A1.3 results and exhibition](a12-review.md) ? [Typed operators](a12.md). F1 should compare operator choices against independent objectives with crisp and mean controls. Keep missing membership, numerical error and uncertainty distinct. F3 must check hard constraints separately. F4 should preserve competing scopes and calibrate each modifier before judging the construction.
+[A1.3 results and exhibition](a12-review.md) ? [Typed operators](a12.md). F1 compared operator choices against independent objectives with crisp and mean controls. Keep missing membership, numerical error and uncertainty distinct. F3 must check hard constraints separately. F4 should preserve competing scopes and calibrate each modifier before judging the construction.
 
 The [roadmap](research.md) introduces typed fuzzy logic in A1.3 before A4.2 and K1. F1 then compares membership functions, modifiers and aggregation rules against simpler alternatives using those same ports. F2 extends the reproducible streams introduced in [I3.1b](i31b-review.md) to generative variation. F3 and F4 follow the A4.3 and A4.4 studies of invariants and counterexamples.
 

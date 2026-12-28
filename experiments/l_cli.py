@@ -4,8 +4,15 @@ import l_interface
 if __name__=="__main__":
     command,*args=sys.argv[1:]
     if command in ("o1","draw","output") or command=="ask" and "--out" in args:
-        from o1_cli import main
-        main(command,args)
+        if command in ("ask","draw") and args and args[0].lower().startswith("highlight "):
+            from art_overlay import overlay
+            try:
+                overlay(args)
+            except (ValueError,OSError,KeyError) as exc:
+                raise SystemExit(f"O1 refused: {exc}")
+        else:
+            from o1_cli import main
+            main(command,args)
     elif command=="ask" and "--image" in args:
         from l3_ground import main
         main(args)

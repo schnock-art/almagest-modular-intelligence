@@ -8,6 +8,13 @@ import o1_ports as p
 
 
 class PortTests(unittest.TestCase):
+    def test_consequence(self):
+        from l3_interaction import example, request
+
+        state = example()
+        self.assertEqual(request(state, "local", "count")["status"], "agreement")
+        self.assertEqual(request(state, "local", "ids")["status"], "clarify")
+
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)

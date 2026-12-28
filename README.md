@@ -1,5 +1,18 @@
 # Almagest Modular Intelligence
 
+## A1.2 + A1.3 | Seventh exhibition and mathematical ports
+
+[Five flowers near the centre](docs/a12-review.md) ? [Catalogue and examples](docs/a12.md). The experimental companion adds 52 typed operations beside the 98 existing entries. Run from the repository root.
+
+```powershell
+cargo build --release
+target/release/ami math families
+target/release/ami math trace fixtures/a12/relation.json
+target/release/ami logic quantify fixtures/a12/logic.json
+target/release/ami fuzzy evaluate fixtures/a12/near.json
+target/release/ami fuzzy compare 0.3 0.7
+```
+
 ## I3.2 | The sixth exhibition
 
 [Two schools, one changing display](docs/i32-review.md). Follow the same pair through free investigation, forced evidence and restoration with the M4 and O1 setup. Use a new run number for fresh local checkpoints.

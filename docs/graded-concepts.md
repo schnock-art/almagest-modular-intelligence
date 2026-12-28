@@ -1,5 +1,7 @@
 # F · Graded concepts, variation and generative exploration
 
+[A1.3 results and exhibition](a12-review.md) ? [Typed operators](a12.md). F1 should compare operator choices against independent objectives with crisp and mean controls. Keep missing membership, numerical error and uncertainty distinct. F3 must check hard constraints separately. F4 should preserve competing scopes and calibrate each modifier before judging the construction.
+
 The [roadmap](research.md) introduces typed fuzzy logic in A1.3 before A4.2 and K1. F1 then compares membership functions, modifiers and aggregation rules against simpler alternatives using those same ports. F2 extends the reproducible streams introduced in [I3.1b](i31b-review.md) to generative variation. F3 and F4 follow the A4.3 and A4.4 studies of invariants and counterexamples.
 
 Can AMI interpret a request like “draw five slightly irregular flowers near the centre” while preserving an exact count, generating different arrangements and explaining which properties each arrangement satisfies?

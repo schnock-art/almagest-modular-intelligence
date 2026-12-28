@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## A1.2 + A1.3 | Observation-local mathematical companion
+
+[Program and catalogue](a12.md) ? [Evaluation](a12-review.md). The opt-in Rust foundations module separates finite carriers, graded and logical operators, and numerical library calls. The shared table checks ordered kinds before execution. Value-dependent checks remain mandatory inside the kernels. Successful traces bind observation, inputs, explicit argument indices and intermediate results. Never reinterpret missing membership as zero or use a grade to bypass an independent validity check.
+
+The new schema shares A1 truth and space conventions. Existing registries, A2 rebinding, default language and production execution remain unchanged. No implicit schema bridge, auto-adoption or property-based rewrite. Future A4.2 should distinguish forward preservation from reflection and check counterexamples before generalising.
+
 ## I3.2 | Local development records
 
 The opt-in development CLI uses the M4 interpreter and the unchanged adaptive controller. Commands schools, run, review, compare, profile, trace, release and transplant take an optional positive run number (default 1). Run resumes compatible local checkpoints. Trace verifies the first art panel before display. Other demonstrations read that panel. No production import or policy change.

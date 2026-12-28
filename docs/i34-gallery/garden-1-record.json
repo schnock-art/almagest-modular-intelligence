@@ -1,0 +1,498 @@
+{
+  "botanical": {
+    "file": "garden-1-botanical.svg",
+    "sha": "a078ba47bce6f5901dc95a782713db5802fa08f2550c8d1a39dfe615fbc3d974"
+  },
+  "tapestry": {
+    "file": "garden-1-tapestry.svg",
+    "sha": "58e109b63e9f56ee9b2179dfb8d12b92dcf5fb43086dad56991b6520d762bbfb"
+  },
+  "reef": {
+    "file": "garden-1-reef.svg",
+    "sha": "51a7b7c192f8cd37c71b1059628562bb6f990d270f6d5483ddca359204d1e281"
+  },
+  "allocation": {
+    "goal": {
+      "schema": "ami.i3.v1",
+      "kind": "wheel",
+      "n": 11,
+      "seed": 190031,
+      "count": 11,
+      "min_radius": 6,
+      "frame": "256px down",
+      "revision": 1,
+      "preferences": "maximise bright area then minimise marks",
+      "required": "regular repeated cells with centred separate gold or red cores on navy",
+      "id": "57eacf6598d3963f902e465f1b85ff04eb8916794581a440978749450f9c8f8d",
+      "design": "vine",
+      "condition": "native",
+      "base": "439f6ba13de950796fd58f29b7e2caa173e955fdff0c81181f41ff6139d371ca"
+    },
+    "history": "db301fbea452abe8b7cfe6a8f066a65174dfefd4e34217228dfe7a3a73128669",
+    "policy": "stop at .8 else highest confidence then warm area",
+    "decision": {
+      "index": 5,
+      "n": 6,
+      "simulations": 6,
+      "controller_ns": 36400,
+      "ns": 54333500,
+      "candidates": [
+        {
+          "radius": 4,
+          "ink": "#d32748",
+          "front": true,
+          "angle": 0,
+          "sides": 4,
+          "offset": 0,
+          "phase": 1.5075405780833864,
+          "stroke": 4,
+          "under": false
+        },
+        {
+          "radius": 8,
+          "ink": "#244bc0",
+          "front": true,
+          "angle": 0.7853981633974483,
+          "sides": 8,
+          "offset": 0,
+          "phase": 0.9030837848217053,
+          "stroke": 4,
+          "under": false
+        },
+        {
+          "radius": 5,
+          "ink": "#244bc0",
+          "front": true,
+          "angle": 0,
+          "sides": 6,
+          "offset": 0,
+          "phase": 5.576501187207171,
+          "stroke": 6,
+          "under": false
+        },
+        {
+          "radius": 6,
+          "ink": "#d32748",
+          "front": false,
+          "angle": 0,
+          "sides": 6,
+          "offset": 0,
+          "phase": 1.8620053676955144,
+          "stroke": 6,
+          "under": false
+        },
+        {
+          "radius": 5,
+          "ink": "#efa929",
+          "front": false,
+          "angle": 0.7853981633974483,
+          "sides": 6,
+          "offset": 0,
+          "phase": 4.609127281931333,
+          "stroke": 2,
+          "under": true
+        },
+        {
+          "radius": 9,
+          "ink": "#efa929",
+          "front": true,
+          "angle": 0,
+          "sides": 6,
+          "offset": 0,
+          "phase": 2.112547762238532,
+          "stroke": 1,
+          "under": true
+        }
+      ],
+      "predictions": [
+        {
+          "schema": "ami.preview.v1",
+          "root": "57eacf6598d3963f902e465f1b85ff04eb8916794581a440978749450f9c8f8d",
+          "sha": "8369641b20cbb58aebb230034c43ffd48c1a49961701282adade9094ba702f53",
+          "hypothetical": true,
+          "observables": {
+            "count": 12,
+            "area": 459,
+            "width": 3
+          },
+          "valid": false,
+          "pixels": false,
+          "safe": false,
+          "wide": false,
+          "exposed": true,
+          "small": false,
+          "ns": 13702200
+        },
+        {
+          "schema": "ami.preview.v1",
+          "root": "57eacf6598d3963f902e465f1b85ff04eb8916794581a440978749450f9c8f8d",
+          "sha": "cf8dc7cacdde7ab0711abd92b42dfba67e276e5673600b1a0142cfce5fcd904d",
+          "hypothetical": true,
+          "observables": {
+            "count": 0,
+            "area": 0,
+            "width": 0
+          },
+          "valid": false,
+          "pixels": false,
+          "safe": false,
+          "wide": true,
+          "exposed": true,
+          "small": false,
+          "ns": 8917100
+        },
+        {
+          "schema": "ami.preview.v1",
+          "root": "57eacf6598d3963f902e465f1b85ff04eb8916794581a440978749450f9c8f8d",
+          "sha": "0943c296fb9593dd61e08f97ff5af2cf7e990af552edb2afc9fc0464937b7ae8",
+          "hypothetical": true,
+          "observables": {
+            "count": 0,
+            "area": 0,
+            "width": 0
+          },
+          "valid": false,
+          "pixels": false,
+          "safe": false,
+          "wide": false,
+          "exposed": true,
+          "small": false,
+          "ns": 8033100
+        },
+        {
+          "schema": "ami.preview.v1",
+          "root": "57eacf6598d3963f902e465f1b85ff04eb8916794581a440978749450f9c8f8d",
+          "sha": "08b50e4f9a92bb561f247805e76d60d8fdfe01ce2d5de7c09d395efbb0e24142",
+          "hypothetical": true,
+          "observables": {
+            "count": 0,
+            "area": 0,
+            "width": 0
+          },
+          "valid": false,
+          "pixels": false,
+          "safe": false,
+          "wide": false,
+          "exposed": true,
+          "small": false,
+          "ns": 7912900
+        },
+        {
+          "schema": "ami.preview.v1",
+          "root": "57eacf6598d3963f902e465f1b85ff04eb8916794581a440978749450f9c8f8d",
+          "sha": "aecd7c3517122f63662391bf12c1fef39e37ed777ca6ea4cb59032ee446fc32b",
+          "hypothetical": true,
+          "observables": {
+            "count": 0,
+            "area": 0,
+            "width": 0
+          },
+          "valid": false,
+          "pixels": false,
+          "safe": false,
+          "wide": false,
+          "exposed": false,
+          "small": false,
+          "ns": 8507500
+        },
+        {
+          "schema": "ami.preview.v1",
+          "root": "57eacf6598d3963f902e465f1b85ff04eb8916794581a440978749450f9c8f8d",
+          "sha": "0bf48e687bfbf811d1ec9a6872ae7e5da0b3d06a51e09b84827ee8efc913c3fe",
+          "hypothetical": true,
+          "observables": {
+            "count": 11,
+            "area": 2817,
+            "width": 18
+          },
+          "valid": true,
+          "pixels": true,
+          "safe": true,
+          "wide": true,
+          "exposed": false,
+          "small": false,
+          "ns": 7130100
+        }
+      ],
+      "confidence": [
+        0.0001374472202674173,
+        0.00012026631773399014,
+        0.0001374472202674173,
+        0.0001374472202674173,
+        6.414203612479473e-05,
+        0.9578394396551724
+      ]
+    },
+    "selected": {
+      "radius": 9,
+      "ink": "#efa929",
+      "front": true,
+      "angle": 0,
+      "sides": 6,
+      "offset": 0,
+      "phase": 2.112547762238532,
+      "stroke": 1,
+      "under": true
+    },
+    "scope": "hypothetical, empirical support from calibration run only",
+    "support": {
+      "base": [
+        33,
+        160
+      ],
+      "0": [
+        0,
+        107
+      ],
+      "00": [
+        0,
+        53
+      ],
+      "00000": [
+        0,
+        10
+      ],
+      "01": [
+        0,
+        54
+      ],
+      "01010": [
+        0,
+        22
+      ],
+      "00111": [
+        0,
+        13
+      ],
+      "01000": [
+        0,
+        19
+      ],
+      "1": [
+        33,
+        53
+      ],
+      "10": [
+        22,
+        27
+      ],
+      "10011": [
+        20,
+        20
+      ],
+      "11": [
+        11,
+        26
+      ],
+      "11011": [
+        11,
+        15
+      ],
+      "10001": [
+        2,
+        4
+      ],
+      "00010": [
+        0,
+        22
+      ],
+      "11111": [
+        0,
+        4
+      ],
+      "00101": [
+        0,
+        3
+      ],
+      "01100": [
+        0,
+        4
+      ],
+      "10111": [
+        0,
+        3
+      ],
+      "01110": [
+        0,
+        4
+      ],
+      "11101": [
+        0,
+        4
+      ],
+      "00110": [
+        0,
+        3
+      ],
+      "01111": [
+        0,
+        3
+      ],
+      "01101": [
+        0,
+        2
+      ],
+      "11001": [
+        0,
+        3
+      ],
+      "00100": [
+        0,
+        2
+      ]
+    },
+    "limits": "shared resvg, unobserved disturbance possible"
+  },
+  "0": {
+    "file": "garden-1-option-0.svg",
+    "sha": "8369641b20cbb58aebb230034c43ffd48c1a49961701282adade9094ba702f53",
+    "observed": {
+      "valid": false,
+      "checks": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "count": 12,
+      "area": 353,
+      "disturbance": "none"
+    }
+  },
+  "1": {
+    "file": "garden-1-option-1.svg",
+    "sha": "cf8dc7cacdde7ab0711abd92b42dfba67e276e5673600b1a0142cfce5fcd904d",
+    "observed": {
+      "valid": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "count": 0,
+      "area": 0,
+      "disturbance": "none"
+    }
+  },
+  "2": {
+    "file": "garden-1-option-2.svg",
+    "sha": "0943c296fb9593dd61e08f97ff5af2cf7e990af552edb2afc9fc0464937b7ae8",
+    "observed": {
+      "valid": false,
+      "checks": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "count": 0,
+      "area": 0,
+      "disturbance": "none"
+    }
+  },
+  "3": {
+    "file": "garden-1-option-3.svg",
+    "sha": "08b50e4f9a92bb561f247805e76d60d8fdfe01ce2d5de7c09d395efbb0e24142",
+    "observed": {
+      "valid": false,
+      "checks": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "count": 0,
+      "area": 0,
+      "disturbance": "none"
+    }
+  },
+  "4": {
+    "file": "garden-1-option-4.svg",
+    "sha": "aecd7c3517122f63662391bf12c1fef39e37ed777ca6ea4cb59032ee446fc32b",
+    "observed": {
+      "valid": false,
+      "checks": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "count": 0,
+      "area": 0,
+      "disturbance": "none"
+    }
+  },
+  "5": {
+    "file": "garden-1-option-5.svg",
+    "sha": "0bf48e687bfbf811d1ec9a6872ae7e5da0b3d06a51e09b84827ee8efc913c3fe",
+    "observed": {
+      "valid": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "count": 11,
+      "area": 2501,
+      "disturbance": "none"
+    }
+  },
+  "revision": [
+    {
+      "file": "garden-1-over.svg",
+      "sha": "232a6b1a2187b108dfa7c121fec18ead3f4339c5bdc2e10582b2765c2cf03862",
+      "parameters": {
+        "radius": 8,
+        "ink": "#efa929",
+        "front": true,
+        "angle": 0,
+        "sides": 6,
+        "offset": 0,
+        "phase": 2.112547762238532,
+        "stroke": 6,
+        "under": false
+      },
+      "observation": {
+        "valid": false,
+        "checks": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "count": 13,
+        "area": 1291,
+        "disturbance": "none"
+      }
+    },
+    {
+      "file": "garden-1-under.svg",
+      "sha": "2fa3af65da9460567199b0d47597878b8c601ed0b8aae440d956cfde8e12bd90",
+      "parameters": {
+        "radius": 8,
+        "ink": "#efa929",
+        "front": true,
+        "angle": 0,
+        "sides": 6,
+        "offset": 0,
+        "phase": 2.112547762238532,
+        "stroke": 6,
+        "under": true
+      },
+      "observation": {
+        "valid": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "count": 11,
+        "area": 1951,
+        "disturbance": "none"
+      }
+    }
+  ]
+}

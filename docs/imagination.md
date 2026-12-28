@@ -1,5 +1,7 @@
 # I · Imagination, simulation and counterfactual intelligence
 
+[I3 and bounded I4](i34-review.md) improved aggregate calibration but failed to anticipate hidden viewing changes. A stronger analytical rule tied the eight-proposal ceiling. Prioritise prospective shift detection and an analytical baseline with ambiguous layers before I5. Keep I6 and I7 prospective.
+
 **First campaign evaluated.** [Review and second exhibition](i12-review.md) · [Registered gates](i12-protocol.md). Preview selection improved the first delivery against taking the first proposal. An exploratory parameter check later matched that success more cheaply. Establish whether preview adds information beyond static constraints before expanding simulation budgets. Test a second consumer and partial transfer under I3. Keep the remaining programme prospective.
 
 [Roadmap](research.md) · [Art curriculum](output.md#art-curriculum) · [Evidence and splits](benchmarks.md) · [O1 findings](o1-review.md)

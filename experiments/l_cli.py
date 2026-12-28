@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command in ("imagine","i1","i2") or command=="draw" and args[:1]==["--selected"]:
+    if command in ("i3","i4") or command=="imagine" and args and (args[0] in ("explain","budget","calibrate","gallery") or args[0].lower().rstrip(".")=="draw a recursive geometric garden"):
+        from j_cli import main
+        main(args)
+    elif command in ("imagine","i1","i2") or command=="draw" and args[:1]==["--selected"]:
         from i_cli import main
         main(command,args)
     elif command in ("o1","draw","output") or command=="ask" and "--out" in args:

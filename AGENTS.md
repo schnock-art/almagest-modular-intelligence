@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## I3 and I4
+
+Read [the registration](docs/i34-protocol.md) and [report](docs/i34-review.md). Preserve run 1, pilot1 and margin1. Keep j_trial, j_policy, j_observer and j_garden frozen. Use ami i3 review 1 and M4 Python on experiments/audit_i34.py 1 after the separate j_extra.py replay. Verify public artwork with experiments/check_garden.py. Do not fit on the evaluation panel or equate simulated examples with independent readbacks.
+
 ## I1 and I2
 
 Read the [freeze](docs/i12-protocol.md) and [review](docs/i12-review.md). Keep run 1, pilots, gallery, analytical probe and dependencies intact. Retire all four consulted composition families for new transfer claims. With the O1 setup run ami i1 review 1, then the M4 interpreter on experiments/audit_i12.py 1 and experiments/check_studio.py. A preview has no external support or authority. Keep the post-hoc analytical control for fresh tests. Preserve O1 separately.

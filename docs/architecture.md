@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## I3 and bounded I4 | Confidence belongs to a prediction
+
+[Digital garden study](i34-review.md). A derived brief pins layout, design and viewing contract. Candidate zero is the calibration target. Preview records contain the root, exact SVG digest, broad colour features, analytical eligibility, margins and simulation time. Only persisted calibration readbacks update the frequency tables. Table entries count unique roots in nested contexts. They are correlated summaries of the same evidence. Namespace and profile compatibility must be explicit before real transfer. No R-store promotion occurs.
+
+The bounded controller streams nested candidates until the threshold or ceiling. It cannot consult the contour evaluator. Independent readback is mandatory for measured deliveries. A simulated success never grants authority. Rendering disagreements can arise even with identical bytes. The observer and simulator share resvg, use different pixel criteria and may see different transformations. Keep the optional analytical margin check separate from probability estimation.
+
 ## I1 and I2 | Hypotheses in the digital studio
 
 [Run 1](i12-review.md) adds an opt-in adapter beside O1. The brief fixes type, seed, revision, count, frame, minimum radius and preference. Its root identifies the derivation. A candidate records construction parameters, simulated observables, uncertainty, bytes digest and elapsed time. Distinct candidates and repeated renders share the same source. The ranked set identifies the selected revision. Rejected candidates have zero independent support. Cache keys describe layout and order only. Colours, orientation and visibility are recomputed. No cross-namespace promotion or durable action rights.

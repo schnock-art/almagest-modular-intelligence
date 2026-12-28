@@ -1,5 +1,7 @@
 # External benchmark plan
 
+Retire the [I3 calibration and evaluation panels](i34-protocol.md), pilot seeds and exhibition seed 190031. Preserve familiar regression status for I1 layouts. Vine and knot are consulted combinations. Hold out new interaction mechanisms as well as seed ranges next time. Historical outcomes and counterfactual alternatives cannot become independent calibration observations.
+
 The [I1/I2 study](i12-review.md) consumed seeds 73000–73005, 73010–73015, 73020–73025 and 73030–73035 plus seed 100 development and exhibition examples. Retire the wheel, paired polygon, tiled core and triangular cluster combinations. Treat alternate views, retries and analytical replay as paired within brief. Keep the O1 exclusions. Future tests need independent briefs, unseen rendering conditions, a prospective analytical baseline and meaningful successful alternatives under mismatch.
 
 [L2.2](l22-review.md) retires **4,655 CLEVR images cumulatively**. After the earlier 3,887 exclusions, take the next 768 by SHA256 of compact JSON ["L22", key]. Question order uses the same rule with question index. Retire all questions on each image. See [the sampler](../experiments/l22_trial.py). [L3](l3-review.md) used synthetic pixels and supplied-world controls. Do not present its glyph adapter as a CLEVR vision benchmark or synthetic interactions as human contributions.

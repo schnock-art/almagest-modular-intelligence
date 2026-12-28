@@ -1,5 +1,15 @@
 # Almagest Modular Intelligence
 
+## I3 and I4 | Third Nodian exhibition
+
+Explore the [gallery and calibration findings](docs/i34-review.md). With the O1 setup, verify the public drawings without any study data. The budget example requires local calibration run 1.
+
+```powershell
+target/m4-env/Scripts/python.exe experiments/check_garden.py
+target/release/ami imagine "Draw a recursive geometric garden."
+target/release/ami imagine budget
+```
+
 ## I1 and I2 | The second Nodian exhibition
 
 See the [experiments, gallery and limitations](docs/i12-review.md). With the O1 installation below, preview in memory and explicitly publish a deterministic replay to a fresh name under target/o1.

@@ -1,5 +1,7 @@
 # O · Output, action and environmental interaction
 
+[O1.6f controlled procedural art](i34-review.md) adds wave, knot and winding overlays and a third digital exhibition under the original passive contract. Require whole-composition visibility checks. Keep decorative demonstrations separate from the calibrated repeated-core tasks and any future artistic specialisation study.
+
 [Second exhibition and controlled study](i12-review.md) covers O1.6d, a limited O1.6e palette and occlusion experiment, and O1.6g persistent correction. Keep reconstruction for dropped geometry and measure causal diagnosis before local repair. Colour preference learning, general gradients, procedural art research and artistic specialisation remain open.
 
 Proposed research programme · [Roadmap](research.md) · [Language](language.md)

@@ -538,7 +538,7 @@ fn main() {
     if let Some(
         command @ ("ask" | "language" | "l1" | "l2" | "l21" | "l22" | "l3" | "o1" | "draw"
         | "imagine" | "i1" | "i2" | "i3" | "i4" | "environment" | "development"
-        | "analogy" | "output"),
+        | "analogy" | "knowledge" | "output"),
     ) = env::args().nth(1).as_deref()
     {
         let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));

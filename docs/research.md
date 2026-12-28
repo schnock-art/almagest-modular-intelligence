@@ -1,5 +1,9 @@
 # Research roadmap and experiments
 
+## I3.1b | Persistence replication evaluated
+
+[Results](i31b-review.md) support bounded I3.2 with forced evidence and matched recent histories. Preserve fixed periodic comparisons and test whether request differences survive equal evidence and explicit prior reset. F1 and full F2 remain independent future studies. Only the minimal seeded stream component was introduced. Keep I5 deferred until persistence estimates and costs transfer to unfamiliar channels.
+
 ## I3.1 | Environmental uncertainty
 
 [Active investigation](i31-review.md) worked in two synthetic domains with a common finite hypothesis structure. Replicate with noisy references, unknown drift timing, different channel structures and a simple dependency lookup control before moving to I5. I3.2 remains proposed developmental research. Test whether matched exposure and forced contradictory observations erase differences induced by contrasting initial histories.

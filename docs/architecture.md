@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## I3.1b | Replayable fallible evidence
+
+[Experiment](i31b-review.md). The synthetic driver owns task, process, reference and post-observation delivery tapes. Only requested clusters and task type reach the investigation rule. Cluster updates retain at most five timestamped estimates. Confidence combines a calibration table by age and a decayed estimate of observed revision frequency. Its lifetime interpretation remains provisional because sparse observations hide reversals. Replay checks environmental digests, acquisition decisions and estimated actions. Only readback controls use the O1 publication contract.
+
+The bounded F2 component in b31_world.stream derives a local Python random.Random stream from a SHA-256 digest of compact JSON [version, integer seed, role]. Version ami.stream.v1 uses disjoint role labels for process, reference, task, delivery, scheduling, order and illustration. Sampling without replacement fixes budgets. Periodic schedules have seeded phase. This reference provides deterministic research variation within the pinned Python workflow. It has no production entry point or cross-language bitstream guarantee.
+
 ## I3.1 | Separate task uncertainty from channel uncertainty
 
 The [reference experiment](i31-review.md) gives the controller an ami.env.v1 task, a finite prior, optional public evidence and a bounded reference callback. It groups weighted hypotheses by the action they imply. Each candidate test partitions those hypotheses by predicted response. Expected increase in the probability mass of the most likely answer guides acquisition. A new response filters the survivors. Empty support causes refusal. One remaining action permits stopping even if several states survive.

@@ -1,5 +1,7 @@
 # I · Imagination, simulation and counterfactual intelligence
 
+[I3.1b](i31b-review.md) found that continued sampling prevented some stale commitments. Periodic acquisition beat random acquisition at the registered equal budget. A confidence floor improved loss, with smaller incremental value from persistence modelling. Test evidence selection separately from learning under I3.2 before extending hypothetical plans.
+
 [I3.1](i31-review.md) investigated environmental assumptions with bounded diagnostic procedures. Matched pairs showed perfect recovery under the simple identifiable model and complete blindness to delivery-only changes. Next replicate with noisy, partially informative evidence and channels that have different dependencies. Proposed I3.2 would independently vary prior history and opportunities to gather disconfirming evidence. Compare identical final evidence and budgets before attributing persistent differences to development.
 
 [I3 and bounded I4](i34-review.md) improved aggregate calibration but failed to anticipate hidden viewing changes. A stronger analytical rule tied the eight-proposal ceiling. Prioritise prospective shift detection and an analytical baseline with ambiguous layers before I5. Keep I6 and I7 prospective.

@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command=="environment":
+    if command=="environment" and args and args[0] in ("persistence","drift","curiosity","history"):
+        from b31_cli import main
+        main(args[1:] if args[0]=="persistence" else args)
+    elif command=="environment":
         from env_cli import main
         main(args)
     elif command in ("i3","i4") or command=="imagine" and args and (args[0] in ("explain","budget","calibrate","gallery") or args[0].lower().rstrip(".")=="draw a recursive geometric garden"):

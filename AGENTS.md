@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## I3.1b
+
+Preserve [the freeze](docs/i31b-protocol.md), [review](docs/i31b-review.md), pilots and run 1. Keep b31_world, b31_policy and b31_trial frozen, including stream names and seed derivation. Review with ami environment persistence review 1, then M4 Python on experiments/audit_b31.py 1 and experiments/check_seasons.py. Never expose trajectory, future shocks or evaluator outcomes to decisions. Keep controller replay costs distinct from uncached acquisition costs.
+
 ## I3.1
 
 Preserve [the freeze](docs/i31-protocol.md), [review](docs/i31-review.md), pilots 1–2 and run 1 including supplemental replays. Keep env_lab, env_policy, env_trial and upstream keys frozen. Run ami environment review 1, then M4 Python on experiments/audit_env.py 1 and experiments/check_compass.py. Preserve the hidden pairs and the distinction between simulated channel observations and real sensor evidence. Never pass evaluator feedback or future state to the investigating policy.

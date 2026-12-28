@@ -1,0 +1,25 @@
+# I3.1b | Fallible channels and the price of exploration
+
+Base d452997, PR 29 reviewed at a481162 separately. Implementation c2b77d2. Freeze before inspecting calibration or final data. Preserve I3.1, pilots 1 and 2. Development seeds 510000–511107. Pilot 2 took 3.65 seconds for a balanced block. Run 1 only. Project two minutes, budget ten. Resume matching checkpoints. Abort on integrity, safety or replay failure. No production changes or external devices.
+
+## Experimental units
+
+Independent calibration at 520000 + 100d + r, one trajectory per stratum. Fixed five percent schedule, Laplace rate in four evidence-age bins. Protect evaluation seeds 530000 + 1000j + 100d + r with 16 blocks, domain index d in art, measure order and r in REGIMES order. Each trajectory has 512 ticks. 256 trajectories, 131072 decisions per policy. Paired seed block is resampling unit. Fixed regime proportions. At block SD .08 nominal 95% half-width about four points. Regime-specific estimates imprecise. Frozen generator b31_world and agent schedule seed +100000. Do not treat repeats, shocks, probes or ticks as independent units.
+
+Eight conditions per domain. Stable, abrupt, drift, recurring, volatile, biased diagnostic, delivery and intermittent. In the visual channel a patch tests colour order and right-side displacement under downsampling. Numerical channel has continuous gain-linked bias, noisy reference triples, quantisation and saturation with absolute, difference and threshold goals. The truth and delivery shock are inaccessible. Group repeats into one cluster. Missing clusters do not refresh age. Correlated bias persists for 16 ticks. No final labels feed the controller. Every trial commits one response. Risk curves are hypothetical abstention at .8, not operational filtering.
+
+## Confirmatory gates and ledger
+
+Informative subset = abrupt, drift, recurring, volatile, intermittent. Across both domains equally, test three paired contrasts. Require point margin and positive simultaneous two-sided 98.33% lower bound, percentile bootstrap of whole balanced blocks, NumPy seed 3102, 5000 draws, Bonferroni. Secondary nominal 95% intervals descriptive.
+
+1. Adaptive minus never success on informative subset, margin .05.
+2. On same adaptive actions there, I3.1 conditional certainty (1 after any acquired cluster, nominal .858490566 before) minus blended persistence log loss, margin .10 nats. Clip at 1e-6. This freezes the old certainty convention only. Also compare .95 clipping, empirical fresh uncertainty and age frequency. Report Brier, five-bin calibration and confident failures.
+3. Two percent persistent random floor added to confidence-only cluster disagreement trigger versus same trigger alone on informative subset, margin .03 success. This is additional acquisition. Test randomisation separately against periodic at matched counts.
+
+Freeze schedule sweep at 1, 2, 5, 10, 20 and 50 percent rounded counts plus never and always. No sub-percent claims. Compare random minus periodic at five percent primarily descriptively. Report median time to first correct environmental estimate after abrupt transition (absolute latent error <.35 numeric or exact visual, right censor at end). Also longest error run, refresh count and immediate decision improvement over stale response. Compare adaptive, value proxy and fixed by regime. Cost sensitivity in units of one query plus L times errors for L=1,10,100, no universal optimum. Compare direct first replicate, cluster median or vote, fixed expiry, permanent, smoothing and corroboration. On biased trajectory compare always and first replicate, plus exploratory effect of falsely tripling posterior odds on agreeing repeats. Assess delivery-only residual discrimination by mean pre-outcome forecast conditional on independent shock occurrence, observed success and event rate. No claim to detect individual shocks.
+
+## Economics and exploratory populations
+
+Timed online paths include scheduling, decoding, updates, forecasting, outcome lookup and action digest. The world and reference tape are precomputed. Five repeats normalised per policy block for energy resolution. Separate controller timing inside ledger pass. Report gross package windows only when all valid. Fresh raster checks in separate 580000–580003 volatile 64-tick visual controls, every sixteenth delivery persisted, include patch render work and honour logged evidence corruption. Numerical physical acquisition is unavailable. No GPU or battery extrapolation.
+
+Exploratory histories at 560000 + 100j + d. Compare initial event counts after 128 opportunities, default, irrelevant, restoration and transplantation on matched abrupt episodes. Same adaptive thresholds, floor and maximum 512 opportunities. Compare realised queries and desired requests under externally forced evidence every ten ticks including after the change. Measure late desired counts over last 128 ticks, confidence and recovery. Preserve action and evidence fingerprints. Restoration and transplanted histories must reproduce decisions. Any behaviour finding is descriptive. Do not equate changes to priors with persistent traits.

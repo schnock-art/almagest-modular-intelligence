@@ -1,0 +1,641 @@
+{
+  "seed": 590000,
+  "policy": "floor",
+  "agent_seed": 690000,
+  "calibration": [
+    0.8308457711442786,
+    0.7691373025516404,
+    0.6045953360768176,
+    0.5792682926829268
+  ],
+  "elapsed_ns": 63647200,
+  "requests": 21,
+  "action_digest": "f88113bbd653d26929c43dd1395faaa47d59f81ecac7c394f1abddbef0fe5798",
+  "events": [
+    {
+      "tick": 0,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        0,
+        0,
+        0
+      ],
+      "previous": 0,
+      "action": 0,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.036585365853658534,
+      "verified": true,
+      "lab_only": [
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 10,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 0,
+      "action": 0,
+      "revision": false,
+      "age": 10,
+      "confidence": 0.6364973967015431,
+      "hazard": 0.036585365853658534,
+      "verified": true,
+      "lab_only": [
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 90,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 0,
+      "action": 0,
+      "revision": false,
+      "age": 90,
+      "confidence": 0.5030638698043521,
+      "hazard": 0.036585365853658534,
+      "verified": true,
+      "lab_only": [
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 92,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        0,
+        0
+      ],
+      "previous": 0,
+      "action": 0,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.011195158850226929,
+      "verified": true,
+      "lab_only": [
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 93,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 0,
+      "action": 0,
+      "revision": false,
+      "age": 1,
+      "confidence": 0.8123938241149405,
+      "hazard": 0.011195158850226929,
+      "verified": true,
+      "lab_only": [
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 133,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 0,
+      "action": 0,
+      "revision": false,
+      "age": 41,
+      "confidence": 0.6072503259890192,
+      "hazard": 0.011195158850226929,
+      "verified": true,
+      "lab_only": [
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 134,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 0,
+      "action": 0,
+      "revision": false,
+      "age": 42,
+      "confidence": 0.606015509970973,
+      "hazard": 0.011195158850226929,
+      "verified": false,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 155,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 0,
+      "action": 0,
+      "revision": false,
+      "age": 63,
+      "confidence": 0.5830515548911663,
+      "hazard": 0.011195158850226929,
+      "verified": false,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 161,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 0,
+      "action": 0,
+      "revision": false,
+      "age": 69,
+      "confidence": 0.5774275837063441,
+      "hazard": 0.011195158850226929,
+      "verified": false,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 162,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3
+      ],
+      "previous": 0,
+      "action": 3,
+      "revision": true,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.012328135647572855,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 163,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 1,
+      "confidence": 0.812195553175405,
+      "hazard": 0.012328135647572855,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 170,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.011891644034551693,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 203,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.010246156386100944,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 214,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        0
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.009815417791305025,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 215,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.009815367927375187,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 253,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 38,
+      "confidence": 0.6172477086543975,
+      "hazard": 0.009815367927375187,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 254,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        0,
+        3
+      ],
+      "previous": 3,
+      "action": 0,
+      "revision": true,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.012142090283579363,
+      "verified": false,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 255,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        3
+      ],
+      "previous": 0,
+      "action": 3,
+      "revision": true,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.015905112523538375,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 263,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.015466177600465822,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 275,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.014825343260416917,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 381,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        0,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.010660827419710918,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 382,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.010658455787112468,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 389,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.010482399079151054,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 394,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.010365897616981059,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 408,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.010002644180700642,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 410,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        0,
+        0,
+        3
+      ],
+      "previous": 3,
+      "action": 0,
+      "revision": true,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.01269876176257772,
+      "verified": false,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 411,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3
+      ],
+      "previous": 0,
+      "action": 3,
+      "revision": true,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.015462226123064715,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 457,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.013706542259507027,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 492,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.012604873171324112,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 496,
+      "requested": true,
+      "probe": true,
+      "evidence": [
+        3,
+        3,
+        3
+      ],
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 0,
+      "confidence": 0.860634328358209,
+      "hazard": 0.012508521399826928,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    },
+    {
+      "tick": 511,
+      "requested": false,
+      "probe": false,
+      "evidence": null,
+      "previous": 3,
+      "action": 3,
+      "revision": false,
+      "age": 15,
+      "confidence": 0.660836497340688,
+      "hazard": 0.012508521399826928,
+      "verified": true,
+      "lab_only": [
+        3,
+        3
+      ]
+    }
+  ],
+  "frames": {
+    "initial": {
+      "file": "season-1-initial.svg",
+      "sha": "1a57276cfd4a70f0464df5e4f9d6831e234e01226e39ecd0df5117a50d3f181f",
+      "tick": 0
+    },
+    "obsolete": {
+      "file": "season-1-obsolete.svg",
+      "sha": "1a57276cfd4a70f0464df5e4f9d6831e234e01226e39ecd0df5117a50d3f181f",
+      "tick": 134
+    },
+    "recovered": {
+      "file": "season-1-recovered.svg",
+      "sha": "3d5f359ec2482e6e133299b49b304537482a4cc7f4d0c5bae4f9dcb109cb49c8",
+      "tick": 162
+    },
+    "misled": {
+      "file": "season-1-misled.svg",
+      "sha": "1a57276cfd4a70f0464df5e4f9d6831e234e01226e39ecd0df5117a50d3f181f",
+      "tick": 254
+    }
+  }
+}

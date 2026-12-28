@@ -1,0 +1,920 @@
+{
+  "discovery": {
+    "seed": 4400000,
+    "initial": [
+      [
+        127,
+        1
+      ],
+      [
+        71,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        56,
+        0
+      ]
+    ],
+    "history": [
+      {
+        "proposed": [
+          "literal",
+          [
+            [
+              0,
+              false
+            ]
+          ]
+        ],
+        "competition": [
+          [
+            "literal",
+            [
+              [
+                0,
+                false
+              ]
+            ]
+          ],
+          [
+            "literal",
+            [
+              [
+                1,
+                false
+              ]
+            ]
+          ],
+          [
+            "literal",
+            [
+              [
+                2,
+                false
+              ]
+            ]
+          ]
+        ],
+        "experiment": 126,
+        "changed": 1,
+        "expected": 0,
+        "observed": 0,
+        "remaining": 112,
+        "revision": [
+          "literal",
+          [
+            [
+              0,
+              false
+            ]
+          ]
+        ]
+      },
+      {
+        "proposed": [
+          "literal",
+          [
+            [
+              0,
+              false
+            ]
+          ]
+        ],
+        "competition": [
+          [
+            "literal",
+            [
+              [
+                0,
+                false
+              ]
+            ]
+          ],
+          [
+            "and",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                false
+              ]
+            ]
+          ],
+          [
+            "and",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                2,
+                false
+              ]
+            ]
+          ]
+        ],
+        "experiment": 25,
+        "changed": 102,
+        "expected": 1,
+        "observed": 0,
+        "remaining": 52,
+        "revision": [
+          "and",
+          [
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ]
+        ]
+      },
+      {
+        "proposed": [
+          "and",
+          [
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ]
+        ],
+        "competition": [
+          [
+            "and",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                false
+              ]
+            ]
+          ],
+          [
+            "and",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                2,
+                false
+              ]
+            ]
+          ],
+          [
+            "and",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                6,
+                false
+              ]
+            ]
+          ]
+        ],
+        "experiment": 101,
+        "changed": 26,
+        "expected": 0,
+        "observed": 0,
+        "remaining": 8,
+        "revision": [
+          "and",
+          [
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ]
+        ]
+      },
+      {
+        "proposed": [
+          "and",
+          [
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ]
+        ],
+        "competition": [
+          [
+            "and",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                false
+              ]
+            ]
+          ],
+          [
+            "all",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                false
+              ],
+              [
+                2,
+                false
+              ]
+            ]
+          ],
+          [
+            "gate",
+            [
+              [
+                1,
+                false
+              ],
+              [
+                2,
+                true
+              ],
+              [
+                0,
+                false
+              ]
+            ]
+          ]
+        ],
+        "experiment": 2,
+        "changed": 125,
+        "expected": 0,
+        "observed": 0,
+        "remaining": 3,
+        "revision": [
+          "and",
+          [
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ]
+        ]
+      },
+      {
+        "proposed": [
+          "and",
+          [
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ]
+          ]
+        ],
+        "competition": [
+          [
+            "and",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                false
+              ]
+            ]
+          ],
+          [
+            "all",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                false
+              ],
+              [
+                2,
+                false
+              ]
+            ]
+          ],
+          [
+            "all",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                false
+              ],
+              [
+                6,
+                false
+              ]
+            ]
+          ]
+        ],
+        "experiment": 59,
+        "changed": 68,
+        "expected": 1,
+        "observed": 0,
+        "remaining": 2,
+        "revision": [
+          "all",
+          [
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              false
+            ]
+          ]
+        ]
+      },
+      {
+        "proposed": [
+          "all",
+          [
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              false
+            ]
+          ]
+        ],
+        "competition": [
+          [
+            "all",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                false
+              ],
+              [
+                2,
+                false
+              ]
+            ]
+          ],
+          [
+            "all",
+            [
+              [
+                0,
+                false
+              ],
+              [
+                1,
+                false
+              ],
+              [
+                6,
+                false
+              ]
+            ]
+          ]
+        ],
+        "experiment": 63,
+        "changed": 64,
+        "expected": 1,
+        "observed": 1,
+        "remaining": 1,
+        "revision": [
+          "all",
+          [
+            [
+              0,
+              false
+            ],
+            [
+              1,
+              false
+            ],
+            [
+              2,
+              false
+            ]
+          ]
+        ]
+      }
+    ],
+    "claim": {
+      "goal": "five visible, central, radial band",
+      "scope": "seven switches, O1 256px",
+      "root": "1fcd696941deb00c514f84fe95084139954f4d7eb4c47a8f3a18b1367997b28c",
+      "evidence": [
+        [
+          127,
+          1
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          56,
+          0
+        ],
+        [
+          126,
+          0
+        ],
+        [
+          25,
+          0
+        ],
+        [
+          101,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "remaining": 1,
+      "status": "unique within grammar",
+      "proposed": [
+        "all",
+        [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ],
+          [
+            2,
+            false
+          ]
+        ]
+      ],
+      "influence": [
+        0,
+        1,
+        2
+      ],
+      "literal_roles": [
+        {
+          "index": 0,
+          "value": 0,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 0,
+          "value": 1,
+          "necessary": true,
+          "sufficient": false
+        },
+        {
+          "index": 1,
+          "value": 0,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 1,
+          "value": 1,
+          "necessary": true,
+          "sufficient": false
+        },
+        {
+          "index": 2,
+          "value": 0,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 2,
+          "value": 1,
+          "necessary": true,
+          "sufficient": false
+        },
+        {
+          "index": 3,
+          "value": 0,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 3,
+          "value": 1,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 4,
+          "value": 0,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 4,
+          "value": 1,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 5,
+          "value": 0,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 5,
+          "value": 1,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 6,
+          "value": 0,
+          "necessary": false,
+          "sufficient": false
+        },
+        {
+          "index": 6,
+          "value": 1,
+          "necessary": false,
+          "sufficient": false
+        }
+      ]
+    },
+    "remaining_checked": 118,
+    "violations": []
+  },
+  "history": {
+    "origin": {
+      "state": 127,
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "originals": 5,
+      "parent": null,
+      "same_edges": true,
+      "same_positions": true,
+      "changed_pixels": 0.0,
+      "geometry": [
+        128.012948173322,
+        128.00972591963244,
+        68.00284929871569
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "3d70f1d0a1e792f939d56b7a5fb5e33d7afeba484c9038868bcaa74faeb0c1e8"
+    },
+    "pigment": {
+      "state": 119,
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "originals": 5,
+      "parent": "origin",
+      "same_edges": true,
+      "same_positions": true,
+      "changed_pixels": 0.9926300048828125,
+      "geometry": [
+        127.99109930824702,
+        128.00404053633207,
+        67.97788882129359
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "0a40a17efde897e2c6c0145609fed8788618cad335b7fff2c6a0c8c614ae1595"
+    },
+    "turn": {
+      "state": 87,
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "originals": 5,
+      "parent": "pigment",
+      "same_edges": true,
+      "same_positions": false,
+      "changed_pixels": 0.9265899658203125,
+      "geometry": [
+        128.0,
+        128.0,
+        67.93594674849892
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "a296211a9de5587226202566792e5fb955fb77465a2675fb11f158ed57774379"
+    },
+    "graft1": {
+      "state": 87,
+      "components": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "originals": 4,
+      "parent": "turn",
+      "same_edges": true,
+      "same_positions": false,
+      "changed_pixels": 0.9265899658203125,
+      "geometry": [
+        128.0,
+        128.0,
+        67.93594674849892
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "a296211a9de5587226202566792e5fb955fb77465a2675fb11f158ed57774379"
+    },
+    "graft2": {
+      "state": 87,
+      "components": [
+        5,
+        6,
+        2,
+        3,
+        4
+      ],
+      "originals": 3,
+      "parent": "graft1",
+      "same_edges": true,
+      "same_positions": false,
+      "changed_pixels": 0.9265899658203125,
+      "geometry": [
+        128.0,
+        128.0,
+        67.93594674849892
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "a296211a9de5587226202566792e5fb955fb77465a2675fb11f158ed57774379"
+    },
+    "graft3": {
+      "state": 71,
+      "components": [
+        5,
+        6,
+        7,
+        3,
+        4
+      ],
+      "originals": 2,
+      "parent": "graft2",
+      "same_edges": false,
+      "same_positions": false,
+      "changed_pixels": 0.927398681640625,
+      "geometry": [
+        128.0,
+        128.0,
+        67.93594674849892
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "b72835ebb8f82fcd686840c2f04568a663db7c7c549ab93dce6ff69581598161"
+    },
+    "graft4": {
+      "state": 71,
+      "components": [
+        5,
+        6,
+        7,
+        8,
+        4
+      ],
+      "originals": 1,
+      "parent": "graft3",
+      "same_edges": false,
+      "same_positions": false,
+      "changed_pixels": 0.927398681640625,
+      "geometry": [
+        128.0,
+        128.0,
+        67.93594674849892
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "b72835ebb8f82fcd686840c2f04568a663db7c7c549ab93dce6ff69581598161"
+    },
+    "graft5": {
+      "state": 71,
+      "components": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "originals": 0,
+      "parent": "graft4",
+      "same_edges": false,
+      "same_positions": false,
+      "changed_pixels": 0.927398681640625,
+      "geometry": [
+        128.0,
+        128.0,
+        67.93594674849892
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "b72835ebb8f82fcd686840c2f04568a663db7c7c549ab93dce6ff69581598161"
+    },
+    "replica": {
+      "state": 127,
+      "components": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "originals": 0,
+      "parent": null,
+      "same_edges": true,
+      "same_positions": true,
+      "changed_pixels": 0.0,
+      "geometry": [
+        128.012948173322,
+        128.00972591963244,
+        68.00284929871569
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "3d70f1d0a1e792f939d56b7a5fb5e33d7afeba484c9038868bcaa74faeb0c1e8"
+    },
+    "salvage": {
+      "state": 127,
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "originals": 5,
+      "parent": null,
+      "same_edges": true,
+      "same_positions": true,
+      "changed_pixels": 0.0,
+      "geometry": [
+        128.012948173322,
+        128.00972591963244,
+        68.00284929871569
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "3d70f1d0a1e792f939d56b7a5fb5e33d7afeba484c9038868bcaa74faeb0c1e8"
+    },
+    "failure": {
+      "state": 126,
+      "components": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "originals": 5,
+      "parent": null,
+      "same_edges": true,
+      "same_positions": true,
+      "changed_pixels": 0.00201416015625,
+      "geometry": null,
+      "predicted": 0,
+      "observed": false,
+      "hash": "71dc826ff474dd9059f2b846337f95eca7e5d9c00f5ce49c9e58ec7618f37206"
+    },
+    "other": {
+      "state": 7,
+      "components": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "originals": 0,
+      "parent": null,
+      "same_edges": false,
+      "same_positions": false,
+      "changed_pixels": 0.9279327392578125,
+      "geometry": [
+        128.0,
+        128.0,
+        67.93594674849892
+      ],
+      "predicted": 1,
+      "observed": true,
+      "hash": "8428ac4af7d0d12918d37c8f3016e0800cc3fdfb7af6a3889a6344076e6987c7"
+    },
+    "challenge": {
+      "state": 25,
+      "components": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "originals": 0,
+      "parent": null,
+      "same_edges": true,
+      "same_positions": false,
+      "changed_pixels": 0.2578887939453125,
+      "geometry": [
+        160.0,
+        127.99636363636364,
+        43.032081494898556
+      ],
+      "predicted": 0,
+      "observed": false,
+      "hash": "d45d8299c88c47be4fb95be2d446112d9143afa395e663abe536b6d25d1c39e0"
+    }
+  }
+}

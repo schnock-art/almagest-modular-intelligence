@@ -1,0 +1,499 @@
+{
+  "language": [
+    [
+      "Draw five melancholic flowers.",
+      "unsupported",
+      [
+        "melancholic"
+      ],
+      1,
+      false
+    ],
+    [
+      "Make the composition feel nostalgic.",
+      "unsupported",
+      [
+        "the",
+        "composition",
+        "feel",
+        "nostalgic"
+      ],
+      0,
+      false
+    ],
+    [
+      "Create a forest that looks as though it remembers winter.",
+      "unsupported",
+      [
+        "a",
+        "forest",
+        "that",
+        "looks",
+        "as",
+        "though",
+        "it",
+        "remembers",
+        "winter"
+      ],
+      0,
+      false
+    ],
+    [
+      "Draw a garden with a welcoming atmosphere.",
+      "unsupported",
+      [
+        "a",
+        "welcoming",
+        "atmosphere"
+      ],
+      0,
+      false
+    ],
+    [
+      "Draw three flowers near the tree with red petals.",
+      "unsupported",
+      [
+        "near",
+        "the",
+        "tree",
+        "with",
+        "red",
+        "petals"
+      ],
+      1,
+      false
+    ],
+    [
+      "Place a circle beside the square with a blue outline.",
+      "unsupported",
+      [
+        "a",
+        "circle",
+        "beside",
+        "the",
+        "square",
+        "with",
+        "a",
+        "blue",
+        "outline"
+      ],
+      0,
+      false
+    ],
+    [
+      "Draw several small flowers around two large ones.",
+      "unsupported",
+      [
+        "small",
+        "around",
+        "two",
+        "large",
+        "ones"
+      ],
+      3,
+      false
+    ],
+    [
+      "Make the left group slightly larger.",
+      "unsupported",
+      [
+        "the",
+        "left",
+        "group",
+        "slightly",
+        "larger"
+      ],
+      0,
+      false
+    ],
+    [
+      "Draw a garden with five mostly warm flowers.",
+      "interpreted",
+      [],
+      1,
+      true
+    ],
+    [
+      "Draw a few warm flowers.",
+      "ambiguous",
+      [],
+      2,
+      false
+    ],
+    [
+      "Draw several cool suns.",
+      "ambiguous",
+      [],
+      3,
+      false
+    ],
+    [
+      "Draw five not warm tiles.",
+      "interpreted",
+      [],
+      1,
+      true
+    ],
+    [
+      "Draw five warm cool flowers.",
+      "conflict",
+      [],
+      0,
+      false
+    ],
+    [
+      "Draw five flowers that are not mostly warm.",
+      "unsupported",
+      [
+        "that",
+        "are",
+        "not"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw five almost warm flowers.",
+      "unsupported",
+      [
+        "almost"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw four or five warm flowers.",
+      "conflict",
+      [
+        "or"
+      ],
+      0,
+      false
+    ],
+    [
+      "Draw five flowers somewhere near it.",
+      "unsupported",
+      [
+        "somewhere",
+        "near",
+        "it"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw five roughly symmetrical flowers.",
+      "unsupported",
+      [
+        "roughly",
+        "symmetrical"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw five flowers with warm petals.",
+      "unsupported",
+      [
+        "with",
+        "petals"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw five flowers in a row or a ring.",
+      "ambiguous",
+      [],
+      2,
+      false
+    ],
+    [
+      "Draw five flowers in a ring or a row.",
+      "ambiguous",
+      [],
+      2,
+      false
+    ],
+    [
+      "Draw three flowers in two rows.",
+      "unsupported",
+      [
+        "in",
+        "two",
+        "rows"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw five flowers and six flowers.",
+      "conflict",
+      [
+        "and"
+      ],
+      0,
+      false
+    ],
+    [
+      "Draw five flowers about as big as before.",
+      "unsupported",
+      [
+        "about",
+        "as",
+        "big",
+        "as",
+        "before"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw warm flowers.",
+      "missing",
+      [],
+      0,
+      false
+    ],
+    [
+      "Draw four flowers in a row around the centre.",
+      "conflict",
+      [],
+      0,
+      false
+    ],
+    [
+      "Place four predominantly cool nodes in a row.",
+      "interpreted",
+      [],
+      1,
+      true
+    ],
+    [
+      "Draw four nodes, not cool.",
+      "interpreted",
+      [],
+      1,
+      true
+    ],
+    [
+      "Draw four flowers in a ring, remembering winter.",
+      "unsupported",
+      [
+        "remembering",
+        "winter"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw five flowers evenly distributed.",
+      "unsupported",
+      [
+        "evenly",
+        "distributed"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw four relatively large tiles.",
+      "unsupported",
+      [
+        "relatively",
+        "large"
+      ],
+      1,
+      false
+    ],
+    [
+      "Make the arrangement less dense.",
+      "unsupported",
+      [
+        "the",
+        "arrangement",
+        "less",
+        "dense"
+      ],
+      0,
+      false
+    ],
+    [
+      "Draw five somewhat irregular suns.",
+      "unsupported",
+      [
+        "somewhat",
+        "irregular"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw five more organic flowers.",
+      "unsupported",
+      [
+        "more",
+        "organic"
+      ],
+      1,
+      false
+    ],
+    [
+      "Draw five flowers in a ring and keep all but one cool.",
+      "unsupported",
+      [
+        "and",
+        "keep",
+        "all",
+        "but",
+        "one"
+      ],
+      1,
+      false
+    ]
+  ],
+  "modifiers": {
+    "slightly": [
+      [
+        0.2400000000000002,
+        0.56
+      ],
+      [
+        0.8399999999999999,
+        1
+      ],
+      [
+        0,
+        0.16000000000000014
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "almost": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0.7999999999999998,
+        1
+      ],
+      [
+        0.04999999999999982,
+        0.4500000000000002
+      ]
+    ],
+    "approximately": [
+      [
+        0.2449489742783179,
+        0.37416573867739417
+      ],
+      [
+        0.45825756949558394,
+        0.5385164807134505
+      ],
+      [
+        0.6782329983125268,
+        0.7348469228349535
+      ],
+      [
+        0.8717797887081347,
+        0.9165151389911681
+      ],
+      [
+        0.9539392014169457,
+        0.99498743710662
+      ]
+    ],
+    "somewhat": [
+      [
+        0.2449489742783179,
+        0.37416573867739417
+      ],
+      [
+        0.45825756949558394,
+        0.5385164807134505
+      ],
+      [
+        0.6782329983125268,
+        0.7348469228349535
+      ],
+      [
+        0.8717797887081347,
+        0.9165151389911681
+      ],
+      [
+        0.9539392014169457,
+        0.99498743710662
+      ]
+    ],
+    "mostly": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0.08000000000000007
+      ],
+      [
+        0.52,
+        0.6800000000000002
+      ],
+      [
+        0.8199999999999998,
+        0.98
+      ]
+    ]
+  },
+  "chains": [
+    144,
+    61,
+    24
+  ],
+  "diagnosis": {
+    "clean": [
+      48,
+      48,
+      0
+    ],
+    "shift": [
+      40,
+      0,
+      0
+    ],
+    "swap": [
+      48,
+      0,
+      0
+    ],
+    "occlude": [
+      48,
+      0,
+      0
+    ],
+    "lost": [
+      0,
+      0,
+      48
+    ]
+  }
+}

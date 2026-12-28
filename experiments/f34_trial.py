@@ -60,6 +60,7 @@ def delivery(g, parts, fault="clean", fix=False):
         rgb[(b - r > 110) & (b - h > 85)] = (211, 39, 72)
     elif fault == "occlude" and not fix:
         p = parts[0]
+        rgb = np.ascontiguousarray(rgb)
         cv.circle(rgb, (int(p.x), int(p.y)), 10, (25, 45, 80), -1)
     elif fault == "lost":
         rgb[:] = (25, 45, 80)

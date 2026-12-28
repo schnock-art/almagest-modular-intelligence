@@ -39,6 +39,9 @@ def main(args):
     if op not in modes:
         raise SystemExit("Use schools, run, review, " + ", ".join(modes))
     x = t.read(t.path(n, 0), t.pin())["data"]["art"]
+    if op == "trace":
+        cal = t.read(t.path(n, "cal"), t.pin())["art"]
+        assert t.encode(t.panel(0, "art", cal)) == t.encode(x)
     print(
         json.dumps(
             dict(

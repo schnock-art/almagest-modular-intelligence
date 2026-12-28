@@ -1,0 +1,38 @@
+{
+  "analytical": {
+    "ms": 337.4319,
+    "median": 12.91135,
+    "p95": 20.1793,
+    "cpu": 0.375,
+    "peak": 81702912,
+    "joules": 10.4985269928,
+    "stages_ms": {
+      "generation": 0.6397,
+      "choice": 0.1225,
+      "build": 2.1783,
+      "encode": 2.6608,
+      "publication": 222.8979,
+      "verify": 108.502
+    },
+    "wins": 24
+  },
+  "combined": {
+    "ms": 1194.7662,
+    "median": 49.9401,
+    "p95": 63.6363,
+    "cpu": 1.296875,
+    "peak": 81784832,
+    "joules": 35.3131440012,
+    "stages_ms": {
+      "generation": 0.6369,
+      "trigger": 0.0057,
+      "simulation": 832.8973,
+      "choice": 0.1443,
+      "build": 1.7964,
+      "encode": 2.4056,
+      "publication": 243.102,
+      "verify": 113.0095
+    },
+    "wins": 24
+  }
+}

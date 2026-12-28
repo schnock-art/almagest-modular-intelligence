@@ -1,5 +1,7 @@
 # External benchmark plan
 
+The [I1/I2 study](i12-review.md) consumed seeds 73000–73005, 73010–73015, 73020–73025 and 73030–73035 plus seed 100 development and exhibition examples. Retire the wheel, paired polygon, tiled core and triangular cluster combinations. Treat alternate views, retries and analytical replay as paired within brief. Keep the O1 exclusions. Future tests need independent briefs, unseen rendering conditions, a prospective analytical baseline and meaningful successful alternatives under mismatch.
+
 [L2.2](l22-review.md) retires **4,655 CLEVR images cumulatively**. After the earlier 3,887 exclusions, take the next 768 by SHA256 of compact JSON ["L22", key]. Question order uses the same rule with question index. Retire all questions on each image. See [the sampler](../experiments/l22_trial.py). [L3](l3-review.md) used synthetic pixels and supplied-world controls. Do not present its glyph adapter as a CLEVR vision benchmark or synthetic interactions as human contributions.
 
 [L2.1](l21-review.md) retires **3,887 CLEVR images cumulatively**. After the 1,839 exclusions below, sort remaining image keys by SHA256 of compact JSON ["L21", key] and retire the first 2,048 in full. Question order uses the same rule on question index. See [the sampler](../experiments/l21_panel.py). The additional generated cases and ambiguity controls are consulted, including the amended run. The 89 observed external families are not unseen templates for future claims. Keep [blind contributions](l21.md) separate.

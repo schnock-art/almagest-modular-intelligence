@@ -1,5 +1,17 @@
 # Almagest Modular Intelligence
 
+## I1 and I2 | The second Nodian exhibition
+
+See the [experiments, gallery and limitations](docs/i12-review.md). With the O1 installation below, preview in memory and explicitly publish a deterministic replay to a fresh name under target/o1.
+
+```powershell
+target/release/ami imagine "Draw a symmetrical mandala using three colours and twelve repeated geometric motifs."
+target/release/ami draw --selected --out my-wheel.svg
+target/release/ami imagine "gasket 3" --count 4
+target/release/ami i2 gallery 10
+target/m4-env/Scripts/python.exe experiments/check_studio.py
+```
+
 ## O1 | The Nodians at art school
 
 See the [editable gallery and research report](docs/o1-review.md). With the [M4 environment](docs/m4.md) and a release build, install the local rasterizer once. Use a fresh filename for each creation under target/o1.

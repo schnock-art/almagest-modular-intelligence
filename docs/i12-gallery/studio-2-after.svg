@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+<rect id="m0" x="0" y="0" width="256" height="256" fill="#192d50" stroke="none" stroke-width="0"/>
+<polygon id="m1" points="114.0 44.6667 108.7279 57.3946 96.0 62.6667 83.2721 57.3946 78.0 44.6667 83.2721 31.9387 96.0 26.6667 108.7279 31.9387" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m2" cx="96" cy="44.6667" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m3" points="178.0 44.6667 172.7279 57.3946 160.0 62.6667 147.2721 57.3946 142.0 44.6667 147.2721 31.9387 160.0 26.6667 172.7279 31.9387" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m4" cx="160" cy="44.6667" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m5" points="99.0 78.0 93.7279 90.7279 81.0 96.0 68.2721 90.7279 63.0 78.0 68.2721 65.2721 81.0 60.0 93.7279 65.2721" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m6" cx="81" cy="78.0" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m7" points="193.0 78.0 187.7279 90.7279 175.0 96.0 162.2721 90.7279 157.0 78.0 162.2721 65.2721 175.0 60.0 187.7279 65.2721" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m8" cx="175" cy="78.0" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m9" points="114.0 111.3333 108.7279 124.0613 96.0 129.3333 83.2721 124.0613 78.0 111.3333 83.2721 98.6054 96.0 93.3333 108.7279 98.6054" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m10" cx="96" cy="111.3333" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m11" points="178.0 111.3333 172.7279 124.0613 160.0 129.3333 147.2721 124.0613 142.0 111.3333 147.2721 98.6054 160.0 93.3333 172.7279 98.6054" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m12" cx="160" cy="111.3333" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m13" points="99.0 144.6667 93.7279 157.3946 81.0 162.6667 68.2721 157.3946 63.0 144.6667 68.2721 131.9387 81.0 126.6667 93.7279 131.9387" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m14" cx="81" cy="144.6667" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m15" points="193.0 144.6667 187.7279 157.3946 175.0 162.6667 162.2721 157.3946 157.0 144.6667 162.2721 131.9387 175.0 126.6667 187.7279 131.9387" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m16" cx="175" cy="144.6667" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m17" points="114.0 178.0 108.7279 190.7279 96.0 196.0 83.2721 190.7279 78.0 178.0 83.2721 165.2721 96.0 160.0 108.7279 165.2721" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m18" cx="96" cy="178.0" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m19" points="178.0 178.0 172.7279 190.7279 160.0 196.0 147.2721 190.7279 142.0 178.0 147.2721 165.2721 160.0 160.0 172.7279 165.2721" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m20" cx="160" cy="178.0" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m21" points="99.0 211.3333 93.7279 224.0613 81.0 229.3333 68.2721 224.0613 63.0 211.3333 68.2721 198.6054 81.0 193.3333 93.7279 198.6054" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m22" cx="81" cy="211.3333" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+<polygon id="m23" points="193.0 211.3333 187.7279 224.0613 175.0 229.3333 162.2721 224.0613 157.0 211.3333 162.2721 198.6054 175.0 193.3333 187.7279 198.6054" fill="#192d50" stroke="#ffffff" stroke-width="1"/>
+<circle id="m24" cx="175" cy="211.3333" r="7" fill="#efa929" stroke="none" stroke-width="0"/>
+</svg>

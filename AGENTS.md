@@ -2,6 +2,10 @@
 
 Begin with [the overview](README.md), [port contracts](docs/architecture.md) and [the M1 brief](docs/m1.md). The [research roadmap](docs/research.md) separates future experiments from the current implementation.
 
+## I1 and I2
+
+Read the [freeze](docs/i12-protocol.md) and [review](docs/i12-review.md). Keep run 1, pilots, gallery, analytical probe and dependencies intact. Retire all four consulted composition families for new transfer claims. With the O1 setup run ami i1 review 1, then the M4 interpreter on experiments/audit_i12.py 1 and experiments/check_studio.py. A preview has no external support or authority. Keep the post-hoc analytical control for fresh tests. Preserve O1 separately.
+
 ## O1
 
 Read [the freeze](docs/o1-protocol.md) and [review](docs/o1-review.md). Preserve run 1, pilots 1–3 and gallery histories. Use the M4 interpreter with target/o1-lib resvg-py 0.6.0. Run ami o1 review 1 then experiments/audit_o1.py 1. The run key covers experiments/o1_*.py. Keep new studies separate. Never rasterise untrusted external SVG or reuse a plan as authority. Preserve blind pixel observation, external scoring and fresh reconstruction controls. Keep raw trials local.

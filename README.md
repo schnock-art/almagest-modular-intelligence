@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+## S1, K2 and K3 | The Apprentice's Garden
+
+[Follow Iris from first lesson to teaching Linden](docs/sk-review.md) or [reproduce the study](docs/sk.md). With the release build and M4 environment, run `target/release/ami school trace`, `target/release/ami capability validate` and `target/release/ami school gallery`. The local experiment separates learning, validation and permission to act.
+
 ## F3 and F4 | An Intention, Many Worlds
 
 [Twelfth exhibition and scientific review](docs/f34-review.md) | [Try the local commands](docs/f34.md). After release build with O1, try `target/release/ami composition draw "Draw a garden with five mostly warm flowers."` or `target/release/ami intention trace "Draw five melancholic flowers."`. The latter keeps the unresolved request visible.

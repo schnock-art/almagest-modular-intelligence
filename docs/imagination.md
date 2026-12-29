@@ -1,5 +1,7 @@
 # I · Imagination, simulation and counterfactual intelligence
 
+[S1, K2 and K3](sk-review.md) follow-up. The school separates hypothetical descendant chains from locally authorised teaching.
+
 [F3/F4](f34-review.md) found no delivery advantage for full preview over direct geometry in the clean vocabulary. Retain final observation and test channel-specific correction separately.
 
 [A4.3/A4.4](a43-review.md) found that resolving one requested answer can take fewer probes than learning the whole rule. Retain the unresolved alternatives and independent readback under changed conditions.

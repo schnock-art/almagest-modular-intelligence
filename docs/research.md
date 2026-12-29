@@ -1,8 +1,8 @@
 # Research roadmap and experiments
 
-## Current sequence after S1, K2 and K3
+## Current sequence after X1
 
-[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. Proceed to the **integration campaign** with protected trials of rare exceptions, missing inputs and independent acquisition. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
+[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. [X1](x-review.md) completed the eighth. Consolidate semantic coverage checks and alternative providers before testing L4 on independent wording. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
 
 | Order | Campaign | Question to answer |
 |---|---|---|
@@ -13,9 +13,13 @@
 | 5 | A4.3 + A4.4 · Invariants and limits of abstraction | Can AMI infer what survives a change of representation and find counterexamples to overgeneralisation? |
 | 6 | F3 + F4 · Art and language | Can one graded goal guide both interpretation of an unfamiliar brief and selection of a valid composition? |
 | 7 | K2 + K3 + [S1](#s--safety-sovereignty-and-accountability) · Teaching and local authority | Can a student independently validate a lesson, retain a useful skill and roll it back without inheriting permissions? |
-| 8 | Integration campaign | Freeze the architecture and test unfamiliar tasks combining language, mathematics, perception, retention and output. Compare with earlier snapshots and component ablations on a protected longitudinal panel. |
+| 8 | [X1 integration](x.md) | Freeze the architecture and test unfamiliar tasks combining language, mathematics, perception, retention and output. Compare with earlier snapshots and component ablations on a protected longitudinal panel. |
 
 Keep A4.5 hierarchical concept composition and A4.6 consolidation as later options. Coordinate with M6 + R5 on acquisition. Preserve A5 + E5 for scaling. A complete mathematical catalogue is unnecessary for K1.
+
+## X | Integration, generalisation and longitudinal evaluation
+
+Repeat the [X programme](x.md) after material architectural changes. Preserve a stable panel for regression, use fresh combinations for new claims and record exactly what the experimenter supplies. In X1 typed composition matched authored service, while a cheap dispatcher matched it on stable cases. Test genuine alternatives, joint dependencies and shared blind spots before investing in deeper planning.
 
 ### First campaign scope as proposed
 

@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## Task-dependent sufficiency
+
+> The knowledge required to answer a question may be substantially smaller than the knowledge required to resolve the world in which that question is asked.
+
+[L4C](l4c-census.md) separates the adequacy of a representation from agreement inside it. Check that essential requirements are represented. Project the surviving interpretations onto the requested outcome. Record the evidence and scope of any common answer, preserve unsettled distinctions and reopen them for each changed consumer. A common preview never settles permission to deliver it.
+
 ## Semantic conservation
 
 > A semantic distinction that influences the intended outcome must survive every transformation until it has been explicitly satisfied, discharged or declared unresolved.

@@ -21,14 +21,9 @@ def command(op, rest):
         if execute:
             records(n, "smoke", True)
         dev = calibration(records(n, "development", execute))
-        if dev != dict(
-            fixed="teacher",
-            simple="reliable",
-            prediction=dict(changing="teaching", garden="observe", repeat="teaching"),
-        ):
-            raise ValueError(
-                "development selection changed; use recorded reference environment"
-            )
+        # Reproduce the original comparator. New runs estimate their own clock-dependent stage profile.
+        if dev["fixed"] != "teacher" or dev["simple"] != "reliable":
+            raise ValueError("changed development population")
         if execute:
             records(n, "calibration", True)
         stable = records(n, "stable", execute)
@@ -56,7 +51,7 @@ def command(op, rest):
     if op == "blindspot":
         return evidence(11001)["hidden"]
     if op in ("alternatives", "choose"):
-        return matrix(11001, 1)
+        return matrix(11001, 3)
     return dict(
         intention="locate the marked item",
         example=evidence(11001)["convention"],

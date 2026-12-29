@@ -2,7 +2,7 @@
 
 ## Current sequence after F3 and F4
 
-[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. Proceed to **bounded K2 and K3**. Challenge shared conventions, verify recipient outcomes and compare with independent construction. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
+[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. Proceed to **bounded K2 and K3 with S1**. Challenge shared conventions, verify recipient outcomes and compare with independent construction. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
 
 | Order | Campaign | Question to answer |
 |---|---|---|
@@ -12,7 +12,7 @@
 | 4 | [F1 + F2](graded-concepts.md) · Graded concepts and variation | When do fuzzy rules improve on crisp thresholds or continuous penalties? What does seeded variation add over deterministic exploration? |
 | 5 | A4.3 + A4.4 · Invariants and limits of abstraction | Can AMI infer what survives a change of representation and find counterexamples to overgeneralisation? |
 | 6 | F3 + F4 · Art and language | Can one graded goal guide both interpretation of an unfamiliar brief and selection of a valid composition? |
-| 7 | K2 + K3 · Capability and cultural transfer | Which procedures or histories help a recipient after local validation, and can rejected changes be rolled back? |
+| 7 | K2 + K3 + [S1](#s--safety-sovereignty-and-accountability) · Teaching and local authority | Can a student independently validate a lesson, retain a useful skill and roll it back without inheriting permissions? |
 | 8 | Integration campaign | Freeze the architecture and test unfamiliar tasks combining language, mathematics, perception, retention and output. Compare with earlier snapshots and component ablations on a protected longitudinal panel. |
 
 Keep A4.5 hierarchical concept composition and A4.6 consolidation as later options. Coordinate with M6 + R5 on acquisition. Preserve A5 + E5 for scaling. A complete mathematical catalogue is unnecessary for K1.
@@ -50,6 +50,18 @@ Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 spe
 ## I · Imagination, simulation and counterfactual intelligence
 
 **Approved direction, experiments pending.** Can AMI anticipate the consequences of alternatives before committing to one? Record the intended outcome, predicted outcome and independent observation separately. [The research plan](imagination.md) starts with a digital studio. I1 isolates the cost of previewing in memory. I2 tests whether comparing alternatives improves the first delivered result. I3–I4 study prediction errors and the cost of looking ahead. I5–I7 extend the question to planning, learned models and transfer into authorised environments. Revisit each stage on evidence.
+
+## S · Safety, sovereignty and accountability
+
+**Proposed research programme.** Start S1 alongside K2 and K3. Can a student learn a useful capability from a teacher while retaining local control over what it accepts, runs and passes on? Follow the [proposed transfer contract](architecture.md#s1-local-authority-over-transferred-capabilities). Keep an offline path with no mandatory registry, central issuer or network lookup.
+
+| Stage | Investigation | Evidence to collect |
+|---|---|---|
+| S1 · Local capability passports | Compare independent acquisition, K2 procedure import and K3 teaching by examples or feedback. Remove the teacher before testing the student on fresh tasks. | Measure retained skill, incorrect acceptance and rejection, regressions on existing skills, permission violations, rollback fidelity and validation cost per verified success. |
+| S2 · Permission boundaries | With O2 and O3, test frozen input and output scopes, bounded resources and revocation during simulated multi-step work. | Check that a change of destination, caller or permitted effect triggers a new decision. Include valid work blocked unnecessarily. |
+| S3 · Accountability across generations | With K4 and R6, trace a lesson through multiple recipients using separate local policies. Vary trust in issuers and introduce a withdrawn or corrected lesson. | Test whether each student can identify affected descendants, explain decisions and reassess locally while offline. Measure disclosure of private evidence and record-keeping cost. |
+
+For S1, pair each useful lesson with variants carrying stale validation, incompatible dependencies, missing requirements or requests for broader authority. Compare a minimal local manifest against the richer passport under identical local restrictions. Keep unsafe comparison decisions hypothetical. Report coverage alongside errors so refusing every lesson cannot count as successful teaching. Include inspection, validation, retention and recovery in the E programme's time and energy accounting.
 
 ## K · Knowledge transfer and ecological learning
 

@@ -60,6 +60,18 @@ def dispatch(args):
     if not __debug__:
         raise ValueError("assertions required")
     op, *rest = args or ["dialogue"]
+    if op == "reply":
+        from lc_replies import read_reply
+
+        (text,) = rest
+        value = read_reply(text)
+        return dict(
+            question="Which petals do you mean, red or blue?",
+            original=text,
+            provisional=value,
+            unresolved=value is None,
+            permissions=[],
+        )
     if op == "collaborate":
         return collaborate(rest)
     if op in ("benchmark", "review", "replay"):

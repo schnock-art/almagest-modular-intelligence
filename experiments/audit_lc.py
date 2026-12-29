@@ -8,6 +8,7 @@ from lc_trial import records, collect, PANELS
 from lc_world import cases, graded
 from lc_questions import plan
 from lc_extra import challenge
+from lc_replies import study as replies
 from m314_store import digest
 
 
@@ -68,7 +69,11 @@ def audit(n):
                     assert value == y and not q
             checked += 1
     if n == "1":
-        for name, result in (("results", review(n)), ("extra", challenge())):
+        for name, result in (
+            ("results", review(n)),
+            ("extra", challenge()),
+            ("replies", replies()),
+        ):
             assert json.loads(
                 (ROOT / f"docs/l4c-{name}.json").read_text()
             ) == json.loads(json.dumps(result))

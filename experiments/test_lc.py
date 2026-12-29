@@ -24,6 +24,13 @@ class TestClarification(TestCase):
             self.assertEqual(revise(w, ids, q, (kind, 1)), (ids, None))
         self.assertEqual(revise(w, ids, q, ("answer", -1)), (ids, None))
 
+    def test_language_reply(self):
+        self.assertTrue(dispatch(["reply", "I decline"])["unresolved"])
+        self.assertEqual(dispatch(["reply", "Blue"])["permissions"], [])
+        from lc_replies import study
+
+        self.assertEqual(study()["bounded"]["total"]["wrong"], 3)
+
     def test_private(self):
         w, _, _ = world(660000, 1, "unavailable")
         w["questions"] = [q for q in w["questions"] if q["private"]]

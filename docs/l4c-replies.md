@@ -1,0 +1,5 @@
+# L4C | Dialogue transfer after primary replay
+
+The primary channel provides typed reply tokens. Test whether a new reader can derive them from independently authored language. One new isolated model writer, same model family, receives only the question, eight class names and writing brief. Freeze 40 replies by digest before implementation, five per class. Original synthetic content under [primary rights](l4c-protocol.md), Codex 2026-12-30, passive evaluation, reviewed original release only. No human evidence, training or transfer. Retire all prompts.
+
+Fixed question about red or blue petals. Compare the last explicit colour against a bounded reader preserving refusal, contradiction and explicit changes of mind. Score the final colour on direct, indirect and corrected turns (30) and no commitment on unclear and declined turns (10). Report exact resolution, coverage, wrong commitments and rejection separately by class. No intervals across authors or new confirmatory hypotheses. One pass after code commit. Keep examples and failures intact. No adjustments to original F08 or F09.

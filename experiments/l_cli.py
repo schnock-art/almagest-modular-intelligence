@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command in ("intention","composition"):
+    if command in ("capability","school"):
+        from sk_cli import main
+        main(command,args)
+    elif command in ("intention","composition"):
         from f34_cli import main
         main(command,args)
     elif command=="invariant":

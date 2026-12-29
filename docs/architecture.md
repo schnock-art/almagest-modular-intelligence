@@ -1,5 +1,11 @@
 # Architecture and port contracts
 
+## Semantic conservation
+
+> A semantic distinction that influences the intended outcome must survive every transformation until it has been explicitly satisfied, discharged or declared unresolved.
+
+Carrying a category label does not enforce membership. A transformation may discard a source unit after proving a dimension-preserving conversion. Keep the evidence and scope of that discharge. Reopen dependent obligations on revision. A new valid instruction can supersede a constraint, but linguistic intent, restored state and transferred procedures never grant authority.
+
 The opt-in [F3/F4 interface](f34.md) records phrase bindings, residual text, goal alternatives and output scope. Selection can proceed on a common witness only within covered meanings. Partial drawings retain unmet clauses. An independent pixel reader checks actual deliveries. Neither visible agreement nor parser coverage confers external permission.
 
 ## L4A | Semantic representation and evidence scope

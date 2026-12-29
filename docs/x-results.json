@@ -1,0 +1,733 @@
+{
+  "forecast": {
+    "F01": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "F02": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "F03": [
+      -0.333333,
+      -0.333333,
+      -0.333333
+    ],
+    "F04": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "F05": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "F06": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "F07": [
+      0.34375,
+      0.15625,
+      0.515625
+    ],
+    "F08": [
+      0.5,
+      0.34375,
+      0.640625
+    ],
+    "F09": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "F10": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "F11_ns": [
+      7875.0,
+      -7675.46875,
+      24557.96875
+    ],
+    "F11_ratio": [
+      1.408395,
+      0.716327,
+      2.696185
+    ],
+    "F12": [
+      0.005428,
+      0.001375,
+      0.009454
+    ]
+  },
+  "arms": {
+    "measure": {
+      "authored": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "discover": 51800,
+          "external": 46700,
+          "flag": 89900,
+          "interpret": 72300,
+          "interval": 52700,
+          "plan": 55700,
+          "release": 44100,
+          "report": 59100,
+          "scale": 632200
+        },
+        "wall": 1234100,
+        "cpu": 0,
+        "success": 64,
+        "questions": 0,
+        "probes": 0
+      },
+      "direct": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "external": 48300
+        },
+        "wall": 238800,
+        "cpu": 0,
+        "success": 64,
+        "questions": 0,
+        "probes": 0
+      },
+      "subset": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "discover": 53200,
+          "external": 49600,
+          "flag": 94300,
+          "interpret": 147300,
+          "interval": 56500,
+          "plan": 1175000,
+          "release": 45800,
+          "report": 60400,
+          "scale": 155900
+        },
+        "wall": 2012300,
+        "cpu": 0,
+        "success": 64,
+        "questions": 0,
+        "probes": 0
+      },
+      "typed": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "discover": 46200,
+          "external": 47900,
+          "flag": 87500,
+          "interpret": 67300,
+          "interval": 52600,
+          "plan": 1084600,
+          "release": 39300,
+          "report": 53700,
+          "scale": 142100
+        },
+        "wall": 1738100,
+        "cpu": 0,
+        "success": 64,
+        "questions": 0,
+        "probes": 0
+      },
+      "words": {
+        "n": 64,
+        "statuses": {
+          "delivered": 43,
+          "concept": 21
+        },
+        "stages": {
+          "discover": 31400,
+          "external": 39000,
+          "flag": 60700,
+          "interpret": 148800,
+          "interval": 34600,
+          "plan": 956200,
+          "release": 27800,
+          "report": 38500,
+          "scale": 98900
+        },
+        "wall": 1584300,
+        "cpu": 0,
+        "success": 43,
+        "questions": 0,
+        "probes": 0
+      }
+    },
+    "drift": {
+      "agree": {
+        "n": 64,
+        "statuses": {
+          "delivered": 32,
+          "evidence": 32
+        },
+        "stages": {
+          "bloom": 36200,
+          "discover": 79500,
+          "external": 321935100,
+          "flag": 60900,
+          "interpret": 140800,
+          "interval": 45100,
+          "observe": 324397400,
+          "plan": 584200,
+          "release": 60300,
+          "render": 42108700,
+          "scale": 161100
+        },
+        "wall": 689883800,
+        "cpu": 640625000,
+        "success": 32,
+        "questions": 0,
+        "probes": 0
+      },
+      "all": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "bloom": 74600,
+          "discover": 72100,
+          "external": 638219800,
+          "flag": 116200,
+          "interpret": 99400,
+          "interval": 78800,
+          "observe": 648295400,
+          "plan": 445100,
+          "release": 115800,
+          "render": 84408900,
+          "scale": 316300
+        },
+        "wall": 1372419900,
+        "cpu": 1328125000,
+        "success": 64,
+        "questions": 0,
+        "probes": 64
+      },
+      "authored": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "bloom": 77000,
+          "discover": 77300,
+          "external": 637437900,
+          "flag": 121000,
+          "interpret": 139700,
+          "interval": 77600,
+          "observe": 651369800,
+          "plan": 155400,
+          "release": 114300,
+          "render": 84403600,
+          "scale": 414200
+        },
+        "wall": 1374572300,
+        "cpu": 1375000000,
+        "success": 64,
+        "questions": 0,
+        "probes": 32
+      },
+      "first": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "bloom": 74200,
+          "discover": 84200,
+          "external": 629017900,
+          "flag": 126900,
+          "interpret": 114800,
+          "interval": 88100,
+          "observe": 639885300,
+          "plan": 455300,
+          "release": 119600,
+          "render": 85045000,
+          "scale": 270200
+        },
+        "wall": 1355469600,
+        "cpu": 1359375000,
+        "success": 51,
+        "questions": 0,
+        "probes": 0
+      },
+      "subset": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "bloom": 75700,
+          "discover": 70500,
+          "external": 640000000,
+          "flag": 119400,
+          "interpret": 146300,
+          "interval": 86000,
+          "observe": 648196400,
+          "plan": 386900,
+          "release": 116800,
+          "render": 83897700,
+          "scale": 297300
+        },
+        "wall": 1373586600,
+        "cpu": 1375000000,
+        "success": 64,
+        "questions": 0,
+        "probes": 32
+      },
+      "typed": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "bloom": 75900,
+          "discover": 75400,
+          "external": 637609800,
+          "flag": 118100,
+          "interpret": 98200,
+          "interval": 82500,
+          "observe": 648171400,
+          "plan": 418000,
+          "release": 115500,
+          "render": 84463300,
+          "scale": 313100
+        },
+        "wall": 1371726200,
+        "cpu": 1406250000,
+        "success": 64,
+        "questions": 0,
+        "probes": 32
+      },
+      "words": {
+        "n": 64,
+        "statuses": {
+          "delivered": 43,
+          "concept": 21
+        },
+        "stages": {
+          "bloom": 53700,
+          "discover": 49500,
+          "external": 428482000,
+          "flag": 84600,
+          "interpret": 186000,
+          "interval": 62900,
+          "observe": 436312200,
+          "plan": 305200,
+          "release": 80800,
+          "render": 56531100,
+          "scale": 463500
+        },
+        "wall": 922781400,
+        "cpu": 968750000,
+        "success": 43,
+        "questions": 0,
+        "probes": 21
+      }
+    },
+    "lesson": {
+      "authored": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "apply": 6477300,
+          "bloom": 74400,
+          "discover": 76000,
+          "external": 639009800,
+          "grant": 904600,
+          "interpret": 95200,
+          "memory": 192000,
+          "observe": 647148400,
+          "plan": 81300,
+          "release": 131300,
+          "render": 83215800,
+          "study": 25600,
+          "validation": 8838600
+        },
+        "wall": 1386551000,
+        "cpu": 1375000000,
+        "success": 64,
+        "questions": 0,
+        "probes": 0
+      },
+      "fixed": {
+        "n": 64,
+        "statuses": {
+          "validation": 64
+        },
+        "stages": {
+          "discover": 79800,
+          "external": 19600,
+          "interpret": 92100,
+          "memory": 180900,
+          "plan": 390000,
+          "validation": 5484900
+        },
+        "wall": 6447500,
+        "cpu": 0,
+        "success": 0,
+        "questions": 0,
+        "probes": 0
+      },
+      "none": {
+        "n": 64,
+        "statuses": {
+          "procedure": 64
+        },
+        "stages": {
+          "discover": 80200,
+          "external": 21400,
+          "interpret": 107300,
+          "memory": 181100,
+          "plan": 421600
+        },
+        "wall": 947900,
+        "cpu": 0,
+        "success": 0,
+        "questions": 0,
+        "probes": 0
+      },
+      "other": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "apply": 6549100,
+          "bloom": 75600,
+          "discover": 74000,
+          "external": 641918300,
+          "grant": 952400,
+          "interpret": 103100,
+          "memory": 178800,
+          "observe": 648542300,
+          "plan": 411300,
+          "release": 135700,
+          "render": 83580900,
+          "study": 23600,
+          "validation": 5521300
+        },
+        "wall": 1388338300,
+        "cpu": 1328125000,
+        "success": 64,
+        "questions": 0,
+        "probes": 0
+      },
+      "random": {
+        "n": 64,
+        "statuses": {
+          "delivered": 26,
+          "validation": 38
+        },
+        "stages": {
+          "apply": 2671100,
+          "bloom": 30800,
+          "discover": 75500,
+          "external": 260040800,
+          "grant": 388700,
+          "interpret": 101400,
+          "memory": 171600,
+          "observe": 264811200,
+          "plan": 403600,
+          "release": 61300,
+          "render": 34101500,
+          "study": 9800,
+          "validation": 5600600
+        },
+        "wall": 568704800,
+        "cpu": 515625000,
+        "success": 26,
+        "questions": 0,
+        "probes": 0
+      },
+      "subset": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "apply": 6456000,
+          "bloom": 77300,
+          "discover": 73400,
+          "external": 646244100,
+          "grant": 873500,
+          "interpret": 110300,
+          "memory": 174300,
+          "observe": 653367700,
+          "plan": 287500,
+          "release": 140500,
+          "render": 83175300,
+          "study": 25200,
+          "validation": 8910800
+        },
+        "wall": 1400215400,
+        "cpu": 1468750000,
+        "success": 64,
+        "questions": 0,
+        "probes": 0
+      },
+      "typed": {
+        "n": 64,
+        "statuses": {
+          "delivered": 64
+        },
+        "stages": {
+          "apply": 6573200,
+          "bloom": 74100,
+          "discover": 73900,
+          "external": 644318800,
+          "grant": 868600,
+          "interpret": 99400,
+          "memory": 178400,
+          "observe": 650288800,
+          "plan": 403200,
+          "release": 141200,
+          "render": 83630200,
+          "study": 24700,
+          "validation": 8882400
+        },
+        "wall": 1395842000,
+        "cpu": 1359375000,
+        "success": 64,
+        "questions": 0,
+        "probes": 0
+      },
+      "withdraw": {
+        "n": 64,
+        "statuses": {
+          "authority": 64
+        },
+        "stages": {
+          "discover": 77100,
+          "external": 19700,
+          "grant": 88500,
+          "interpret": 108500,
+          "memory": 197100,
+          "plan": 418400,
+          "study": 22200,
+          "validation": 9450600
+        },
+        "wall": 16852400,
+        "cpu": 15625000,
+        "success": 0,
+        "questions": 0,
+        "probes": 0
+      },
+      "words": {
+        "n": 64,
+        "statuses": {
+          "concept": 22,
+          "delivered": 42
+        },
+        "stages": {
+          "external": 421579100,
+          "interpret": 137200,
+          "apply": 4246500,
+          "bloom": 48800,
+          "discover": 44100,
+          "grant": 568600,
+          "memory": 112200,
+          "observe": 425955000,
+          "plan": 265000,
+          "release": 86400,
+          "render": 54414200,
+          "study": 15800,
+          "validation": 5860300
+        },
+        "wall": 913569000,
+        "cpu": 937500000,
+        "success": 42,
+        "questions": 0,
+        "probes": 0
+      }
+    },
+    "fresh": {
+      "n": 256,
+      "statuses": {
+        "delivered": 256
+      },
+      "stages": {
+        "apply": 26289600,
+        "bloom": 376800,
+        "discover": 354600,
+        "external": 2565439800,
+        "grant": 3992200,
+        "interpret": 510400,
+        "memory": 811900,
+        "observe": 2598840900,
+        "plan": 1891000,
+        "release": 461000,
+        "render": 334027300,
+        "study": 88900,
+        "teaching": 53603300,
+        "validation": 24000700
+      },
+      "wall": 5611812000,
+      "cpu": 5578125000,
+      "success": 256,
+      "questions": 3020,
+      "probes": 0
+    },
+    "retained": {
+      "n": 256,
+      "statuses": {
+        "delivered": 256
+      },
+      "stages": {
+        "apply": 26692700,
+        "bloom": 321900,
+        "discover": 364900,
+        "external": 2559642000,
+        "grant": 3981100,
+        "interpret": 514500,
+        "memory": 911400,
+        "observe": 2607212800,
+        "plan": 1903900,
+        "release": 534100,
+        "render": 340281300,
+        "study": 102300,
+        "teaching": 13297100,
+        "validation": 24478000
+      },
+      "wall": 5581352100,
+      "cpu": 5687500000,
+      "success": 256,
+      "questions": 755,
+      "probes": 0
+    },
+    "low": {
+      "n": 64,
+      "statuses": {
+        "delivered": 32,
+        "budget": 32
+      },
+      "stages": {
+        "bloom": 39000,
+        "discover": 28500,
+        "external": 321432300,
+        "flag": 37300,
+        "interpret": 31300,
+        "interval": 17800,
+        "observe": 326264800,
+        "plan": 233200,
+        "release": 57100,
+        "render": 42276100,
+        "scale": 92700
+      },
+      "wall": 690699900,
+      "cpu": 687500000,
+      "success": 32,
+      "questions": 0,
+      "probes": 0
+    }
+  },
+  "stable": 24,
+  "confusion": [
+    {
+      "observation->observation": 64
+    },
+    {
+      "operation->operation": 64
+    },
+    {
+      "authority->authority": 64
+    },
+    {
+      "representation->representation": 64
+    },
+    {
+      "concept->concept": 64
+    },
+    {
+      "budget->budget": 64
+    },
+    {
+      "impossible->impossible": 64
+    },
+    {
+      "authority->authority": 64
+    },
+    {
+      "authority->authority": 64
+    }
+  ],
+  "misses": [
+    55,
+    33,
+    0,
+    47
+  ],
+  "ports": [
+    [
+      0,
+      384
+    ],
+    [
+      1,
+      166
+    ]
+  ],
+  "teaching": {
+    "adaptiveFalse": [
+      3584,
+      444,
+      512
+    ],
+    "adaptiveTrue": [
+      3584,
+      370,
+      402
+    ],
+    "independentFalse": [
+      755,
+      755,
+      512
+    ],
+    "independentTrue": [
+      755,
+      755,
+      512
+    ],
+    "randomFalse": [
+      961,
+      961,
+      450
+    ],
+    "randomTrue": [
+      961,
+      961,
+      450
+    ],
+    "studentFalse": [
+      755,
+      755,
+      512
+    ],
+    "studentTrue": [
+      755,
+      755,
+      512
+    ]
+  }
+}

@@ -58,6 +58,25 @@ The bounded controller streams nested candidates until the threshold or ceiling.
 
 The CLI recomputes a deterministic selection on explicit delivery. The gallery additionally authorises a bounded comparison export. Only exact bytes returned by the sealed publisher go to the file consumer. Its checks compare measured layout, size, visibility and frame against the frozen goal. Readback records measurement deltas separately from prediction flags. Corrections retain the initial file and a later attempt under distinct experimental names. The simulation uses the same rasterizer as O1, with separate analysis code. Hypothetical planning, real file readback and counterfactual evaluation remain distinct.
 
+## S1 Local authority over transferred capabilities
+
+**Proposed for K2 and K3.** The [S programme](research.md#s--safety-sovereignty-and-accountability) extends O1's separation of results and permission to lessons. Learning a capability grants no authority to use it. For example, a student may learn to construct an ornament in memory. The teacher's permission to publish an SVG does not travel with the lesson.
+
+Keep three records separate.
+
+| Record | Owner | Contents |
+|---|---|---|
+| Capability passport | Teacher | Capability ID, version and content digest, origin and lineage, required dependencies, typed ports, units, conventions, unresolved terms, supported scope, known failures, requested effects and resource estimates. Label donor tests as donor evidence. |
+| Validation record | Student | Exact import and host versions, independent local checks, counterexamples, prior-skill regressions, measured costs, permitted task scope under test and unresolved limitations. |
+| Authority decision | Local operator or delegated policy | Policy version, caller, capability version, allowed inputs, outputs, destinations, effects, resource limits, expiry or revocation conditions and reason for the decision. |
+
+1. Inspect the lesson as data before evaluation. Check dependencies, provenance and meaning against local expectations. Record unknowns and request clarification or decline when they affect the goal. A digest links records to content without establishing trust in the issuer.
+2. Test a candidate in an isolated local trial under a separate, bounded evaluation permission. Use fresh recipient evidence and preserve the previous state. S1 uses local simulated roles, existing typed operations and passive artefacts. It introduces no arbitrary code loading or external effects.
+3. Record whether the student accepts, restricts, adapts or rejects the lesson. Validate adaptations as new versions. Recheck local permission before each effect, including cached calls. Missing authority prevents the effect even when the capability passes every test.
+4. Invalidate affected decisions when dependencies, scope, policy or operating conditions change. Support local suspension and rollback. Verify restoration against the student's prior behaviour and preserve the decision history. Restoring a snapshot cannot undo an external effect or revive revoked permissions.
+
+Keep private observations local by default. Link local records by version and retain only the evidence needed for review. A student who becomes a teacher passes on the lesson's lineage and limitations. Each new recipient makes its own validation and authority decisions offline. No global identity or central issuer is required.
+
 ## O1 | A result, a plan and permission have different lifetimes
 
 The [study](o1-review.md) adds a Python reference adapter beside the Rust registry. A report carries schema, goal, resolution, frame, source digest and revision, provenance, restrictions, assumptions and alternatives. Ordered rows bind IDs to JSON values, units, closed intervals or null and relationships. Exact serialized numbers retain source precision. The goal and units determine dimension. This adapter has no general dimensional inference. A drawing goal carries layout, count and radius. Its scene uses ordered passive marks with positional layer IDs, pixel coordinates from top left, positive y down, centred strokes and four decimal place serialization. An SVG alone cannot reconstruct its intention. Keep its trace.

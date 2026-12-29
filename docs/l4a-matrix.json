@@ -1,0 +1,132 @@
+{
+  "matrix": {
+    "count": [
+      "v2",
+      8
+    ],
+    "exist": [
+      "v2",
+      8
+    ],
+    "every": [
+      "v2",
+      8
+    ],
+    "some": [
+      "v2",
+      8
+    ],
+    "not": [
+      "v2",
+      8
+    ],
+    "implies": [
+      "v2",
+      8
+    ],
+    "equal_integer": [
+      "v2",
+      8
+    ],
+    "greater_than": [
+      "v2",
+      8
+    ],
+    "convert": [
+      "quantity",
+      1
+    ],
+    "before": [
+      "typed only",
+      0
+    ],
+    "depends": [
+      "typed only",
+      0
+    ],
+    "transform": [
+      "typed only",
+      0
+    ],
+    "requires": [
+      "typed only",
+      0
+    ],
+    "causes": [
+      "typed only",
+      0
+    ],
+    "possible": [
+      "typed only",
+      0
+    ],
+    "necessary": [
+      "typed only",
+      0
+    ],
+    "prefer": [
+      "typed only",
+      0
+    ],
+    "oblige": [
+      "typed only",
+      0
+    ],
+    "unless": [
+      "typed only",
+      0
+    ],
+    "maximize": [
+      "typed only",
+      0
+    ],
+    "counterfactual": [
+      "typed only",
+      0
+    ],
+    "source": [
+      "typed only",
+      0
+    ],
+    "uncertain": [
+      "typed only",
+      0
+    ],
+    "report": [
+      "typed only",
+      0
+    ],
+    "teach": [
+      "typed only",
+      0
+    ],
+    "choose": [
+      "typed only",
+      0
+    ],
+    "allocate": [
+      "typed only",
+      0
+    ],
+    "draw": [
+      "typed only",
+      0
+    ],
+    "prove_causation": [
+      "unsupported",
+      0
+    ],
+    "temporal_duration": [
+      "unsupported",
+      0
+    ]
+  },
+  "scaling_ns": {
+    "conjunctions1": 1718.65,
+    "conjunctions4": 3421.4,
+    "conjunctions12": 7773.1,
+    "registry66": 16.254,
+    "registry322": 15.947,
+    "registry4162": 15.961
+  }
+}

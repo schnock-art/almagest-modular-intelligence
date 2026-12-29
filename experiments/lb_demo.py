@@ -155,6 +155,13 @@ def demo(op):
         from lb_conserve import trial
 
         return dict(contract=trial(580000, True)[0], binding=binding())
+    if op == "removal":
+        from lb_removal import case, CONDITIONS
+
+        return {
+            c: case("Prune unnecessary", "dependencies", False, True, False, True, c)
+            for c in CONDITIONS
+        }
     if op == "transfer":
         from lb_transfer import trial
         from lb_study import worker

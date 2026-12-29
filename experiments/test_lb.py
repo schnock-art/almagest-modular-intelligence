@@ -87,6 +87,15 @@ class Conservation(unittest.TestCase):
         self.assertEqual(r["questions"][1]["alternatives"], [5, 6, 7])
         self.assertEqual(gallery()["original_marks"][:6], [5, 4, 3, 2, 1, 0])
 
+    def test_projections(self):
+        import json
+        from m314_store import ROOT
+        from lb_removal import study
+
+        self.assertEqual(
+            study(), json.loads((ROOT / "docs/l4b-plans.json").read_text())
+        )
+
     def test_goal(self):
         with self.assertRaises(ValueError):
             intention("count direct roads upstream")

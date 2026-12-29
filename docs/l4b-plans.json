@@ -1,0 +1,88 @@
+{
+  "totals": {
+    "alternatives": 288,
+    "exact": 64,
+    "domain": 192,
+    "shape": 192,
+    "first_invalid": 120,
+    "transfer": 48,
+    "multiple_projections": 192,
+    "unique": 192,
+    "count": 96,
+    "clarify evidence or goal": 192
+  },
+  "conditions": {
+    "base": {
+      "alternatives": 96,
+      "exact": 16,
+      "domain": 32,
+      "shape": 48,
+      "first_invalid": 0,
+      "transfer": 48,
+      "multiple_projections": 48
+    },
+    "reversal": {
+      "alternatives": 96,
+      "exact": 16,
+      "domain": 32,
+      "shape": 0,
+      "first_invalid": 0,
+      "transfer": 0,
+      "multiple_projections": 0
+    },
+    "capacity": {
+      "unique": 96,
+      "exact": 16,
+      "domain": 32,
+      "shape": 0,
+      "first_invalid": 0,
+      "transfer": 0,
+      "multiple_projections": 0
+    },
+    "protected": {
+      "unique": 96,
+      "exact": 16,
+      "domain": 32,
+      "shape": 48,
+      "first_invalid": 24,
+      "transfer": 0,
+      "multiple_projections": 48
+    },
+    "sink": {
+      "alternatives": 96,
+      "exact": 0,
+      "domain": 32,
+      "shape": 48,
+      "first_invalid": 48,
+      "transfer": 0,
+      "multiple_projections": 48
+    },
+    "count": {
+      "count": 96,
+      "exact": 0,
+      "domain": 32,
+      "shape": 48,
+      "first_invalid": 48,
+      "transfer": 0,
+      "multiple_projections": 48
+    },
+    "missing": {
+      "clarify evidence or goal": 96,
+      "exact": 0,
+      "domain": 0,
+      "shape": 0,
+      "first_invalid": 0,
+      "transfer": 0,
+      "multiple_projections": 0
+    },
+    "compilation": {
+      "clarify evidence or goal": 96,
+      "exact": 0,
+      "domain": 0,
+      "shape": 0,
+      "first_invalid": 0,
+      "transfer": 0,
+      "multiple_projections": 0
+    }
+  }
+}

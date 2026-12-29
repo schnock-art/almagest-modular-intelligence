@@ -1,0 +1,11 @@
+{
+  "outside": 64,
+  "blind": 64,
+  "restored_release": 0,
+  "changed_budget_release": 0,
+  "cheap_correct": 64,
+  "cheap_tokens": 128,
+  "screen_correct": 104,
+  "screen_tokens": 248,
+  "cross": 64
+}

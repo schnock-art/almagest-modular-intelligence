@@ -2,6 +2,10 @@
 
 The opt-in [F3/F4 interface](f34.md) records phrase bindings, residual text, goal alternatives and output scope. Selection can proceed on a common witness only within covered meanings. Partial drawings retain unmet clauses. An independent pixel reader checks actual deliveries. Neither visible agreement nor parser coverage confers external permission.
 
+## X1 | Bounded local orchestration
+
+The opt-in [X interface](x.md) looks up providers backwards from an endpoint. A typed path establishes connectivity only. The channel supplies bounded observations, local checks and a host decision on the composite effect. Retained procedures re-enter quarantine. Unresolved requirements block delivery. The [review](x-review.md) shows why a set of agreeing forecasts needs evidence for its own coverage. A known input type and a matching output do not establish that the available models cover the environment.
+
 ## Limits of agreement
 
 > Agreement among every available explanation does not establish that an adequate explanation exists.

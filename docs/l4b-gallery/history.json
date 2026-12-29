@@ -1,0 +1,957 @@
+{
+  "states": [
+    {
+      "name": "original",
+      "parts": [
+        371,
+        774,
+        73,
+        32,
+        245
+      ],
+      "project": "east",
+      "parent": null,
+      "colors": [
+        "red",
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      "layout": "ring"
+    },
+    {
+      "name": "revision1",
+      "parts": [
+        582,
+        774,
+        73,
+        32,
+        245
+      ],
+      "project": "east",
+      "parent": 0,
+      "colors": [
+        "blue",
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      "layout": "ring"
+    },
+    {
+      "name": "revision2",
+      "parts": [
+        582,
+        399,
+        73,
+        32,
+        245
+      ],
+      "project": "east",
+      "parent": 1,
+      "colors": [
+        "blue",
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      "layout": "ring"
+    },
+    {
+      "name": "revision3",
+      "parts": [
+        582,
+        399,
+        492,
+        32,
+        245
+      ],
+      "project": "east",
+      "parent": 2,
+      "colors": [
+        "blue",
+        "red",
+        "blue",
+        "red",
+        "red"
+      ],
+      "layout": "row"
+    },
+    {
+      "name": "revision4",
+      "parts": [
+        582,
+        399,
+        492,
+        510,
+        245
+      ],
+      "project": "east",
+      "parent": 3,
+      "colors": [
+        "blue",
+        "red",
+        "blue",
+        "red",
+        "red"
+      ],
+      "layout": "ring"
+    },
+    {
+      "name": "revision5",
+      "parts": [
+        582,
+        399,
+        492,
+        510,
+        917
+      ],
+      "project": "east",
+      "parent": 4,
+      "colors": [
+        "blue",
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      "layout": "ring"
+    },
+    {
+      "name": "reassembly",
+      "parts": [
+        371,
+        774,
+        73,
+        32,
+        245
+      ],
+      "project": "west",
+      "parent": null,
+      "colors": [
+        "red",
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      "layout": "row"
+    },
+    {
+      "name": "fork",
+      "parts": [
+        917,
+        510,
+        492,
+        399,
+        582
+      ],
+      "project": "south",
+      "parent": 4,
+      "colors": [
+        "gold",
+        "gold",
+        "gold",
+        "gold",
+        "gold"
+      ],
+      "layout": "row"
+    },
+    {
+      "name": "restored",
+      "parts": [
+        371,
+        774,
+        73,
+        32,
+        245
+      ],
+      "project": "east",
+      "parent": 5,
+      "colors": [
+        "red",
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      "layout": "ring"
+    }
+  ],
+  "interpretations": {
+    "conventions": {
+      "material": [
+        6
+      ],
+      "project": [
+        5
+      ],
+      "structure": [
+        5
+      ],
+      "function": [
+        5,
+        6,
+        7
+      ],
+      "history": [
+        5,
+        7
+      ],
+      "visual": [
+        6
+      ]
+    },
+    "questions": [
+      {
+        "text": "the original garden",
+        "alternatives": [
+          0
+        ],
+        "common_count": 5
+      },
+      {
+        "text": "the same garden",
+        "alternatives": [
+          5,
+          6,
+          7
+        ],
+        "common_count": 5
+      },
+      {
+        "text": "the garden we were working on",
+        "alternatives": [
+          5
+        ],
+        "common_count": 5
+      },
+      {
+        "text": "the garden with the original flowers",
+        "alternatives": [
+          6
+        ],
+        "common_count": 5
+      },
+      {
+        "text": "the previous version",
+        "alternatives": [
+          4
+        ],
+        "common_count": 5
+      },
+      {
+        "text": "the one that still satisfies the original requirements",
+        "alternatives": [
+          5,
+          6,
+          7
+        ],
+        "common_count": 5
+      }
+    ]
+  },
+  "panels": [
+    {
+      "name": "garden00",
+      "projects": [
+        0
+      ],
+      "centres": [
+        [
+          0,
+          371,
+          128,
+          50,
+          true
+        ],
+        [
+          0,
+          774,
+          202,
+          104,
+          true
+        ],
+        [
+          0,
+          73,
+          174,
+          191,
+          true
+        ],
+        [
+          0,
+          32,
+          82,
+          191,
+          true
+        ],
+        [
+          0,
+          245,
+          54,
+          104,
+          true
+        ]
+      ],
+      "original_marks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "digest": "48823482426f3d59350448559e63427a33eac9bb9c5990976edf16a80e49e95e"
+    },
+    {
+      "name": "garden01",
+      "projects": [
+        1
+      ],
+      "centres": [
+        [
+          1,
+          582,
+          137,
+          51,
+          false
+        ],
+        [
+          1,
+          774,
+          204,
+          113,
+          true
+        ],
+        [
+          1,
+          73,
+          166,
+          196,
+          true
+        ],
+        [
+          1,
+          32,
+          75,
+          185,
+          true
+        ],
+        [
+          1,
+          245,
+          57,
+          96,
+          true
+        ]
+      ],
+      "original_marks": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "digest": "af33f26a0dfaf0f11384e611298030eb36904daa6bb5bc1edca8ae144c6c0a79"
+    },
+    {
+      "name": "garden02",
+      "projects": [
+        2
+      ],
+      "centres": [
+        [
+          2,
+          582,
+          146,
+          52,
+          false
+        ],
+        [
+          2,
+          399,
+          206,
+          121,
+          false
+        ],
+        [
+          2,
+          73,
+          158,
+          200,
+          true
+        ],
+        [
+          2,
+          32,
+          69,
+          179,
+          true
+        ],
+        [
+          2,
+          245,
+          61,
+          88,
+          true
+        ]
+      ],
+      "original_marks": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "digest": "7132dc7fd310ab7562a9db84a7d4b3803cf474cc17ba70158a0bae6c6dacccac"
+    },
+    {
+      "name": "garden03",
+      "projects": [
+        3
+      ],
+      "centres": [
+        [
+          3,
+          582,
+          40,
+          160,
+          false
+        ],
+        [
+          3,
+          399,
+          84,
+          96,
+          false
+        ],
+        [
+          3,
+          492,
+          128,
+          160,
+          false
+        ],
+        [
+          3,
+          32,
+          172,
+          96,
+          true
+        ],
+        [
+          3,
+          245,
+          216,
+          160,
+          true
+        ]
+      ],
+      "original_marks": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "digest": "3fedf1245f32cc5d7948975bbf999575a6700d10891467033029c3f2300adc12"
+    },
+    {
+      "name": "garden04",
+      "projects": [
+        4
+      ],
+      "centres": [
+        [
+          4,
+          582,
+          162,
+          58,
+          false
+        ],
+        [
+          4,
+          399,
+          205,
+          139,
+          false
+        ],
+        [
+          4,
+          492,
+          141,
+          205,
+          false
+        ],
+        [
+          4,
+          510,
+          59,
+          164,
+          false
+        ],
+        [
+          4,
+          245,
+          72,
+          74,
+          true
+        ]
+      ],
+      "original_marks": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "digest": "5d76594c9980eaa405c7a097a93e60130f98893f54d02f8322b24a4fa6e12b5d"
+    },
+    {
+      "name": "garden05",
+      "projects": [
+        5
+      ],
+      "centres": [
+        [
+          5,
+          582,
+          170,
+          62,
+          false
+        ],
+        [
+          5,
+          399,
+          203,
+          148,
+          false
+        ],
+        [
+          5,
+          492,
+          132,
+          206,
+          false
+        ],
+        [
+          5,
+          510,
+          55,
+          156,
+          false
+        ],
+        [
+          5,
+          917,
+          79,
+          68,
+          false
+        ]
+      ],
+      "original_marks": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "digest": "42f698419a5a11b8834d6daeae727b915d975de22a1153f87e06656153c12330"
+    },
+    {
+      "name": "garden06",
+      "projects": [
+        6
+      ],
+      "centres": [
+        [
+          6,
+          371,
+          40,
+          160,
+          true
+        ],
+        [
+          6,
+          774,
+          84,
+          96,
+          true
+        ],
+        [
+          6,
+          73,
+          128,
+          160,
+          true
+        ],
+        [
+          6,
+          32,
+          172,
+          96,
+          true
+        ],
+        [
+          6,
+          245,
+          216,
+          160,
+          true
+        ]
+      ],
+      "original_marks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "digest": "3f2f478c676c74d353ec0c88f4cee18434161092203535194118432343adb705"
+    },
+    {
+      "name": "garden07",
+      "projects": [
+        5,
+        7
+      ],
+      "centres": [
+        [
+          5,
+          582,
+          40,
+          102,
+          false
+        ],
+        [
+          5,
+          399,
+          84,
+          78,
+          false
+        ],
+        [
+          5,
+          492,
+          128,
+          102,
+          false
+        ],
+        [
+          5,
+          510,
+          172,
+          78,
+          false
+        ],
+        [
+          5,
+          917,
+          216,
+          102,
+          false
+        ],
+        [
+          7,
+          917,
+          40,
+          178,
+          false
+        ],
+        [
+          7,
+          510,
+          84,
+          154,
+          false
+        ],
+        [
+          7,
+          492,
+          128,
+          178,
+          false
+        ],
+        [
+          7,
+          399,
+          172,
+          154,
+          false
+        ],
+        [
+          7,
+          582,
+          216,
+          178,
+          false
+        ]
+      ],
+      "original_marks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "digest": "d7f173ddabc209e504331f231bce212933e0f36a7b96656e700f190453e189f2"
+    },
+    {
+      "name": "garden08",
+      "projects": [
+        5,
+        6,
+        7
+      ],
+      "centres": [
+        [
+          5,
+          582,
+          40,
+          64,
+          false
+        ],
+        [
+          5,
+          399,
+          84,
+          40,
+          false
+        ],
+        [
+          5,
+          492,
+          128,
+          64,
+          false
+        ],
+        [
+          5,
+          510,
+          172,
+          40,
+          false
+        ],
+        [
+          5,
+          917,
+          216,
+          64,
+          false
+        ],
+        [
+          6,
+          371,
+          40,
+          140,
+          true
+        ],
+        [
+          6,
+          774,
+          84,
+          116,
+          true
+        ],
+        [
+          6,
+          73,
+          128,
+          140,
+          true
+        ],
+        [
+          6,
+          32,
+          172,
+          116,
+          true
+        ],
+        [
+          6,
+          245,
+          216,
+          140,
+          true
+        ],
+        [
+          7,
+          917,
+          40,
+          216,
+          false
+        ],
+        [
+          7,
+          510,
+          84,
+          192,
+          false
+        ],
+        [
+          7,
+          492,
+          128,
+          216,
+          false
+        ],
+        [
+          7,
+          399,
+          172,
+          192,
+          false
+        ],
+        [
+          7,
+          582,
+          216,
+          216,
+          false
+        ]
+      ],
+      "original_marks": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "digest": "e7d5a54d3eb27381a8855680d48f2971dfe979015c1af8bfb1f26105f535054e"
+    },
+    {
+      "name": "garden09",
+      "projects": [
+        8
+      ],
+      "centres": [
+        [
+          8,
+          371,
+          195,
+          88,
+          true
+        ],
+        [
+          8,
+          774,
+          187,
+          179,
+          true
+        ],
+        [
+          8,
+          73,
+          98,
+          200,
+          true
+        ],
+        [
+          8,
+          32,
+          50,
+          121,
+          true
+        ],
+        [
+          8,
+          245,
+          110,
+          52,
+          true
+        ]
+      ],
+      "original_marks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "digest": "2e4e9186e5df60fb762fff040aaa9174efdb0b7ac0316733a42e5fe0d3c9efaa"
+    },
+    {
+      "name": "garden10",
+      "projects": [
+        8
+      ],
+      "centres": [
+        [
+          8,
+          371,
+          199,
+          96,
+          true
+        ],
+        [
+          8,
+          774,
+          181,
+          185,
+          true
+        ],
+        [
+          8,
+          73,
+          90,
+          196,
+          true
+        ],
+        [
+          8,
+          32,
+          52,
+          113,
+          true
+        ],
+        [
+          8,
+          245,
+          119,
+          51,
+          true
+        ]
+      ],
+      "original_marks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "digest": "9d05fc940b8650e1c1e8ecac07c15be338c60aa58686d60331bbc19a1893962d"
+    }
+  ],
+  "permissions": [],
+  "build_check_ns": [
+    35695800,
+    43075900,
+    36422300,
+    37617100,
+    35246400,
+    34403300,
+    33092800,
+    31137000,
+    30696100,
+    37915600,
+    35295900
+  ]
+}

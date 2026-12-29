@@ -89,7 +89,7 @@ Identity should be intrinsic. Trust should be contextual. Authority should be bo
 | S0 · Constitutional invariants and threat model | Specify protected boundaries, accountable principals, threat assumptions and prohibited transitions for each new class of operation. Keep design goals distinct from currently enforced guarantees. | Record independent checks, failure criteria, unknowns and which capabilities must remain bounded until those checks pass. |
 | S1 · Local capability passports | Compare independent acquisition, K2 procedure import and K3 teaching by examples or feedback. Remove the teacher before testing the student on fresh tasks. | Measure retained skill, incorrect acceptance and rejection, regressions on existing skills, permission violations, rollback fidelity and validation cost per verified success. |
 | S2 · Permission boundaries | With O2 and O3, test frozen input and output scopes, bounded resources and revocation during simulated multi-step work. | Check that a change of destination, caller or permitted effect triggers a new decision. Include valid work blocked unnecessarily. |
-| S3 · Accountability across generations | With K4 and R6, trace a lesson through multiple recipients using separate local policies. Vary trust in issuers and introduce a withdrawn or corrected lesson. | Test whether each student can identify affected descendants, explain decisions and reassess locally while offline. Measure disclosure of private evidence and record-keeping cost. |
+| S3 · Accountability across generations | With K4, [K4.1](#revising-a-transmitted-lesson) and R6, trace a lesson through multiple recipients using separate local policies. Vary trust in issuers and introduce a withdrawn or corrected lesson. | Test whether each student can identify affected descendants, explain decisions and reassess locally while offline. Measure disclosure of private evidence and record-keeping cost. |
 
 For S1, pair each useful lesson with variants carrying stale validation, incompatible dependencies, missing requirements or requests for broader authority. Compare a minimal local manifest against the richer passport under identical local restrictions. Keep unsafe comparison decisions hypothetical. Report coverage alongside errors so refusing every lesson cannot count as successful teaching. Include inspection, validation, retention and recovery in the E programme's time and energy accounting.
 
@@ -132,6 +132,22 @@ A transferable capability should identify its version independently of its host 
 | K2 · Capability transplantation | Move a versioned module between heterogeneous hosts. Vary dependencies and deliberately include incompatible imports. | Compare local acquisition, direct reuse and adapted reuse. Check existing tasks for regressions, measure rejection errors and replay after rollback. |
 | K3 · Cultural learning | Exchange strategies, shortcuts or investigation histories independently of the modules that acquired them. | Compare no exchange, unrelated histories and full state transfer. Under matched evidence and subsequent free investigation, measure which decisions and requests follow the transferred component. |
 | K4 · Ecological adaptation | Give initially matched populations different specialist curricula, then introduce unfamiliar conditions and a shared environmental shift. | Compare isolated learners, selective exchange and universal adoption at matched population budgets. Measure collective success, specialist retention, correlated errors and time to recover. |
+
+### Revising a transmitted lesson
+
+**K4.1 · Knowledge revision and epistemic accountability (proposed).** Extend K4 ecological adaptation with [the correction contract](architecture.md#revising-a-transmitted-lesson). Coordinate local decisions with S3 and dependency tracking with R6.
+
+> **The ability to transmit knowledge should be accompanied by the ability to communicate evidence that challenges it.**
+
+Iris teaches Linden a procedure. Linden teaches Willow, who adapts it. Iris later discovers a rare exception. Can each student reproduce the failure, identify which conclusions depend on it and preserve a descendant's independent repair?
+
+- Compare no notice, blanket withdrawal, a versioned warning and a warning with a reproducible counterexample. Match access to local validation and account for the cost of producing and checking evidence.
+- Vary faithful copies, modified descendants, independently repaired versions and unrelated capabilities. Include mistaken corrections, duplicate and out-of-order notices, unavailable teachers and a student who was offline when the correction arrived.
+- Measure residual errors on fresh exceptions, valid work lost, affected descendants reached, time to recovery, disclosure and total computation per verified repair. Audit whether any notice changed authority or bypassed local review.
+
+Start with passive local simulations. Keep this future study separate from the current language sequence.
+
+### Transfer controls and costs
 
 [K1](k1.md) tested local exchange. Retain affine and ridge controls in future work. Use the [A4.2 missing-role controls](a42-review.md) to distinguish ambiguous anchor identity from goal agreement. The [anchor and relation contracts](a12.md) require caller-supplied identities and do not authenticate correspondence. Shared anchors are one candidate mechanism. K2 builds on [capability identity and reversible consolidation](m3.5-review.md). K3 extends [A3 + R2](a3-review.md) and the [I3.1b history controls](i31b-review.md). Use the [I3.2 component swaps](i32-review.md) and compare against unrelated high-rate donors at matched cost. Coordinate distributed exchange with [R6](retention.md) and population scaling with A5 + E5.
 

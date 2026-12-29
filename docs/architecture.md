@@ -138,6 +138,16 @@ Keep three records separate.
 
 Keep private observations local by default. Link local records by version and retain only the evidence needed for review. A student who becomes a teacher passes on the lesson's lineage and limitations. Each new recipient makes its own validation and authority decisions offline. No global identity or central issuer is required.
 
+### Revising a transmitted lesson
+
+> **The ability to transmit knowledge should be accompanied by the ability to communicate evidence that challenges it.**
+
+**Proposed contract for [K4.1](research.md#revising-a-transmitted-lesson).** A teacher who discovers an exception can issue a correction that identifies the original claim and version, the assumption under challenge, the affected scope and a reproducible counterexample where disclosure is permitted. Distinguish a withdrawal of the teacher's endorsement from evidence that a procedure fails. Record any remaining uncertainty. If the evidence is private, describe a local test where possible and mark what the recipient cannot independently check.
+
+Each recipient traces the claim into its own decisions and derived procedures. Test the counterexample against the version actually in use. A student may already have repaired the defect. Record the local evidence and the decision to retain, narrow, revise, suspend or roll back the affected capability. Preserve the original record and unaffected work. Recheck dependent conclusions before relying on them again.
+
+A correction carries no authority to overwrite a recipient's state, restore a grant or contact another instance. Any onward notice requires separate local permission and preserves the distinction between the original claim, the challenge and the recipient's findings. Keep this investigation within simulated local exchange.
+
 ### Factory, instance and host
 
 **Proposed separation of responsibilities.** Start with three roles in one local experiment. Keep the factory optional after construction. A separate service, online registration and permanent factory credentials are unnecessary for this trial.

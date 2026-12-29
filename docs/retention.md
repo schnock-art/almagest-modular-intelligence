@@ -1,5 +1,7 @@
 # R · Retention, memory and experience
 
+[S1, K2 and K3](sk-review.md) follow-up. Successors need fresh local permission even when the rule and lineage survive.
+
 [F3/F4](f34.md) stores edit roots, locks and requested clauses in a replayed chain. Component identities can survive local edits even when reconstruction has identical visual success.
 
 [A4.3/A4.4 revision](a43-review.md) preserves old interpretations under their original scopes. Retain experimental roots for reassessment. A procedure descriptor alone cannot recover the original observations.

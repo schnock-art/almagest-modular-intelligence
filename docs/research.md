@@ -1,8 +1,8 @@
 # Research roadmap and experiments
 
-## Current sequence after F3 and F4
+## Current sequence after S1, K2 and K3
 
-[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. Proceed to **bounded K2 and K3 with S1**. Challenge shared conventions, verify recipient outcomes and compare with independent construction. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
+[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. Proceed to the **integration campaign** with protected trials of rare exceptions, missing inputs and independent acquisition. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
 
 | Order | Campaign | Question to answer |
 |---|---|---|
@@ -55,7 +55,7 @@ Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 spe
 
 **Cross-cutting research programme.** Autonomy and accountability should develop together, without requiring centralised control. Treat the [S0 architectural invariants](architecture.md#s0--constitutional-invariants) as design constraints for every branch, not as a safety layer to attach after capability development. They are requirements to be tested, not guarantees established by the current implementation.
 
-Start S1 alongside K2 and K3. Can a student learn a useful capability from a teacher while retaining local control over what it accepts, runs and passes on? Follow the [proposed transfer contract](architecture.md#s1-local-authority-over-transferred-capabilities). Keep an offline path with no mandatory registry, central issuer or network lookup. At the next campaign review, reassess the S dependencies and priorities against the capabilities actually demonstrated. Do not change the current campaign order.
+The [local S1 study](sk-review.md) began alongside K2 and K3. Can a student learn a useful capability from a teacher while retaining local control over what it accepts, runs and passes on? Follow the [proposed transfer contract](architecture.md#s1-local-authority-over-transferred-capabilities). Keep an offline path with no mandatory registry, central issuer or network lookup. At the next campaign review, reassess the S dependencies and priorities against the capabilities actually demonstrated. Do not change the current campaign order.
 
 ### Constitutional foundations
 
@@ -81,7 +81,7 @@ For S1, pair each useful lesson with variants carrying stale validation, incompa
 
 ### Security experiments beyond the passport
 
-Keep K2/K3 with S1 next. Include a paired quarantine trial in S1. Give two students the same starting state. Offer one a useful procedure and the other a plausible but incorrect variant with valid provenance. Repeat with misleading teaching examples. Test both on fresh cases and check that rejected material cannot change active memory or permissions. Use passive fixtures only. Defer executable module exchange until independent containment and resource enforcement can be tested.
+Retain the [paired quarantine trial](sk-protocol.md) as a regression control. Give two students the same starting state. Offer one a useful procedure and the other a plausible but incorrect variant with valid provenance. Repeat with misleading teaching examples. Test both on fresh cases and check that rejected material cannot change active memory or permissions. Use passive fixtures only. Defer executable module exchange until independent containment and resource enforcement can be tested.
 
 The following studies extend S2 and S3. Schedule them when the relevant boundaries exist. Use the [factory and instance design](architecture.md#factory-instance-and-host) to simulate them locally first.
 
@@ -105,6 +105,8 @@ Keep the minimal offline identity path and distinguish identity, signed claims, 
 For each study, report useful coverage and E costs per verified success against the simplest local control. Separate simulated policy decisions from observed enforcement. Preregister failure criteria before running each study. Before introducing executable imports, consequential external effects or planning with wider external-action authority, establish independently tested containment, permissions, interruption and resource enforcement appropriate for those effects.
 
 ## K · Knowledge transfer and ecological learning
+
+The [school study](sk-review.md) compares copying, teaching and acquisition with equal access to labels.
 
 **K1 evaluated after A4.2.** Can independently developed Nodians share a capability more cheaply than learning it separately while preserving reliability and useful specialisation? Build transfer into the design of capability interfaces. Each recipient decides whether to adopt, adapt or reject an import.
 
@@ -395,6 +397,8 @@ If a candidate passes, first run it alongside the existing route without changin
 ## Measurement protocol
 
 ## M3.2–M3.5 · Connections as research objects
+
+The [school alignment check](sk-review.md) shows why local checks must include conversion and missing inputs.
 
 These stages test bounded mechanisms before M6 examines acquisition and consolidation across unfamiliar workloads at system scale. M4 studies multimodal specialist routing; M5 studies state transfer. They are application domains and do not replace the connection-level experiments below.
 

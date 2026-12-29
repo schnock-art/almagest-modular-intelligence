@@ -8,6 +8,10 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## S1, K2 and K3 | The Apprentice's Garden
+
+[Follow Iris from first lesson to teaching Linden](docs/sk-review.md) or [reproduce the study](docs/sk.md). With the release build and M4 environment, run `target/release/ami school trace`, `target/release/ami capability validate` and `target/release/ami school gallery`. The local experiment separates learning, validation and permission to act.
+
 ## F3 and F4 | An Intention, Many Worlds
 
 [Twelfth exhibition and scientific review](docs/f34-review.md) | [Try the local commands](docs/f34.md). After release build with O1, try `target/release/ami composition draw "Draw a garden with five mostly warm flowers."` or `target/release/ami intention trace "Draw five melancholic flowers."`. The latter keeps the unresolved request visible.

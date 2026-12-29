@@ -2,6 +2,12 @@
 
 The opt-in [F3/F4 interface](f34.md) records phrase bindings, residual text, goal alternatives and output scope. Selection can proceed on a common witness only within covered meanings. Partial drawings retain unmet clauses. An independent pixel reader checks actual deliveries. Neither visible agreement nor parser coverage confers external permission.
 
+## X1.1 | Evidence, applicability and cost
+
+[Consolidation results](x11-review.md) support separate records for observation quality, residual hypotheses, evidence of missing models, context persistence and missing resources or permissions. A goal can be settled within a model and still require a test of its scope. In particular, observing seven distinct arrivals cannot establish the eighth destination without evidence that the mapping is one-to-one. A witness may supply counts without disclosing identities. Keep its lineage, declared coverage and independent consistency checks.
+
+Reuse the distinction between finding a typed provider, filtering by hard constraints, ranking admissible providers, validating the result and authorising its effect. Recheck retained procedures independently of prior grants. Stage profiles must include the referee and identify where an optimisation can actually affect the total. The [research interface](x11.md) supplies the candidate algebra, witness capabilities, prices, reliability priors and persistence flags. Its scoring formula, histogram test and reuse rule remain experimental.
+
 ## X1 | Bounded local orchestration
 
 The opt-in [X interface](x.md) looks up providers backwards from an endpoint. A typed path establishes connectivity only. The channel supplies bounded observations, local checks and a host decision on the composite effect. Retained procedures re-enter quarantine. Unresolved requirements block delivery. The [review](x-review.md) shows why a set of agreeing forecasts needs evidence for its own coverage. A known input type and a matching output do not establish that the available models cover the environment.

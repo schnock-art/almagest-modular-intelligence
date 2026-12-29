@@ -1,0 +1,267 @@
+{
+  "intention": "Locate the bloom under the hidden transport",
+  "target": 7,
+  "ordinary": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      5,
+      1,
+      2,
+      3,
+      4,
+      0,
+      6,
+      7
+    ]
+  ],
+  "assumption": "outputs form a permutation",
+  "familiar": [
+    7,
+    false,
+    [
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "remaining occupancy"
+  ],
+  "observations": [
+    [
+      3,
+      3
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "alternatives": [
+    "assume bijection",
+    "seven checks and occupancy witness"
+  ],
+  "price": 9,
+  "distinct": 7,
+  "consulted": true,
+  "source": "Iris passive counts",
+  "witness": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    0
+  ],
+  "conclusion": "remaining occupancy",
+  "retained": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    3
+  ],
+  "later": [
+    7,
+    1,
+    4
+  ],
+  "panels": {
+    "familiar": {
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "visible": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "digest": "1600e71e224d3522fa2a5cef2cf91c99778a7a39def86ea530e28e91a2e07bb3"
+    },
+    "impossible": {
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "visible": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "digest": "878cbb3d1298fb5f3343b0b7cc6c3d713d8f524dd8c427f2b4ddb8411c9381df"
+    },
+    "question": {
+      "counts": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "visible": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "digest": "a23530ed714fc4ed24f2f5f851cc6eae4806c132c2b24672d4ed521ed128e296"
+    },
+    "perspective": {
+      "counts": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "visible": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "digest": "196f521d35a548af83a008cebec4f23c5d5f2cca169982cb312e1c4247b40b6e"
+    },
+    "revised": {
+      "counts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "digest": "01708e2bfaf7d2565e0943924f6e9d04dc89174b11dae2b9ed25cd9bd3c780dd"
+    },
+    "independent": {
+      "counts": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "visible": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "digest": "548a672b72e92daa231fcb32c1a3f111b4453c33737eb4daf2d4c5ed31d0ce32"
+    }
+  },
+  "wall_ns": 88098000
+}

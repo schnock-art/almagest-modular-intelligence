@@ -1,0 +1,185 @@
+{
+  "contrast": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "totals": {
+    "original1.correct": 602,
+    "original1.wrong": 1,
+    "original1.consult": 0,
+    "original1.tokens": 2254,
+    "original1.paired": 0,
+    "original9.correct": 602,
+    "original9.wrong": 1,
+    "original9.consult": 0,
+    "original9.tokens": 2254,
+    "original9.paired": 0,
+    "permutation1.correct": 768,
+    "permutation1.wrong": 96,
+    "permutation1.consult": 0,
+    "permutation1.tokens": 6048,
+    "permutation1.paired": 96,
+    "permutation9.correct": 768,
+    "permutation9.wrong": 96,
+    "permutation9.consult": 0,
+    "permutation9.tokens": 6048,
+    "permutation9.paired": 96,
+    "full1.correct": 864,
+    "full1.wrong": 0,
+    "full1.consult": 864,
+    "full1.tokens": 6912,
+    "full1.paired": 192,
+    "full9.correct": 864,
+    "full9.wrong": 0,
+    "full9.consult": 864,
+    "full9.tokens": 13824,
+    "full9.paired": 192,
+    "conditional1.correct": 863,
+    "conditional1.wrong": 1,
+    "conditional1.consult": 261,
+    "conditional1.tokens": 3308,
+    "conditional1.paired": 192,
+    "conditional9.correct": 863,
+    "conditional9.wrong": 1,
+    "conditional9.consult": 261,
+    "conditional9.tokens": 5396,
+    "conditional9.paired": 192,
+    "priced1.correct": 863,
+    "priced1.wrong": 1,
+    "priced1.consult": 261,
+    "priced1.tokens": 3308,
+    "priced1.paired": 192,
+    "priced9.correct": 863,
+    "priced9.wrong": 1,
+    "priced9.consult": 96,
+    "priced9.tokens": 3911,
+    "priced9.paired": 192,
+    "shared1.correct": 768,
+    "shared1.wrong": 0,
+    "shared1.consult": 864,
+    "shared1.tokens": 6912,
+    "shared1.paired": 96,
+    "shared9.correct": 768,
+    "shared9.wrong": 0,
+    "shared9.consult": 864,
+    "shared9.tokens": 13824,
+    "shared9.paired": 96,
+    "corrupt1.correct": 768,
+    "corrupt1.wrong": 0,
+    "corrupt1.consult": 864,
+    "corrupt1.tokens": 6912,
+    "corrupt1.paired": 96,
+    "corrupt9.correct": 768,
+    "corrupt9.wrong": 0,
+    "corrupt9.consult": 864,
+    "corrupt9.tokens": 13824,
+    "corrupt9.paired": 96
+  },
+  "windows": [
+    {
+      "retain": [
+        768,
+        [
+          204128300,
+          203125000,
+          5.1841460016
+        ]
+      ],
+      "assessment": [
+        52,
+        [
+          66808900,
+          46875000,
+          2.390284998
+        ]
+      ],
+      "fresh": [
+        768,
+        [
+          365567600,
+          359375000,
+          9.3863750004
+        ]
+      ]
+    },
+    {
+      "assessment": [
+        52,
+        [
+          97040500,
+          109375000,
+          1.6353489996
+        ]
+      ],
+      "fresh": [
+        768,
+        [
+          357343800,
+          343750000,
+          8.9802980028
+        ]
+      ],
+      "retain": [
+        768,
+        [
+          198437700,
+          187500000,
+          6.180642
+        ]
+      ]
+    },
+    {
+      "fresh": [
+        768,
+        [
+          365762300,
+          375000000,
+          11.888533998
+        ]
+      ],
+      "retain": [
+        768,
+        [
+          206811600,
+          203125000,
+          4.3625980008
+        ]
+      ],
+      "assessment": [
+        52,
+        [
+          84549700,
+          78125000,
+          1.74033
+        ]
+      ]
+    },
+    {
+      "fresh": [
+        768,
+        [
+          394836800,
+          406250000,
+          8.6695030008
+        ]
+      ],
+      "retain": [
+        768,
+        [
+          238784700,
+          234375000,
+          4.7039540004
+        ]
+      ],
+      "assessment": [
+        52,
+        [
+          84478000,
+          78125000,
+          2.0752809984
+        ]
+      ]
+    }
+  ]
+}

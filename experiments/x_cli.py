@@ -10,7 +10,24 @@ def main(args):
     if not __debug__:
         raise SystemExit("require assertions")
     op, *rest = args or ["inspect"]
-    if op in ("benchmark", "review", "replay", "compare"):
+    if op in (
+        "adequacy",
+        "blindspot",
+        "investigate",
+        "alternatives",
+        "choose",
+        "bottleneck",
+        "optimise",
+        "consult",
+        "beyond",
+        "consolidate",
+        "audit-choice",
+        "choice-review",
+    ):
+        from xc_cli import command
+
+        result = command(op, rest)
+    elif op in ("benchmark", "review", "replay", "compare"):
         (n,) = rest or ["1"]
         if op == "benchmark":
             trial(0, "smoke")

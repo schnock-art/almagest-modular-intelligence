@@ -1,8 +1,8 @@
 # Research roadmap and experiments
 
-## Current sequence after X1
+## Current sequence after X1.1
 
-[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. [X1](x-review.md) completed the eighth. X1.1 precedes the [expanded L4 programme](language.md#l4-programme). Test how much independent interpretation improves when nonlinguistic capabilities can inform it. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
+[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. [X1](x-review.md) completed the eighth. [X1.1](x11-review.md) tested adequacy, competing providers and retention. Proceed to the [expanded L4 programme](language.md#l4-programme) with explicit tests of lost requirements. Test how much independent interpretation improves when nonlinguistic capabilities can inform it. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
 
 | Order | Campaign | Question to answer |
 |---|---|---|
@@ -14,7 +14,7 @@
 | 6 | F3 + F4 · Art and language | Can one graded goal guide both interpretation of an unfamiliar brief and selection of a valid composition? |
 | 7 | K2 + K3 + [S1](#s--safety-sovereignty-and-accountability) · Teaching and local authority | Can a student independently validate a lesson, retain a useful skill and roll it back without inheriting permissions? |
 | 8 | [X1 integration](x.md) | Freeze the architecture and test unfamiliar tasks combining language, mathematics, perception, retention and output. Compare with earlier snapshots and component ablations on a protected longitudinal panel. |
-| 9 | X1.1 · Integration consolidation | Can AMI detect shared omissions, choose among competing providers and identify where extra computation pays off? |
+| 9 | [X1.1](x11-review.md) · Integration consolidation (completed) | Can AMI detect shared omissions, choose among competing providers and identify where extra computation pays off? |
 | 10a | [L4A](language.md#l4-programme) · L4.1–2 | Which intentions are expressible, and which can AMI recover from independently worded requests? |
 | 10b | L4B · L4.3–4 | Can analogy and incremental updates preserve meaning across domains, corrections and changes of evidence? |
 | 10c | L4C · L4.5–7 | Which vague or indirect requests can AMI resolve, and when does a question change the outcome? |
@@ -25,6 +25,8 @@ Use [diverse L4 panels](benchmarks.md#l4-language-panels) across the four campai
 Keep A4.5 hierarchical concept composition and A4.6 consolidation as later options. Coordinate with M6 + R5 on acquisition. Preserve A5 + E5 for scaling. A complete mathematical catalogue is unnecessary for K1.
 
 ## X | Integration, generalisation and longitudinal evaluation
+
+The provisional sequence is [X1.1](x11.md) (completed), [L4A–D](language.md#l4-programme) for broader linguistic generalisation, M6 + R5 for economical reorganisation and retention, A4.5 for richer hierarchical abstraction, I5 for planning across meaningful alternatives and X2 for a second integrated examination. Reassess after each result. Keep adequacy tests within abstraction, investigation and integration until a separate architectural need emerges. S2 remains a prerequisite for untrusted execution.
 
 Repeat the [X programme](x.md) after material architectural changes. Preserve a stable panel for regression, use fresh combinations for new claims and record exactly what the experimenter supplies. In X1 typed composition matched authored service, while a cheap dispatcher matched it on stable cases. Test genuine alternatives, joint dependencies and shared blind spots before investing in deeper planning.
 

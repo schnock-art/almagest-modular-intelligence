@@ -8,6 +8,10 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## L4A | A Thousand Ways to Ask for a Garden
+
+[Visit the sixteenth exhibition and read the findings](docs/l4a-review.md). Using the [local research setup](docs/l4a.md), try `target/release/ami language l4a alternatives`, `target/release/ami language l4a scope` and `target/release/ami language l4a gallery`. The opt-in grammar preserves unmet clauses and keeps a drawing plan separate from delivery permission.
+
 ## X1.1 | The Garden Beyond the Map
 
 [Explore the fifteenth exhibition and findings](docs/x11-review.md). With the [local research setup](docs/x11.md), run `target/release/ami integrate blindspot`, `target/release/ami integrate choose` and `target/release/ami integrate beyond`. The earlier X1 gallery remains available.

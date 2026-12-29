@@ -1,0 +1,1844 @@
+{
+  "direct": {
+    "original": "Draw five red flowers.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Draw five red flowers.",
+        "explicit": [
+          0,
+          22
+        ],
+        "options": [
+          [
+            "artwork",
+            "flowers",
+            "red",
+            5,
+            ""
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": []
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "answer",
+      "spec": [
+        "artwork",
+        "flowers",
+        "red",
+        5,
+        ""
+      ],
+      "value": [
+        5,
+        "red",
+        "flowers"
+      ],
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "literal",
+            "inputs": [],
+            "args": [
+              5
+            ],
+            "type": "integer"
+          },
+          {
+            "op": "draw",
+            "inputs": [
+              2,
+              1
+            ],
+            "args": [],
+            "type": "action"
+          }
+        ],
+        "authority": [],
+        "result": "action"
+      }
+    },
+    "readback": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "digest": "026ab7f63142d9030dd38cb38741dc60f7eb2c8c264419af1f38f97a4749357d"
+  },
+  "passive": {
+    "original": "Five red flowers should be drawn.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Five red flowers should be drawn.",
+        "explicit": [
+          0,
+          33
+        ],
+        "options": [
+          [
+            "artwork",
+            "flowers",
+            "red",
+            5,
+            ""
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": []
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "answer",
+      "spec": [
+        "artwork",
+        "flowers",
+        "red",
+        5,
+        ""
+      ],
+      "value": [
+        5,
+        "red",
+        "flowers"
+      ],
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "literal",
+            "inputs": [],
+            "args": [
+              5
+            ],
+            "type": "integer"
+          },
+          {
+            "op": "draw",
+            "inputs": [
+              2,
+              1
+            ],
+            "args": [],
+            "type": "action"
+          }
+        ],
+        "authority": [],
+        "result": "action"
+      }
+    },
+    "readback": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "digest": "c6f93833f06977d4f469a4d628f044595e0e4fc79f3dc34306c45242cbdc3f8c"
+  },
+  "german": {
+    "original": "Zeichne f\u00fcnf rote Blumen.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "draw 5 red flowers",
+        "explicit": [
+          0,
+          18
+        ],
+        "options": [
+          [
+            "artwork",
+            "flowers",
+            "red",
+            5,
+            ""
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": []
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "answer",
+      "spec": [
+        "artwork",
+        "flowers",
+        "red",
+        5,
+        ""
+      ],
+      "value": [
+        5,
+        "red",
+        "flowers"
+      ],
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "literal",
+            "inputs": [],
+            "args": [
+              5
+            ],
+            "type": "integer"
+          },
+          {
+            "op": "draw",
+            "inputs": [
+              2,
+              1
+            ],
+            "args": [],
+            "type": "action"
+          }
+        ],
+        "authority": [],
+        "result": "action"
+      }
+    },
+    "readback": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "digest": "1084026276df80dea135554ae109ff1c8d89baab704ae89df846320210b82768"
+  },
+  "spanish": {
+    "original": "Dibuja cinco flores rojas.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "draw 5 red flowers",
+        "explicit": [
+          0,
+          18
+        ],
+        "options": [
+          [
+            "artwork",
+            "flowers",
+            "red",
+            5,
+            ""
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": []
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "answer",
+      "spec": [
+        "artwork",
+        "flowers",
+        "red",
+        5,
+        ""
+      ],
+      "value": [
+        5,
+        "red",
+        "flowers"
+      ],
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "literal",
+            "inputs": [],
+            "args": [
+              5
+            ],
+            "type": "integer"
+          },
+          {
+            "op": "draw",
+            "inputs": [
+              2,
+              1
+            ],
+            "args": [],
+            "type": "action"
+          }
+        ],
+        "authority": [],
+        "result": "action"
+      }
+    },
+    "readback": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "digest": "1cc28ef8e0e2f2e543e278db8fd695b157f2b6242ad3c631d65943b16f483ebf"
+  },
+  "partial": {
+    "original": "Draw three red flowers and preserve their fragrance.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Draw three red flowers and preserve their fragrance.",
+        "explicit": [
+          0,
+          22
+        ],
+        "options": [
+          [
+            "artwork",
+            "flowers",
+            "red",
+            3,
+            ""
+          ]
+        ],
+        "residual": [
+          {
+            "span": [
+              22,
+              52
+            ],
+            "text": " and preserve their fragrance.",
+            "kind": "unsupported",
+            "essential": true
+          }
+        ],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": []
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "partial",
+      "spec": [
+        "artwork",
+        "flowers",
+        "red",
+        3,
+        ""
+      ],
+      "value": [
+        3,
+        "red",
+        "flowers"
+      ],
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "literal",
+            "inputs": [],
+            "args": [
+              3
+            ],
+            "type": "integer"
+          },
+          {
+            "op": "draw",
+            "inputs": [
+              2,
+              1
+            ],
+            "args": [],
+            "type": "action"
+          }
+        ],
+        "authority": [],
+        "result": "action"
+      }
+    },
+    "readback": [
+      1,
+      1,
+      1
+    ],
+    "digest": "2ccc4e13b0d2e7d062c59dcb4a1d933d874f0576b5924bbd5825240a6ae67d17"
+  },
+  "except": {
+    "original": "Count flowers except red flowers.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Count flowers except red flowers.",
+        "explicit": [
+          0,
+          33
+        ],
+        "options": [
+          [
+            "except",
+            "flowers",
+            "red",
+            0,
+            ""
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": [],
+        "membership": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "answer",
+      "spec": [
+        "except",
+        "flowers",
+        "red",
+        0,
+        ""
+      ],
+      "value": 2,
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "difference",
+            "inputs": [
+              0,
+              1
+            ],
+            "args": [],
+            "type": "set"
+          },
+          {
+            "op": "count",
+            "inputs": [
+              2
+            ],
+            "args": [],
+            "type": "integer"
+          }
+        ],
+        "authority": [],
+        "result": "integer"
+      }
+    },
+    "readback": [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "digest": "a8c221dadd1f2c95f4498e7341e9b44fd26f36dab0e90e43dee394350d5b0bb5"
+  },
+  "first": {
+    "original": "Count red flowers left of it.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": true
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": false
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Count red flowers left of it.",
+        "explicit": [
+          0,
+          29
+        ],
+        "options": [
+          [
+            "reference",
+            "flowers",
+            "red",
+            0,
+            "left0"
+          ],
+          [
+            "reference",
+            "flowers",
+            "red",
+            0,
+            "left1"
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": [],
+        "membership": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "source": "illustration-1",
+      "binding": "context",
+      "decision": "answer",
+      "spec": [
+        "reference",
+        "flowers",
+        "red",
+        0,
+        "left0"
+      ],
+      "value": 1,
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "anchor",
+            "inputs": [],
+            "args": [
+              0
+            ],
+            "type": "object"
+          },
+          {
+            "op": "ordered",
+            "inputs": [
+              1,
+              2
+            ],
+            "args": [
+              "left"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "count",
+            "inputs": [
+              3
+            ],
+            "args": [],
+            "type": "integer"
+          }
+        ],
+        "authority": [],
+        "result": "integer"
+      }
+    },
+    "readback": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "digest": "6b0241a575fdff6b1212091c4abf629f14fd61dd7b4ba323cd88e1a8e232cb14"
+  },
+  "resolved": {
+    "original": "Count red flowers left of it.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Count red flowers left of it.",
+        "explicit": [
+          0,
+          29
+        ],
+        "options": [
+          [
+            "reference",
+            "flowers",
+            "red",
+            0,
+            "left0"
+          ],
+          [
+            "reference",
+            "flowers",
+            "red",
+            0,
+            "left1"
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": [],
+        "membership": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "source": "illustration-1",
+      "binding": "context",
+      "decision": "answer",
+      "spec": [
+        "reference",
+        "flowers",
+        "red",
+        0,
+        "left1"
+      ],
+      "value": 3,
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "anchor",
+            "inputs": [],
+            "args": [
+              1
+            ],
+            "type": "object"
+          },
+          {
+            "op": "ordered",
+            "inputs": [
+              1,
+              2
+            ],
+            "args": [
+              "left"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "count",
+            "inputs": [
+              3
+            ],
+            "args": [],
+            "type": "integer"
+          }
+        ],
+        "authority": [],
+        "result": "integer"
+      }
+    },
+    "readback": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "digest": "dc53ef51b7ccae41a2ff757838a4f548c7fb47e1610b3f4e37e9bd5777f341fa"
+  },
+  "exact": {
+    "original": "Check for exactly 3 red flowers.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Check for exactly 3 red flowers.",
+        "explicit": [
+          0,
+          32
+        ],
+        "options": [
+          [
+            "exact",
+            "flowers",
+            "red",
+            3,
+            ""
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": [],
+        "membership": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "answer",
+      "spec": [
+        "exact",
+        "flowers",
+        "red",
+        3,
+        ""
+      ],
+      "value": true,
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "count",
+            "inputs": [
+              1
+            ],
+            "args": [],
+            "type": "integer"
+          },
+          {
+            "op": "literal",
+            "inputs": [],
+            "args": [
+              3
+            ],
+            "type": "integer"
+          },
+          {
+            "op": "equal_integer",
+            "inputs": [
+              2,
+              3
+            ],
+            "args": [],
+            "type": "truth"
+          }
+        ],
+        "authority": [],
+        "result": "truth"
+      },
+      "count_axis": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "readback": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "digest": "96fb7b3833ceb6d7cc731237c1fb83fc3676e9eb7e37691864370144a0d30502"
+  },
+  "lower": {
+    "original": "Check for at least 3 red flowers.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Check for at least 3 red flowers.",
+        "explicit": [
+          0,
+          33
+        ],
+        "options": [
+          [
+            "lower",
+            "flowers",
+            "red",
+            3,
+            ""
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": [],
+        "membership": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "answer",
+      "spec": [
+        "lower",
+        "flowers",
+        "red",
+        3,
+        ""
+      ],
+      "value": true,
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "count",
+            "inputs": [
+              1
+            ],
+            "args": [],
+            "type": "integer"
+          },
+          {
+            "op": "literal",
+            "inputs": [],
+            "args": [
+              3
+            ],
+            "type": "integer"
+          },
+          {
+            "op": "at_least",
+            "inputs": [
+              2,
+              3
+            ],
+            "args": [],
+            "type": "truth"
+          }
+        ],
+        "authority": [],
+        "result": "truth"
+      },
+      "count_axis": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "readback": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "digest": "24361f86cd530858b53f1086f947f5df24c59ab732e375f9b67dd3cc741ae293"
+  },
+  "upper": {
+    "original": "Check for at most 3 red flowers.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Check for at most 3 red flowers.",
+        "explicit": [
+          0,
+          32
+        ],
+        "options": [
+          [
+            "upper",
+            "flowers",
+            "red",
+            3,
+            ""
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": [],
+        "membership": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "answer",
+      "spec": [
+        "upper",
+        "flowers",
+        "red",
+        3,
+        ""
+      ],
+      "value": true,
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "count",
+            "inputs": [
+              1
+            ],
+            "args": [],
+            "type": "integer"
+          },
+          {
+            "op": "literal",
+            "inputs": [],
+            "args": [
+              3
+            ],
+            "type": "integer"
+          },
+          {
+            "op": "at_most",
+            "inputs": [
+              2,
+              3
+            ],
+            "args": [],
+            "type": "truth"
+          }
+        ],
+        "authority": [],
+        "result": "truth"
+      },
+      "count_axis": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "readback": [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "digest": "3662fb7326b14dbc1bc4dcc16090fca7e379964cda199c1ed169d50da3ce19ad"
+  },
+  "none": {
+    "original": "Check for no red flowers.",
+    "scene": {
+      "source": "illustration-1",
+      "complete": true,
+      "kinds": [
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers",
+        "flowers"
+      ],
+      "objects": [
+        [
+          "red",
+          1,
+          1
+        ],
+        [
+          "blue",
+          3,
+          3
+        ],
+        [
+          "red",
+          5,
+          5
+        ],
+        [
+          "red",
+          7,
+          7
+        ],
+        [
+          "blue",
+          9,
+          9
+        ]
+      ],
+      "anchors": [
+        {
+          "id": 0,
+          "x": 4,
+          "time": 4,
+          "visible": false
+        },
+        {
+          "id": 1,
+          "x": 8,
+          "time": 8,
+          "visible": true
+        }
+      ]
+    },
+    "trace": {
+      "parsed": {
+        "source": "Check for no red flowers.",
+        "explicit": [
+          0,
+          25
+        ],
+        "options": [
+          [
+            "none",
+            "flowers",
+            "red",
+            0,
+            ""
+          ]
+        ],
+        "residual": [],
+        "permissions": [],
+        "defaults": [
+          "local preview"
+        ],
+        "inferred": [],
+        "membership": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "source": "illustration-1",
+      "binding": "explicit",
+      "decision": "answer",
+      "spec": [
+        "none",
+        "flowers",
+        "red",
+        0,
+        ""
+      ],
+      "value": false,
+      "graph": {
+        "schema": "ami.ling.v1",
+        "nodes": [
+          {
+            "op": "scene",
+            "inputs": [],
+            "args": [
+              "flowers"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "filter_color",
+            "inputs": [
+              0
+            ],
+            "args": [
+              "red"
+            ],
+            "type": "set"
+          },
+          {
+            "op": "exist",
+            "inputs": [
+              1
+            ],
+            "args": [],
+            "type": "truth"
+          },
+          {
+            "op": "not",
+            "inputs": [
+              2
+            ],
+            "args": [],
+            "type": "truth"
+          }
+        ],
+        "authority": [],
+        "result": "truth"
+      },
+      "count_axis": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "readback": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "digest": "df7c12b8b35a0502c2485f46638eb637decad1920f4756428ff8544899243722"
+  }
+}

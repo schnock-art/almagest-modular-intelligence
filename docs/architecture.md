@@ -2,6 +2,12 @@
 
 The opt-in [F3/F4 interface](f34.md) records phrase bindings, residual text, goal alternatives and output scope. Selection can proceed on a common witness only within covered meanings. Partial drawings retain unmet clauses. An independent pixel reader checks actual deliveries. Neither visible agreement nor parser coverage confers external permission.
 
+## L4A | Semantic representation and evidence scope
+
+The [L4A research port](l4a.md) adds a typed, acyclic graph and a separate envelope carrying the original text, half-open character spans, assumptions, residuals and candidate tuples. Edges point backwards. At most 48 nodes are permitted. Semantic operators carry no host authority. The port accepts text and fixed examples, never arbitrary user graph execution. Causal, modal and normative operators are claims only. Full delivery requires a separate local grant.
+
+Keep generation, evidence filtering and computation separate. An ambiguous reference can have a common value without a stable identity. A collection label must survive lowering into the executable set. The [observed failure and repair](l4a-review.md) motivate refusing specialised queries on missing membership evidence. The guarded adapter operates on a complete labelled collection and returns a trace of the selected indices. Retain the original lossy projection only as a regression control. Reuse must recheck binding after source changes.
+
 ## X1.1 | Evidence, applicability and cost
 
 [Consolidation results](x11-review.md) support separate records for observation quality, residual hypotheses, evidence of missing models, context persistence and missing resources or permissions. A goal can be settled within a model and still require a test of its scope. In particular, observing seven distinct arrivals cannot establish the eighth destination without evidence that the mapping is one-to-one. A witness may supply counts without disclosing identities. Keep its lineage, declared coverage and independent consistency checks.

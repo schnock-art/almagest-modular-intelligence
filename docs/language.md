@@ -14,7 +14,7 @@ The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by 
 
 In [F4](f34-review.md), all 48 unfamiliar combinations of supported expressions succeeded, yet all 48 passive requests failed. In [X1](x-review.md), typed execution reached 192/192 and words reached 128/192 under a fixed phrase mix. A new scene can carry a familiar sentence. A new sentence can require a familiar computation. Test those changes independently.
 
-Run four campaigns after X1.1. Each should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward. These are research plans. No new language route or authority is enabled.
+[L4A completed](l4a-review.md) with a [versioned research interface](l4a.md). Continue with L4B. No default language route or authority changed. Each campaign should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward.
 
 ### L4A · Meaning and unfamiliar language
 
@@ -27,6 +27,8 @@ Check the fallback condition, maximum count and symmetry independently. If a cla
 **L4.2 · Linguistic generalisation.** Pair paraphrases that preserve meaning with minimal changes that reverse it. Vary voice, word order, synonyms, spelling, informal language, ellipsis, redundancy, indirect requests, nested clauses and quantifier scope. Include both naturally occurring errors and controlled perturbations, reported separately. Hold out whole grammatical constructions, authors, domains and semantic combinations. Reserve independent wording before exposing examples to developers. Explore German and Spanish on matched intentions with independent fluent review where available. Report each language separately.
 
 Deliver a coverage matrix and a frozen interpreter baseline. Identify which failures a better interpreter could solve with the current vocabulary.
+
+The [L4A matrix](l4a-matrix.json) separates typed roots from verified operations. Preserve the distinction between graph coverage, independent linguistic understanding and reference binding. In the [repair](l4a-binding.md), passing the same word to the executor without its population labels allowed silently incorrect counts. Revalidate membership, identity, units and observation scope before trusting a prior interpretation.
 
 ### L4B · Reuse and context
 

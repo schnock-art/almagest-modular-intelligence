@@ -2,6 +2,8 @@
 
 Check the [dataset register](../THIRD_PARTY_NOTICES.md) and [experiment release procedure](experiment-licensing.md) before use. The candidate screen below records leads for review. Only the four pinned B1 releases have existing local evaluation records.
 
+[L4A](l4a-review.md) retires 256 additional CLEVR v1.0 validation image groups, **5,167 cumulative**. After K1, sort unused groups by SHA256 of compact JSON ["L4A", key] and choose the first 256, selecting one question per group by the same ordering on question index. Retire the entire image and questions. See [sampler](../experiments/ling_external.py).
+
 [K1](k1-review.md) retires another 256 CLEVR v1.0 validation groups (4,911 cumulative). After excluding the earlier 4,655, take the first 256 by SHA-256 of compact JSON ["K1", image key] as in experiments/k1_external.py. Supplied counts only. Preserve the [B1 attribution and release terms](b1-review.md).
 
 Retire [I3.1b](i31b-protocol.md) seeds and all derived tapes for new claims. Resample complete trajectories or balanced blocks. Do not count repeated timing windows, correlated reference triples, alternate policies or controls as additional independent cases. Compare random and deterministic schedules at equal acquisition counts.
@@ -41,6 +43,9 @@ Use generated controls to isolate a mechanism and external problems to test whet
 [Run 1](x-review.md) consumed the synthetic fresh panel. Stable blocks are regression only. The separate exhibition and subsequent rare-rule controls are exposed. Use the [X procedure](x.md) for new populations. No external groups were added.
 
 ## L4 language panels
+
+[L4A/1 manifest](l4a.md) consumes 1,344 development, 336 calibration, 336 smoke, 1,680 stable and 16,128 original protected slots. Reserve the stable lineage for regression only. Retire both 1,152-request extensions and the 256 external questions. Counting all three protected procedural panels and the external comparison gives 18,688 slots, leaving 31,312 to 81,312 in the proposed range for B through D. No human budget consumed. Alternate observations, permission interventions, model runs, examples and repeated windows do not add independent requests. Do not claim new wording from the same template bank.
+
 
 These proposed budgets span the [four L4 campaigns](language.md#l4-programme) across datasets. Keep the ordinary per-dataset checks below for local changes. Run the larger panels at research checkpoints. Counts refer to requests, with turns grouped by conversation. Replaying a request across interpreters does not enlarge the sample.
 

@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command=="integrate":
+    if command=="language" and args[:1]==["l4a"]:
+        from ling_cli import main
+        main(args[1:])
+    elif command=="integrate":
         from x_cli import main
         main(args)
     elif command in ("capability","school"):

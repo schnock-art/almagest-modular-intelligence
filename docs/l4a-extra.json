@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "first": 192,
+    "direction": 192,
+    "bound": 384,
+    "no_binding_refused": 192,
+    "common": 62,
+    "mixed_wrong": 185,
+    "mixed_sent": 192,
+    "dimension_rejected": 96,
+    "residual": 96,
+    "different": 130
+  },
+  "difference": [
+    0.5,
+    0.5,
+    0.5
+  ]
+}

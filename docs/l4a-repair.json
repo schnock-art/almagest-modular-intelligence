@@ -1,0 +1,14 @@
+{
+  "totals": {
+    "prior": 289,
+    "bound": 1152,
+    "n": 1152,
+    "membership_release": 0,
+    "incomplete_release": 0
+  },
+  "difference": [
+    0.7491319444444443,
+    0.7256944444444443,
+    0.7725694444444443
+  ]
+}

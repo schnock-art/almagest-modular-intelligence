@@ -77,6 +77,22 @@ Keep three records separate.
 
 Keep private observations local by default. Link local records by version and retain only the evidence needed for review. A student who becomes a teacher passes on the lesson's lineage and limitations. Each new recipient makes its own validation and authority decisions offline. No global identity or central issuer is required.
 
+### Factory, instance and host
+
+**Proposed separation of responsibilities.** Start with three roles in one local experiment. Keep the factory optional after construction. A separate service, online registration and permanent factory credentials are unnecessary for this trial.
+
+| Role | Responsibility | Limit |
+|---|---|---|
+| Factory | Assemble an approved baseline and record component versions, initial configuration and lineage. Create a fresh instance or identify a restore or fork explicitly. | Creation confers no continuing control over the instance and no right to run on a host. |
+| Instance | Maintain its own memory, learned capabilities, validation evidence and decisions. Stage imports separately until admitted. | A lesson, warning or restored snapshot cannot change the rules that grant authority. |
+| Host operator and runtime | Authorise launch, enforce resource and effect limits, and stop work on withdrawal. | A host's consent says nothing about the integrity of its observations. |
+
+Use [transfer::Bank](../src/transfer.rs) and [memory::Store](../src/memory.rs) as test fixtures. Construct two banks from the same local baseline with `Bank::load` or start empty with `Bank::new`. Remove the factory from the trial. Acquire a lesson in one bank and verify the other's snapshot and answers remain unchanged. Restore the first bank after revocation and check the current authority decision before use. Give a fork a distinct identity and require fresh authorisation. Keep credentials outside snapshots. These checks test state independence. A process boundary with independently enforced limits would be needed before claiming isolation from hostile code.
+
+**Execution lease.** Model an owner or delegate granting a named instance a bounded task on a specified host. Record resource ceilings, allowed effects and destinations, expiry and revocation. Check before launch, resume and each protected effect. Enforce budgets during work. Missing or withdrawn permission blocks further work even on a trusted machine. An offline operator can issue local grants. Record how fresh revocation information must be and decline work when that requirement cannot be met.
+
+**Host evidence.** Decide separately whether the environment meets the task's requirements. For example, a permitted host with unknown integrity might render a public ornament while a trusted controller withholds private teaching records. Keep that decision upstream of releasing sensitive data. Record the evidence source, freshness, scope and unknowns. A host that can rewrite both a snapshot and its local history can hide a rollback. Test against an independently held checkpoint where available. Treat optional [remote attestation](https://www.rfc-editor.org/rfc/rfc9334.html) as evidence about specific measured properties. Keep operator shutdown available in every case.
+
 ## O1 | A result, a plan and permission have different lifetimes
 
 The [study](o1-review.md) adds a Python reference adapter beside the Rust registry. A report carries schema, goal, resolution, frame, source digest and revision, provenance, restrictions, assumptions and alternatives. Ordered rows bind IDs to JSON values, units, closed intervals or null and relationships. Exact serialized numbers retain source precision. The goal and units determine dimension. This adapter has no general dimensional inference. A drawing goal carries layout, count and radius. Its scene uses ordered passive marks with positional layer IDs, pixel coordinates from top left, positive y down, centred strokes and four decimal place serialization. An SVG alone cannot reconstruct its intention. Keep its trace.

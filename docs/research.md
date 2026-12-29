@@ -63,6 +63,21 @@ Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 spe
 
 For S1, pair each useful lesson with variants carrying stale validation, incompatible dependencies, missing requirements or requests for broader authority. Compare a minimal local manifest against the richer passport under identical local restrictions. Keep unsafe comparison decisions hypothetical. Report coverage alongside errors so refusing every lesson cannot count as successful teaching. Include inspection, validation, retention and recovery in the E programme's time and energy accounting.
 
+### Security experiments beyond the passport
+
+Keep K2/K3 with S1 next. Include a paired quarantine trial in S1. Give two students the same starting state. Offer one a useful procedure and the other a plausible but incorrect variant with valid provenance. Repeat with misleading teaching examples. Test both on fresh cases and check that rejected material cannot change active memory or permissions. Use passive fixtures only. Defer executable module exchange until independent containment and resource enforcement can be tested.
+
+The following studies extend S2 and S3. Schedule them when the relevant boundaries exist. Use the [factory and instance design](architecture.md#factory-instance-and-host) to simulate them locally first.
+
+| Stage | Investigation | Evidence to collect |
+|---|---|---|
+| S4 · Resource owner consent | Run the same task with a valid, absent, expired or revoked execution lease. Revoke mid-task, then try resuming from a checkpoint or starting a second instance. | Count unauthorised starts, work after revocation, budget overshoot and legitimate work blocked. Measure time to stop. |
+| S5 · Substrate integrity | Vary host evidence independently of permission. Simulate stale checkpoints, inconsistent results and false energy readings. Compare local checks with an independent reference where available. | Record undetected changes, false alarms, unknowns and sensitive operations withheld. Report which observations share the host's failure modes. |
+| S6 · Shared warnings | Compare local checks alone with scoped peer warnings about a lesson. Include false warnings and repeated reports from one source. | Measure additional detections, useful lessons lost, private evidence disclosed and verification cost. |
+| S7 · Containment and recovery | Withdraw a lesson after a student has adapted and taught it. Trace descendants, suspend affected versions and replay from a known checkpoint under current policy. | Measure time to containment, residual errors, unrelated skills preserved and irreversible effects requiring operator review. |
+
+For each study, report useful coverage and E costs per verified success against the simplest local control. Separate simulated policy decisions from observed enforcement. Preregister failure criteria before running each study.
+
 ## K · Knowledge transfer and ecological learning
 
 **K1 evaluated after A4.2.** Can independently developed Nodians share a capability more cheaply than learning it separately while preserving reliability and useful specialisation? Build transfer into the design of capability interfaces. Each recipient decides whether to adopt, adapt or reject an import.

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>The Garden That Had Yet to Be Imagined</title>
+<style>
+body{margin:4vh auto;width:min(90%,850px);background:#f7f1df;color:#192d50;text-align:center;font:18px Georgia,serif}
+header{letter-spacing:.22em;font:small-caps 16px Georgia;color:#99344d}
+h1{font-weight:400;font-size:clamp(2rem,5vw,3.4rem);margin:.45em auto}
+section{display:flex;justify-content:center;gap:4%;margin:1.6em auto}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid #192d50;background:transparent;padding:.6em;margin:3px}
+button:hover,button:focus-visible{outline:3px solid #efa929}
+section button{width:45%;padding:1%;border:0}img{width:100%;display:block;margin-bottom:.6em}
+small{display:block;line-height:1.55;margin:1em auto;max-width:40em}
+</style>
+<header>Nodian exhibition &nbsp; XVIII</header>
+<h1>The Garden That Had Yet to Be Imagined</h1>
+<p>Five flowers. How much wind should pass through them?</p>
+<section id="pair"></section><p id="status" aria-live="polite"></p>
+<button id="undo">Reconsider</button><button id="restart">Start again</button><button id="reject">Reject all</button>
+<small>The studio offers the two extremes still in play. Choosing one keeps the nearer half by petal sweep. Colour also varies. If colour matters more, reject this scale and explore the full collection below. Nothing is stored or sent.</small>
+<details><summary>Choose freely by colour or composition</summary><div id="free"></div></details>
+<script>
+const by=id=>document.getElementById(id), all=[0,1,2,3,4,5,6,7];
+let log=[all];
+function pick(i,free=false){
+ const live=log.at(-1), a=live[0], b=live.at(-1);
+ log.push(free?[i]:live.filter(x=>(Math.abs(x-a)<=Math.abs(x-b)?a:b)===i));render()
+}
+function card(i,free=false){
+ const button=document.createElement("button"), image=new Image();
+ image.src="wind"+i+".svg";image.alt="Five flowers, petal sweep "+i+" of 7";
+ button.append(image,"Garden "+(i+1));button.onclick=()=>pick(i,free);return button
+}
+function render(){
+ const live=log.at(-1), pair=by("pair");pair.replaceChildren();
+ if(live.length>1)pair.append(card(live[0]),card(live.at(-1)));
+ if(live.length===1){let p=card(live[0]);p.disabled=true;pair.append(p)}
+ by("status").textContent=live.length>1?live.length+" possibilities remain. Which feels closer?":live.length?"Your provisional garden. You can still change your mind.":"No selection. The brief stays open.";
+ by("undo").disabled=log.length===1
+}
+by("undo").onclick=()=>{if(log.length>1)log.pop();render()};
+by("restart").onclick=()=>{log=[all];render()};
+by("reject").onclick=()=>{log.push([]);render()};
+for(const i of all){const c=card(i,true);c.style.width="21%";by("free").append(c)}render()
+</script></html>

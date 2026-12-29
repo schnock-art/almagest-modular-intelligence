@@ -1,0 +1,10 @@
+# L4C | Census at 3b8e4e7
+
+* [L1 through L3](language.md) and [L4A](l4a.md) separate expression, graph, binding and evaluation. Reuse the local sealed translator panel as an external adequacy diagnostic. It cannot supply conversational intention labels. A new bounded recogniser must emit alternatives, literal content, unsupported material and zero authority.
+* [L4B](l4b-review.md) shows why agreement and consumption differ. Carry sets of candidates forward, then project afresh for each consumer. Check a missing slot before trusting unanimity. A declared complete candidate set can itself be wrong. Include undetectable omissions.
+* [F1 and F2](f12.md) expose unit-scoped readings, grades, modifiers and construction. Reuse these directly with O1 and the I studio. [A1.3](a12.md) distinguishes mathematical satisfaction and validity. F3 and F4 distinguish edits and supersession. Keep hard constraints, uncertainty and membership separate.
+* [A4.1](a41-review.md) separates unique identification from goal agreement. A4.2 correspondence and A4.3/4.4 finite invariants cannot infer pragmatics from geometry. Reuse partition refinement rather than train on protected responses. [I3](i34-review.md) allocates imperfect observations with costs. Clarifications can also change the latent target. Use an explicit response channel and reversible previews. No claim of transferring its learned policy.
+* [Retention](retention.md) requires provenance when a new goal invalidates a shortcut. K1 through K3 and S1 distinguish transmitted content from local authority. [X1.1](x11-review.md) distinguishes adequate coverage and computational choice. Preserve passive outputs, separate simulation prices, count unresolved requests and never infer permission.
+* Prior authors, templates and solvers share assumptions. Separate challenge writers receive only a task boundary, objects and act categories. Keep their texts sealed through implementation and policy selection. They remain correlated with the investigator. Independent human evidence requires consent and adjudication.
+
+These are research adapters. Nothing changes ask, protected registries or prior panels.

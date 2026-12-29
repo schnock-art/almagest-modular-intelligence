@@ -8,6 +8,12 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## L4C | The Garden That Had Yet to Be Imagined
+
+[Explore eight gardens](docs/l4c-gallery/README.md), [try the local comparison studio](docs/l4c-gallery/studio.html) or [read the generalisation study](docs/l4c-review.md). After [setup](docs/l4c.md) run `.\target\release\ami.exe language l4c dialogue` to see why asking about colour can be more useful than identifying a garden.
+
+![Before the wind](docs/l4c-gallery/wind0.svg) ![A warm front](docs/l4c-gallery/wind2.svg) ![The collaborative garden](docs/l4c-gallery/wind5.svg)
+
 ## L4B | Theseus' Garden
 
 [Walk through the seventeenth exhibition](docs/l4b-gallery/README.md) or [inspect the evidence](docs/l4b-review.md). Try `.\target\release\ami.exe language l4b context` after [local setup](docs/l4b.md). Compare the answers under different identity conventions with `language l4b theseus`.

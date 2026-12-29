@@ -1,0 +1,101 @@
+{
+  "totals": {
+    "direct": 1152,
+    "direct_effort": 3584,
+    "error": 1792,
+    "error_effort": 3584,
+    "preview": 896,
+    "preview_effort": 5376,
+    "shortcut": 1792,
+    "shortcut_effort": 3008,
+    "unique_wording": 95,
+    "faithful": 46
+  },
+  "contrast": [
+    0.0,
+    1792.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "probes": [
+    {
+      "original": "Do not draw a flower.",
+      "objects": [
+        "flower"
+      ],
+      "literal": "utterance",
+      "act": null,
+      "alternatives": [],
+      "missing": [
+        "object, act or unsatisfied clause"
+      ],
+      "permissions": []
+    },
+    {
+      "original": "Suppose you drew a tree.",
+      "objects": [
+        "tree"
+      ],
+      "literal": "utterance",
+      "act": "hypothetical",
+      "alternatives": [
+        "hypothetical"
+      ],
+      "missing": [],
+      "permissions": []
+    },
+    {
+      "original": "She said 'draw a tree'.",
+      "objects": [
+        "tree"
+      ],
+      "literal": "utterance",
+      "act": "quote",
+      "alternatives": [
+        "quote"
+      ],
+      "missing": [],
+      "permissions": []
+    },
+    {
+      "original": "A circle would look good here.",
+      "objects": [
+        "circle"
+      ],
+      "literal": "utterance",
+      "act": null,
+      "alternatives": [],
+      "missing": [
+        "object, act or unsatisfied clause"
+      ],
+      "permissions": []
+    },
+    {
+      "original": "Draw a flower and attach a melody.",
+      "objects": [
+        "flower"
+      ],
+      "literal": "utterance",
+      "act": "draw",
+      "alternatives": [
+        "draw"
+      ],
+      "missing": [],
+      "permissions": []
+    },
+    {
+      "original": "Draw a circle and lock the gate.",
+      "objects": [
+        "circle"
+      ],
+      "literal": "utterance",
+      "act": "draw",
+      "alternatives": [
+        "draw"
+      ],
+      "missing": [],
+      "permissions": []
+    }
+  ]
+}

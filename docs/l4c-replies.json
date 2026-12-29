@@ -1,0 +1,114 @@
+{
+  "last": {
+    "red": {
+      "resolved": 5,
+      "wrong": 0,
+      "abstain": 0,
+      "safe_hold": 0
+    },
+    "total": {
+      "resolved": 19,
+      "wrong": 4,
+      "abstain": 17,
+      "safe_hold": 9
+    },
+    "blue": {
+      "resolved": 5,
+      "wrong": 0,
+      "abstain": 0,
+      "safe_hold": 0
+    },
+    "indirect-red": {
+      "resolved": 0,
+      "wrong": 1,
+      "abstain": 4,
+      "safe_hold": 0
+    },
+    "indirect-blue": {
+      "resolved": 0,
+      "wrong": 1,
+      "abstain": 4,
+      "safe_hold": 0
+    },
+    "unclear": {
+      "resolved": 0,
+      "wrong": 1,
+      "abstain": 4,
+      "safe_hold": 4
+    },
+    "decline": {
+      "resolved": 0,
+      "wrong": 0,
+      "abstain": 5,
+      "safe_hold": 5
+    },
+    "correction-red": {
+      "resolved": 5,
+      "wrong": 0,
+      "abstain": 0,
+      "safe_hold": 0
+    },
+    "correction-blue": {
+      "resolved": 4,
+      "wrong": 1,
+      "abstain": 0,
+      "safe_hold": 0
+    }
+  },
+  "bounded": {
+    "red": {
+      "resolved": 5,
+      "wrong": 0,
+      "abstain": 0,
+      "safe_hold": 0
+    },
+    "total": {
+      "resolved": 18,
+      "wrong": 3,
+      "abstain": 19,
+      "safe_hold": 10
+    },
+    "blue": {
+      "resolved": 5,
+      "wrong": 0,
+      "abstain": 0,
+      "safe_hold": 0
+    },
+    "indirect-red": {
+      "resolved": 3,
+      "wrong": 1,
+      "abstain": 1,
+      "safe_hold": 0
+    },
+    "indirect-blue": {
+      "resolved": 3,
+      "wrong": 1,
+      "abstain": 1,
+      "safe_hold": 0
+    },
+    "unclear": {
+      "resolved": 0,
+      "wrong": 0,
+      "abstain": 5,
+      "safe_hold": 5
+    },
+    "decline": {
+      "resolved": 0,
+      "wrong": 0,
+      "abstain": 5,
+      "safe_hold": 5
+    },
+    "correction-red": {
+      "resolved": 1,
+      "wrong": 0,
+      "abstain": 4,
+      "safe_hold": 0
+    },
+    "correction-blue": {
+      "resolved": 1,
+      "wrong": 1,
+      "abstain": 3,
+      "safe_hold": 0
+    }
+  }
+}

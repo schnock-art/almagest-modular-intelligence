@@ -87,7 +87,9 @@ The [factory, instance and host boundary](#factory-instance-and-host) remains es
 
 ## S1 Local authority over transferred capabilities
 
-**Proposed for K2 and K3.** The [S programme](research.md#s--safety-sovereignty-and-accountability) extends O1's separation of results and permission to lessons. Learning a capability grants no authority to use it. For example, a student may learn to construct an ornament in memory. The teacher's permission to publish an SVG does not travel with the lesson.
+**[Local trial with K2 and K3](sk.md).** A trusted process separates teacher offers, student reconstruction and validation, and host grants for evaluation, answering and teaching. This tests local decisions. Authentication and independent containment remain open.
+
+ The [S programme](research.md#s--safety-sovereignty-and-accountability) extends O1's separation of results and permission to lessons. Learning a capability grants no authority to use it. For example, a student may learn to construct an ornament in memory. The teacher's permission to publish an SVG does not travel with the lesson.
 
 Keep three records separate.
 

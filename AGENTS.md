@@ -1,5 +1,9 @@
 # Working on Almagest Modular Intelligence
 
+## S1, K2 and K3
+
+Preserve the [registration](docs/sk-protocol.md), [review](docs/sk-review.md), school and population run 1 and their frozen inputs. Run ami school review 1, ami school population 1, M4 Python on experiments/audit_sk.py 1 and ami school gallery. Keep authority local, quarantine passive and hypothetical transmissions separate from active grants. See [reproduction](docs/sk.md).
+
 ## F3 and F4
 
 Preserve [protocol](docs/f34-protocol.md), [measurement correction](docs/f34-correction.md), [review](docs/f34-review.md), attempts 1 and 2 and corrected run 3. Run ami composition review 3, M4 Python on experiments/audit_f34.py 3 and ami composition gallery. Keep ask unchanged, reconstruction before rasterisation and all unresolved clauses through partial delivery. Keep human judgements separate.

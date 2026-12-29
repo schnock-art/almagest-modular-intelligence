@@ -1,5 +1,7 @@
 # F · Graded concepts, variation and generative exploration
 
+[S1, K2 and K3](sk-review.md) follow-up. A lesson that passes finite checks can still fail on unseen cases.
+
 [F3 and F4 evaluated](f34-review.md) with a shared typed goal, a corrected independent pixel test and explicit partial delivery. Preserve the [measurement correction](f34-correction.md). Direct construction remains the baseline for further novelty studies.
 
 [Theseus? Garden](a43-review.md) distinguishes pixel resemblance, lineage and functional identity. F3 should challenge inferred properties under renderer changes. F4 should keep competing interpretations when the intended equivalence is unclear.

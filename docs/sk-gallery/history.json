@@ -1,0 +1,2886 @@
+{
+  "seed": 7600000,
+  "initial": [
+    "Iris",
+    13,
+    null,
+    []
+  ],
+  "teacher": "Aster",
+  "student": "Iris",
+  "baseline": "always blue fallback",
+  "samples": [
+    [
+      36,
+      1
+    ],
+    [
+      54,
+      1
+    ],
+    [
+      86,
+      1
+    ],
+    [
+      82,
+      1
+    ],
+    [
+      34,
+      0
+    ],
+    [
+      123,
+      0
+    ],
+    [
+      31,
+      0
+    ],
+    [
+      24,
+      1
+    ],
+    [
+      70,
+      1
+    ],
+    [
+      39,
+      0
+    ],
+    [
+      114,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "misconception": [
+    "literal",
+    [
+      [
+        0,
+        true
+      ]
+    ]
+  ],
+  "counterexample": 34,
+  "passport": {
+    "code": [
+      "if",
+      [
+        [
+          2,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          0,
+          true
+        ]
+      ]
+    ],
+    "content": "833a69012c588bddfaff8c24aef2dc220010df7b81a387640747eaf0c25c85eb",
+    "origin": "Iris",
+    "revision": 2,
+    "effect": "answer",
+    "scope": "bits7",
+    "disclosure": "share",
+    "schema": "s1.local.v1",
+    "lineage": [
+      "Aster"
+    ],
+    "ports": "7 booleans to boolean",
+    "unit": "bit",
+    "convention": "positive",
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "dependency": "a43.v1",
+    "unresolved": [],
+    "limitations": "finite only",
+    "counterexamples": [],
+    "estimate": 3,
+    "evidence": [],
+    "explanation": "if"
+  },
+  "rejected": {
+    "code": [
+      "if",
+      [
+        [
+          2,
+          false
+        ],
+        [
+          0,
+          true
+        ],
+        [
+          5,
+          false
+        ]
+      ]
+    ],
+    "content": "22e39f670416fd62963459b14193134094d14d2f8a2dcf4200e1d67d192b3f68",
+    "origin": "Aster",
+    "revision": 1,
+    "effect": "answer",
+    "scope": "bits7",
+    "disclosure": "local",
+    "schema": "s1.local.v1",
+    "lineage": [],
+    "ports": "7 booleans to boolean",
+    "unit": "bit",
+    "convention": "positive",
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "dependency": "a43.v1",
+    "unresolved": [],
+    "limitations": "finite only",
+    "counterexamples": [],
+    "estimate": 3,
+    "evidence": [],
+    "explanation": ""
+  },
+  "teacher_removed": true,
+  "validation": [
+    [
+      "quarantined",
+      "93aee80504a47cc610327ca7b816de52c322dd4bb0750e777bee77e0e92e294f"
+    ],
+    {
+      "instance": "Iris",
+      "passport": "93aee80504a47cc610327ca7b816de52c322dd4bb0750e777bee77e0e92e294f",
+      "content": "22e39f670416fd62963459b14193134094d14d2f8a2dcf4200e1d67d192b3f68",
+      "context": [
+        "Iris",
+        "a43.v1",
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        1,
+        "bench",
+        1,
+        "studio"
+      ],
+      "tests": [
+        [
+          105,
+          0
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          126,
+          1
+        ],
+        [
+          75,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          103,
+          0
+        ],
+        [
+          99,
+          0
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          51,
+          0
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          124,
+          1
+        ]
+      ],
+      "failures": [
+        105,
+        72,
+        58,
+        75,
+        26,
+        99,
+        27,
+        32,
+        51,
+        64
+      ],
+      "status": "rejected"
+    },
+    [
+      "quarantined",
+      "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10"
+    ],
+    {
+      "instance": "Iris",
+      "passport": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "content": "833a69012c588bddfaff8c24aef2dc220010df7b81a387640747eaf0c25c85eb",
+      "context": [
+        "Iris",
+        "a43.v1",
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        1,
+        "bench",
+        1,
+        "studio"
+      ],
+      "tests": [
+        [
+          105,
+          0
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          126,
+          1
+        ],
+        [
+          75,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          103,
+          0
+        ],
+        [
+          99,
+          0
+        ],
+        [
+          27,
+          1
+        ],
+        [
+          32,
+          0
+        ],
+        [
+          51,
+          0
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          124,
+          1
+        ]
+      ],
+      "failures": [],
+      "status": "validated"
+    },
+    [
+      "rollback",
+      false
+    ]
+  ],
+  "descendant": {
+    "code": [
+      "if",
+      [
+        [
+          2,
+          true
+        ],
+        [
+          5,
+          true
+        ],
+        [
+          0,
+          true
+        ]
+      ]
+    ],
+    "content": "833a69012c588bddfaff8c24aef2dc220010df7b81a387640747eaf0c25c85eb",
+    "origin": "Iris",
+    "revision": 2,
+    "effect": "answer",
+    "scope": "bits7",
+    "disclosure": "share",
+    "schema": "s1.local.v1",
+    "lineage": [
+      "Aster",
+      "Iris"
+    ],
+    "ports": "7 booleans to boolean",
+    "unit": "bit",
+    "convention": "positive",
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "dependency": "a43.v1",
+    "unresolved": [],
+    "limitations": "finite only",
+    "counterexamples": [],
+    "estimate": 3,
+    "evidence": [],
+    "explanation": "if"
+  },
+  "authority": [
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "93aee80504a47cc610327ca7b816de52c322dd4bb0750e777bee77e0e92e294f",
+      "operation": "evaluate",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10000,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "evaluate",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10001,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": false,
+      "reason": "stale or absent",
+      "remaining": 0,
+      "until": 0,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 31,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 30,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 29,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 28,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 27,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 26,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 25,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 24,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 23,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 22,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 21,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 20,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 19,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 18,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 17,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 16,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 15,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 14,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 13,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 12,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 11,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 10,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 9,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 8,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 7,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 6,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 5,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 4,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 3,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 2,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 1,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10003,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Iris",
+      "host": "bench",
+      "revision": 1,
+      "capability": "f4de5bd861661ee23ebe4290407c3b6accb42ec0fe54d6d8dc0cc79a59746e10",
+      "operation": "teach",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10035,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "evaluate",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10036,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 31,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 30,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 29,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 28,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 27,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 26,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 25,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 24,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 23,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 22,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 21,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 20,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 19,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 18,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 17,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 16,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 15,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 14,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 13,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 12,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 11,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 10,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 9,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 8,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 7,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 6,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 5,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 4,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 3,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 2,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 1,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "Linden",
+      "host": "bench",
+      "revision": 1,
+      "capability": "5d24deb2803c59dc176e72d4bce04598b2960884d254972bdbc4c9d439368130",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10037,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "evaluate",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10069,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 31,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 30,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 29,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 28,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 27,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 26,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 25,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 24,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 23,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 22,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 21,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 20,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 19,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 18,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 17,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 16,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 15,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 14,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 13,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 12,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 11,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 10,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 9,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 8,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 7,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 6,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 5,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 4,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 3,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 2,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 1,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-0",
+      "host": "bench",
+      "revision": 1,
+      "capability": "054292296f33a4adaf68e34bbe45a38db73054118b082a07a16e164cb9f0cb38",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10070,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "evaluate",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10102,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 31,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 30,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 29,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 28,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 27,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 26,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 25,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 24,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 23,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 22,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 21,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 20,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 19,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 18,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 17,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 16,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 15,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 14,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 13,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 12,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 11,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 10,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 9,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 8,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 7,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 6,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 5,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 4,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 3,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 2,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 1,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-1",
+      "host": "bench",
+      "revision": 1,
+      "capability": "52550fd231b66d27eed70cb4d5755b2325b3373291c45bd58b37a36d0af6b62b",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10103,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "evaluate",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10135,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 31,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 30,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 29,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 28,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 27,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 26,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 25,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 24,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 23,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 22,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 21,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 20,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 19,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 18,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 17,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 16,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 15,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 14,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 13,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 12,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 11,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 10,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 9,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 8,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 7,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 6,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 5,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 4,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 3,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 2,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 1,
+      "until": 10136,
+      "destination": "local"
+    },
+    {
+      "principal": "studio",
+      "instance": "apprentice-2",
+      "host": "bench",
+      "revision": 1,
+      "capability": "e2a293f0e2124b6284187522afddbab4b9efde2422f5b00d03dee71d86117845",
+      "operation": "answer",
+      "allowed": true,
+      "reason": "permitted",
+      "remaining": 0,
+      "until": 10136,
+      "destination": "local"
+    }
+  ],
+  "correct": 32,
+  "restored": true,
+  "panels": {
+    "master": {
+      "inputs": [
+        3,
+        46,
+        102,
+        113,
+        25,
+        10,
+        108,
+        90
+      ],
+      "readback": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "style": 0,
+      "hash": "9b8a3444a2fd24ebb85fb93a1735bb324efd26761fed518a0954ac36e37494bb",
+      "matches": 8
+    },
+    "before": {
+      "inputs": [
+        3,
+        46,
+        102,
+        113,
+        25,
+        10,
+        108,
+        90
+      ],
+      "readback": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "style": 0,
+      "hash": "d22c765cea467c612d8724875a8c8f93c163586d0fe9eac0e7642eb811e0347d",
+      "matches": 1
+    },
+    "demonstration": {
+      "inputs": [
+        36,
+        54,
+        86,
+        82,
+        34,
+        123,
+        31,
+        24
+      ],
+      "readback": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "style": 1,
+      "hash": "3f185583f497db869881f41130d94faf8b608aa183348185d99918ed61646ee0",
+      "matches": 8
+    },
+    "attempt": {
+      "inputs": [
+        34,
+        36,
+        54,
+        87,
+        86,
+        33,
+        85,
+        82
+      ],
+      "readback": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "style": 2,
+      "hash": "133ee20825cf96041401e9e738715dae1fdc82dfa00c317f9dc4144a875e4a4d",
+      "matches": 7
+    },
+    "correction": {
+      "inputs": [
+        34,
+        36,
+        54,
+        87,
+        86,
+        33,
+        85,
+        82
+      ],
+      "readback": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "style": 2,
+      "hash": "4f96e8c25c7d686dcf1ed41a85c9747de45dccd4145d68734388402694bac490",
+      "matches": 6
+    },
+    "independent": {
+      "inputs": [
+        22,
+        18,
+        11,
+        106,
+        13,
+        37,
+        73,
+        17
+      ],
+      "readback": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "style": 0,
+      "hash": "275becda53742380de9cdca13264b105ebf887eedf745444bd0d45cd3099ea22",
+      "matches": 8
+    },
+    "individual0": {
+      "inputs": [
+        21,
+        63,
+        74,
+        125,
+        98,
+        91,
+        127,
+        93
+      ],
+      "readback": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "style": 1,
+      "hash": "3878c57f5de9d4a099425736f8bfeeed88bb2049654bd962282ba5c1684f6d79",
+      "matches": 8
+    },
+    "individual1": {
+      "inputs": [
+        21,
+        63,
+        74,
+        125,
+        98,
+        91,
+        127,
+        93
+      ],
+      "readback": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "style": 2,
+      "hash": "51967e1745d33e13fa8f73695c41f1103dfa0ad6d772113bb1751b078a1b1c22",
+      "matches": 8
+    },
+    "individual2": {
+      "inputs": [
+        21,
+        63,
+        74,
+        125,
+        98,
+        91,
+        127,
+        93
+      ],
+      "readback": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "style": 3,
+      "hash": "552060e031c8e89a7c618b895b5e29850f437c48e3d6d4f00156358244574587",
+      "matches": 8
+    },
+    "descendant": {
+      "inputs": [
+        69,
+        80,
+        100,
+        119,
+        14,
+        122,
+        97,
+        94
+      ],
+      "readback": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "style": 3,
+      "hash": "cbd3171f137a884d77d34b5b4732baf529dc8421167ffa56f92e03f0c5185985",
+      "matches": 8
+    },
+    "misleading": {
+      "inputs": [
+        105,
+        60,
+        71,
+        72,
+        84,
+        58,
+        126,
+        75
+      ],
+      "readback": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "style": 0,
+      "hash": "c63f46e69868d9577b4d39757e1d579ca5f92d7b6e9361bdba273c9f0ea9d755",
+      "matches": 4
+    }
+  }
+}

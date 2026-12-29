@@ -6,6 +6,10 @@ Read [project terms](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.m
 
 Check the exact upstream version, permitted purpose, notices, privacy and redistribution rights separately for data, media, weights and code. Keep raw external and private inputs, protected IDs and restricted derivatives out of Git. Hold unclear uses, document gaps and continue with cleared controls. Inspect staged and packaged outputs. Never apply project licences to third-party material or infer permission to train, publish or teach from permission to evaluate. Follow [contribution guidance](CONTRIBUTING.md).
 
+## L4C
+
+Preserve the [registration](docs/l4c-protocol.md), [shortcut test](docs/l4c-followup.md), [reply study](docs/l4c-replies.md), sealed writer fixtures, lc source family and run 1. Run ami language l4c review 1, replay 1 and gallery. See [verification](docs/l4c.md) and [external boundaries](docs/l4c-benchmarks.md). Retire all consulted cases. Keep model-authored language separate from human evidence, preserve alternatives and never grant authority from an inference.
+
 ## L4B
 
 Keep [registration](docs/l4b-protocol.md), [follow-up](docs/l4b-followup.md), [removal](docs/l4b-removal.md), [review](docs/l4b-review.md), run 1 and its source signatures intact. Run ami language l4b review 1, replay 1 and gallery with the [local setup](docs/l4b.md). Preserve the failed comparator and the corrected supplement separately. Keep member receipts observation-local, ambiguity explicit and grants out of replay.

@@ -13,6 +13,8 @@ Reviewed 2026-12-29. This register covers the four external releases enabled by 
 
 ## L4A scope
 
+The [L4C reanalysis](docs/l4c-benchmarks.md#external-reanalysis) reuses the same 256 previously consulted CLEVR v1.0 groups and cached programs. [Agreement counts](docs/l4c-external.json) retain the CLEVR credit and CC BY 4.0 notice above. No additional benchmark was acquired.
+
 The [L4A review](docs/l4a-review.md#release-and-provenance) records unchanged local CLEVR v1.0 use under the entry above, including source, credit, licence and modifications. Retain those notices with [derived scores](docs/l4a-external.json). Do not apply the original-data dedication to external inputs. No other new dataset, model or dependency was acquired. COGS, CFQ, SNLI and expanded SCAN use remain outside this approval.
 
 ## Other inputs and dependencies

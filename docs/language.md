@@ -14,7 +14,7 @@ The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by 
 
 In [F4](f34-review.md), all 48 unfamiliar combinations of supported expressions succeeded, yet all 48 passive requests failed. In [X1](x-review.md), typed execution reached 192/192 and words reached 128/192 under a fixed phrase mix. A new scene can carry a familiar sentence. A new sentence can require a familiar computation. Test those changes independently.
 
-[L4A completed](l4a-review.md) with a [versioned research interface](l4a.md). [L4B completed](l4b-review.md). Continue with L4C. No default language route or authority changed. Each campaign should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward.
+[L4A completed](l4a-review.md) with a [versioned research interface](l4a.md). [L4B completed](l4b-review.md). [L4C completed](l4c-review.md). Recommended next step is L4C.1 before wider attribution. No default language route or authority changed. Each campaign should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward.
 
 ### L4A · Meaning and unfamiliar language
 
@@ -45,6 +45,8 @@ The colour should survive undo. Change which flower is tallest between turns and
 Deliver replayable histories showing exactly what was reused, rebound, invalidated or left unresolved.
 
 ### L4C · Ambiguity and clarification
+
+[Commands](l4c.md) and [interactive exhibition](l4c-gallery/README.md). The bounded investigation found a substantial gap between supplied meanings and unfamiliar wording. For L4C.1 freeze a new parser before opening new author panels. Measure exclusions, historical mentions and scope of corrections against the simple last-colour control. Include clauses missing from every generated intention. Preserve the simpler sufficient-question test for L4D.
 
 **L4.5 · Graded language.** Separate vague quantities, contextual scales, fuzzy membership, preference, uncertain evidence, ambiguous references and unsupported concepts. Compare crisp rules, continuous scores, fuzzy operators and probabilistic alternatives on matched cases. Keep exact requirements binding even when a near miss has a higher soft score.
 

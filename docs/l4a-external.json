@@ -1,0 +1,128 @@
+{
+  "linear": {
+    "reference": 256,
+    "answered": 39,
+    "structural": 39,
+    "correct": 39,
+    "match_other_structure": 0
+  },
+  "expanded": {
+    "reference": 256,
+    "answered": 121,
+    "structural": 120,
+    "correct": 121,
+    "match_other_structure": 1
+  },
+  "frozen": {
+    "reference": 256,
+    "answered": 50,
+    "structural": 5,
+    "correct": 16,
+    "match_other_structure": 11
+  },
+  "linear-diverse512-17": {
+    "reference": 256,
+    "answered": 56,
+    "structural": 28,
+    "correct": 34,
+    "match_other_structure": 6
+  },
+  "expanded-diverse512-17": {
+    "reference": 256,
+    "answered": 121,
+    "structural": 67,
+    "correct": 91,
+    "match_other_structure": 24
+  },
+  "linear-diverse512-43": {
+    "reference": 256,
+    "answered": 56,
+    "structural": 28,
+    "correct": 34,
+    "match_other_structure": 6
+  },
+  "expanded-diverse512-43": {
+    "reference": 256,
+    "answered": 121,
+    "structural": 67,
+    "correct": 91,
+    "match_other_structure": 24
+  },
+  "linear-diverse512-79": {
+    "reference": 256,
+    "answered": 56,
+    "structural": 28,
+    "correct": 34,
+    "match_other_structure": 6
+  },
+  "expanded-diverse512-79": {
+    "reference": 256,
+    "answered": 121,
+    "structural": 67,
+    "correct": 91,
+    "match_other_structure": 24
+  },
+  "linear-diverse2048-17": {
+    "reference": 256,
+    "answered": 53,
+    "structural": 27,
+    "correct": 31,
+    "match_other_structure": 4
+  },
+  "expanded-diverse2048-17": {
+    "reference": 256,
+    "answered": 119,
+    "structural": 66,
+    "correct": 90,
+    "match_other_structure": 24
+  },
+  "linear-diverse2048-43": {
+    "reference": 256,
+    "answered": 52,
+    "structural": 27,
+    "correct": 31,
+    "match_other_structure": 4
+  },
+  "expanded-diverse2048-43": {
+    "reference": 256,
+    "answered": 119,
+    "structural": 66,
+    "correct": 90,
+    "match_other_structure": 24
+  },
+  "linear-diverse2048-79": {
+    "reference": 256,
+    "answered": 52,
+    "structural": 27,
+    "correct": 31,
+    "match_other_structure": 4
+  },
+  "expanded-diverse2048-79": {
+    "reference": 256,
+    "answered": 119,
+    "structural": 66,
+    "correct": 90,
+    "match_other_structure": 24
+  },
+  "fallback": {
+    "reference": 256,
+    "answered": 144,
+    "structural": 121,
+    "correct": 125,
+    "match_other_structure": 4
+  },
+  "confidence": {
+    "reference": 256,
+    "answered": 133,
+    "structural": 120,
+    "correct": 121,
+    "match_other_structure": 1
+  },
+  "agree": {
+    "reference": 256,
+    "answered": 65,
+    "structural": 65,
+    "correct": 65,
+    "match_other_structure": 0
+  }
+}

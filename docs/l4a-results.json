@@ -1,0 +1,658 @@
+{
+  "forecast": {
+    "F01": [
+      28,
+      30
+    ],
+    "F02": [
+      20,
+      30
+    ],
+    "F06": null,
+    "F11": "ling_cost",
+    "F03": [
+      1152,
+      1152,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "F04": [
+      1152,
+      3456,
+      0.333333,
+      0.333333,
+      0.333333
+    ],
+    "F05": [
+      -2304,
+      3456,
+      -0.666667,
+      -0.666667,
+      -0.666667
+    ],
+    "F07": [
+      416,
+      1152,
+      0.361111,
+      0.272569,
+      0.453125
+    ],
+    "F08": [
+      464,
+      1344,
+      0.345238,
+      0.260417,
+      0.429315
+    ],
+    "F08_both_generated": [
+      464,
+      1024,
+      0.453125,
+      0.359998,
+      0.545366
+    ],
+    "F09": [
+      1404,
+      11948,
+      0.117509,
+      0.110686,
+      0.124679
+    ],
+    "F10": [
+      1152,
+      1152,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "F12": [
+      1152,
+      1152,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "coverage": [
+      0,
+      16128,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "stable": 1151,
+  "panels": {
+    "smoke": [
+      10,
+      2
+    ],
+    "dev": [
+      100,
+      8
+    ],
+    "cal": [
+      200,
+      2
+    ],
+    "stable": [
+      300,
+      10
+    ],
+    "fresh": [
+      1000,
+      96
+    ]
+  },
+  "catalogue": {
+    "count": [
+      true,
+      true
+    ],
+    "exist": [
+      true,
+      true
+    ],
+    "every": [
+      true,
+      true
+    ],
+    "some": [
+      true,
+      true
+    ],
+    "not": [
+      true,
+      true
+    ],
+    "implies": [
+      true,
+      true
+    ],
+    "equal_integer": [
+      true,
+      true
+    ],
+    "greater_than": [
+      true,
+      true
+    ],
+    "convert": [
+      false,
+      true
+    ],
+    "before": [
+      false,
+      true
+    ],
+    "depends": [
+      false,
+      true
+    ],
+    "transform": [
+      false,
+      true
+    ],
+    "requires": [
+      false,
+      true
+    ],
+    "causes": [
+      false,
+      true
+    ],
+    "possible": [
+      false,
+      true
+    ],
+    "necessary": [
+      false,
+      true
+    ],
+    "prefer": [
+      false,
+      true
+    ],
+    "oblige": [
+      false,
+      true
+    ],
+    "unless": [
+      false,
+      true
+    ],
+    "maximize": [
+      false,
+      true
+    ],
+    "counterfactual": [
+      false,
+      true
+    ],
+    "source": [
+      false,
+      true
+    ],
+    "uncertain": [
+      false,
+      true
+    ],
+    "report": [
+      false,
+      true
+    ],
+    "teach": [
+      false,
+      true
+    ],
+    "choose": [
+      false,
+      true
+    ],
+    "allocate": [
+      false,
+      true
+    ],
+    "draw": [
+      false,
+      true
+    ],
+    "prove_causation": [
+      false,
+      false
+    ],
+    "temporal_duration": [
+      false,
+      false
+    ]
+  },
+  "development": {
+    "unaided": "grammar",
+    "gate": "strict",
+    "scores": {
+      "lexical": {
+        "sent": 1338,
+        "exact": 218,
+        "match": 372,
+        "counter": 330,
+        "faith": 202,
+        "wrong": 1136,
+        "partial": 0,
+        "correct_refusal": 0,
+        "false_refusal": 6
+      },
+      "grammar": {
+        "sent": 1305,
+        "exact": 1250,
+        "match": 1291,
+        "counter": 1263,
+        "faith": 1158,
+        "wrong": 147,
+        "partial": 0,
+        "correct_refusal": 0,
+        "false_refusal": 39
+      },
+      "strict": {
+        "sent": 1209,
+        "exact": 1305,
+        "match": 1209,
+        "counter": 1209,
+        "faith": 1209,
+        "wrong": 0,
+        "partial": 96,
+        "correct_refusal": 96,
+        "false_refusal": 39
+      },
+      "residual": {
+        "sent": 1209,
+        "exact": 1305,
+        "match": 1209,
+        "counter": 1209,
+        "faith": 1209,
+        "wrong": 0,
+        "partial": 96,
+        "correct_refusal": 96,
+        "false_refusal": 39
+      }
+    }
+  },
+  "frames": {
+    "direct": {
+      "sent": 1152,
+      "exact": 1152,
+      "match": 1152,
+      "counter": 1152,
+      "faith": 1152,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 0,
+      "n": 1152
+    },
+    "polite": {
+      "sent": 1152,
+      "exact": 1152,
+      "match": 1152,
+      "counter": 1152,
+      "faith": 1152,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 0,
+      "n": 1152
+    },
+    "question": {
+      "sent": 1152,
+      "exact": 1152,
+      "match": 1152,
+      "counter": 1152,
+      "faith": 1152,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 0,
+      "n": 1152
+    },
+    "relative": {
+      "sent": 1152,
+      "exact": 1152,
+      "match": 1152,
+      "counter": 1152,
+      "faith": 1152,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 0,
+      "n": 1152
+    },
+    "repeated": {
+      "sent": 1152,
+      "exact": 1152,
+      "match": 1152,
+      "counter": 1152,
+      "faith": 1152,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 0,
+      "n": 1152
+    },
+    "combination": {
+      "sent": 1152,
+      "exact": 1152,
+      "match": 1152,
+      "counter": 1152,
+      "faith": 1152,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 0,
+      "n": 1152
+    },
+    "passive": {
+      "sent": 1152,
+      "exact": 1152,
+      "match": 1152,
+      "counter": 1152,
+      "faith": 1152,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 0,
+      "n": 1152
+    },
+    "cleft": {
+      "sent": 0,
+      "exact": 0,
+      "match": 0,
+      "counter": 0,
+      "faith": 0,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 1152,
+      "n": 1152
+    },
+    "ellipsis": {
+      "sent": 0,
+      "exact": 0,
+      "match": 0,
+      "counter": 0,
+      "faith": 0,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 1152,
+      "n": 1152
+    },
+    "lexical": {
+      "sent": 0,
+      "exact": 0,
+      "match": 0,
+      "counter": 0,
+      "faith": 0,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 1152,
+      "n": 1152
+    },
+    "corrupt": {
+      "sent": 736,
+      "exact": 736,
+      "match": 736,
+      "counter": 736,
+      "faith": 736,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 416,
+      "n": 1152
+    },
+    "essential": {
+      "sent": 0,
+      "exact": 1152,
+      "match": 0,
+      "counter": 0,
+      "faith": 0,
+      "wrong": 0,
+      "partial": 1152,
+      "correct_refusal": 1152,
+      "false_refusal": 0,
+      "n": 1152
+    },
+    "wording": {
+      "sent": 1152,
+      "exact": 1152,
+      "match": 1152,
+      "counter": 1152,
+      "faith": 1152,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 0,
+      "n": 1152
+    },
+    "domain": {
+      "sent": 1056,
+      "exact": 1056,
+      "match": 1056,
+      "counter": 1056,
+      "faith": 1056,
+      "wrong": 0,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 96,
+      "n": 1152
+    }
+  },
+  "meanings": {
+    "count": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "none": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "exact": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "lower": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "upper": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "except": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "direction": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "time": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "reference": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "condition": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "artwork": {
+      "sent": 928,
+      "exact": 1024,
+      "match": 928,
+      "counter": 928,
+      "faith": 928,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 320,
+      "n": 1344
+    },
+    "unit": {
+      "sent": 800,
+      "exact": 896,
+      "match": 800,
+      "counter": 800,
+      "faith": 800,
+      "wrong": 0,
+      "partial": 96,
+      "correct_refusal": 96,
+      "false_refusal": 448,
+      "n": 1344
+    }
+  },
+  "arms": {
+    "lexical": {
+      "sent": 15200,
+      "exact": 2144,
+      "match": 4055,
+      "counter": 3328,
+      "faith": 1952,
+      "wrong": 13248,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 928
+    },
+    "grammar": {
+      "sent": 12160,
+      "exact": 11648,
+      "match": 11948,
+      "counter": 11724,
+      "faith": 10544,
+      "wrong": 1616,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 3968
+    },
+    "raw": {
+      "sent": 12160,
+      "exact": 12160,
+      "match": 12160,
+      "counter": 12160,
+      "faith": 11008,
+      "wrong": 1152,
+      "partial": 0,
+      "correct_refusal": 0,
+      "false_refusal": 3968
+    },
+    "residual": {
+      "sent": 11008,
+      "exact": 12160,
+      "match": 11008,
+      "counter": 11008,
+      "faith": 11008,
+      "wrong": 0,
+      "partial": 1152,
+      "correct_refusal": 1152,
+      "false_refusal": 3968
+    },
+    "strict": {
+      "sent": 11008,
+      "exact": 12160,
+      "match": 11008,
+      "counter": 11008,
+      "faith": 11008,
+      "wrong": 0,
+      "partial": 1152,
+      "correct_refusal": 1152,
+      "false_refusal": 3968
+    }
+  },
+  "diagnostics": {
+    "bytes": 5340688,
+    "nodes": 72576,
+    "legacy_parse": 224,
+    "parse_ns": 139087300
+  }
+}

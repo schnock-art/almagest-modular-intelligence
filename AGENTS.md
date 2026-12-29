@@ -1,5 +1,11 @@
 # Working on Almagest Modular Intelligence
 
+## Licensing and dataset handling
+
+Read [project terms](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.md) and the [experiment procedure](docs/experiment-licensing.md) before using data or releasing artefacts. Apply the procedure to every experiment, replay, gallery and teaching transfer. Record input rights and planned outputs in the protocol, then actual use, changes, attribution and release decisions in the review. Reference an existing record for unchanged replays. Keep frozen evidence intact.
+
+Check the exact upstream version, permitted purpose, notices, privacy and redistribution rights separately for data, media, weights and code. Keep raw external and private inputs, protected IDs and restricted derivatives out of Git. Hold unclear uses, document gaps and continue with cleared controls. Inspect staged and packaged outputs. Never apply project licences to third-party material or infer permission to train, publish or teach from permission to evaluate. Follow [contribution guidance](CONTRIBUTING.md).
+
 ## F3 and F4
 
 Preserve [protocol](docs/f34-protocol.md), [measurement correction](docs/f34-correction.md), [review](docs/f34-review.md), attempts 1 and 2 and corrected run 3. Run ami composition review 3, M4 Python on experiments/audit_f34.py 3 and ami composition gallery. Keep ask unchanged, reconstruction before rasterisation and all unresolved clauses through partial delivery. Keep human judgements separate.

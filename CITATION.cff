@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite Almagest and include the revision and study identifier for experimental results."
+title: "Almagest Modular Intelligence"
+type: software
+authors:
+  - name: "Almagest Modular Intelligence contributors"
+repository-code: "https://github.com/schnock-art/almagest-modular-intelligence"
+license: MPL-2.0

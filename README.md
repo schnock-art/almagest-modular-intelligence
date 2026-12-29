@@ -1,5 +1,13 @@
 # Almagest Modular Intelligence
 
+Almagest exists to advance the understanding and development of modular intelligence as a shared human endeavour. We encourage independent implementations, commercial applications, scientific investigation and the exchange of knowledge while preserving the openness of our common foundations.
+
+> Knowledge should be allowed to propagate beyond the intelligence that first acquired it.
+
+[Licensing](LICENSING.md) · [Dataset register](THIRD_PARTY_NOTICES.md) · [Experiment procedure](docs/experiment-licensing.md) · [Contributing](CONTRIBUTING.md) · [Citation](CITATION.cff)
+
+The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
+
 ## F3 and F4 | An Intention, Many Worlds
 
 [Twelfth exhibition and scientific review](docs/f34-review.md) | [Try the local commands](docs/f34.md). After release build with O1, try `target/release/ami composition draw "Draw a garden with five mostly warm flowers."` or `target/release/ami intention trace "Draw five melancholic flowers."`. The latter keeps the unresolved request visible.

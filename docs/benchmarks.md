@@ -1,5 +1,7 @@
 # External benchmark plan
 
+Check the [dataset register](../THIRD_PARTY_NOTICES.md) and [experiment release procedure](experiment-licensing.md) before use. The candidate screen below records leads for review. Only the four pinned B1 releases have existing local evaluation records.
+
 [K1](k1-review.md) retires another 256 CLEVR v1.0 validation groups (4,911 cumulative). After excluding the earlier 4,655, take the first 256 by SHA-256 of compact JSON ["K1", image key] as in experiments/k1_external.py. Supplied counts only. Preserve the [B1 attribution and release terms](b1-review.md).
 
 Retire [I3.1b](i31b-protocol.md) seeds and all derived tapes for new claims. Resample complete trajectories or balanced blocks. Do not count repeated timing windows, correlated reference triples, alternate policies or controls as additional independent cases. Compare random and deterministic schedules at equal acquisition counts.
@@ -86,7 +88,7 @@ Links point to release pages, data cards or repositories. These are planning dec
 | [CLEVR](https://cs.stanford.edu/people/jcjohns/clevr/) | Publisher releases data under CC BY 4.0. Attribute and mark changes. | A3 spatial predicates. Compare scene + program, scene + question, image + program and image + question separately. Only the last is end-to-end visual QA. Hold out relation combinations. |
 | [GSM8K](https://huggingface.co/datasets/openai/gsm8k) | OpenAI card lists MIT. Preserve notice. | Text and arithmetic. Score supplied structured expressions separately from raw question interpretation. Keep worked solutions evaluator-only. |
 | [DocLayNet](https://huggingface.co/datasets/ds4sd/DocLayNet) | Data card lists CDLA-Permissive-1.0. Retain notices and check document rights before sharing. | M4 region proposals and R1 observation identity. Group pages by document. Layout boxes do not establish transcription accuracy. |
-| [SCAN](https://github.com/brendenlake/SCAN/blob/master/LICENSE) | Repository BSD terms. Preserve applicable notices. | A3 held-out command compositions. Compare explicit mappings with retrieval on the same split. |
+| [SCAN](https://github.com/brendenlake/SCAN/blob/master/LICENSE) | BSD-style notice names CommAI-env software. See the register for the command-file scope limitation. | A3 held-out command compositions. Compare explicit mappings with retrieval on the same split. |
 | [ARC-AGI-2](https://github.com/arcprize/ARC-AGI-2) | Public repository Apache-2.0. Keep licence and applicable notices. Check competition terms separately. | A4 grid abstraction. Keep public evaluation tasks outside development memory. |
 
 ### Conditional and deferred candidates

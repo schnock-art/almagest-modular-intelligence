@@ -1,0 +1,20 @@
+# Third-party notices and dataset register
+
+Reviewed 2026-12-29. This register covers the four external releases enabled by [B1](docs/b1-review.md). The [registry](experiments/b1_registry.py) records exact source URLs, archive ranges, sizes and SHA-256 pins. Use the [benchmark ledger](docs/benchmarks.md) for split history and exclusions. Use the [experiment procedure](docs/experiment-licensing.md) for changes.
+
+**Current AMI scope** is local evaluation from the pinned inputs and release of original aggregate measurements after checking for source content. A training split name does not approve training. Reassess training, adaptation, redistribution, publishing examples, challenge submission and sharing learned material separately. These are project decisions. Upstream terms may permit wider uses.
+
+| Key and release | Attribution and licence evidence | Evaluated input and publication boundary |
+|---|---|---|
+| CLEVR v1.0 | Justin Johnson et al., Facebook, 2017. [Publisher and paper](https://cs.stanford.edu/people/jcjohns/clevr/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Image-free archive. AMI joins scene, question and program data, groups by image, samples and computes aggregates. Retain credit, source and licence link and identify changes when sharing covered material. |
+| GSM8K | OpenAI, 2021. [Dataset card](https://huggingface.co/datasets/openai/gsm8k), [MIT notice at 3101c7d](https://github.com/openai/grade-school-math/blob/3101c7d5072418e28b9008a6636bde82a006892c/LICENSE) | Original train and test JSONL, local grouped sampling and arithmetic evaluation. Worked solutions stay evaluator-only. Preserve the full copyright and permission notice with copies or substantial portions. |
+| DocLayNet 1.0.0 | IBM, Pfitzmann et al. [Release](https://github.com/DS4SD/DocLayNet), [dataset card](https://huggingface.co/datasets/docling-project/DocLayNet), [CDLA-Permissive-1.0](https://spdx.org/licenses/CDLA-Permissive-1.0.html) | Core ZIP validation and test COCO annotations only. AMI groups documents and computes geometric checks. For shared data retain provider credits and the agreement or a link, and mark enhanced files. Distinguish computational results under sections 1.10 and 3.4. Page images and source documents require separate review. |
+| SCAN add-primitive jump | Brenden Lake and Marco Baroni. [Project](https://github.com/brendenlake/SCAN), [Facebook BSD-style notice at c4b756c](https://github.com/brendenlake/SCAN/blob/c4b756cbc010d75c912f16c42c8f15dc6b7e6c8f/LICENSE) | Local train/test command files and compositional scoring. The pinned notice names CommAI-env software. Keep command-file redistribution and expanded use on hold pending scope confirmation. Retain copyright, conditions, disclaimer and non-endorsement terms. |
+
+## Other inputs and dependencies
+
+The [candidate screen](docs/benchmarks.md#candidate-register-and-licence-screen) is a shortlist. All other external datasets remain on hold until independently reviewed and registered. Never use a repository's code licence alone as evidence for its data, annotations, embedded images or model weights.
+
+- [Cargo.lock](Cargo.lock) and [perception requirements](perception/requirements.txt) identify software dependencies. Review the release actually shipped, including transitive and native components, and bundle applicable upstream licence texts and notices with distributions. This register is not a complete binary distribution notice bundle.
+- [OCR provisioning](perception/model.py) pins Tesseract tessdata_fast 4.1.0 English weights. [E4.2 model records](docs/e42-models.json) identify local models. Their upstream terms apply independently. Model metadata does not grant permission to redistribute weights or training data.
+- Keep private recordings, cached datasets, selected benchmark IDs, raw responses and private checkpoints out of Git. If a package will include third-party material, review each included component and ship required notices with it. A link in this register may be insufficient.

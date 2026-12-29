@@ -1,5 +1,13 @@
 # Almagest Modular Intelligence
 
+Almagest exists to advance the understanding and development of modular intelligence as a shared human endeavour. We encourage independent implementations, commercial applications, scientific investigation and the exchange of knowledge while preserving the openness of our common foundations.
+
+> Knowledge should be allowed to propagate beyond the intelligence that first acquired it.
+
+[Licensing](LICENSING.md) · [Dataset register](THIRD_PARTY_NOTICES.md) · [Experiment procedure](docs/experiment-licensing.md) · [Contributing](CONTRIBUTING.md) · [Citation](CITATION.cff)
+
+The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
+
 ## S1, K2 and K3 | The Apprentice's Garden
 
 [Follow Iris from first lesson to teaching Linden](docs/sk-review.md) or [reproduce the study](docs/sk.md). With the release build and M4 environment, run `target/release/ami school trace`, `target/release/ami capability validate` and `target/release/ami school gallery`. The local experiment separates learning, validation and permission to act.

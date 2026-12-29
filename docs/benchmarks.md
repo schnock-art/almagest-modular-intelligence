@@ -2,6 +2,8 @@
 
 Check the [dataset register](../THIRD_PARTY_NOTICES.md) and [experiment release procedure](experiment-licensing.md) before use. The candidate screen below records leads for review. Only the four pinned B1 releases have existing local evaluation records.
 
+[L4B](l4b.md) uses original scripted blocks. Retire [all five panels](l4b-protocol.md), the 560000 to 560127 follow-up, 580000 demonstrations and all removal cells. No additional CLEVR groups or blind language submissions. Reserve independent L4C and L4D cases.
+
 [L4A](l4a-review.md) retires 256 additional CLEVR v1.0 validation image groups, **5,167 cumulative**. After K1, sort unused groups by SHA256 of compact JSON ["L4A", key] and choose the first 256, selecting one question per group by the same ordering on question index. Retire the entire image and questions. See [sampler](../experiments/ling_external.py).
 
 [K1](k1-review.md) retires another 256 CLEVR v1.0 validation groups (4,911 cumulative). After excluding the earlier 4,655, take the first 256 by SHA-256 of compact JSON ["K1", image key] as in experiments/k1_external.py. Supplied counts only. Preserve the [B1 attribution and release terms](b1-review.md).

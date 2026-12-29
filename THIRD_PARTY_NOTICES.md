@@ -11,6 +11,10 @@ Reviewed 2026-12-29. This register covers the four external releases enabled by 
 | DocLayNet 1.0.0 | IBM, Pfitzmann et al. [Release](https://github.com/DS4SD/DocLayNet), [dataset card](https://huggingface.co/datasets/docling-project/DocLayNet), [CDLA-Permissive-1.0](https://spdx.org/licenses/CDLA-Permissive-1.0.html) | Core ZIP validation and test COCO annotations only. AMI groups documents and computes geometric checks. For shared data retain provider credits and the agreement or a link, and mark enhanced files. Distinguish computational results under sections 1.10 and 3.4. Page images and source documents require separate review. |
 | SCAN add-primitive jump | Brenden Lake and Marco Baroni. [Project](https://github.com/brendenlake/SCAN), [Facebook BSD-style notice at c4b756c](https://github.com/brendenlake/SCAN/blob/c4b756cbc010d75c912f16c42c8f15dc6b7e6c8f/LICENSE) | Local train/test command files and compositional scoring. The pinned notice names CommAI-env software. Keep command-file redistribution and expanded use on hold pending scope confirmation. Retain copyright, conditions, disclaimer and non-endorsement terms. |
 
+## L4A scope
+
+The [L4A review](docs/l4a-review.md#release-and-provenance) records unchanged local CLEVR v1.0 use under the entry above, including source, credit, licence and modifications. Retain those notices with [derived scores](docs/l4a-external.json). Do not apply the original-data dedication to external inputs. No other new dataset, model or dependency was acquired. COGS, CFQ, SNLI and expanded SCAN use remain outside this approval.
+
 ## Other inputs and dependencies
 
 The [candidate screen](docs/benchmarks.md#candidate-register-and-licence-screen) is a shortlist. All other external datasets remain on hold until independently reviewed and registered. Never use a repository's code licence alone as evidence for its data, annotations, embedded images or model weights.

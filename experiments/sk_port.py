@@ -272,7 +272,12 @@ class Instance:
             return False
         key = binding(p)
         self.audit.append(("quarantined", key))
-        if not host.check(self.name, "evaluate", key, 16):
+        if not host.check(
+            self.name,
+            "evaluate",
+            key,
+            16 + (len(p.evidence) if type(p) == Passport else 0),
+        ):
             self.audit.append(("rejected", "no evaluation grant"))
             return False
         before = self.context(host)
@@ -343,5 +348,15 @@ def factory(name, history, **kwargs):
 
 def local(w, h, p, checks, allow=True):
     if allow:
-        h.grant(w.name, "evaluate", binding(p), 16)
+        h.grant(
+            w.name,
+            "evaluate",
+            binding(p),
+            16
+            + (
+                len(p.evidence)
+                if type(p) == Passport and type(p.evidence) == tuple
+                else 0
+            ),
+        )
     return w.admit(p, h, checks)

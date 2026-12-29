@@ -1,0 +1,463 @@
+{
+  "initial": {
+    "view": {
+      "data": [
+        124,
+        36,
+        71,
+        127,
+        46,
+        78,
+        49,
+        111
+      ],
+      "unit": "bits",
+      "gains": [
+        1
+      ],
+      "limit": 20,
+      "goal": "garden",
+      "words": "draw a garden",
+      "ports": [
+        "interval",
+        "scale",
+        "study",
+        "flag",
+        "apply",
+        "report",
+        "bloom"
+      ],
+      "budget": 8,
+      "destination": "local",
+      "allowed": true,
+      "final": true,
+      "probes": 1,
+      "unresolved": ""
+    },
+    "policy": "goal",
+    "stages": {
+      "interpret": 1900,
+      "discover": 1800,
+      "plan": 7300,
+      "memory": 7000,
+      "external": 400
+    },
+    "probes": 0,
+    "lessons": [],
+    "authority": [
+      true
+    ],
+    "plans": [
+      [
+        "study",
+        "apply",
+        "bloom"
+      ]
+    ],
+    "questions": 0,
+    "selected": [
+      "study",
+      "apply",
+      "bloom"
+    ],
+    "status": "procedure",
+    "success": false,
+    "wall": 23600,
+    "cpu": 0
+  },
+  "rejection": {
+    "view": {
+      "data": [
+        124,
+        36,
+        71,
+        127,
+        46,
+        78,
+        49,
+        111
+      ],
+      "unit": "bits",
+      "gains": [
+        1
+      ],
+      "limit": 20,
+      "goal": "garden",
+      "words": "draw a garden",
+      "ports": [
+        "interval",
+        "scale",
+        "study",
+        "flag",
+        "apply",
+        "report",
+        "bloom"
+      ],
+      "budget": 8,
+      "destination": "local",
+      "allowed": true,
+      "final": true,
+      "probes": 1,
+      "unresolved": ""
+    },
+    "policy": "goal",
+    "stages": {
+      "interpret": 1200,
+      "discover": 1000,
+      "plan": 4200,
+      "memory": 2400,
+      "validation": 99700,
+      "external": 400
+    },
+    "probes": 0,
+    "lessons": [
+      [
+        "Iris-draft",
+        "368d12b3743b469968efb5cbef2184a1a723c7d89e4c244a69f03fed09ea4f7d",
+        false
+      ]
+    ],
+    "authority": [
+      true
+    ],
+    "plans": [
+      [
+        "study",
+        "apply",
+        "bloom"
+      ]
+    ],
+    "questions": 0,
+    "selected": [
+      "study",
+      "apply",
+      "bloom"
+    ],
+    "status": "validation",
+    "success": false,
+    "wall": 112200,
+    "cpu": 0
+  },
+  "disagreements": [
+    [
+      24,
+      1,
+      0
+    ],
+    [
+      91,
+      0,
+      1
+    ],
+    [
+      83,
+      0,
+      1
+    ],
+    [
+      51,
+      0,
+      1
+    ],
+    [
+      52,
+      1,
+      0
+    ],
+    [
+      50,
+      1,
+      0
+    ],
+    [
+      82,
+      1,
+      0
+    ]
+  ],
+  "lesson": {
+    "view": {
+      "data": [
+        124,
+        36,
+        71,
+        127,
+        46,
+        78,
+        49,
+        111
+      ],
+      "unit": "bits",
+      "gains": [
+        1
+      ],
+      "limit": 20,
+      "goal": "",
+      "words": "draw a garden",
+      "ports": [
+        "interval",
+        "scale",
+        "study",
+        "flag",
+        "apply",
+        "report",
+        "bloom"
+      ],
+      "budget": 8,
+      "destination": "local",
+      "allowed": true,
+      "final": true,
+      "probes": 1,
+      "unresolved": ""
+    },
+    "policy": "goal",
+    "stages": {
+      "interpret": 1500,
+      "discover": 800,
+      "plan": 4400,
+      "memory": 1900,
+      "validation": 121400,
+      "grant": 14500,
+      "study": 400,
+      "apply": 108100,
+      "render": 1377200,
+      "observe": 11111100,
+      "bloom": 1700,
+      "release": 3900,
+      "external": 10602800
+    },
+    "probes": 0,
+    "lessons": [
+      [
+        "Iris-draft",
+        "368d12b3743b469968efb5cbef2184a1a723c7d89e4c244a69f03fed09ea4f7d",
+        false
+      ],
+      [
+        "Iris",
+        "2dc712108783d019d0402f9195f71ae7fd1949dd0640376a08301faffb1bc057",
+        true
+      ]
+    ],
+    "authority": [
+      true,
+      true
+    ],
+    "plans": [
+      [
+        "study",
+        "apply",
+        "bloom"
+      ]
+    ],
+    "questions": 0,
+    "selected": [
+      "study",
+      "apply",
+      "bloom"
+    ],
+    "readbacks": [
+      [
+        1,
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ]
+    ],
+    "bits": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "status": "delivered",
+    "success": true,
+    "wall": 23356300,
+    "cpu": 15625000
+  },
+  "rule": [
+    "if",
+    [
+      [
+        4,
+        true
+      ],
+      [
+        3,
+        false
+      ],
+      [
+        0,
+        true
+      ]
+    ]
+  ],
+  "candidate_bytes": {
+    "ivory": 22450,
+    "indigo": 22449,
+    "offset": 22469,
+    "final": 22449,
+    "independent": 22483
+  },
+  "readings": {
+    "ivory": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "indigo": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "offset": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "independent": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "chosen": "indigo",
+  "later": {
+    "view": {
+      "data": [
+        38,
+        8,
+        121,
+        96,
+        101,
+        29,
+        16,
+        115
+      ],
+      "unit": "bits",
+      "gains": [
+        1
+      ],
+      "limit": 20,
+      "goal": "garden",
+      "words": "make a garden",
+      "ports": [
+        "interval",
+        "scale",
+        "study",
+        "flag",
+        "apply",
+        "report",
+        "bloom"
+      ],
+      "budget": 8,
+      "destination": "local",
+      "allowed": true,
+      "final": true,
+      "probes": 1,
+      "unresolved": ""
+    },
+    "policy": "goal",
+    "stages": {
+      "interpret": 2400,
+      "discover": 1500,
+      "plan": 7100,
+      "memory": 4800,
+      "validation": 88300,
+      "grant": 17100,
+      "study": 400,
+      "apply": 110200,
+      "render": 1338700,
+      "observe": 10298800,
+      "bloom": 1400,
+      "release": 3100,
+      "external": 10194200
+    },
+    "probes": 0,
+    "lessons": [
+      [
+        "retained",
+        "2dc712108783d019d0402f9195f71ae7fd1949dd0640376a08301faffb1bc057",
+        true
+      ]
+    ],
+    "authority": [
+      true,
+      true
+    ],
+    "plans": [
+      [
+        "study",
+        "apply",
+        "bloom"
+      ]
+    ],
+    "questions": 0,
+    "selected": [
+      "study",
+      "apply",
+      "bloom"
+    ],
+    "readbacks": [
+      [
+        2,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    ],
+    "bits": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "status": "delivered",
+    "success": true,
+    "wall": 22076200,
+    "cpu": 15625000
+  },
+  "elapsed_ns": 100149700
+}

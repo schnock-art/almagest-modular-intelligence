@@ -2,6 +2,10 @@
 
 X asks how much work is performed by AMI and how much is hidden in the experimenter's choice of interface. Repeat after material changes in the available faculties or their contracts. Preserve separate dimensions for breadth, verified service, independence, recovery, retention, effects and physical expenditure. A single score would obscure an unsafe success or a deliberate abstention.
 
+## X1.1 | Adequacy and choice
+
+The [first consolidation](x11.md) added finite alternative models, executable provider competition, retention windows and an [independent witness experiment](x11-review.md). Keep this population separate from X1 scores. Its false refusals and the held-out interaction error are regression cases for future campaigns.
+
 ## X1 | Integrated Modular Intelligence
 
 [Baseline census](x-census.md) / [registered contrasts](x-protocol.md) / [results and exhibition](x-review.md)

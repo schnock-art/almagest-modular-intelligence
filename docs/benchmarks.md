@@ -32,6 +32,10 @@ B1 implemented after [E4.1](e41-review.md) · [Roadmap](research.md) · [Memory 
 
 Use generated controls to isolate a mechanism and external problems to test whether it travels. First freeze a small CLEVR reasoning set, a GSM8K text set and a DocLayNet layout set. Start with the task AMI can actually execute. An unsupported interface is a coverage gap. The [B1 release registry](../experiments/b1_registry.py) enables four local evaluation paths. See [release pins, usage and results](b1-review.md). No automatic downloads or scheduled runs.
 
+## X1.1 retirement
+
+[Run 2 and witness supplement 1](x11-review.md) consumed the new synthetic integration panels. The stable blocks serve regression and counter measurement only. No new external data groups. Retire both fresh sets for future claims.
+
 ## X/1 retirement
 
 [Run 1](x-review.md) consumed the synthetic fresh panel. Stable blocks are regression only. The separate exhibition and subsequent rare-rule controls are exposed. Use the [X procedure](x.md) for new populations. No external groups were added.

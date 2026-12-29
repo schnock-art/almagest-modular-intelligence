@@ -8,6 +8,10 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## X1.1 | The Garden Beyond the Map
+
+[Explore the fifteenth exhibition and findings](docs/x11-review.md). With the [local research setup](docs/x11.md), run `target/release/ami integrate blindspot`, `target/release/ami integrate choose` and `target/release/ami integrate beyond`. The earlier X1 gallery remains available.
+
 ## X1 | Integrated Modular Intelligence
 
 [Visit A Garden of Borrowed Knowledge and see where integration failed](docs/x-review.md). With the [research setup](docs/x.md), run `target/release/ami integrate capabilities`, `target/release/ami integrate trace` and `target/release/ami integrate gallery`. The experiment uses a closed local vocabulary and passive outputs.

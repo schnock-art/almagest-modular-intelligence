@@ -6,6 +6,10 @@ Read [project terms](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.m
 
 Check the exact upstream version, permitted purpose, notices, privacy and redistribution rights separately for data, media, weights and code. Keep raw external and private inputs, protected IDs and restricted derivatives out of Git. Hold unclear uses, document gaps and continue with cleared controls. Inspect staged and packaged outputs. Never apply project licences to third-party material or infer permission to train, publish or teach from permission to evaluate. Follow [contribution guidance](CONTRIBUTING.md).
 
+## X1.1
+
+Preserve the [protocol](docs/x11-protocol.md), [follow-up](docs/x11-followup.md), [review](docs/x11-review.md), original smoke run, primary run 2 and supplementary run 1. Use ami integrate choice-review 2, ami integrate audit-choice 2, M4 Python on experiments/audit_xc.py 2 and ami integrate beyond. Keep simulation prices separate from energy and preserve local admission and unresolved evidence. Use [new numbers](docs/x11.md) for new runs.
+
 ## X1
 
 Preserve the [census](docs/x-census.md), [registration](docs/x-protocol.md), [review](docs/x-review.md), X/1 world, planner, trial and both panels of run 1. Run ami integrate review 1, ami integrate replay 1 and ami integrate gallery. Retire the fresh population. Keep external scoring out of the solver and validate grants again at delivery. See [X](docs/x.md).

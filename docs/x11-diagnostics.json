@@ -1,0 +1,116 @@
+{
+  "changing": {
+    "times": {
+      "development": {
+        "fresh": 3172700.0,
+        "adaptive": 3184343.75,
+        "retain": 3306200.0
+      },
+      "evaluation": {
+        "fresh": 3444890.625,
+        "adaptive": 3293379.1666666665,
+        "retain": 3610946.875
+      }
+    },
+    "dominance": {
+      "total": 576,
+      "all_correct": 572,
+      "clear": 440,
+      "identified": 438,
+      "stale_or_failed_checks": 480
+    }
+  },
+  "garden": {
+    "times": {
+      "development": {
+        "fresh": 29586381.25,
+        "adaptive": 29392981.25,
+        "retain": 26524243.75
+      },
+      "evaluation": {
+        "fresh": 30404448.958333332,
+        "adaptive": 30057300.0,
+        "retain": 29156947.916666668
+      }
+    },
+    "dominance": {
+      "total": 96,
+      "all_correct": 68,
+      "stale_or_failed_checks": 0,
+      "clear": 34,
+      "identified": 24
+    }
+  },
+  "repeat": {
+    "times": {
+      "development": {
+        "fresh": 2833987.5,
+        "adaptive": 1539843.75,
+        "retain": 1580775.0
+      },
+      "evaluation": {
+        "fresh": 3165429.1666666665,
+        "adaptive": 1835726.0416666667,
+        "retain": 1872579.1666666667
+      }
+    },
+    "dominance": {
+      "total": 576,
+      "all_correct": 570,
+      "clear": 426,
+      "identified": 425,
+      "stale_or_failed_checks": 0
+    }
+  },
+  "routes": {
+    "2": 288,
+    "retained": 174,
+    "retained_ok": 136,
+    "two_retained": 172,
+    "two_teacher": 157,
+    "two_school": 99,
+    "two_cheap": 205,
+    "two_reliable": 245,
+    "two_priority": 203,
+    "two_efficiency": 235,
+    "two_integrated": 259,
+    "two_history": 225,
+    "teacher": 181,
+    "teacher_ok": 141,
+    "3": 223,
+    "school": 325,
+    "school_ok": 320,
+    "three_retained": 157,
+    "three_teacher": 146,
+    "three_school": 219,
+    "three_cheap": 144,
+    "three_reliable": 195,
+    "three_priority": 157,
+    "three_efficiency": 179,
+    "three_integrated": 219,
+    "three_history": 219,
+    "1": 169,
+    "0": 88
+  },
+  "development": {
+    "retained": 52,
+    "teacher": 57,
+    "school": 52,
+    "cheap": 76,
+    "reliable": 89,
+    "priority": 68,
+    "efficiency": 86,
+    "integrated": 98,
+    "history": 94
+  },
+  "all_simple_F07": [
+    0.044270833333333336,
+    0.028645833333333332,
+    0.061197916666666664
+  ],
+  "strongest_realised_fixed": [
+    0.2747395833333333,
+    0.24088541666666666,
+    0.30859375
+  ]
+}

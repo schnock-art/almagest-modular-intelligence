@@ -6,7 +6,63 @@
 
 The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by [O1](output.md). Preserve direct nonlinguistic paths.
 
-[F4](graded-concepts.md) will distinguish graded terms such as “slightly off-centre” from ambiguous references. Preserve competing interpretations and test whether clarification changes the answer. Keep membership, confidence and preference separate.
+[F4](graded-concepts.md) set out to distinguish graded terms such as “slightly off-centre” from ambiguous references. Preserve competing interpretations and test whether clarification changes the answer. Keep membership, confidence and preference separate.
+
+## L4 programme
+
+**How much linguistic intelligence can emerge from integrating capabilities that were originally developed for entirely nonlinguistic purposes?**
+
+In [F4](f34-review.md), all 48 unfamiliar combinations of supported expressions succeeded, yet all 48 passive requests failed. In [X1](x-review.md), typed execution reached 192/192 and words reached 128/192 under a fixed phrase mix. A new scene can carry a familiar sentence. A new sentence can require a familiar computation. Test those changes independently.
+
+Run four campaigns after X1.1. Each should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward. These are research plans. No new language route or authority is enabled.
+
+### L4A · Meaning and unfamiliar language
+
+**L4.1 · Semantic infrastructure.** Start with a catalogue of intentions and ask which ones AMI can express, execute and verify when supplied directly. Include entities, relations, quantities, units, time, causality, transformations, scope, negation, conditions, exceptions, possibility, obligation, preferences, provenance and counterfactuals. Map existing scene questions, constructive instructions and report requests into typed goals where their meanings agree. Preserve original spans, alternatives, unsupported clauses and the distinction between explicit requirements and defaults.
+
+> Draw five flowers unless they would overlap. In that case draw as many as possible while preserving symmetry.
+
+Check the fallback condition, maximum count and symmetry independently. If a clause cannot be represented, record the gap before scoring translation. Maintain separate scores for expressibility, faithful interpretation, binding, execution and verified fulfilment, including an end-to-end denominator covering all requests.
+
+**L4.2 · Linguistic generalisation.** Pair paraphrases that preserve meaning with minimal changes that reverse it. Vary voice, word order, synonyms, spelling, informal language, ellipsis, redundancy, indirect requests, nested clauses and quantifier scope. Include both naturally occurring errors and controlled perturbations, reported separately. Hold out whole grammatical constructions, authors, domains and semantic combinations. Reserve independent wording before exposing examples to developers. Explore German and Spanish on matched intentions with independent fluent review where available. Report each language separately.
+
+Deliver a coverage matrix and a frozen interpreter baseline. Identify which failures a better interpreter could solve with the current vocabulary.
+
+### L4B · Reuse and context
+
+**L4.3 · Structural reuse.** Cross familiar and unfamiliar wording with familiar and unfamiliar task structure. Compare fresh translation, exact lookup, M5 state reuse and A4 analogy. For example, ask which roads, branches or dependencies may be removed while preserving a specified connection. Include lookalikes with different direction, capacity or failure conditions. Verify correspondence before transfer. Measure useful transfer, misleading reuse and the cost of validating it.
+
+**L4.4 · Context and incremental interpretation.** Compare full reinterpretation with updating a semantic graph clause by clause and turn by turn. Preserve the identity of referenced objects, modification history and active constraints. Test corrections, undo, pronouns, changed observations, superseded instructions and changes of output or destination.
+
+> Make the tallest flower blue. Move it left. Undo the move. Export as SVG.
+
+The colour should survive undo. Change which flower is tallest between turns and check when the original reference persists or needs clarification. Change units, scene version, evidence scope or delivery grants independently. Invalidate stale bindings, trace downstream errors and recheck delivery permissions. A reusable plan carries no authority.
+
+Deliver replayable histories showing exactly what was reused, rebound, invalidated or left unresolved.
+
+### L4C · Ambiguity and clarification
+
+**L4.5 · Graded language.** Separate vague quantities, contextual scales, fuzzy membership, preference, uncertain evidence, ambiguous references and unsupported concepts. Compare crisp rules, continuous scores, fuzzy operators and probabilistic alternatives on matched cases. Keep exact requirements binding even when a near miss has a higher soft score.
+
+**L4.6 · Pragmatics and intention.** Pair explicit requests with indirect expressions under different contexts. “Something looks wrong with these readings” might invite a comparison, a diagnostic check or a question. Preserve multiple defensible goals and distinguish what the speaker said from what AMI inferred. Test cases where essential context is absent or every candidate omits the same clause. Inferred intent never grants permission to act.
+
+**L4.7 · Interactive interpretation.** Treat clarification as a diagnostic observation. Compare asking every time, never asking, a fixed question and selecting a question whose possible answers change the decision. Include incomplete, contradictory, stale and unavailable replies. Permit a shared answer across interpretations while preserving unresolved bindings for later turns. Measure unnecessary questions, useful corrections, residual errors and total interaction cost. Separate scripted respondents from human exchanges. Keep open-ended generation and dialogue research with L7.
+
+Deliver traces that explain why AMI asked, proceeded, reported partial fulfilment or abstained.
+
+### L4D · Attribution and economics
+
+**L4.8 · Comparative evaluation.** Compare deterministic grammar, the existing compact translator, retrieval, analogy, hybrid fallback and eligible small and larger local models. Use supplied typed intentions to isolate downstream limits. Give competing interpreters the same permitted evidence and budgets. Keep direct nonlinguistic paths available.
+
+Freeze the linguistic front end. Compare its initial interpretations with those produced when mathematics, perception, memory, analogy and simulation can inform interpretation before a decision. Add each capability separately and remove it from the integrated route. Include a simple conditional dispatcher and a control that can use the same modules only after interpretation. Record whether the intended meaning was absent from the candidates, recovered by a module, reranked or lost. Evaluate both helpful and misleading evidence.
+
+Use an independent evaluator and counterfactual scenes to expose correct answers reached for the wrong reasons. Report faithful interpretation at matched coverage, wrong acceptance, calibration, clarification burden and verified outcomes. Charge loading, translation, investigation, failed attempts, revalidation and verification. Compare cold and warm latency, peak memory and reliable package energy per verified success. Record unavailable measurements and report coverage alongside cost.
+
+Deliver a decision on which components merit reuse, which failures warrant M6 + R5 acquisition and which justify L5 distillation or L6 native ports. Carry a frozen regression subset into X2 and reserve fresh families for new claims.
+
+### Evaluation budget
+
+Use the [L4 sampling plan](benchmarks.md#l4-language-panels). Spend additional budget first on new authors, constructions, contexts and counterexamples. Publish the number of independent groups alongside request counts. Preregister each campaign's primary comparisons, practical effect sizes, quality and coverage margins, stopping rules and cost limits before opening protected panels. Report uncertainty at the level of the held-out unit and correct for multiple primary comparisons. Keep exploratory extensions separate.
 
 ## Evaluated outcomes
 
@@ -33,7 +89,7 @@ Can a compact CPU module turn a question into typed references, predicates, quan
 1. **L1, semantic contract.** Freeze a small grammar and independent paraphrase, quantifier, negation, reference, ambiguity and scope controls. Compare hand grammar and typed authoring. Score reference resolution, semantic equivalence and abstention separately.
 2. **L2, compact translation.** Compare rules, a compact CPU parser and a constrained learned translator with matched scene access. Budget model loading, decoding, verification, peak memory and energy per correct result. Hold out templates, compositions, image groups and semantic families. Exclude all consulted B1, A3 and M5 groups from fresh evaluation.
 3. **L3, grounding.** Separate supplied scenes from M4 observations. Test changed frames, conflicting evidence, missing objects and counterfactual scenes. Keep labels and privileged programs outside translation. Require independent execution checks, calibrated coverage and refusal costs.
-4. **L4, reuse.** Compare fresh translation with M5 state reuse and A4 semantic abstraction. Vary context and surface form independently. Require invalidation and measure error propagation. Defer capability learning to M6 + R5 and cross-instance exchange to R6.
+4. **[L4, expanded programme](#l4-programme).** Compare fresh translation with M5 state reuse and A4 semantic abstraction. Vary context and surface form independently. Require invalidation and measure error propagation. Defer capability learning to M6 + R5 and cross-instance exchange to R6.
 
 5. **L5, specialised language distillation.** Compare licensed, independently verified teacher data to procedural supervision after accounting for rejection and inference costs.
 6. **L6, native typed and learned latent language ports.** Distinguish bounded interpretable heads from latent representation exchange. Require compatibility, drift detection and fallback before reuse.

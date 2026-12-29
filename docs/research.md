@@ -2,7 +2,7 @@
 
 ## Current sequence after X1.1
 
-[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. [X1](x-review.md) completed the eighth. [X1.1](x11-review.md) tested adequacy, competing providers and retention. Proceed to L4 with explicit tests of lost requirements. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
+[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. [X1](x-review.md) completed the eighth. [X1.1](x11-review.md) tested adequacy, competing providers and retention. Proceed to the [expanded L4 programme](language.md#l4-programme) with explicit tests of lost requirements. Test how much independent interpretation improves when nonlinguistic capabilities can inform it. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
 
 | Order | Campaign | Question to answer |
 |---|---|---|
@@ -14,12 +14,19 @@
 | 6 | F3 + F4 · Art and language | Can one graded goal guide both interpretation of an unfamiliar brief and selection of a valid composition? |
 | 7 | K2 + K3 + [S1](#s--safety-sovereignty-and-accountability) · Teaching and local authority | Can a student independently validate a lesson, retain a useful skill and roll it back without inheriting permissions? |
 | 8 | [X1 integration](x.md) | Freeze the architecture and test unfamiliar tasks combining language, mathematics, perception, retention and output. Compare with earlier snapshots and component ablations on a protected longitudinal panel. |
+| 9 | [X1.1](x11-review.md) · Integration consolidation (completed) | Can AMI detect shared omissions, choose among competing providers and identify where extra computation pays off? |
+| 10a | [L4A](language.md#l4-programme) · L4.1–2 | Which intentions are expressible, and which can AMI recover from independently worded requests? |
+| 10b | L4B · L4.3–4 | Can analogy and incremental updates preserve meaning across domains, corrections and changes of evidence? |
+| 10c | L4C · L4.5–7 | Which vague or indirect requests can AMI resolve, and when does a question change the outcome? |
+| 10d | L4D · L4.8 | Which nonlinguistic modules improve interpretation at matched coverage and cost? Compare against simpler and local language baselines. |
+
+Use [diverse L4 panels](benchmarks.md#l4-language-panels) across the four campaigns. Prioritise independent language families over repeated variants. Review the evidence after each campaign. Follow L4 with M6 + R5 acquisition and consolidation. Use the remaining gaps to prioritise L5 distillation, L6 native language ports and L7 interaction. Reassess richer abstraction and planning before the next integrated examination, X2.
 
 Keep A4.5 hierarchical concept composition and A4.6 consolidation as later options. Coordinate with M6 + R5 on acquisition. Preserve A5 + E5 for scaling. A complete mathematical catalogue is unnecessary for K1.
 
 ## X | Integration, generalisation and longitudinal evaluation
 
-The provisional sequence is [X1.1](x11.md) (completed), L4 for broader linguistic generalisation, M6 + R5 for economical reorganisation and retention, A4.5 for richer hierarchical abstraction, I5 for planning across meaningful alternatives and X2 for a second integrated examination. Reassess after each result. Keep adequacy tests within abstraction, investigation and integration until a separate architectural need emerges. S2 remains a prerequisite for untrusted execution.
+The provisional sequence is [X1.1](x11.md) (completed), [L4A–D](language.md#l4-programme) for broader linguistic generalisation, M6 + R5 for economical reorganisation and retention, A4.5 for richer hierarchical abstraction, I5 for planning across meaningful alternatives and X2 for a second integrated examination. Reassess after each result. Keep adequacy tests within abstraction, investigation and integration until a separate architectural need emerges. S2 remains a prerequisite for untrusted execution.
 
 Repeat the [X programme](x.md) after material architectural changes. Preserve a stable panel for regression, use fresh combinations for new claims and record exactly what the experimenter supplies. In X1 typed composition matched authored service, while a cheap dispatcher matched it on stable cases. Test genuine alternatives, joint dependencies and shared blind spots before investing in deeper planning.
 
@@ -51,7 +58,7 @@ The [F programme](graded-concepts.md) will evaluate A1.3 graded constraints (F1)
 
 [Run 1](o1-review.md) supports bounded digital creation. Fresh reconstruction beat local feedback on transient errors. Retain both controls. [I1 and I2 run 1](i12-review.md) evaluated O1.6d symmetry, tessellation and bounded recursion, a small O1.6e colour and layering study, and O1.6g correction. [I3 and bounded I4](i34-review.md) evaluated calibration and allocation in O1.6f. I3.1 subsequently tested hidden shifts in a reference channel. Keep broader I4 economics, I5 planning, I6 learned world models and I7 simulated transfer open. Preserve artistic specialisation as a separate future experiment comparing matched budgets, identical briefs and blinded style judgments after varied experience histories. Defer learned aesthetics and studio integration.
 
-Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 specialised language, O2 + O3 isolated actions and planning, R6 distributed exchange, O4–O6 environmental interaction and A5 + E5 ecological scaling open. O1 authorises no expansion of effects.
+Keep the [L4 programme](language.md#l4-programme), M6 + R5 acquisition and consolidation, L5 + L6 specialised language, O2 + O3 isolated actions and planning, R6 distributed exchange, O4–O6 environmental interaction and A5 + E5 ecological scaling open. O1 authorises no expansion of effects.
 
 ## I · Imagination, simulation and counterfactual intelligence
 
@@ -263,7 +270,7 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 | 7c | [O1](o1-review.md) evaluated | Preserve bounded delivery, independent verification and reconstruction controls. |
 | Next 1 | [I1 + I2](imagination.md) with [O1.6d/e/g](output.md#art-curriculum) | When do private previews and counterfactual choice repay their cost under persistent faults? |
 | Parallel follow-up | M4.5 · Perception reliability | Keep physical OCR work separate. Test coverage and unflagged errors before using perceptual evidence to guide environmental actions. |
-| Next 2 | L4 | Reuse linguistic structure while rebinding evidence, destination and context. |
+| Next 2 | [L4A–D](language.md#l4-programme) | Test interpretation, reuse, clarification and cost across independent wording, context and destination changes. |
 | Next 3 | M6 + R5 | Acquire and consolidate capabilities under regression and cost constraints. |
 | Next 4 | L5 + L6 | Compare specialised distillation with native typed and latent ports. |
 | Next 5 | O2 + O3 | Test isolated software effects and bounded planning. |
@@ -274,7 +281,7 @@ Use E1 to guide monitoring across A and M. Keep M4 perception work moving throug
 
 Use [diverse output benchmarks](benchmarks.md#output-transfer) for O1. The two instruments and the red objects remain historical regression fixtures. Judge transfer on unseen combinations of domains and outputs. Retire O1 run 1 families and gallery examples for fresh claims. Later artistic work can progress independently of L4.
 
-This sequence is provisional. L4 first tests reuse of existing structures. Acquiring new capabilities stays with M6 + R5. The [output plan](output.md) separates the requested result, its representation, the available interface and permission to change the environment.
+This sequence is provisional. L4 evaluates meaning and reuse with existing capabilities. Acquiring new capabilities stays with M6 + R5. The [output plan](output.md) separates the requested result, its representation, the available interface and permission to change the environment.
 
 Use A1 and A2 as reference paths. Revisit E1 when new workloads change the balance between observation and execution. Keep required correctness checks and provenance active throughout.
 

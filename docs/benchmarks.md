@@ -40,6 +40,24 @@ Use generated controls to isolate a mechanism and external problems to test whet
 
 [Run 1](x-review.md) consumed the synthetic fresh panel. Stable blocks are regression only. The separate exhibition and subsequent rare-rule controls are exposed. Use the [X procedure](x.md) for new populations. No external groups were added.
 
+## L4 language panels
+
+These proposed budgets span the [four L4 campaigns](language.md#l4-programme) across datasets. Keep the ordinary per-dataset checks below for local changes. Run the larger panels at research checkpoints. Counts refer to requests, with turns grouped by conversation. Replaying a request across interpreters does not enlarge the sample.
+
+| Panel | Planning range | Use |
+|---|---:|---|
+| Development | 2,000–5,000 | Explore coverage, pilot costs and estimate variance. |
+| Stable regression | 5,000–10,000 | Replay a fixed, stratified set at campaign checkpoints. |
+| Protected evaluation | 50,000–100,000 | Allocate disjoint families across L4A–D and freeze each allocation before evaluation. |
+| Independent human wording | 500–1,000 | Reserve a separately scored subset of the protected budget, subject to consent and availability. |
+| Major replication | 150,000–250,000 | Use fresh groups only when pilot costs, precision and the importance of the decision justify expansion. |
+
+These ranges guide planning. Size confirmatory comparisons from pilot variance, available independent groups, target precision and compute limits. Stop expanding a saturated template family. Prefer more independent authors and domains, rare exceptions and meaningful error contrasts. If only a subset can run expensive routes, freeze a stratified paired subset and disclose the missing comparisons.
+
+Track author, source, grammar family, semantic structure, scene, domain and conversation lineage. Keep related variants together across splits. Separate single-axis holdouts from joint shifts. Score both family averages and request averages. Report human, external templated, model-generated and procedural wording separately. Keep independently authored prompts blind to implementers, record disagreement between annotators and allow multiple valid interpretations. If human wording is unavailable, leave that claim open.
+
+Apply the [experiment procedure](experiment-licensing.md) to collection, model use and release. Keep private conversations and restricted inputs out of the corpus unless explicitly cleared for the intended use. Retire consulted evaluation groups from fresh claims. Preserve historical examples for regression only.
+
 ## How much to run
 
 | Tier | Trigger | Proposed size per eligible dataset | Purpose |

@@ -1,0 +1,38 @@
+{
+  "original": {
+    "description_correct": 128,
+    "description_wrong": 0,
+    "description_unresolved": 512,
+    "unique": 639,
+    "correct": 639,
+    "strict_correct": 639,
+    "shared_unresolved": 640,
+    "lost_unresolved": 640,
+    "absent_or_unknown": 384,
+    "description_commit": 128
+  },
+  "fresh": {
+    "description_correct": 128,
+    "description_wrong": 0,
+    "description_unresolved": 512,
+    "unique": 640,
+    "correct": 640,
+    "strict_correct": 640,
+    "shared_unresolved": 640,
+    "lost_unresolved": 640,
+    "absent_or_unknown": 384,
+    "description_commit": 128,
+    "label_bad": 256,
+    "answer_bad": 8,
+    "receipt_bad": 0,
+    "coincident": 8,
+    "label_false": 0,
+    "answer_false": 0,
+    "receipt_false": 0
+  },
+  "contrast": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

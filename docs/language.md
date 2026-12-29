@@ -14,7 +14,7 @@ The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by 
 
 In [F4](f34-review.md), all 48 unfamiliar combinations of supported expressions succeeded, yet all 48 passive requests failed. In [X1](x-review.md), typed execution reached 192/192 and words reached 128/192 under a fixed phrase mix. A new scene can carry a familiar sentence. A new sentence can require a familiar computation. Test those changes independently.
 
-[L4A completed](l4a-review.md) with a [versioned research interface](l4a.md). Continue with L4B. No default language route or authority changed. Each campaign should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward.
+[L4A completed](l4a-review.md) with a [versioned research interface](l4a.md). [L4B completed](l4b-review.md). Continue with L4C. No default language route or authority changed. Each campaign should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward.
 
 ### L4A · Meaning and unfamiliar language
 
@@ -31,6 +31,8 @@ Deliver a coverage matrix and a frozen interpreter baseline. Identify which fail
 The [L4A matrix](l4a-matrix.json) separates typed roots from verified operations. Preserve the distinction between graph coverage, independent linguistic understanding and reference binding. In the [repair](l4a-binding.md), passing the same word to the executor without its population labels allowed silently incorrect counts. Revalidate membership, identity, units and observation scope before trusting a prior interpretation.
 
 ### L4B · Reuse and context
+
+[Reproduction](l4b.md) and [Theseus' Garden](l4b-gallery/README.md). The bounded studies below cover count transfer, competing removal plans, sparse revision and reconstruction. Keep model-state reuse and broader linguistic attribution open. Before selecting a single reading in L4C, check whether every supported alternative permits the same response and whether the current evidence and destination still support it.
 
 **L4.3 · Structural reuse.** Cross familiar and unfamiliar wording with familiar and unfamiliar task structure. Compare fresh translation, exact lookup, M5 state reuse and A4 analogy. For example, ask which roads, branches or dependencies may be removed while preserving a specified connection. Include lookalikes with different direction, capacity or failure conditions. Verify correspondence before transfer. Measure useful transfer, misleading reuse and the cost of validating it.
 

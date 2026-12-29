@@ -6,6 +6,10 @@ Read [project terms](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.m
 
 Check the exact upstream version, permitted purpose, notices, privacy and redistribution rights separately for data, media, weights and code. Keep raw external and private inputs, protected IDs and restricted derivatives out of Git. Hold unclear uses, document gaps and continue with cleared controls. Inspect staged and packaged outputs. Never apply project licences to third-party material or infer permission to train, publish or teach from permission to evaluate. Follow [contribution guidance](CONTRIBUTING.md).
 
+## L4B
+
+Keep [registration](docs/l4b-protocol.md), [follow-up](docs/l4b-followup.md), [removal](docs/l4b-removal.md), [review](docs/l4b-review.md), run 1 and its source signatures intact. Run ami language l4b review 1, replay 1 and gallery with the [local setup](docs/l4b.md). Preserve the failed comparator and the corrected supplement separately. Keep member receipts observation-local, ambiguity explicit and grants out of replay.
+
 ## L4A
 
 Keep [the registration](docs/l4a-protocol.md), [visibility diagnostic](docs/l4a-followup.md), [binding study](docs/l4a-binding.md), [review](docs/l4a-review.md), ling source families and run 1 intact. See [replay instructions](docs/l4a.md). Run ami language l4a review 1, replay 1 and gallery. Retire 5,167 CLEVR groups cumulatively. Keep blind submissions private and separate from generated examples. Preserve the labelled binding adapter, incomplete evidence refusals and unchanged legacy ask route.

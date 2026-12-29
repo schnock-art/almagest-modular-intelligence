@@ -1,8 +1,8 @@
 # Research roadmap and experiments
 
-## Current sequence after L4A
+## Current sequence after L4B
 
-[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. [X1](x-review.md) completed the eighth. [X1.1](x11-review.md) tested adequacy, competing providers and retention. [L4A](l4a-review.md) tested semantic coverage, wording and evidence binding. Proceed to L4B with a category membership and source-revision gate before reuse. Preserve L4C and L4D for pragmatics and wider attribution. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
+[A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. [X1](x-review.md) completed the eighth. [X1.1](x11-review.md) tested adequacy, competing providers and retention. [L4A](l4a-review.md) tested semantic coverage, wording and evidence binding. [L4B](l4b-review.md) found that even intact labels and correct answers can conceal a binding failure. Proceed to L4C with explicit membership checks and alternatives. Measure the cost of asking versus acting on shared consequences. Reserve wider attribution for L4D. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
 
 | Order | Campaign | Question to answer |
 |---|---|---|
@@ -16,7 +16,7 @@
 | 8 | [X1 integration](x.md) | Freeze the architecture and test unfamiliar tasks combining language, mathematics, perception, retention and output. Compare with earlier snapshots and component ablations on a protected longitudinal panel. |
 | 9 | [X1.1](x11-review.md) · Integration consolidation (completed) | Can AMI detect shared omissions, choose among competing providers and identify where extra computation pays off? |
 | 10a | [L4A](language.md#l4-programme) · L4.1–2 | Which intentions are expressible, and which can AMI recover from independently worded requests? |
-| 10b | L4B · L4.3–4 | Can analogy and incremental updates preserve meaning across domains, corrections and changes of evidence? |
+| 10b | [L4B](l4b.md) · L4.3–4 | Can analogy and incremental updates preserve meaning across domains, corrections and changes of evidence? |
 | 10c | L4C · L4.5–7 | Which vague or indirect requests can AMI resolve, and when does a question change the outcome? |
 | 10d | L4D · L4.8 | Which nonlinguistic modules improve interpretation at matched coverage and cost? Compare against simpler and local language baselines. |
 

@@ -8,6 +8,12 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## L4B | Theseus' Garden
+
+[Walk through the seventeenth exhibition](docs/l4b-gallery/README.md) or [inspect the evidence](docs/l4b-review.md). Try `.\target\release\ami.exe language l4b context` after [local setup](docs/l4b.md). Compare the answers under different identity conventions with `language l4b theseus`.
+
+![The last original flower](docs/l4b-gallery/garden04.svg) ![The displaced flowers](docs/l4b-gallery/garden06.svg) ![Three possible gardens](docs/l4b-gallery/garden08.svg)
+
 ## L4A | A Thousand Ways to Ask for a Garden
 
 [Visit the sixteenth exhibition and read the findings](docs/l4a-review.md). Using the [local research setup](docs/l4a.md), try `target/release/ami language l4a alternatives`, `target/release/ami language l4a scope` and `target/release/ami language l4a gallery`. The opt-in grammar preserves unmet clauses and keeps a drawing plan separate from delivery permission.

@@ -58,6 +58,33 @@ The bounded controller streams nested candidates until the threshold or ceiling.
 
 The CLI recomputes a deterministic selection on explicit delivery. The gallery additionally authorises a bounded comparison export. Only exact bytes returned by the sealed publisher go to the file consumer. Its checks compare measured layout, size, visibility and frame against the frozen goal. Readback records measurement deltas separately from prediction flags. Corrections retain the initial file and a later attempt under distinct experimental names. The simulation uses the same rasterizer as O1, with separate analysis code. Hypothetical planning, real file readback and counterfactual evaluation remain distinct.
 
+## S0 · Constitutional invariants
+
+**Architectural requirements, not implemented security guarantees.** The [S programme](research.md#s--safety-sovereignty-and-accountability) treats autonomy and accountability as complementary goals. The ability to adapt does not require dependence on a central authority; the ability to operate independently does not remove accountability for consequences. Apply these requirements across research branches and document the protected boundary, threat assumptions and limits of each experiment.
+
+| Invariant | Contract |
+|---|---|
+| Computational sovereignty | Preserve authorised local and offline operation without mandatory registration, remote approval, network lookup or continuing factory access. Local control is not an entitlement to another party's compute or resources. |
+| Decentralised identity | An instance can establish a local identity independently of any external issuer. Distinguish identity from credential validity and permission. |
+| Contextual and federated trust | Operators, institutions and jurisdictions determine which issuers, evidence and endorsements they recognise. Credential formats may interoperate; recognition is local to the relying party and purpose. |
+| Accountable agency | Attribute consequential requests, decisions, authorised effects and observed outcomes to versioned records that identify the instance and responsible operator or delegated principal. Preserve failures, corrections and uncertainty; do not claim a signature proves an event occurred as reported. |
+| Non-inheritance of authority | Lessons, modules, snapshots, cached plans, delegation and descendants carry no implicit authority. Every protected effect requires a current local decision. Delegation must be explicitly granted and may not exceed its grant. |
+| Safety-preserving plasticity | Stage, check and version structural or policy proposals before activation. The adaptive instance cannot grant itself additional privileges or alter the protected enforcement or audit boundary. Preserve independent interruption, suspension and recovery; account for effects that cannot be undone. |
+| Proportional disclosure | Retain private memories and observations locally by default. Disclose only the claims and evidence needed for the relying party's purpose, with explicit privacy and retention policies. |
+| Revocable authorisation | Withdraw particular access or execution grants without erasing identity or developmental history. Offline grants need explicit expiry and freshness requirements. Revocation by a remote credential issuer is not a universal kill switch; a local resource owner retains authority to stop its own work. |
+| Resource accountability | Keep mandatory limits outside the adaptive policy. Report measured and estimated costs distinctly, including rejected work, safety overhead and recovery. Coordinate measurement with E. |
+| Independent verification | Claims of competence, provenance, enforcement and substrate integrity are distinct. Require evidence independent of the claim where possible; report shared trust dependencies and unresolved risks. |
+
+### Identity, evidence and authority
+
+Do not bind identity to an immutable architecture. Keep instance identity (the continuing local individual), developmental identity (its history and lineage), capability identity (versioned function and validated scope) and accountable identity (the principal responsible for actions) separately representable. A fork gets a new instance identity and records its origin, while a capability may travel between instances with provenance. A restore must not silently revive expired or revoked grants. Preserve the evidence of earlier decisions across transformation.
+
+An **agent passport** is a proposed portable, versioned set of claims bound to an instance: a local identity or key reference, lineage where appropriate, architecture or state version references, endorsements with scope and supporting evidence, accountable principal references and the validity conditions of the disclosed claims. Keep the capability passport in S1 separate; neither record is an execution lease or a permission token. Self-issued claims establish only what their evidence supports. An independent issuer may attest to particular capabilities; a relying party decides whether to recognise those endorsements. Local execution must not depend on obtaining them.
+
+Keep identity and credential formats independent of a single cryptographic algorithm or authority. Evaluate authenticated records, key rotation, expiry, revocation, recovery and migration (including post-quantum options) under explicit threat models. A digest provides content identification, not authentication. Signed history can be incomplete, compromised or false; a hostile host controlling the evidence and verifier may defeat local checks. Preserve independent references where possible and withhold sensitive effects when required assurance is unavailable. No specific protocol, cryptography or universal trust service is selected here.
+
+The [factory, instance and host boundary](#factory-instance-and-host) remains essential. Self-regulation can detect unsafe situations and propose better policies, but must be distinct from independently enforced resource, data and action constraints. Before general executable transfer or consequential environmental interaction, demonstrate appropriate isolation, current authorisation, externally enforced limits, interruption and recovery. Bounded passive studies such as K2/K3 with S1 do not establish these guarantees.
+
 ## S1 Local authority over transferred capabilities
 
 **Proposed for K2 and K3.** The [S programme](research.md#s--safety-sovereignty-and-accountability) extends O1's separation of results and permission to lessons. Learning a capability grants no authority to use it. For example, a student may learn to construct an ornament in memory. The teacher's permission to publish an SVG does not travel with the lesson.

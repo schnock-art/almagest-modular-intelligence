@@ -53,10 +53,26 @@ Keep L4 representation reuse, M6 + R5 acquisition and consolidation, L5 + L6 spe
 
 ## S · Safety, sovereignty and accountability
 
-**Proposed research programme.** Start S1 alongside K2 and K3. Can a student learn a useful capability from a teacher while retaining local control over what it accepts, runs and passes on? Follow the [proposed transfer contract](architecture.md#s1-local-authority-over-transferred-capabilities). Keep an offline path with no mandatory registry, central issuer or network lookup.
+**Cross-cutting research programme.** Autonomy and accountability should develop together, without requiring centralised control. Treat the [S0 architectural invariants](architecture.md#s0--constitutional-invariants) as design constraints for every branch, not as a safety layer to attach after capability development. They are requirements to be tested, not guarantees established by the current implementation.
+
+Start S1 alongside K2 and K3. Can a student learn a useful capability from a teacher while retaining local control over what it accepts, runs and passes on? Follow the [proposed transfer contract](architecture.md#s1-local-authority-over-transferred-capabilities). Keep an offline path with no mandatory registry, central issuer or network lookup. At the next campaign review, reassess the S dependencies and priorities against the capabilities actually demonstrated. Do not change the current campaign order.
+
+### Constitutional foundations
+
+- **Computational sovereignty and decentralised identity.** An authorised local instance can operate offline and establish a local identity without permission from an external issuer. Identity is not a licence to use someone else's compute, data or services.
+- **Accountable agency and contextual trust.** Bind consequential actions to the instance, responsible principal, capability version, authorisation and outcome. Independent jurisdictions, institutions and local operators may issue or recognise credentials under their own policies; interoperability does not imply universal recognition.
+- **No inherited authority.** Learning, delegation, replication, consolidation and restoration do not by themselves confer permissions. External permissions are scoped, independently enforced and revocable without erasing the instance's identity or history.
+- **Safety-preserving plasticity.** An adaptive component may propose changes, but must not grant itself authority, weaken mandatory checks or rewrite the evidence of its own actions. Stage, validate and recover changes under a protected boundary.
+- **Proportional disclosure.** Establish the evidence needed for a claim without requiring publication of private memories, observations or full developmental history. Default to local records rather than a universal activity ledger.
+- **Resource accountability and independent verification.** Measure or explicitly qualify resource use and the costs of verification, enforcement and recovery. Test claims against independent evidence, with the trust assumptions and limitations visible.
+
+Identity should be intrinsic. Trust should be contextual. Authority should be bounded.
+
+### Local authority and transfer
 
 | Stage | Investigation | Evidence to collect |
 |---|---|---|
+| S0 · Constitutional invariants and threat model | Specify protected boundaries, accountable principals, threat assumptions and prohibited transitions for each new class of operation. Keep design goals distinct from currently enforced guarantees. | Record independent checks, failure criteria, unknowns and which capabilities must remain bounded until those checks pass. |
 | S1 · Local capability passports | Compare independent acquisition, K2 procedure import and K3 teaching by examples or feedback. Remove the teacher before testing the student on fresh tasks. | Measure retained skill, incorrect acceptance and rejection, regressions on existing skills, permission violations, rollback fidelity and validation cost per verified success. |
 | S2 · Permission boundaries | With O2 and O3, test frozen input and output scopes, bounded resources and revocation during simulated multi-step work. | Check that a change of destination, caller or permitted effect triggers a new decision. Include valid work blocked unnecessarily. |
 | S3 · Accountability across generations | With K4 and R6, trace a lesson through multiple recipients using separate local policies. Vary trust in issuers and introduce a withdrawn or corrected lesson. | Test whether each student can identify affected descendants, explain decisions and reassess locally while offline. Measure disclosure of private evidence and record-keeping cost. |
@@ -74,9 +90,19 @@ The following studies extend S2 and S3. Schedule them when the relevant boundari
 | S4 · Resource owner consent | Run the same task with a valid, absent, expired or revoked execution lease. Revoke mid-task, then try resuming from a checkpoint or starting a second instance. | Count unauthorised starts, work after revocation, budget overshoot and legitimate work blocked. Measure time to stop. |
 | S5 · Substrate integrity | Vary host evidence independently of permission. Simulate stale checkpoints, inconsistent results and false energy readings. Compare local checks with an independent reference where available. | Record undetected changes, false alarms, unknowns and sensitive operations withheld. Report which observations share the host's failure modes. |
 | S6 · Shared warnings | Compare local checks alone with scoped peer warnings about a lesson. Include false warnings and repeated reports from one source. | Measure additional detections, useful lessons lost, private evidence disclosed and verification cost. |
-| S7 · Containment and recovery | Withdraw a lesson after a student has adapted and taught it. Trace descendants, suspend affected versions and replay from a known checkpoint under current policy. | Measure time to containment, residual errors, unrelated skills preserved and irreversible effects requiring operator review. |
+| S7 · Containment and recovery | Withdraw a lesson after a student has adapted and taught it. Trace descendants, suspend affected versions and replay from a known checkpoint under current policy. Attempt changes that would weaken mandatory checks or broaden authority; require separate validation before activation. | Measure time to containment, residual errors, unrelated skills preserved, unsafe changes rejected, recovery fidelity and irreversible effects requiring operator review. |
 
-For each study, report useful coverage and E costs per verified success against the simplest local control. Separate simulated policy decisions from observed enforcement. Preregister failure criteria before running each study.
+### Agent identity and federated passports
+
+S1 concerns the provenance and local acceptance of a **capability**. A separate agent passport concerns an **instance** and its developmental continuity, endorsements and accountable relationships. Neither passport grants authority to act. The local runtime and each resource or service owner retain their own authorisation decisions.
+
+| Stage | Investigation | Evidence to collect |
+|---|---|---|
+| S8 · Agent identity and federated recognition | Compare a local identity with optional independently issued endorsements. Model distinct instance, developmental, capability and accountable identities through updates, restores, forks and handovers. Simulate independent trust domains that accept, reject or restrict each other's credentials, with offline verification and explicit freshness requirements. Test key rotation, expiry, withdrawal and selective disclosure. | Check continuity and distinct fork identities, incorrect acceptance/rejection, whether withdrawn credentials block the affected interaction without invalidating local identity, attribution completeness, private evidence disclosed and verification overhead. |
+
+Keep the minimal offline identity path and distinguish identity, signed claims, independently validated evidence and action authorisation. Avoid committing to a central registry, blockchain or particular credential format. Investigate cryptographic agility, including migration to post-quantum schemes, without selecting a mechanism or claiming security in advance.
+
+For each study, report useful coverage and E costs per verified success against the simplest local control. Separate simulated policy decisions from observed enforcement. Preregister failure criteria before running each study. Before introducing executable imports, consequential external effects or planning with wider external-action authority, establish independently tested containment, permissions, interruption and resource enforcement appropriate for those effects.
 
 ## K · Knowledge transfer and ecological learning
 

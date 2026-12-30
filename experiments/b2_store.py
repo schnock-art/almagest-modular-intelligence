@@ -69,6 +69,9 @@ class Store:
 
     @contextmanager
     def transaction(self):
+        if self.db.in_transaction:
+            yield
+            return
         self.db.execute("begin immediate")
         try:
             yield
@@ -88,6 +91,7 @@ class Store:
             raise PermissionError("rights")
 
     def withdraw(self):
+        self.allow()
         self.db.execute(
             "insert or ignore into withdrawn values(?)", (key(self.policy),)
         )
@@ -210,6 +214,8 @@ class Store:
         return bad
 
     def purge(self, confirm=False):
+        if self.policy != POLICY:
+            raise PermissionError("policy")
         if not self.db.execute(
             "select 1 from withdrawn where policy=?", (key(self.policy),)
         ).fetchone():

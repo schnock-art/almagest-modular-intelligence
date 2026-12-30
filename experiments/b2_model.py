@@ -85,6 +85,16 @@ def spec(model, prompt, schema, seed, draw, author=False):
 def worker(path, model):
     from e42_local import server, inventory, Meter, payload
 
+    import subprocess
+
+    if (
+        subprocess.check_output(
+            ["nvidia-smi", "--query-gpu=name,driver_version", "--format=csv,noheader"],
+            text=True,
+        ).strip()
+        != "NVIDIA GeForce RTX 5080 Laptop GPU, 616.87"
+    ):
+        raise RuntimeError("placement pin")
     pin = PINS[model]
     tag = pin["tag"]
     with server("gpu", path / f"server-{time.time_ns()}.log") as owner:

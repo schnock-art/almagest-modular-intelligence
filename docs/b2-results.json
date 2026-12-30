@@ -1,0 +1,459 @@
+{
+  "language": {
+    "calls": {
+      "small1": {
+        "calls": 100,
+        "ns": 13140350300,
+        "cpu_s": 14.5,
+        "package_j": 518.7931660116,
+        "device_j": 572.117,
+        "prompt": 9430,
+        "tokens": 1822,
+        "peak_bytes": 957464576,
+        "mean_gpu": 29.566929133858267,
+        "length": 1
+      },
+      "small4": {
+        "calls": 100,
+        "ns": 16160145700,
+        "cpu_s": 19.171875,
+        "package_j": 635.7405969864,
+        "device_j": 1049.217,
+        "prompt": 9430,
+        "tokens": 5692,
+        "peak_bytes": 958111744,
+        "mean_gpu": 24.873536299765806,
+        "length": 0
+      },
+      "large1": {
+        "calls": 100,
+        "ns": 46277135800,
+        "cpu_s": 47.875,
+        "package_j": 2183.334508998,
+        "device_j": 4570.738,
+        "prompt": 9430,
+        "tokens": 3269,
+        "peak_bytes": 1841360896,
+        "mean_gpu": 71.11111111111111,
+        "length": 10
+      },
+      "large4": {
+        "calls": 100,
+        "ns": 70673111400,
+        "cpu_s": 73.921875,
+        "package_j": 3203.0948110032,
+        "device_j": 8275.62,
+        "prompt": 9430,
+        "tokens": 6587,
+        "peak_bytes": 1852686336,
+        "mean_gpu": 72.72303206997084,
+        "length": 0
+      }
+    },
+    "slots": {
+      "small1": {
+        "slots": 100,
+        "parsed": 99,
+        "accepted": 14,
+        "unique": 14
+      },
+      "small4": {
+        "slots": 400,
+        "parsed": 400,
+        "accepted": 74,
+        "unique": 55
+      },
+      "large1": {
+        "slots": 100,
+        "parsed": 90,
+        "accepted": 2,
+        "unique": 2
+      },
+      "large4": {
+        "slots": 400,
+        "parsed": 400,
+        "accepted": 38,
+        "unique": 38
+      }
+    },
+    "totals": [
+      88.0,
+      40.0,
+      98.0,
+      0.0,
+      59.417486100000026,
+      86.83325709999997,
+      16.0,
+      91.0,
+      0.0,
+      0.0
+    ],
+    "templates": 31,
+    "size": [
+      721.0,
+      [
+        718.0,
+        723.0
+      ]
+    ],
+    "forecast": {
+      "F06": [
+        0.128,
+        [
+          0.095,
+          0.16202499999999986
+        ]
+      ],
+      "F07": [
+        0.234375,
+        [
+          0.14998831775700938,
+          0.31497252021349675
+        ]
+      ],
+      "F08": [
+        -0.096,
+        [
+          -0.166,
+          -0.026
+        ]
+      ],
+      "F09": [
+        2.8917917337198475,
+        [
+          1.5121948838744268,
+          5.670213559066932
+        ]
+      ]
+    },
+    "strict": {
+      "groups": 6,
+      "correct": {
+        "small_small": 6,
+        "small_large": 6,
+        "large_small": 6,
+        "large_large": 6
+      },
+      "rule": 12,
+      "delta": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "sensitivity": {
+      "groups": 26,
+      "correct": {
+        "small_small": 15,
+        "small_large": 15,
+        "large_small": 26,
+        "large_large": 26
+      },
+      "rule": 50,
+      "delta": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "audit": {
+      "yes_clear": 16,
+      "no_clear": 8,
+      "no_fail": 6,
+      "no_disputed": 2
+    },
+    "free": {
+      "n": 16,
+      "parsed": 16,
+      "accepted": 6
+    },
+    "verification_ns": 4787300
+  },
+  "calibration": {
+    "author": {
+      "calls": 416,
+      "ns": 147975347300,
+      "cpu_s": 157.546875,
+      "package_j": 6613.8216049944,
+      "device_j": 14588.493,
+      "prompt": 39160,
+      "tokens": 17572,
+      "peak_bytes": 1852686336,
+      "mean_gpu": 60.18861993083936,
+      "length": 11
+    },
+    "small": {
+      "calls": 52,
+      "ns": 6164578000,
+      "cpu_s": 5.15625,
+      "package_j": 341.9353779912,
+      "device_j": 262.613,
+      "prompt": 3488,
+      "tokens": 208,
+      "peak_bytes": 808906752,
+      "mean_gpu": 12.21081081081081,
+      "length": 0
+    },
+    "large": {
+      "calls": 52,
+      "ns": 9912015500,
+      "cpu_s": 8.609375,
+      "package_j": 485.73384998759997,
+      "device_j": 509.41,
+      "prompt": 3488,
+      "tokens": 208,
+      "peak_bytes": 981319680,
+      "mean_gpu": 18.894736842105264,
+      "length": 0
+    }
+  },
+  "regression": {
+    "small": {
+      "calls": 126,
+      "ns": 16343714000,
+      "cpu_s": 13.21875,
+      "package_j": 732.7595720196,
+      "device_j": 658.995,
+      "prompt": 8726,
+      "tokens": 504,
+      "peak_bytes": 803598336,
+      "mean_gpu": 11.91701244813278,
+      "length": 0
+    },
+    "large": {
+      "calls": 40,
+      "ns": 6223704200,
+      "cpu_s": 6.25,
+      "package_j": 258.06812499,
+      "device_j": 329.647,
+      "prompt": 2760,
+      "tokens": 160,
+      "peak_bytes": 976596992,
+      "mean_gpu": 26.012048192771083,
+      "length": 0
+    }
+  },
+  "trial": {
+    "fresh": {
+      "stats": {
+        "trial_miss": 40,
+        "trial_new": 40,
+        "raw_miss": 40,
+        "calls": 40,
+        "raw_new": 40,
+        "interpretation_miss": 40,
+        "interpretation_new": 40,
+        "evaluation_miss": 40,
+        "evaluation_new": 40,
+        "run_miss": 1,
+        "run_new": 1
+      },
+      "seconds": 12.267905700020492,
+      "cpu": 1.734375,
+      "hits": 20,
+      "issued": 40
+    },
+    "interrupted": {
+      "seconds": 7.279874499887228,
+      "stats": {
+        "trial_miss": 40,
+        "trial_new": 40,
+        "raw_miss": 50,
+        "calls": 50,
+        "raw_new": 50,
+        "interpretation_miss": 50,
+        "interpretation_new": 50,
+        "evaluation_miss": 50,
+        "evaluation_new": 50,
+        "run_miss": 1,
+        "run_new": 1,
+        "trial_hit": 10
+      }
+    },
+    "resume": {
+      "stats": {
+        "trial_hit": 40,
+        "raw_hit": 10,
+        "interpretation_hit": 10,
+        "evaluation_hit": 10,
+        "raw_miss": 30,
+        "calls": 30,
+        "raw_new": 30,
+        "interpretation_miss": 30,
+        "interpretation_new": 30,
+        "evaluation_miss": 30,
+        "evaluation_new": 30,
+        "run_miss": 1,
+        "run_new": 1
+      },
+      "seconds": 10.47558720014058,
+      "cpu": 1.140625,
+      "hits": 20,
+      "issued": 40
+    },
+    "replay": [
+      {
+        "stats": {
+          "trial_hit": 40,
+          "raw_hit": 40,
+          "interpretation_hit": 40,
+          "evaluation_hit": 40,
+          "run_hit": 1
+        },
+        "seconds": 1.5462284998502582,
+        "cpu": 0.234375,
+        "hits": 20,
+        "issued": 40
+      },
+      {
+        "stats": {
+          "trial_hit": 40,
+          "raw_hit": 40,
+          "interpretation_hit": 40,
+          "evaluation_hit": 40,
+          "run_hit": 1
+        },
+        "seconds": 1.5775322001427412,
+        "cpu": 0.234375,
+        "hits": 20,
+        "issued": 40
+      },
+      {
+        "stats": {
+          "trial_hit": 40,
+          "raw_hit": 40,
+          "interpretation_hit": 40,
+          "evaluation_hit": 40,
+          "run_hit": 1
+        },
+        "seconds": 1.5619299998506904,
+        "cpu": 0.171875,
+        "hits": 20,
+        "issued": 40
+      },
+      {
+        "stats": {
+          "trial_hit": 40,
+          "raw_hit": 40,
+          "interpretation_hit": 40,
+          "evaluation_hit": 40,
+          "run_hit": 1
+        },
+        "seconds": 1.6085218000225723,
+        "cpu": 0.296875,
+        "hits": 20,
+        "issued": 40
+      },
+      {
+        "stats": {
+          "trial_hit": 40,
+          "raw_hit": 40,
+          "interpretation_hit": 40,
+          "evaluation_hit": 40,
+          "run_hit": 1
+        },
+        "seconds": 1.6139118999708444,
+        "cpu": 0.1875,
+        "hits": 20,
+        "issued": 40
+      }
+    ],
+    "rescore": {
+      "stats": {
+        "trial_hit": 40,
+        "raw_hit": 40,
+        "interpretation_hit": 40,
+        "evaluation_miss": 40,
+        "evaluation_new": 40,
+        "run_miss": 1,
+        "run_new": 1
+      },
+      "seconds": 1.6070691000204533,
+      "cpu": 0.171875,
+      "hits": 20,
+      "issued": 40
+    },
+    "expand": {
+      "stats": {
+        "trial_hit": 40,
+        "raw_hit": 40,
+        "interpretation_hit": 40,
+        "evaluation_hit": 40,
+        "raw_miss": 4,
+        "calls": 4,
+        "raw_new": 4,
+        "interpretation_miss": 4,
+        "interpretation_new": 4,
+        "evaluation_miss": 4,
+        "evaluation_new": 4,
+        "run_miss": 1,
+        "run_new": 1,
+        "trial_miss": 4,
+        "trial_new": 4
+      },
+      "seconds": 8.196585099911317,
+      "cpu": 0.375,
+      "hits": 22,
+      "issued": 44
+    },
+    "selective": {
+      "stats": {
+        "trial_hit": 38,
+        "raw_hit": 38,
+        "interpretation_hit": 38,
+        "evaluation_hit": 38,
+        "raw_miss": 2,
+        "calls": 2,
+        "raw_new": 2,
+        "interpretation_miss": 2,
+        "interpretation_new": 2,
+        "evaluation_miss": 2,
+        "evaluation_new": 2,
+        "run_miss": 1,
+        "run_new": 1,
+        "trial_miss": 2,
+        "trial_new": 2
+      },
+      "seconds": 7.68006719998084,
+      "cpu": 0.265625,
+      "hits": 20,
+      "issued": 40
+    },
+    "full": {
+      "stats": {
+        "trial_hit": 40,
+        "raw_miss": 40,
+        "calls": 40,
+        "raw_new": 40,
+        "interpretation_miss": 40,
+        "interpretation_new": 40,
+        "evaluation_miss": 40,
+        "evaluation_new": 40,
+        "run_miss": 1,
+        "run_new": 1
+      },
+      "seconds": 11.441044999985024,
+      "cpu": 1.1875,
+      "hits": 20,
+      "issued": 40
+    },
+    "swap": {
+      "stats": {
+        "trial_hit": 40,
+        "raw_miss": 40,
+        "calls": 40,
+        "raw_new": 40,
+        "interpretation_miss": 40,
+        "interpretation_new": 40,
+        "evaluation_miss": 40,
+        "evaluation_new": 40,
+        "run_miss": 1,
+        "run_new": 1
+      },
+      "seconds": 14.025511499959975,
+      "cpu": 1.609375,
+      "hits": 40,
+      "issued": 40
+    }
+  }
+}

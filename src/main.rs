@@ -536,10 +536,11 @@ fn main() {
         .is_some_and(|x| matches!(x.as_str(), "a4" | "semantic" | "abstraction"));
     let a41 = env::args().nth(1).as_deref() == Some("a41");
     if let Some(
-        command @ ("ask" | "language" | "l1" | "l2" | "l21" | "l22" | "l3" | "o1" | "draw"
-        | "imagine" | "i1" | "i2" | "i3" | "i4" | "environment" | "development"
-        | "analogy" | "knowledge" | "concept" | "variation" | "invariant" | "intention"
-        | "composition" | "capability" | "school" | "integrate" | "output"),
+        command @ ("benchmark" | "cache" | "ask" | "language" | "l1" | "l2" | "l21" | "l22" | "l3"
+        | "o1" | "draw" | "imagine" | "i1" | "i2" | "i3" | "i4" | "environment"
+        | "development" | "analogy" | "knowledge" | "concept" | "variation"
+        | "invariant" | "intention" | "composition" | "capability" | "school"
+        | "integrate" | "output"),
     ) = env::args().nth(1).as_deref()
     {
         let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
@@ -548,7 +549,11 @@ fn main() {
                 .into_os_string()
         });
         let status = process::Command::new(python)
-            .arg(root.join("experiments/l_cli.py"))
+            .arg(root.join(if matches!(command, "benchmark" | "cache") {
+                "experiments/b2_cli.py"
+            } else {
+                "experiments/l_cli.py"
+            }))
             .arg(command)
             .args(env::args_os().skip(2))
             .status();

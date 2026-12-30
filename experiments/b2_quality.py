@@ -102,7 +102,11 @@ def cross(s, rows, offline):
             for pair in pairs:
                 for m, r in pair.items():
                     op, x, y = intention(r["i"])
-                    assert sorted(map(int, re.findall(r"\d+", r["t"]))) == [x, y]
+                    from b2_words import literal
+
+                    assert sorted(
+                        map(int, re.findall(r"\d+", literal(r["i"], r["t"])))
+                    ) == [x, y]
                     ref = "A" if op == "add" else "B"
                     _, v = solve(q, dict(text=r["t"]), ref, draw=m, offline=offline)
                     results.append(

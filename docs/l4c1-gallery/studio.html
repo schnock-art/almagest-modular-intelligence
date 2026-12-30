@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>The Garden I Didn't Mean</title>
+<style>
+body{margin:4vh auto;max-width:900px;padding:1em;background:#f8f0dd;color:#192d50;font:18px Georgia,serif;text-align:center}
+header{font:small-caps 17px Georgia;letter-spacing:.2em;color:#9c2844}
+h1{font-size:clamp(2em,6vw,3em);font-weight:normal;margin:.4em}
+img{width:min(84vw,380px);box-shadow:0 5px 12px #192d5040}
+button{border:1px solid #192d50;color:inherit;padding:.55em;margin:.22em;font:inherit;background:transparent}
+button:hover,button:focus-visible{outline:3px solid #efa929;cursor:pointer}
+p{max-width:36em;line-height:1.4;margin:1em auto}
+small{display:block;margin:1em auto}
+</style>
+<header>Exhibition XIX &middot; A correction in three voices</header>
+<h1>The Garden I Didn&rsquo;t Mean</h1>
+<img id="art" src="commission.svg" alt="A ring of five flowers">
+<p id="caption" aria-live="polite"></p>
+<nav id="menu"></nav>
+<p>What changed when the flowers turned blue?</p>
+<nav id="voices"></nav>
+<small>Scripted choices using precomputed plates. No responses are saved. For live text use the local CLI.</small>
+<script>
+const frames=[
+["commission","Begin","Select the blue flowers. Protect the red ones."],
+["mistake","Take the last colour","The artist heard red last. Two white halos now enclose the very flowers that should have been spared."],
+["repair","Correct the selection","Blue is the target. Red is protected. Three halos move, and all five flowers keep their colours."],
+["change","Change my mind","Back at the commission, the speaker chooses only the fourth flower, counting clockwise from the top."],
+["final","Recolour only that one","The fourth flower is now red. The other four keep their original colour."]];
+const voices=[["I observed blue","Update the observation. The earlier preference remains red."],["I meant blue","Rebind the reference. The earlier preference remains red."],["I now prefer blue","Revise the commission. The active preference is blue."]];
+function control(group,file,title,caption){
+ const b=document.createElement("button");b.textContent=title;
+ b.onclick=()=>{const img=document.getElementById("art");img.src=file+".svg";img.alt=caption;document.getElementById("caption").textContent=caption};
+ document.getElementById(group).append(b)
+}
+for(const args of frames)control("menu",...args);
+for(const pair of voices)control("voices","agreement",...pair);
+document.getElementById("menu").firstChild.click()
+</script></html>

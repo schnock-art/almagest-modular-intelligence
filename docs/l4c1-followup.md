@@ -1,0 +1,7 @@
+# L4C.1 | Position and baseline diagnostic after run 1
+
+The large last-value advantage may be positional. Freeze a new same-family isolated author panel with 48 paired corrections to the same petal question, balanced final targets, each colour mentioned once. Place the target first and last in parallel versions. No grammar changes. Check literal order before scoring. Report failures of assignment separately. Compare frozen selected, raw, last, first, frozen L4C and negation baseline on both positions. Primary descriptive interaction is the selected minus last accuracy over both positions. Bootstrap 10,000 complete pairs seed 741, 95% conditional interval. No inference across writers. Show the same order split where exactly two distinct literal mentions occur in run 1. No replacement of F06.
+
+Additional descriptive stress controls. Compare F10 with flat plus last event type on the same histories, then interleave changes to separate dimensions so a last event alone may fail. Compare current-state streaming without full replay. Recheck F11 on stable sparse and dense lengths. Compare simple unsupported-word and unconsumed-span baselines with guarded decisions on the frozen requests. Record refusal weaknesses explicitly. Preserve run 1 unchanged.
+
+Original AMI model fixtures, no imported material. Same [rights](l4c1-protocol.md), Codex 2026-12-30. Local passive evaluation only. Retire all examples.

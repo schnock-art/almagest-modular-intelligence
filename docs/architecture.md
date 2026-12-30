@@ -1,5 +1,13 @@
 # Architecture and port contracts
 
+## Semantic roles
+
+> The presence of a concept in a communication does not establish its computational role within that communication.
+
+[L4C.1](l4c1-census.md) investigates local roles. Preserve who asserted what, the original span and scope, and whether a mention is protected, questioned, historical or operative. Semantic conservation applies to these relationships. A shared answer discharges only its own goal. If the candidate language cannot represent a clause, record the gap even when all candidates agree. No inferred role conveys authority.
+
+[L4C.1 evaluation](l4c1-review.md) separates observations, interpretations and preferences. Keep the affected dimension and version, then invalidate dependent consumers. A typed state can preserve a mistaken interpretation perfectly. Validate the linguistic binding separately, and let the host stop interaction even if the solver proposes a further question.
+
 ## Task-dependent sufficiency
 
 > The knowledge required to answer a question may be substantially smaller than the knowledge required to resolve the world in which that question is asked.

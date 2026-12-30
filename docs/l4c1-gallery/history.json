@@ -1,0 +1,300 @@
+{
+  "plates": [
+    {
+      "name": "commission",
+      "digest": "80aa56d86c72468516318f06393737d8887519fb0fb661a460993c50352e8b44",
+      "palette": [
+        "red",
+        "blue",
+        "red",
+        "blue",
+        "blue"
+      ],
+      "selection": []
+    },
+    {
+      "name": "mistake",
+      "digest": "3218f7236537d08865fec7980b8ceffce68ec856db1b23c8a2e102b6dad2f54f",
+      "palette": [
+        "red",
+        "blue",
+        "red",
+        "blue",
+        "blue"
+      ],
+      "selection": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "repair",
+      "digest": "dccf69a801b2f0a3590bc0a1998e7141f85b6a9995ff5851b84f12636ccf5759",
+      "palette": [
+        "red",
+        "blue",
+        "red",
+        "blue",
+        "blue"
+      ],
+      "selection": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "agreement",
+      "digest": "21a83fc50cd25abcd2112dc8851d457aea1bbb95515d8688cc1eb92cfa079648",
+      "palette": [
+        "blue",
+        "blue",
+        "blue",
+        "blue",
+        "blue"
+      ],
+      "selection": []
+    },
+    {
+      "name": "change",
+      "digest": "04e121dbf2c2f2e6858d3bd25a2609caf9f6f4140ff21f395ad765d7c7bb2081",
+      "palette": [
+        "red",
+        "blue",
+        "red",
+        "blue",
+        "blue"
+      ],
+      "selection": [
+        3
+      ]
+    },
+    {
+      "name": "final",
+      "digest": "ab356f6c2aec24baaa8975145a676783b8dfa475c067cf0bb273c5efafc478dd",
+      "palette": [
+        "red",
+        "blue",
+        "red",
+        "red",
+        "blue"
+      ],
+      "selection": [
+        3
+      ]
+    }
+  ],
+  "request": {
+    "source": "Select blue and protect red.",
+    "mode": "standalone",
+    "mentions": [
+      {
+        "value": "blue",
+        "span": [
+          7,
+          11
+        ],
+        "token": "blue",
+        "role": "target",
+        "scope": [
+          0,
+          12
+        ]
+      },
+      {
+        "value": "red",
+        "span": [
+          24,
+          27
+        ],
+        "token": "red",
+        "role": "protected",
+        "scope": [
+          15,
+          27
+        ]
+      }
+    ],
+    "operation": "select",
+    "target": "blue",
+    "candidates": [
+      "blue"
+    ],
+    "protected": [
+      "red"
+    ],
+    "preserve": {
+      "count": null,
+      "layout": null
+    },
+    "unresolved": [],
+    "residual": [],
+    "permissions": []
+  },
+  "misread": [
+    0,
+    2
+  ],
+  "correction": {
+    "source": "Red. Actually, blue.",
+    "mode": "reply",
+    "mentions": [
+      {
+        "value": "red",
+        "span": [
+          0,
+          3
+        ],
+        "token": "red",
+        "role": "superseded",
+        "scope": [
+          0,
+          3
+        ]
+      },
+      {
+        "value": "blue",
+        "span": [
+          15,
+          19
+        ],
+        "token": "blue",
+        "role": "target",
+        "scope": [
+          14,
+          19
+        ]
+      }
+    ],
+    "operation": "answer",
+    "target": "blue",
+    "candidates": [
+      "blue"
+    ],
+    "protected": [],
+    "preserve": {
+      "count": null,
+      "layout": null
+    },
+    "unresolved": [],
+    "residual": [],
+    "permissions": []
+  },
+  "parallel": [
+    {
+      "turn": 0,
+      "original": "I observed blue",
+      "patch": {
+        "belief": "blue"
+      },
+      "active": {
+        "belief": "blue",
+        "binding": "red",
+        "preference": "red",
+        "count": 5,
+        "layout": "ring",
+        "calibration": "blue",
+        "account": [
+          "blue",
+          "red",
+          "red"
+        ]
+      },
+      "invalidated": [
+        "account",
+        "belief",
+        "calibration"
+      ],
+      "prior": {
+        "belief": [
+          "red"
+        ],
+        "binding": [],
+        "preference": []
+      },
+      "permissions": []
+    },
+    {
+      "turn": 0,
+      "original": "I meant blue",
+      "patch": {
+        "binding": "blue"
+      },
+      "active": {
+        "belief": "red",
+        "binding": "blue",
+        "preference": "red",
+        "count": 5,
+        "layout": "ring",
+        "referent": "blue",
+        "account": [
+          "red",
+          "blue",
+          "red"
+        ]
+      },
+      "invalidated": [
+        "account",
+        "binding",
+        "referent"
+      ],
+      "prior": {
+        "belief": [],
+        "binding": [
+          "red"
+        ],
+        "preference": []
+      },
+      "permissions": []
+    },
+    {
+      "turn": 0,
+      "original": "I now prefer blue",
+      "patch": {
+        "preference": "blue"
+      },
+      "active": {
+        "belief": "red",
+        "binding": "red",
+        "preference": "blue",
+        "count": 5,
+        "layout": "ring",
+        "commission": "blue",
+        "account": [
+          "red",
+          "red",
+          "blue"
+        ]
+      },
+      "invalidated": [
+        "account",
+        "commission",
+        "preference"
+      ],
+      "prior": {
+        "belief": [],
+        "binding": [],
+        "preference": [
+          "red"
+        ]
+      },
+      "permissions": []
+    }
+  ],
+  "new_intention": "Only recolour the fourth flower red.",
+  "preserved": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "permissions": [],
+  "build_ns": [
+    47933000,
+    40553900,
+    38124800,
+    38941800,
+    35946500,
+    36242500
+  ]
+}

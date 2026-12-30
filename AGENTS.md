@@ -6,6 +6,10 @@ Read [project terms](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.m
 
 Check the exact upstream version, permitted purpose, notices, privacy and redistribution rights separately for data, media, weights and code. Keep raw external and private inputs, protected IDs and restricted derivatives out of Git. Hold unclear uses, document gaps and continue with cleared controls. Inspect staged and packaged outputs. Never apply project licences to third-party material or infer permission to train, publish or teach from permission to evaluate. Follow [contribution guidance](CONTRIBUTING.md).
 
+## L4C.1
+
+Keep [registration](docs/l4c1-protocol.md), [order control](docs/l4c1-followup.md), [refusal control](docs/l4c1-stop.md), rc sources, sealed fixtures and run 1 intact. Run ami language l4c1 review 1, replay 1 and gallery, then the M4 interpreter on experiments/rc_veto.py. See [reproduction](docs/l4c1.md). Retire all consulted prompts and scripts. Preserve abstentions, refusals and local authority. No live recovery policy.
+
 ## L4C
 
 Preserve the [registration](docs/l4c-protocol.md), [shortcut test](docs/l4c-followup.md), [reply study](docs/l4c-replies.md), sealed writer fixtures, lc source family and run 1. Run ami language l4c review 1, replay 1 and gallery. See [verification](docs/l4c.md) and [external boundaries](docs/l4c-benchmarks.md). Retire all consulted cases. Keep model-authored language separate from human evidence, preserve alternatives and never grant authority from an inference.

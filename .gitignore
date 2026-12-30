@@ -2,3 +2,6 @@
 /bench-output*.json
 __pycache__/
 /archives/
+# B2 libraries belong outside every checkout.
+library.sqlite3*
+b2.sqlite3*

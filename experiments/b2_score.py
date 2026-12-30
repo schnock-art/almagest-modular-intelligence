@@ -22,7 +22,12 @@ def solve(q, public, reference, draw=0, evaluator=1, parser=1, offline=False):
             if r["done_reason"] == "stop" and ans in ["A", "B"]:
                 return ans
         except (ValueError, TypeError):
-            pass
+            if (
+                parser == 2
+                and r["done_reason"] == "stop"
+                and r["response"] in ("A", "B")
+            ):
+                return r["response"]
         return None
 
     parsed, code = q.s.get(

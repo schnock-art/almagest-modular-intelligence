@@ -130,6 +130,17 @@ def varieties(s, a):
     with Queue(s, a.model, a.calls, a.seconds, a.offline) as q:
         for i in groups:
             _, _, words, bindings = generate(q, i, a.batch, a.style, a.draw)
+            op, x, y = intention(i)
+            ref = dict(op=op, x=x, y=y)
+
+            def compute():
+                calc = x + y if op == "add" else x * y
+                independent = sum((x, y)) if op == "add" else sum([y] * x)
+                if calc != independent:
+                    raise ValueError("arithmetic")
+                return dict(answer=calc, operation="A" if op == "add" else "B")
+
+            ref_id, _ = s.get("reference", dict(version=1, **ref), compute)
             for j, t in enumerate(words):
                 parsed += int(bool(t))
                 status = "quarantined" if t else "rejected"
@@ -144,7 +155,7 @@ def varieties(s, a):
                         "admission",
                         dict(rule=1, status=status),
                         lambda: status,
-                        [bindings[j]],
+                        [bindings[j], ref_id],
                     )[0]
                 )
             q.progress(a.count // a.batch)
@@ -188,6 +199,14 @@ def score(s, a):
             if not accept(j, t):
                 raise Damage("admission")
             ref = "A" if intention(j)[0] == "add" else "B"
+            if len(admission["parents"]) > 1:
+                checked = s.read(admission["parents"][1])
+                op, x, y = intention(j)
+                if checked["value"] != {
+                    "operation": ref,
+                    "answer": x + y if op == "add" else x * y,
+                }:
+                    raise Damage("reference")
             ident, v = solve(
                 q, dict(text=t), ref, a.draw, a.evaluator, a.parser, a.op == "replay"
             )
@@ -252,7 +271,9 @@ def action(s, a):
             a.model,
             req["prompt"],
             req["schema"],
-            req["seed"],
+            (req["seed"] - req["draw"] + a.draw) % 2147483647
+            if req["temperature"]
+            else req["seed"],
             a.draw,
             bool(req["temperature"]),
         )
@@ -290,7 +311,10 @@ def action(s, a):
 
 
 def main(args):
-    p = argparse.ArgumentParser()
+    p = argparse.ArgumentParser(
+        description="Private B2 synthetic research. Use a collection handle for inference and replay.",
+        epilog="generate expand word resume infer replay reparse rescore hardware partition list inspect diversity validate economics gallery status size dependencies explain verify prune",
+    )
     p.add_argument("op")
     p.add_argument("id", nargs="?")
     for k in ("root", "confirm"):
@@ -311,6 +335,10 @@ def main(args):
     for k in ("offline", "fresh", "dry-run"):
         p.add_argument("--" + k, action="store_true")
     a = p.parse_args(args)
+    if a.op in ("infer", "replay", "reparse", "rescore", "hardware") and not any(
+        v == "--count" or v.startswith("--count=") for v in args
+    ):
+        a.count = 50000
     if a.op == "economics":
         print(
             json.dumps(

@@ -4,6 +4,7 @@
 import json, tempfile, statistics
 from collections import Counter
 from b2_model import ROOT
+from b2_freeze import members
 from b2_store import Store
 from b2_report import report
 from b2_score import run
@@ -26,9 +27,7 @@ def audit():
     s = Store(scope="calibration")
     assert s.verify() == 0
     counts = Counter()
-    for (i,) in s.db.execute(
-        "select id from nodes where scope=? and kind='word'", (s.scope,)
-    ):
+    for i in members(s, "word"):
         d = s.read(i)
         req = d["request"]
         if req["style"] == "free":

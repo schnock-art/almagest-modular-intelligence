@@ -4,6 +4,7 @@
 from collections import Counter, defaultdict
 import json, re, statistics
 import numpy as np
+from b2_freeze import members
 from b2_store import Store
 from b2_quality import spots, data, cross, normal
 from b2_words import extended
@@ -175,9 +176,7 @@ def report():
             out["language"] = language(s)
         with s.transaction():
             rows = defaultdict(list)
-            for (i,) in s.db.execute(
-                "select id from nodes where scope=? and kind='raw'", (scope,)
-            ):
+            for i in members(s, "raw"):
                 d = s.read(i)
                 r = d["request"]
                 rows["author" if r["temperature"] else r["model"]].append(d["value"])

@@ -70,7 +70,9 @@ def spec(model, prompt, schema, seed, draw, author=False):
         seed=seed,
         draw=draw,
         temperature=0.75 if author else 0,
-        limit=256 if author else 16,
+        limit=(96 if schema is None or schema.get("maxItems") == 1 else 256)
+        if author
+        else 16,
         threads=8,
         context=4096,
         batch=512,
@@ -85,7 +87,7 @@ def worker(path, model):
 
     pin = PINS[model]
     tag = pin["tag"]
-    with server("gpu", path / f"server-{time.time_ns()}.log"):
+    with server("gpu", path / f"server-{time.time_ns()}.log") as owner:
         info = inventory()
         m = info["models"][tag]
         if (
@@ -110,7 +112,7 @@ def worker(path, model):
                 tag, "gpu", s["prompt"], s["limit"], fmt=s["schema"], threads=8
             )
             body["options"].update(seed=s["seed"], temperature=s["temperature"])
-            r = meter.infer(None, body)
+            r = meter.infer(owner, body)
             if r.get("error") or r["model"] != m["digest"] or not r["vram"]:
                 raise RuntimeError("inference or placement")
             return r

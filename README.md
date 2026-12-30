@@ -8,6 +8,10 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## B2.1 | The Library of AMIxandria
+
+[Standalone corpus preparation](docs/b21.md) and [protocol](docs/b21-protocol.md). Pilot complete. Full generation awaits a local user launch. Keep raw research records private.
+
 ## B2 | The Library of Possible Gardens
 
 [Local library and overnight guide](docs/b2.md) / [research economics](docs/b2-review.md) / [exhibition XXI](docs/b2-gallery/index.html). Keep expensive experiments outside the build tree. Recheck stored responses when the evaluator changes. Use new draws for measurement.

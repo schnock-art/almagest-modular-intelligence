@@ -160,9 +160,19 @@ def records(folder, name, files):
                     )
                 else:
                     identity = d["conversation_id"]
-                    if not d["utterances"]:
-                        raise ValueError("dialogue")
+                    turns = d.get("utterances")
                     self_written = "woz-dialogs" not in f
+                    if (
+                        not isinstance(turns, list)
+                        or (self_written and not turns)
+                        or any(
+                            not isinstance(turn, dict)
+                            or not isinstance(turn.get("text"), str)
+                            or not turn["text"].strip()
+                            for turn in turns
+                        )
+                    ):
+                        raise ValueError("dialogue")
                     part = (
                         splits.pop(identity, "unassigned")
                         if self_written

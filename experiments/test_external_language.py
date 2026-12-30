@@ -50,7 +50,17 @@ class Imports(unittest.TestCase):
         (self.root / "dev.csv").write_text("x,\n")
         for f, ident in [("self-dialogs.json", "x"), ("woz-dialogs.json", "y")]:
             (self.root / f).write_text(
-                json.dumps([dict(conversation_id=ident, utterances=["hello", "test"])])
+                json.dumps(
+                    [
+                        dict(
+                            conversation_id=ident,
+                            utterances=[
+                                {"speaker": "user", "text": "hello"},
+                                {"speaker": "assistant", "text": "test"},
+                            ],
+                        )
+                    ]
+                )
             )
         ext.index(
             self.db,

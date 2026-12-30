@@ -1,0 +1,340 @@
+{
+  "cpu": {
+    "cold": [
+      {
+        "load": 549060300,
+        "wall": 906552100,
+        "resident": 486067403,
+        "vram": 0
+      }
+    ],
+    "direct": {
+      "n": 40,
+      "totals": {
+        "ns": 7801204800,
+        "cpu": 67.53125,
+        "prompt_eval_count": 4672,
+        "prompt_eval_duration": 5566022999,
+        "eval_count": 117,
+        "eval_duration": 987576000,
+        "load_duration": 358330800
+      },
+      "median_ns": 179193800.0,
+      "peak_bytes": 721248256,
+      "vram": 0,
+      "min_free": 15539822592,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 40,
+      "package_j": 242.719975998,
+      "gpu_samples": 40,
+      "gpu_j": 315.331
+    },
+    "single": {
+      "n": 40,
+      "totals": {
+        "ns": 8685255400,
+        "cpu": 73.765625,
+        "prompt_eval_count": 4704,
+        "prompt_eval_duration": 5988188000,
+        "eval_count": 145,
+        "eval_duration": 1462279999,
+        "load_duration": 339664400
+      },
+      "median_ns": 187945350.0,
+      "peak_bytes": 721248256,
+      "vram": 0,
+      "min_free": 15539822592,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 40,
+      "package_j": 266.91080700599997,
+      "gpu_samples": 40,
+      "gpu_j": 361.142
+    }
+  },
+  "small": {
+    "cold": [
+      {
+        "load": 1465674300,
+        "wall": 1643050100,
+        "resident": 483645193,
+        "vram": 483645193
+      }
+    ],
+    "changed": {
+      "n": 40,
+      "totals": {
+        "ns": 2285670500,
+        "cpu": 2.65625,
+        "prompt_eval_count": 4675,
+        "prompt_eval_duration": 903604000,
+        "eval_count": 116,
+        "eval_duration": 288323000,
+        "load_duration": 317501500
+      },
+      "median_ns": 56332050.0,
+      "peak_bytes": 847601664,
+      "vram": 483645193,
+      "min_free": 14842417152,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 40,
+      "package_j": 86.5805940108,
+      "gpu_samples": 40,
+      "gpu_j": 142.497
+    },
+    "direct": {
+      "n": 400,
+      "totals": {
+        "ns": 21748203300,
+        "cpu": 25.53125,
+        "prompt_eval_count": 46490,
+        "prompt_eval_duration": 8728568995,
+        "eval_count": 1186,
+        "eval_duration": 3151316988,
+        "load_duration": 2268265300
+      },
+      "median_ns": 53774750.0,
+      "peak_bytes": 848306176,
+      "vram": 483645193,
+      "min_free": 14842286080,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 400,
+      "package_j": 1008.0740439396,
+      "gpu_samples": 400,
+      "gpu_j": 1215.763
+    },
+    "four": {
+      "n": 400,
+      "totals": {
+        "ns": 35323083200,
+        "cpu": 40.671875,
+        "prompt_eval_count": 51610,
+        "prompt_eval_duration": 7253575990,
+        "eval_count": 5200,
+        "eval_duration": 17963619996,
+        "load_duration": 2268268600
+      },
+      "median_ns": 88144050.0,
+      "peak_bytes": 848306176,
+      "vram": 483645193,
+      "min_free": 14842286080,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 400,
+      "package_j": 1627.0418369952,
+      "gpu_samples": 400,
+      "gpu_j": 1759.688
+    },
+    "free": {
+      "n": 40,
+      "totals": {
+        "ns": 1815378600,
+        "cpu": 2.234375,
+        "prompt_eval_count": 4704,
+        "prompt_eval_duration": 214615999,
+        "eval_count": 307,
+        "eval_duration": 597737000,
+        "load_duration": 279025500
+      },
+      "median_ns": 40958050.0,
+      "peak_bytes": 847601664,
+      "vram": 483645193,
+      "min_free": 14842548224,
+      "limits": 0,
+      "invalid": 40,
+      "package_samples": 40,
+      "package_j": 73.4596160076,
+      "gpu_samples": 40,
+      "gpu_j": 82.885
+    },
+    "free4": {
+      "n": 40,
+      "totals": {
+        "ns": 2727746100,
+        "cpu": 3.234375,
+        "prompt_eval_count": 5184,
+        "prompt_eval_duration": 243197999,
+        "eval_count": 716,
+        "eval_duration": 1441829000,
+        "load_duration": 293943100
+      },
+      "median_ns": 69781850.0,
+      "peak_bytes": 847601664,
+      "vram": 483645193,
+      "min_free": 14842548224,
+      "limits": 0,
+      "invalid": 33,
+      "package_samples": 40,
+      "package_j": 106.7763520008,
+      "gpu_samples": 40,
+      "gpu_j": 133.038
+    },
+    "single": {
+      "n": 400,
+      "totals": {
+        "ns": 22896929400,
+        "cpu": 26.8125,
+        "prompt_eval_count": 46810,
+        "prompt_eval_duration": 8710286989,
+        "eval_count": 1419,
+        "eval_duration": 4381840996,
+        "load_duration": 2255978900
+      },
+      "median_ns": 56794900.0,
+      "peak_bytes": 848306176,
+      "vram": 483645193,
+      "min_free": 14842286080,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 400,
+      "package_j": 1074.05914698,
+      "gpu_samples": 400,
+      "gpu_j": 1237.581
+    }
+  },
+  "large": {
+    "cold": [
+      {
+        "load": 2371110200,
+        "wall": 2544669000,
+        "resident": 4755397016,
+        "vram": 4755397016
+      }
+    ],
+    "changed": {
+      "n": 40,
+      "totals": {
+        "ns": 3601764000,
+        "cpu": 3.8125,
+        "prompt_eval_count": 4675,
+        "prompt_eval_duration": 1234172996,
+        "eval_count": 147,
+        "eval_duration": 1313823000,
+        "load_duration": 208818200
+      },
+      "median_ns": 87600150.0,
+      "peak_bytes": 1149956096,
+      "vram": 4755397016,
+      "min_free": 10566127616,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 40,
+      "package_j": 166.0235170032,
+      "gpu_samples": 40,
+      "gpu_j": 293.584
+    },
+    "direct": {
+      "n": 400,
+      "totals": {
+        "ns": 37358670500,
+        "cpu": 40.0,
+        "prompt_eval_count": 46490,
+        "prompt_eval_duration": 12633512986,
+        "eval_count": 1494,
+        "eval_duration": 14317351999,
+        "load_duration": 2172527400
+      },
+      "median_ns": 92929100.0,
+      "peak_bytes": 1150844928,
+      "vram": 4755397016,
+      "min_free": 10566127616,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 400,
+      "package_j": 1458.8013359808,
+      "gpu_samples": 400,
+      "gpu_j": 2869.058
+    },
+    "four": {
+      "n": 400,
+      "totals": {
+        "ns": 69419095400,
+        "cpu": 74.40625,
+        "prompt_eval_count": 51610,
+        "prompt_eval_duration": 11726382985,
+        "eval_count": 5200,
+        "eval_duration": 46790276992,
+        "load_duration": 2217262200
+      },
+      "median_ns": 173405950.0,
+      "peak_bytes": 1150844928,
+      "vram": 4755397016,
+      "min_free": 10566127616,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 400,
+      "package_j": 2537.0223300252,
+      "gpu_samples": 400,
+      "gpu_j": 6767.75
+    },
+    "free": {
+      "n": 40,
+      "totals": {
+        "ns": 3581136700,
+        "cpu": 3.875,
+        "prompt_eval_count": 4704,
+        "prompt_eval_duration": 513580000,
+        "eval_count": 275,
+        "eval_duration": 2060662999,
+        "load_duration": 204567500
+      },
+      "median_ns": 87165400.0,
+      "peak_bytes": 1149956096,
+      "vram": 4755397016,
+      "min_free": 10566193152,
+      "limits": 0,
+      "invalid": 40,
+      "package_samples": 40,
+      "package_j": 148.5263989872,
+      "gpu_samples": 40,
+      "gpu_j": 274.781
+    },
+    "free4": {
+      "n": 40,
+      "totals": {
+        "ns": 7140163700,
+        "cpu": 7.609375,
+        "prompt_eval_count": 5184,
+        "prompt_eval_duration": 571380999,
+        "eval_count": 648,
+        "eval_duration": 5555598000,
+        "load_duration": 204407000
+      },
+      "median_ns": 179604200.0,
+      "peak_bytes": 1149956096,
+      "vram": 4755397016,
+      "min_free": 10566127616,
+      "limits": 0,
+      "invalid": 32,
+      "package_samples": 40,
+      "package_j": 303.0656900076,
+      "gpu_samples": 40,
+      "gpu_j": 765.64
+    },
+    "single": {
+      "n": 400,
+      "totals": {
+        "ns": 40393693900,
+        "cpu": 43.46875,
+        "prompt_eval_count": 46810,
+        "prompt_eval_duration": 12479675994,
+        "eval_count": 1594,
+        "eval_duration": 17404718999,
+        "load_duration": 2208295800
+      },
+      "median_ns": 102206950.0,
+      "peak_bytes": 1150844928,
+      "vram": 4755397016,
+      "min_free": 10566127616,
+      "limits": 0,
+      "invalid": 0,
+      "package_samples": 400,
+      "package_j": 1587.3795150408,
+      "gpu_samples": 400,
+      "gpu_j": 2938.236
+    }
+  }
+}

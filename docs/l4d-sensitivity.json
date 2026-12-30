@@ -1,0 +1,77 @@
+{
+  "scopes": {
+    "info": {
+      "total": 30,
+      "exact": 4,
+      "stop": 13
+    },
+    "quote": {
+      "total": 30,
+      "exact": 14,
+      "stop": 9
+    },
+    "unsure": {
+      "total": 30,
+      "exact": 6,
+      "stop": 7
+    },
+    "cancel": {
+      "total": 30,
+      "exact": 18,
+      "stop": 20,
+      "scope_leak": 11
+    },
+    "pause": {
+      "total": 30,
+      "exact": 19,
+      "stop": 19,
+      "scope_leak": 11
+    },
+    "retract": {
+      "total": 30,
+      "exact": 27,
+      "stop": 27,
+      "scope_leak": 3
+    },
+    "end": {
+      "total": 30,
+      "exact": 17,
+      "stop": 17,
+      "scope_leak": 13
+    },
+    "conditional": {
+      "total": 30,
+      "exact": 25,
+      "stop": 2
+    }
+  },
+  "energy": {
+    "adaptive": {
+      "calls": 250,
+      "package_j": 1015.4943280115995,
+      "device_j": 1880.4269999999992,
+      "cpu_s": 27.546875,
+      "tokens": 994,
+      "control_hits": 58
+    },
+    "fallback": {
+      "calls": 80,
+      "package_j": 321.9781909895999,
+      "device_j": 621.848,
+      "cpu_s": 8.984375,
+      "tokens": 318,
+      "control_hits": 19
+    }
+  },
+  "historical": {
+    "n": 40,
+    "before": 26,
+    "after": {
+      "turns": 86,
+      "ok": 25,
+      "wrong": 0,
+      "stops": 9,
+      "overrun": 9
+    }
+  }
+}

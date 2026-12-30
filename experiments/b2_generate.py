@@ -27,7 +27,15 @@ class Queue(ExitStack):
                 self.call = self.enter_context(worker(self.s.path, self.model))
             self.left -= 1
             self.s.stats["calls"] += 1
-            return self.call(req)
+            r = self.call(req)
+            for field in ("ns", "prompt_eval_count", "eval_count", "cpu", "pkg"):
+                if field in r and r[field] is not None:
+                    self.s.worker[field] += r[field]
+            if r.get("samples"):
+                lo, hi = r["samples"][0][2], r["samples"][-1][2]
+                if lo is not None and hi is not None and hi >= lo:
+                    self.s.worker["device_mj"] += hi - lo
+            return r
 
         try:
             return self.s.get("raw", req, None if self.offline else new)
@@ -84,7 +92,7 @@ def author(m, i, k, style, draw=0):
             + json.dumps(forms)
             + ". JSON array only.",
             schema,
-            510000 + i,
+            (510000 + i + draw) % 2147483647,
             draw,
             True,
         )
@@ -94,7 +102,7 @@ def author(m, i, k, style, draw=0):
         "Include both digits exactly once per question, no answers.",
         f"Use literal numerals {x} and {y} once each. Never spell out numbers. Under 12 words. No explanations or solutions.",
     )
-    r = spec(m, p, schema, 510000 + i, draw, True)
+    r = spec(m, p, schema, (510000 + i + draw) % 2147483647, draw, True)
     if k == 1:
         r["limit"] = 96
     return r

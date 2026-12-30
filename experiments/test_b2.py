@@ -146,3 +146,20 @@ class Cache(unittest.TestCase):
         for j in range(170):
             for v in (0, 1):
                 self.assertFalse(checked(j, v)["permissions"])
+
+    def test_registry(self):
+        from b2_cli import reserve
+        from b2_generate import author
+
+        s = self.open("protected")
+        reserve(s, 300000, 2, self.tmp.name)
+        with tempfile.TemporaryDirectory() as root:
+            t = Store(root, "protected")
+            try:
+                self.assertRaises(PermissionError, reserve, t, 300001, 1, self.tmp.name)
+            finally:
+                t.close()
+        self.assertNotEqual(
+            author("small", 7, 1, "typed", 0)["seed"],
+            author("small", 7, 1, "typed", 1)["seed"],
+        )

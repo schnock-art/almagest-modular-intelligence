@@ -50,6 +50,7 @@ class Store:
         self.scope = scope
         self.policy = dict(POLICY if policy is None else policy)
         self.stats = Counter()
+        self.worker = Counter()
         if self.db.execute("pragma user_version").fetchone()[0] not in (0, 1):
             raise ValueError("schema")
         self.db.executescript("""

@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MPL-2.0
 """XXI. Approved original demonstration only, never display an arbitrary cache entry."""
 
-from math import sin, cos, tau
+from math import sin, tau
 from f12_gallery import (
     paper,
     mark,
@@ -48,9 +48,9 @@ def scene(colors):
     return svg(m)
 
 
-def show(write=False):
+def show(write=False, path=None):
     DEST.mkdir(exist_ok=True)
-    s = Store()
+    s = Store(path)
     out = []
     try:
         for idx, c in enumerate(

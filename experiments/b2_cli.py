@@ -3,6 +3,7 @@
 
 import argparse, json, re, sys, time, uuid
 from collections import Counter
+from pathlib import Path
 from b2_store import Store, Miss, Damage, key
 from b2_model import ROOT, intention
 from b2_generate import generate, Queue
@@ -20,6 +21,33 @@ def index(s):
     )
 
 
+def reserve(s, start, count, registry=None):
+    # Tombstones precede construction. Failure can waste a range, never release one.
+    import sqlite3, os
+    from b2_model import library
+
+    s.allow()
+    if s.scope != "protected" or start < 100000:
+        raise PermissionError("protected scope and unused range required")
+    root = library(
+        registry
+        or Path(os.getenv("LOCALAPPDATA", Path.home())) / "Almagest" / "retirements"
+    )
+    db = sqlite3.connect(root / "b2.sqlite3")
+    try:
+        with db:
+            db.execute("create table if not exists retired(token text primary key)")
+            for i in range(start, start + count):
+                if 500000 <= i < 500008:
+                    raise PermissionError("pilot overlap")
+                db.execute("insert into retired values(?)", (key(["valve", i]),))
+    except sqlite3.IntegrityError as exc:
+        raise PermissionError("retired range") from exc
+    finally:
+        db.close()
+    return panel(s, start, count)
+
+
 def panel(s, start, count):
     """Reserve new source worlds for an OOD family, or block exact/relabelled reuse."""
     from ld_infer import panel as historical
@@ -27,6 +55,13 @@ def panel(s, start, count):
     if s.scope != "protected":
         raise PermissionError("protected partition required")
     retired = {normal(r["text"]) for r in historical()}
+    probe = set(
+        "in conduit count downstream valves before the first closed one".split()
+    )
+    for other in retired:
+        terms = set(re.findall("[a-z]+", other))
+        if len(probe & terms) / len(probe | terms) >= 0.65:
+            raise PermissionError("near retired wording")
     if start < 100000:
         raise ValueError("use new worlds >=100000")
     ids = []
@@ -45,20 +80,25 @@ def panel(s, start, count):
                 raise PermissionError("wording overlap")
             for v in range(2):
                 n = 2 + i % 9
-                states = [True] * (n - v) + [False] + [True] * v
+                states = (
+                    [True] * (n - v)
+                    + [False]
+                    + [True] * v
+                    + [bool(int(bit)) for bit in bin(i)[2:]]
+                )
                 t = dict(
                     public=dict(text=text, evidence=states),
                     intent="prefix",
                     reference=states.index(False),
                     permissions=[],
-                    source="valve/1",
+                    source="valve/2",
                 )
                 assert sum(states[: n - v]) == t["reference"]
                 ids.append(s.get("protected", dict(family=family, v=v), lambda: t)[0])
             s.event(key(family), "sealed")
         return s.get(
             "manifest",
-            dict(start=start, count=count, source="valve/1"),
+            dict(start=start, count=count, source="valve/2"),
             lambda: dict(count=len(ids)),
             ids,
         )[0]
@@ -227,7 +267,7 @@ def action(s, a):
     if op in ("verify", "audit", "validate"):
         return dict(damaged=s.verify())
     if op == "partition":
-        return dict(handle=panel(s, a.start, a.count))
+        return dict(handle=reserve(s, a.start, a.count))
     if op == "generate" or op == "expand":
         with s.transaction():
             return dict(handle=build(s, a.start, a.count, a.offline))
@@ -283,7 +323,7 @@ def main(args):
     if a.op == "gallery":
         from b2_gallery import show
 
-        print(json.dumps(show()))
+        print(json.dumps(show(path=a.root)))
         return
     if (
         a.model not in ("small", "large")
@@ -307,12 +347,19 @@ def main(args):
         a.draw = uuid.uuid4().int
         print(json.dumps(dict(draw=a.draw)), flush=True)
     start = time.perf_counter()
+    cpu = time.process_time()
     s = Store(a.root, a.scope)
     try:
         result = action(s, a)
         print(
             json.dumps(
-                dict(result=result, stats=s.stats, wall_s=time.perf_counter() - start)
+                dict(
+                    result=result,
+                    stats=s.stats,
+                    wall_s=time.perf_counter() - start,
+                    cpu_s=time.process_time() - cpu,
+                    worker=s.worker,
+                )
             )
         )
         if result.get("damaged"):

@@ -56,6 +56,38 @@ class Queue(ExitStack):
 
 
 def author(m, i, k, style, draw=0):
+    if style == "menu":
+        op, x, y = intention(i)
+        forms = (
+            [
+                f"Add {x} and {y}",
+                f"What is {x} plus {y}?",
+                f"Find the sum of {y} and {x}",
+                f"Compute {x} + {y}",
+            ]
+            if op == "add"
+            else [
+                f"Multiply {x} by {y}",
+                f"What is {x} times {y}?",
+                f"Find the product of {y} and {x}",
+                f"Compute {x} * {y}",
+            ]
+        )
+        schema = dict(
+            type="array", minItems=k, maxItems=k, items=dict(type="string", enum=forms)
+        )
+        return spec(
+            m,
+            "Choose "
+            + str(k)
+            + " diverse questions from "
+            + json.dumps(forms)
+            + ". JSON array only.",
+            schema,
+            510000 + i,
+            draw,
+            True,
+        )
     p, schema = wording(i, k, style)
     op, x, y = intention(i)
     p = p.replace(

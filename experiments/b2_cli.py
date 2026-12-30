@@ -80,14 +80,15 @@ def inspect(s, i):
 def varieties(s, a):
     if a.count % a.batch:
         raise ValueError("count must be a multiple of batch")
+    groups = range(a.start, a.start + a.count // a.batch)
+    if any(1000 <= i < 1100 or 1200 <= i < 1208 for i in groups):
+        raise PermissionError("retired")
     ids = []
     seen = set()
     templates = set()
     accepted = parsed = 0
     with Queue(s, a.model, a.calls, a.seconds, a.offline) as q:
-        for i in range(a.start, a.start + a.count // a.batch):
-            if 1000 <= i < 1100 or 1200 <= i < 1208:
-                raise PermissionError("retired")
+        for i in groups:
             _, _, words, bindings = generate(q, i, a.batch, a.style, a.draw)
             for j, t in enumerate(words):
                 parsed += int(bool(t))
@@ -176,7 +177,10 @@ def action(s, a):
     op = a.op
     if op == "prune":
         if a.confirm != "PURGE-WITHDRAWN":
-            return dict(preview=index(s), eligible=False)
+            try:
+                return dict(preview=s.purge(False), eligible=True)
+            except PermissionError:
+                return dict(preview=index(s), eligible=False)
         return dict(purged=s.purge(True))
     if op == "withdraw":
         if a.confirm != "WITHDRAW-LIBRARY":
@@ -196,7 +200,29 @@ def action(s, a):
                 )
             ],
         )
-    if op in ("inspect", "dependencies", "explain"):
+    if op == "explain":
+        row = s.read(a.id)
+        kind = s.db.execute("select kind from nodes where id=?", (a.id,)).fetchone()[0]
+        if kind != "raw":
+            return inspect(s, a.id)
+        from b2_model import spec
+
+        req = row["request"]
+        new = spec(
+            a.model,
+            req["prompt"],
+            req["schema"],
+            req["seed"],
+            a.draw,
+            bool(req["temperature"]),
+        )
+        changed = sorted(k for k in new if new[k] != req[k])
+        n = s.db.execute(
+            "with recursive deps(id) as (select child from links where parent=? union select child from links join deps on parent=deps.id) select count(*) from deps",
+            (a.id,),
+        ).fetchone()[0]
+        return dict(changed=changed, affected=n if changed else 0, prior_preserved=True)
+    if op in ("inspect", "dependencies"):
         return inspect(s, a.id)
     if op in ("verify", "audit", "validate"):
         return dict(damaged=s.verify())
@@ -261,7 +287,7 @@ def main(args):
         return
     if (
         a.model not in ("small", "large")
-        or a.style not in ("typed", "chat", "scene", "free")
+        or a.style not in ("typed", "chat", "scene", "free", "menu")
         or a.batch not in (1, 4)
         or a.start < 0
         or not 1 <= a.count <= 50000

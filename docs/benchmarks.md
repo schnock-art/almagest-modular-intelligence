@@ -2,6 +2,8 @@
 
 Check the [dataset register](../THIRD_PARTY_NOTICES.md) and [experiment release procedure](experiment-licensing.md) before use. The candidate screen below records leads for review. Only the four pinned B1 releases have existing local evaluation records.
 
+[L4C.1](l4c1.md) retires all 504 primary assignments, 40 scripts, 48 target-order pairs, adjudications and [controlled panels](l4c1-protocol.md). No new external groups. Hold external repair and dialogue corpora pending component review. Use fresh language for L4D.
+
 [L4C](l4c-benchmarks.md) retires the [four procedural panels](l4c-protocol.md), independent writer fixtures, 650000..650127 diagnostic and 660000 examples. The sealed CLEVR reanalysis adds no groups. Keep L4D populations separate.
 
 [L4B](l4b.md) uses original scripted blocks. Retire [all five panels](l4b-protocol.md), the 560000 to 560127 follow-up, 580000 demonstrations and all removal cells. No additional CLEVR groups or blind language submissions. Reserve independent L4C and L4D cases.

@@ -14,7 +14,7 @@ The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by 
 
 In [F4](f34-review.md), all 48 unfamiliar combinations of supported expressions succeeded, yet all 48 passive requests failed. In [X1](x-review.md), typed execution reached 192/192 and words reached 128/192 under a fixed phrase mix. A new scene can carry a familiar sentence. A new sentence can require a familiar computation. Test those changes independently.
 
-[L4A completed](l4a-review.md) with a [versioned research interface](l4a.md). [L4B completed](l4b-review.md). [L4C completed](l4c-review.md). Recommended next step is L4C.1 before wider attribution. No default language route or authority changed. Each campaign should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward.
+[L4A completed](l4a-review.md) with a [versioned research interface](l4a.md). [L4B completed](l4b-review.md). [L4C completed](l4c-review.md). [L4C.1 completed](l4c1-review.md). Continue to L4D with matched interfaces and separate role and execution scores. No default language route or authority changed. Each campaign should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward.
 
 ### L4A · Meaning and unfamiliar language
 
@@ -55,6 +55,10 @@ Deliver replayable histories showing exactly what was reused, rebound, invalidat
 **L4.7 · Interactive interpretation.** Treat clarification as a diagnostic observation. Compare asking every time, never asking, a fixed question and selecting a question whose possible answers change the decision. Include incomplete, contradictory, stale and unavailable replies. Permit a shared answer across interpretations while preserving unresolved bindings for later turns. Measure unnecessary questions, useful corrections, residual errors and total interaction cost. Separate scripted respondents from human exchanges. Keep open-ended generation and dialogue research with L7.
 
 Deliver traces that explain why AMI asked, proceeded, reported partial fulfilment or abstained.
+
+### L4C.1 | Semantic roles, correction and intention revision
+
+[Commands and reproduction](l4c1.md) / [independent report](l4c1-review.md). Compare proposed target, excluded population, historical source and current scope separately. Blind corrections exposed a strong position effect. Vocabulary expansion alone changed no full decisions on the primary model panel. Include last-value and negation baselines in L4D and isolate missed abstention and refusal. Keep interpretation of withdrawals and scope for future L5 candidate generators.
 
 ### L4D · Attribution and economics
 

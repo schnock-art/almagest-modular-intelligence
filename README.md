@@ -8,6 +8,12 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## L4C.1 | The Garden I Didn't Mean
+
+[Explore the nineteenth exhibition](docs/l4c1-gallery/README.md) and [the independent role study](docs/l4c1-review.md). After [local setup](docs/l4c1.md) try `.\target\release\ami.exe language l4c1 compare "Actually, blue instead of red."`
+
+![The commission](docs/l4c1-gallery/commission.svg) ![The misunderstood selection](docs/l4c1-gallery/mistake.svg) ![The corrected selection](docs/l4c1-gallery/repair.svg)
+
 ## L4C | The Garden That Had Yet to Be Imagined
 
 [Explore eight gardens](docs/l4c-gallery/README.md), [try the local comparison studio](docs/l4c-gallery/studio.html) or [read the generalisation study](docs/l4c-review.md). After [setup](docs/l4c.md) run `.\target\release\ami.exe language l4c dialogue` to see why asking about colour can be more useful than identifying a garden.

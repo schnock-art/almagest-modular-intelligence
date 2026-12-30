@@ -6,6 +6,17 @@ Read [project terms](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.m
 
 Check the exact upstream version, permitted purpose, notices, privacy and redistribution rights separately for data, media, weights and code. Keep raw external and private inputs, protected IDs and restricted derivatives out of Git. Hold unclear uses, document gaps and continue with cleared controls. Inspect staged and packaged outputs. Never apply project licences to third-party material or infer permission to train, publish or teach from permission to evaluate. Follow [contribution guidance](CONTRIBUTING.md).
 
+## Computational economics of research
+
+Prefer local deterministic generation, local computation and appropriately licensed local language models for high-volume experiments. Reserve remote reasoning agents primarily for architectural design, implementation, scientific review, independent challenge construction where justified and investigation of unexpected findings.
+
+- Generate permutations, reference calculations, deduplication and statistical summaries locally. Use local models for wording, dialogue and linguistic variations. Check that the wording still expresses the intended task.
+- Estimate substantial delegated workloads before launching them. Prefer a bounded representative panel where it answers the question. Use small independent challenge panels and targeted review of disputed examples alongside random spot checks. Return compact aggregates and selected failures instead of bulk inference logs.
+- Reuse versioned benchmark manifests and authorised local outputs under the [B2 cache rules](docs/benchmarks.md#b2-local-generation-and-replay). Resume missing work after interruption. Rescore existing responses when only evaluation changes. Bypass response reuse for fresh inference, timing, energy and stochastic replication.
+- Separate authorship, implementation and evaluation. Record generator and reviewer identity, model family, revision, prompts, sampling settings, provenance and related-model dependence where permitted. Keep protected material isolated. A cached replay or reworded development example cannot count as independent fresh evidence.
+
+Preserve scientific independence, diversity, verification and protected evaluation integrity even when a cheaper route is available. Report unavailable resource measurements explicitly. Keep the [research cost ledger](docs/research.md#b2-research-costs-and-local-benchmarks) separate from estimates of user-facing inference cost.
+
 ## L4C.1
 
 Keep [registration](docs/l4c1-protocol.md), [order control](docs/l4c1-followup.md), [refusal control](docs/l4c1-stop.md), rc sources, sealed fixtures and run 1 intact. Run ami language l4c1 review 1, replay 1 and gallery, then the M4 interpreter on experiments/rc_veto.py. See [reproduction](docs/l4c1.md). Retire all consulted prompts and scripts. Preserve abstentions, refusals and local authority. No live recovery policy.

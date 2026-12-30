@@ -1,0 +1,3 @@
+# L4D descriptive audit after primary results
+
+Four proposals can exhaust a menu. Compare observed recall against a uniform subset of equal distinct size by menu width. Inspect natural wording duplicates, adjudication sensitivity, CPU agreement and numerical counterfactuals. Time local stages in repeated batches including endpoint verification. No tuning or new primary inference. For exhibition take the first paired art, edit and protection examples with differing typed readings where possible. Combine separate actual interpretations as illustration. Change starting pigment to expose hidden protection. Rights unchanged from registration.

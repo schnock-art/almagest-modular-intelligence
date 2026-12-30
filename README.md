@@ -10,7 +10,7 @@ The project releases its original software under [MPL 2.0](LICENSE), research wr
 
 ## B2.1 | The Library of AMIxandria
 
-[Standalone corpus preparation](docs/b21.md) and [protocol](docs/b21-protocol.md). Pilot complete. Full generation awaits a local user launch. Keep raw research records private.
+[Standalone corpus preparation](docs/b21.md) and [protocol](docs/b21-protocol.md). The overnight campaign completed 100,000 slots. See the [scientific review](docs/b21-review.md) for verified replay and outstanding semantic adjudication. Keep raw research records private.
 
 ## B2 | The Library of Possible Gardens
 

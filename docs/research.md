@@ -28,7 +28,7 @@ Keep A4.5 hierarchical concept composition and A4.6 consolidation as later optio
 
 ## B2.1 Independent local linguistic corpus preparation
 
-[AMIxandria](b21.md) adds bounded unattended generation and retrospective revalidation. Only the pilot is complete. Resume from compact local evidence after the user runs the corpus. Investigate retrospective learning separately by testing whether later evidence can repair an earlier interpretation. Preserve original observation identity, require separate training permission and hold out new families.
+[AMIxandria](b21.md) adds bounded unattended generation and retrospective revalidation. The 100,000-slot campaign is complete. [Review and audit](b21-review.md) found modest controlled yield and a deficit for directed sampling under the original verifier. Proceed to M6 + R5. Keep independent semantic adjudication separate from corpus replay. Investigate retrospective learning separately by testing whether later evidence can repair an earlier interpretation. Preserve original observation identity, require separate training permission and hold out new families.
 
 ## B2 Research costs and local benchmarks
 

@@ -7,7 +7,7 @@ from time import perf_counter_ns as clock
 from ld_infer import session, paired, panel, dev, decode
 from ld_port import LABELS, NUMERIC, choose, execute, validate, deterministic, evidence
 from m314_store import ROOT
-from rc_review import estimate
+import numpy as np
 from ld_world import aggregate, controls
 
 LOCK = json.loads((ROOT / "docs/l4d-lock.json").read_text())
@@ -158,6 +158,33 @@ def totals(rows):
             if type(v) in (int, bool):
                 c[k] += int(v)
     return c
+
+
+def estimate(x, y, primary=False, relative=False):
+    rng = np.random.default_rng(751)
+    a, b = np.array(x, float), np.array(y, float)
+    idx = rng.integers(len(a), size=(10000, len(a)))
+    if a.ndim == 2:
+        cells = rng.integers(a.shape[1], size=(*idx.shape, a.shape[1]))
+        idx = idx[:, :, None], cells
+
+    def total(v):
+        return v[idx].reshape(10000, -1).sum(1)
+
+    u, v = total(a), total(b)
+    if not b.sum():
+        return None
+
+    def calc(x, y):
+        return 1 - x / y if relative else x / y
+
+    q = 0.025 / (3 if primary else 1)
+    return [
+        int(a.sum()),
+        int(b.sum()),
+        float(calc(a.sum(), b.sum())),
+        *np.quantile(calc(u[v > 0], v[v > 0]), [q, 1 - q]).tolist(),
+    ]
 
 
 def interval(rows, x, y=None, den=None, primary=False, relative=False):

@@ -69,6 +69,22 @@ Track author, source, grammar family, semantic structure, scene, domain and conv
 
 Apply the [experiment procedure](experiment-licensing.md) to collection, model use and release. Keep private conversations and restricted inputs out of the corpus unless explicitly cleared for the intended use. Retire consulted evaluation groups from fresh claims. Preserve historical examples for regression only.
 
+## B2 Local generation and replay
+
+**Proposed infrastructure.** Generate a typed intention, evidence and reference calculation locally. Ask an eligible local model to produce wording or dialogue variants. Verify reference calculations independently and check whether each utterance actually conveys the intended roles, scope and constraints. Retain disagreements and ambiguous readings for review. A correct answer to the seed task cannot certify a paraphrase.
+
+| Reusable record | Match before reuse | When something changes |
+|---|---|---|
+| Example and reference | Source revision, task and evidence, generator configuration, prompt, seed, sample index and reference version | Preserve frozen examples. Regenerate affected variants or recompute references as appropriate. |
+| Solver response | Exact rendered input and context, allowed evidence, model and tokenizer digests, runtime and decoding settings, tools, seed and draw ID | Rerun affected calls. A different solver can reuse the same approved questions. |
+| Evaluation | Response and reference digests, evaluator and rubric versions, evidence and scoring configuration | Rescore authorised saved responses under a new version. Retain previous results. |
+
+Use versioned content keys and immutable manifests. Check permission, purpose, integrity and partition before every read or write. Keep raw material, private records, protected IDs and caches outside Git and release packages. Respect withdrawal, retention and deletion requirements. Persist only what the [experiment procedure](experiment-licensing.md) permits. Block unavailable or damaged records from scoring. Resume incomplete work atomically and distinguish a stored failed attempt from a successful result.
+
+Group related prompts, scenes, dialogues, paraphrases and counterfactuals before splitting. Isolate development, regression, protected evaluation and any separately permitted training. Keep answers and review metadata inaccessible to solvers. Check exact and near overlap against retired families. Never promote previously inspected items to fresh status by changing a seed, model or cache location.
+
+Distinguish replay, rescore, fresh inference on fixed questions and fresh evaluation on unseen families. Bypass solver response reuse for latency, energy and stochastic trials. Report cache hits, actual calls, duplicate and rejection rates, storage and validation effort separately. Preserve independent author panels even when a local generator is cheap. See the [B2 roadmap](research.md#b2-research-costs-and-local-benchmarks).
+
 ## How much to run
 
 | Tier | Trigger | Proposed size per eligible dataset | Purpose |

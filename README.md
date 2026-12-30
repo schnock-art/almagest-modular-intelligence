@@ -8,6 +8,16 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## B2 | The Library of Possible Gardens
+
+[Local library and overnight guide](docs/b2.md) / [research economics](docs/b2-review.md) / [exhibition XXI](docs/b2-gallery/index.html). Keep expensive experiments outside the build tree. Recheck stored responses when the evaluator changes. Use new draws for measurement.
+
+~~~powershell
+.\target\release\ami.exe benchmark generate --count 34
+.\target\release\ami.exe cache verify
+.\target\release\ami.exe benchmark gallery
+~~~
+
 ## L4D | One Intention, Many Minds
 
 [Comparative study](docs/l4d-review.md) / [reproduction](docs/l4d.md) / [twentieth exhibition](docs/l4d-gallery/README.md). On 400 paired model-authored tasks, a larger single typed reader recovered 296 intentions. Assisted selection from four proposals recovered 280. No change to ask or execution policy.

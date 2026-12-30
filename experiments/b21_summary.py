@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MPL-2.0
 """Streaming, payload-free reporting. Hash sets only, no text reservoir in memory."""
 
-import csv, io, json, time
+import csv, io, json, time, os
 from collections import Counter, defaultdict
 from b2_store import key
 from b21_tasks import assess, fingerprints, STATES
@@ -22,7 +22,8 @@ def write(path, value):
 
 
 def usage(p):
-    return sum(f.stat().st_size for f in p.iterdir() if f.is_file())
+    with os.scandir(p) as entries:
+        return sum(f.stat().st_size for f in entries if f.is_file())
 
 
 def extract(raw, k):
@@ -92,6 +93,14 @@ class Summary:
             if text is not None:
                 inc("parsed")
                 exact, norm, pattern, semantic = fingerprints(t, text)
+                decisions[-1].append(
+                    dict(
+                        first_exact=exact not in self.seen["exact"],
+                        first_normal=norm not in self.seen["normal"],
+                        first_verified=status == "verified"
+                        and norm not in self.seen["verified"],
+                    )
+                )
                 for name, h in zip(
                     ("exact", "normal", "pattern", "semantic"),
                     (exact, norm, pattern, semantic),

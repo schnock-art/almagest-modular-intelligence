@@ -107,7 +107,8 @@ def configure(s, opts):
         opts.offline
         or file.exists()
         or any(
-            f.name not in ("campaign.lock", "library.sqlite3") for f in s.path.iterdir()
+            f.name not in ("campaign.lock", "campaign.lock-journal", "library.sqlite3")
+            for f in s.path.iterdir()
         )
         or s.db.execute("select count(*) from nodes").fetchone()[0]
     ):
@@ -167,14 +168,21 @@ def execute(s, d, opts):
         PINS[m]["model"]["digest"] != digest for m, digest in c["pins"].items()
     ):
         raise ValueError("pin change")
+    stop = p / "pause.request"
+    if not opts.offline:
+        stop.unlink(missing_ok=True)
     summary = Summary()
     n = replay(s, summary)
     if n != d["calls"]:
         raise ValueError("checkpoint mismatch")
     stats = Counter(d["cache"])
     if opts.offline:
+        if s.verify():
+            raise ValueError("damaged records quarantined")
         summary.save(p, c, d["elapsed"], d["reason"], stats, final=True)
         return
+    if not n and not opts.offline:
+        summary.save(p, c, d["elapsed"], "starting", stats)
     summary.read_seconds = 0
     start = time.monotonic()
     previous = d["elapsed"]
@@ -182,8 +190,6 @@ def execute(s, d, opts):
     def elapsed():
         return previous + time.monotonic() - start
 
-    stop = p / "pause.request"
-    stop.unlink(missing_ok=True)
     saved = summary.by["all"]["slots"]
     counters = Counter()
     width = 16 * (2 if c["batch"] > 1 else 1) * len(c["models"])
@@ -281,6 +287,8 @@ def execute(s, d, opts):
             summary.read_seconds = 0
         if s.db.execute("pragma quick_check").fetchone()[0] != "ok":
             raise ValueError("integrity")
+        if reason == "completed" and s.verify():
+            raise ValueError("damaged records quarantined")
         summary.save(p, c, d["elapsed"], reason, stats, job, True)
 
 
@@ -299,6 +307,15 @@ def main(args):
         return
     p = library(a.root)
     with lease(p):
+        if not (p / "campaign.json").exists():
+            if a.offline or any(
+                x.name not in ("campaign.lock", "campaign.lock-journal")
+                for x in p.iterdir()
+            ):
+                raise ValueError("use a dedicated new campaign directory")
+            config(a)
+        elif not (p / "library.sqlite3").is_file():
+            raise ValueError("missing library")
         s = Store(p)
         try:
             execute(s, configure(s, a), a)

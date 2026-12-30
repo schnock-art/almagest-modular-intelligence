@@ -28,3 +28,7 @@ The [candidate screen](docs/benchmarks.md#candidate-register-and-licence-screen)
 ## L4D local evaluation
 
 [Registered uses](docs/l4d-protocol.md) and [review](docs/l4d.md). [CLEVR v1.0](https://cs.stanford.edu/people/jcjohns/clevr/), Justin Johnson et al., Facebook 2017 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sampled 256 additional validation groups, converted programs and compared aggregate answer and structure scores. No raw redistribution or fitting. Existing [E4.2 Qwen2.5 Coder assets](docs/e42-models.json) at [exact L4D digests](docs/l4d-pilot.json) used locally under their own Apache terms. No model redistribution, external service, teaching or training.
+
+## B2 local generation and replay
+
+[Protocol](docs/b2-protocol.md) and [release review](docs/b2-review.md). Reused the two installed Qwen2.5 Coder assets at [L4D digests](docs/l4d-pilot.json) under the existing Apache terms for offline local generation, classification and verification. No acquisition, model distribution, publication of raw outputs, fitting or teaching. Existing L4D synthetic fixtures served only as an overlap control. No new external benchmark material.

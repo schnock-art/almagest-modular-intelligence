@@ -601,3 +601,7 @@ Closed membership can use region containment, two reachability checks on a bound
 The [experimental language adapter](l4d.md) separates authored goals, public task menus, supplied evidence, candidate order, local selection, typed execution and independent endpoint scoring. Only scorer code may use the reference goal to determine success. A provider receives no grants. A host can withhold conversation, drawing, question or reuse independently. Model replies are decoded as bounded data. A schema cannot establish semantic completeness.
 
 Keep the narrow port in Python. [Results](l4d-review.md) support testing evidence during interpretation when candidates actually differ on a trustworthy observation. Preserve unresolved requirements outside that set. Retain simple current-state and grammar alternatives. No changes to the production planner, ask, retention or default routing.
+
+## Research library boundary
+
+[B2](b2.md) dispatches benchmark and cache to an isolated Python research CLI. Its private SQLite library relates typed worlds, exact inference requests, parser versions and evidence-dependent evaluations. Keep source permissions and partition membership independent of compute reuse. Solver adapters receive the public projection only. Historical service measurements stay on their original response rows. Neither a library hit nor a successful verifier grants authority, creates operational memory or enables a training route.

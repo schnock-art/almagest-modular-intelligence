@@ -71,7 +71,9 @@ Apply the [experiment procedure](experiment-licensing.md) to collection, model u
 
 ## B2 Local generation and replay
 
-**Proposed infrastructure.** Generate a typed intention, evidence and reference calculation locally. Ask an eligible local model to produce wording or dialogue variants. Verify reference calculations independently and check whether each utterance actually conveys the intended roles, scope and constraints. Retain disagreements and ambiguous readings for review. A correct answer to the seed task cannot certify a paraphrase.
+[B2/1 implemented](b2.md) with [comparative evidence](b2-review.md). Keep the 100 main author groups, eight free probe groups and all pilot and demonstration descendants retired for new claims. The controlled menu is an authored regression source. Private source ranges and exposure history stay local. No B1 retirement changed. Separate local model variants from independently written challenges. Prefer cheap direct regeneration where it outperforms verified replay.
+
+**Design.** Generate a typed intention, evidence and reference calculation locally. Ask an eligible local model to produce wording or dialogue variants. Verify reference calculations independently and check whether each utterance actually conveys the intended roles, scope and constraints. Retain disagreements and ambiguous readings for review. A correct answer to the seed task cannot certify a paraphrase.
 
 | Reusable record | Match before reuse | When something changes |
 |---|---|---|

@@ -6,6 +6,12 @@ Read [project terms](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.m
 
 Check the exact upstream version, permitted purpose, notices, privacy and redistribution rights separately for data, media, weights and code. Keep raw external and private inputs, protected IDs and restricted derivatives out of Git. Hold unclear uses, document gaps and continue with cleared controls. Inspect staged and packaged outputs. Never apply project licences to third-party material or infer permission to train, publish or teach from permission to evaluate. Follow [contribution guidance](CONTRIBUTING.md).
 
+## B2 local research library
+
+Read the [guide](docs/b2.md), [registration](docs/b2-protocol.md) and [review](docs/b2-review.md). Use a campaign-specific AMI_BENCH_ROOT outside all checkouts. Preserve the default private B2/1 library, its cohort snapshots and exposure registry. Never commit handles, databases, raw replies or logs. Check rights and lineage before opening a new panel. Keep families and counterfactuals together and reserve new protected ranges only once. Do not claim a new family from a renamed seed.
+
+Prefer direct regeneration for cheap controls. Use ami benchmark word or resume with bounded calls, then infer on controlled slots. Reparse and rescore offline. Use replay for the exact assessment, hardware for new measurements. Use ami cache verify in the appropriate scope. Run the M4 interpreter on experiments/audit_b2.py only with original private assets. Preserve schema 1 readers and generator identities. Version new sources and rubrics. A research hit never updates operational memory.
+
 ## Computational economics of research
 
 Prefer local deterministic generation, local computation and appropriately licensed local language models for high-volume experiments. Reserve remote reasoning agents primarily for architectural design, implementation, scientific review, independent challenge construction where justified and investigation of unexpected findings.

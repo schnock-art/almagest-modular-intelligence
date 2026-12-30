@@ -237,7 +237,11 @@ def execute(s, d, opts):
                     if q:
                         q.close()
                     q = Queue(
-                        s, job["model"], 5000, min(28800, c["seconds"] - elapsed())
+                        s,
+                        job["model"],
+                        5000,
+                        min(28800, c["seconds"] - elapsed()),
+                        retain_aborts=True,
                     )
                 try:
                     if elapsed() >= c["seconds"]:

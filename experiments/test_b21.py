@@ -3,6 +3,7 @@ import json, unittest, tempfile, io, sqlite3
 from pathlib import Path
 from unittest.mock import patch
 from contextlib import contextmanager, redirect_stdout
+from b2_model import checked_result, RepeatAbort
 from b2_store import Store, Damage
 from b21_run import main, lease
 from b21_tasks import task, assess, fingerprints, WEIGHTS
@@ -17,6 +18,7 @@ class Campaign(unittest.TestCase):
         self.pause_at = None
         self.failures = 0
         self.invalid = False
+        self.abort_at = None
 
         @contextmanager
         def mocked(p, m):
@@ -25,6 +27,16 @@ class Campaign(unittest.TestCase):
                     self.failures -= 1
                     raise OSError("unavailable")
                 self.calls.append(req)
+                if len(self.calls) == self.abort_at:
+                    return checked_result(
+                        dict(
+                            ns=123,
+                            model="pin",
+                            vram=1,
+                            error="prediction aborted, token repeat limit reached",
+                        ),
+                        "pin",
+                    )
                 if len(self.calls) == self.pause_at:
                     (p / "pause.request").touch()
                 text = req["prompt"].split("request: ")[1].split(". Preserve")[0]
@@ -129,3 +141,28 @@ class Campaign(unittest.TestCase):
             json.loads((self.p / "summary.json").read_text())["progress"]["state"],
             "failed",
         )
+
+    def test_repeat_abort(self):
+        self.abort_at = 16
+        result = self.launch("--maximum", "41")
+        self.assertEqual(result["raw"], 41)
+        self.assertEqual(result["unassessed"], 4)
+        self.assertEqual(len(self.calls), 17)
+        self.assertEqual(self.launch("--offline")["unassessed"], 4)
+        self.assertEqual(len(self.calls), 17)
+        self.assertEqual(
+            json.loads((self.p / "generation-costs.json").read_text())["worker"][
+                "repeat_aborts"
+            ],
+            1,
+        )
+
+    def test_abort_checks_placement(self):
+        for vram, model, error in [
+            (0, "pin", "prediction aborted, token repeat limit reached"),
+            (1, "wrong", "prediction aborted, token repeat limit reached"),
+            (1, "pin", "connection failed"),
+        ]:
+            with self.assertRaises(RuntimeError) as caught:
+                checked_result(dict(vram=vram, model=model, error=error), "pin")
+            self.assertNotIsInstance(caught.exception, RepeatAbort)

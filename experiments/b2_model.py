@@ -81,6 +81,24 @@ def spec(model, prompt, schema, seed, draw, author=False):
     )
 
 
+class RepeatAbort(RuntimeError):
+    """A completed model attempt without a usable answer."""
+
+    def __init__(self, record):
+        super().__init__("token repeat limit")
+        self.record = dict(record, done_reason="repeat_limit", response=None)
+
+
+def checked_result(r, digest):
+    if r["model"] != digest or not r["vram"]:
+        raise RuntimeError("placement")
+    if r.get("error") == "prediction aborted, token repeat limit reached":
+        raise RepeatAbort(r)
+    if r.get("error"):
+        raise RuntimeError("inference")
+    return r
+
+
 @contextmanager
 def worker(path, model):
     from e42_local import server, inventory, Meter, payload
@@ -123,9 +141,7 @@ def worker(path, model):
             )
             body["options"].update(seed=s["seed"], temperature=s["temperature"])
             r = meter.infer(owner, body)
-            if r.get("error") or r["model"] != m["digest"] or not r["vram"]:
-                raise RuntimeError("inference or placement")
-            return r
+            return checked_result(r, m["digest"])
 
         try:
             yield infer

@@ -4,11 +4,13 @@
 import time, json, random
 from contextlib import ExitStack
 from b2_store import Store
-from b2_model import spec, worker, wording, intention
+from b2_model import spec, worker, wording, intention, RepeatAbort
 
 
 class Queue(ExitStack):
-    def __init__(self, s, model, budget=500, seconds=1200, offline=False):
+    def __init__(
+        self, s, model, budget=500, seconds=1200, offline=False, *, retain_aborts=False
+    ):
         super().__init__()
         self.s = s
         self.model = model
@@ -16,6 +18,7 @@ class Queue(ExitStack):
         self.seconds = seconds
         self.left = budget
         self.offline = offline
+        self.retain_aborts = retain_aborts
         self.call = None
         self.done = 0
 
@@ -27,7 +30,12 @@ class Queue(ExitStack):
                 self.call = self.enter_context(worker(self.s.path, self.model))
             self.left -= 1
             self.s.stats["calls"] += 1
-            r = self.call(req)
+            try:
+                r = self.call(req)
+            except RepeatAbort as exc:
+                if not self.retain_aborts:
+                    raise
+                r = exc.record
             for field in ("ns", "prompt_eval_count", "eval_count", "cpu", "pkg"):
                 if field in r and r[field] is not None:
                     self.s.worker[field] += r[field]

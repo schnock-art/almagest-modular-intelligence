@@ -61,6 +61,8 @@ class Summary:
         rows = [self.by[g] for g in ("all", f, m, mode, arm)]
         cost = self.cost
         cost["calls"] += 1
+        if raw.get("done_reason") == "repeat_limit":
+            cost["repeat_aborts"] += 1
         for field in ("ns", "prompt_eval_count", "eval_count", "cpu", "pkg"):
             if raw.get(field) is not None:
                 cost[field] += raw[field]

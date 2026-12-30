@@ -32,3 +32,7 @@ The [candidate screen](docs/benchmarks.md#candidate-register-and-licence-screen)
 ## B2 local generation and replay
 
 [Protocol](docs/b2-protocol.md) and [release review](docs/b2-review.md). Reused the two installed Qwen2.5 Coder assets at [L4D digests](docs/l4d-pilot.json) under the existing Apache terms for offline local generation, classification and verification. No acquisition, model distribution, publication of raw outputs, fitting or teaching. Existing L4D synthetic fixtures served only as an overlap control. No new external benchmark material.
+
+## Optional external linguistic collections
+
+[External linguistic releases](docs/external-language.md) and [local acquisition review](docs/external-acquisition.md) register MASSIVE 1.1, Taskmaster-1 and -4 dialogues under CC BY 4.0, SGD and SGD-X under CC BY-SA 4.0, and the existing MIT GSM8K pins. Preserve upstream terms and credits. Local text evaluation only. No model conditioning or training.

@@ -461,3 +461,7 @@ The architecture remains CPU-first, targeting ordinary consumer hardware. GPU ba
 The [foundational abstractions and ecological intelligence branches](docs/research.md#cross-cutting-research-branches-foundational-abstractions-and-ecological-intelligence) propose logic, geometry and other reusable abstractions as first-class capabilities, nonlinguistic composition, cross-domain transfer, and adaptive resource observability. Their long-term hypothesis is that capability can grow without proportional growth in computational cost. This remains an experimental question, not a demonstrated scaling law.
 
 **An intelligence that learns not only what to compute, but how to need less computation.**
+
+## Optional external linguistic collections
+
+[Optional external text acquisition](docs/external-acquisition.md) runs independently from private corpus generation. See [source rights](docs/external-language.md) before use.

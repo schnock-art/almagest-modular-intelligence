@@ -1,0 +1,254 @@
+[
+  {
+    "meta": {
+      "tag": "qwen2.5-coder:0.5b",
+      "mode": "cpu",
+      "version": {
+        "version": "0.40.15"
+      },
+      "model": {
+        "digest": "4ff64a7f502a08b7616edb8ca0a79eb1853fc363d842b7df4b46915d11a3fb09",
+        "bytes": 397821516,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "494.03M",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 896,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "insert"
+        ],
+        "parameters": 494032768,
+        "context": 32768,
+        "licence": "Apache License"
+      }
+    },
+    "runs": [
+      [
+        1395484500,
+        1085597600,
+        0,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        267556700,
+        7875200,
+        0,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        275353300,
+        8768900,
+        0,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        258377900,
+        4808300,
+        0,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        282641900,
+        8142900,
+        0,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        264017900,
+        9124900,
+        0,
+        71,
+        15,
+        "stop"
+      ]
+    ]
+  },
+  {
+    "meta": {
+      "tag": "qwen2.5-coder:0.5b",
+      "mode": "gpu",
+      "version": {
+        "version": "0.40.15"
+      },
+      "model": {
+        "digest": "4ff64a7f502a08b7616edb8ca0a79eb1853fc363d842b7df4b46915d11a3fb09",
+        "bytes": 397821516,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "494.03M",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 896,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "insert"
+        ],
+        "parameters": 494032768,
+        "context": 32768,
+        "licence": "Apache License"
+      }
+    },
+    "runs": [
+      [
+        2042580400,
+        1720603500,
+        483645193,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        143268500,
+        16831800,
+        483645193,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        106418400,
+        7804400,
+        483645193,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        106551100,
+        9763300,
+        483645193,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        110245200,
+        7691800,
+        483645193,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        129093000,
+        18717200,
+        483645193,
+        71,
+        15,
+        "stop"
+      ]
+    ]
+  },
+  {
+    "meta": {
+      "tag": "qwen2.5-coder:latest",
+      "mode": "gpu",
+      "version": {
+        "version": "0.40.15"
+      },
+      "model": {
+        "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+        "bytes": 4683087561,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "7.6B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 3584,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "insert"
+        ],
+        "parameters": 7615616512,
+        "context": 32768,
+        "licence": "Apache License"
+      }
+    },
+    "runs": [
+      [
+        4207456000,
+        3956442600,
+        4755397016,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        202413200,
+        12392000,
+        4755397016,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        199668600,
+        12337700,
+        4755397016,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        181193700,
+        5946700,
+        4755397016,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        186982800,
+        13575100,
+        4755397016,
+        71,
+        15,
+        "stop"
+      ],
+      [
+        197915100,
+        8737500,
+        4755397016,
+        71,
+        15,
+        "stop"
+      ]
+    ]
+  }
+]

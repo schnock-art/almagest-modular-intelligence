@@ -8,6 +8,15 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## L4D | One Intention, Many Minds
+
+[Comparative study](docs/l4d-review.md) / [reproduction](docs/l4d.md) / [twentieth exhibition](docs/l4d-gallery/README.md). On 400 paired model-authored tasks, a larger single typed reader recovered 296 intentions. Assisted selection from four proposals recovered 280. No change to ask or execution policy.
+
+~~~powershell
+.\target\release\ami.exe language l4d compare
+.\target\release\ami.exe language l4d gallery
+~~~
+
 ## L4C.1 | The Garden I Didn't Mean
 
 [Explore the nineteenth exhibition](docs/l4c1-gallery/README.md) and [the independent role study](docs/l4c1-review.md). After [local setup](docs/l4c1.md) try `.\target\release\ami.exe language l4c1 compare "Actually, blue instead of red."`

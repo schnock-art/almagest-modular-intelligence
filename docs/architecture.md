@@ -595,3 +595,9 @@ The [A3 study](a3-review.md) separates a typed problem from a retained procedure
 The R1 Transfer store indexes arity, link count and incidence joins. Identity, first-unit and arity, tag, structural, constrained scan and indexed constrained search nominate representatives. Hybrid filters by accepted status and goal, counts distinct source IDs per recipe and resolves ties by recipe order. Search authority ends at nomination. Mapping, representation limits, graph budget, A1 planning and execution still apply. A miss falls back to independent compilation. Only trusted local snapshots from the experiment are supported.
 
 Closed membership can use region containment, two reachability checks on a bounded successor chain, exact comparisons or a quantified quadratic witness. Network paths, temporal precedence and finite membership use separate procedures. Composition joins clause outputs with AND. The driver alone holds reference answers. No changes to default dispatch, A2 bindings or retention policy.
+
+## L4D comparative boundary
+
+The [experimental language adapter](l4d.md) separates authored goals, public task menus, supplied evidence, candidate order, local selection, typed execution and independent endpoint scoring. Only scorer code may use the reference goal to determine success. A provider receives no grants. A host can withhold conversation, drawing, question or reuse independently. Model replies are decoded as bounded data. A schema cannot establish semantic completeness.
+
+Keep the narrow port in Python. [Results](l4d-review.md) support testing evidence during interpretation when candidates actually differ on a trustworthy observation. Preserve unresolved requirements outside that set. Retain simple current-state and grammar alternatives. No changes to the production planner, ask, retention or default routing.

@@ -146,3 +146,7 @@ Links point to release pages, data cards or repositories. These are planning dec
 | [HumanEval](https://github.com/openai/human-eval), [SWE-bench](https://github.com/SWE-bench/SWE-bench), [Terminal-Bench 2](https://github.com/harbor-framework/terminal-bench-2) | G only. Repositories list MIT, MIT and Apache-2.0 respectively. Check each task, dependency, repository snapshot and image before isolated execution. |
 
 For [E4.2](e42-design.md), compare identical input privileges and output contracts. Record model residency, effective offload, quality, abstentions, cold start, latency and separately observable energy. Measure retrieval and preparation. Never impute GPU energy from package counters.
+
+## L4D retirement
+
+[Protocol](l4d-protocol.md) / [review](l4d-review.md). Retire all 1,200 model-authored items including the 400 paired subset. Keep 16,800 controlled cases separate. After L4A exclude 5,167 historical CLEVR groups, select 256 by the [L4D manifest algorithm](../experiments/ld_external.py) and retire 5,423 cumulatively. No raw questions or group identifiers in Git.

@@ -1,0 +1,23 @@
+{
+  "det": "scope",
+  "withdrawal": "scope",
+  "learned": "large",
+  "ranking": "assist",
+  "routes": {
+    "math": "det",
+    "units": "det",
+    "space": "det",
+    "graph": "det",
+    "art": "det",
+    "edit": "det",
+    "dialogue": "det",
+    "protect": "det",
+    "control": "det"
+  },
+  "hits": {
+    "det": 40,
+    "small": 16,
+    "large": 39,
+    "direct": 27
+  }
+}

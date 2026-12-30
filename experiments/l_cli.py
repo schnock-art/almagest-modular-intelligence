@@ -3,7 +3,10 @@ import l_interface
 
 if __name__=="__main__":
     command,*args=sys.argv[1:]
-    if command=="language" and args[:1]==["l4c1"]:
+    if command=="language" and args[:1]==["l4d"]:
+        from ld_cli import main
+        main(args[1:])
+    elif command=="language" and args[:1]==["l4c1"]:
         from rc_cli import main
         main(args[1:])
     elif command=="language" and args[:1]==["l4c"]:

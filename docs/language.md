@@ -14,7 +14,7 @@ The [roadmap](research.md) pairs L2.2 with a bounded L3 diagnostic, followed by 
 
 In [F4](f34-review.md), all 48 unfamiliar combinations of supported expressions succeeded, yet all 48 passive requests failed. In [X1](x-review.md), typed execution reached 192/192 and words reached 128/192 under a fixed phrase mix. A new scene can carry a familiar sentence. A new sentence can require a familiar computation. Test those changes independently.
 
-[L4A completed](l4a-review.md) with a [versioned research interface](l4a.md). [L4B completed](l4b-review.md). [L4C completed](l4c-review.md). [L4C.1 completed](l4c1-review.md). Continue to L4D with matched interfaces and separate role and execution scores. No default language route or authority changed. Each campaign should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward.
+[L4A completed](l4a-review.md) with a [versioned research interface](l4a.md). [L4B completed](l4b-review.md). [L4C completed](l4c-review.md). [L4C.1 completed](l4c1-review.md). [L4D completed](l4d-review.md). Continue to M6 + R5 before specialised learning. Preserve separate role and execution scores. No default language route or authority changed. Each campaign should leave a versioned benchmark, an independent review of failures and a decision about which mechanisms to carry forward.
 
 ### L4A · Meaning and unfamiliar language
 

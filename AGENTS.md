@@ -224,3 +224,7 @@ Token efficiency must never justify skipping required validation.
 
 Carry out the user's requested implementation and verification. Token-efficient monitoring does not limit implementation, debugging, testing, documentation, or necessary progress updates. A commit or protocol draft is a milestone, not completion: continue through the remaining authorised implementation and verification in the same turn unless blocked. If interrupted by a tool failure or usage limit, report the precise blocker and preserve progress. Never claim an unverified reason for an incomplete turn.
 
+
+## B2.2.1 and B3.1
+
+Preserve [registration](docs/b31-protocol.md), baseline and old ledgers. See [operator guide](docs/b31.md). Run only bounded development and Smoke during engineering. Keep protected panels independent. Use experiments/b221_diagnose.py for read-only B2.2 checks. Never treat model approval as human verification.

@@ -1,6 +1,6 @@
 # Research roadmap and experiments
 
-[M6 + R5](m6.md) now has a CPU worker, [registration](m6-protocol.md) and development checks. Protected evaluation remains with the operator. Compare verified service against the frozen vocabulary under a common budget and consolidation against retaining the original procedures. Keep fixed dispatch and direct execution eligible. Reassess A4.5, I5 and X2 after review. The finite study cannot settle general acquisition or matrix retention.
+[M6 + R5 Comprehensive](m6-results.md) supported finite acquisition and targeted repair. Keep direct composition for A4.5, compare policy choices under changing demand for I5 and preserve independent validation and rollback for X2. Simple cost-aware retention won the primary mixed comparison but struggled after revisions. Test expiry on fresh registered blocks. The finite study cannot settle general acquisition or matrix retention.
 
 [B2.2 and B3](b3.md) establish a pre-M6/R5 reference and bounded smoke observations. Independently calibrate semantic review before expansion. Extend the fixed examination with additional independently scored families and repeat paired retention windows before drawing longitudinal conclusions.
 

@@ -12,7 +12,7 @@ The project releases its original software under [MPL 2.0](LICENSE), research wr
 
 [Local operator guide](docs/m6.md) · [Registration and Round 027](docs/m6-protocol.md) · [Nodian exhibition XXII](docs/m6-gallery/index.html)
 
-The experimental CPU worker discovers finite angular procedures, retains graph calibrations and revises shared dependencies. Development checks are complete. Protected evaluation is pending. From PowerShell run `.\scripts\m6.ps1 -Mode DryRun -Profile Comprehensive` to inspect the workload.
+[Comprehensive review](docs/m6-results.md). Bounded acquisition and targeted repair passed their registered tests. Selective retention lost to simple cost-aware retention on mixed demand. Consolidation saved 3.50% at 1,000 requests and missed its threshold.
 
 ## B2.1 | The Library of AMIxandria
 

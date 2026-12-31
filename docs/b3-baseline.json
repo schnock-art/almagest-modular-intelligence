@@ -1,0 +1,28 @@
+﻿{
+    "name":  "AMI-Baseline-01",
+    "revision":  "c0eb5e6c2501d2906711c7af94b36126e0ca551d",
+    "git_src_tree":  "89ae86de267b8d2bd08fde52f6cbbc21cc4a0b80",
+    "git_experiments_tree":  "4f96c36a14ecac02abfe684e865d0cfc0e7ada5d",
+    "git_fixtures_tree":  "d47d8ed06882906ed17de4934c93e32a82b825ba",
+    "lock_blob":  "407f077fcd3ed0e208502f7ed1b635b9d2ebd1e3",
+    "release_sha256":  "bfbdd8f8a5a9a7fe736834eb3a6ff152fa3920fa38be7d2004c33e232f32f73b",
+    "python":  {
+                   "experiments/language.py":  "6ea0b7eb5a353a82b088a71654703113dcbedeff8785e3b1a10440e53f3b468b",
+                   "experiments/b1_registry.py":  "b0b9e362a2da5a47fd069735fd884b428ec1c82688d578ba1d27ae664a920875",
+                   "experiments/a3_tasks.py":  "74380a10e923c0217ddd184252d8187272af34635b4d7375cb9326cb264765d1",
+                   "experiments/m314_store.py":  "e118caa41c3cbffc648315ac4ca3f170bf3903fa99d45b04f1fab8cfdcacf0fd",
+                   "experiments/b1.py":  "fc8353216c4d28e075f9554ffda7198f0e751bb6961ea5816bd8b16e0e0b83f4",
+                   "experiments/a3_external.py":  "1b2a17196dc4810edc6c0d384484eac80ca0ca3a707e433f7102b232d30db616"
+               },
+    "model_registry":  "docs/e42-models.json",
+    "runtime":  "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "python_version":  "Python 3.12.16",
+    "processor":  "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "operational_memory":  "empty per independent case",
+    "policy":  "existing release defaults",
+    "panel":  1,
+    "workers":  {
+                    "e4":  "7648ae62ae7923cdba2a1e2e84930c53e42ea283a38af23ea0fd83b58b7abc3d",
+                    "m5":  "2c10317a4c1d1963a7bb0440e4747234908fd7a2ffaadcfe56b5386f93ce81b2"
+                }
+}

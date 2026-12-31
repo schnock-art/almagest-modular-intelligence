@@ -1,5 +1,11 @@
 # R · Retention, memory and experience
 
+## R5.1 · Forgetting, archiving and restoration
+
+The [registered intervention](r51-protocol.md) keeps cost ranking fixed and removes obsolete versions before selection. Compare this with scanning, demotion, suspension and removing historical frequency influence. Count displaced reusable entries and measure elapsed time separately. The M6 reversal alone cannot establish its cause.
+
+The [experimental hierarchy](r51.md) stores integer observations and angular procedures. Track available evidence, execution permission, revision, location, recovery cost and historical use independently. Retain the durable audit trail outside this hierarchy. A restored archive record never restores an execution grant. Test explanation and correction after operational access to original observations is withdrawn. No production forgetting or deletion policy follows.
+
 [R5 results](m6-results.md). At 1,000 mixed requests selective retention saved 21.97% over LRU but cost 12.97% more than simple cost-aware retention. LRU led both after shifts. Test releasing obsolete revisions independently of admission and ranking. Preserve audit evidence when releasing working slots.
 
 [R5 with M6](m6.md) separates admission under a byte limit, changing the work inside a retained procedure and revising its dependencies. A stable hit may save graph construction while a cheap hit loses time. Charge the displaced procedure, validation, monitoring and repair. Compare consolidation with keeping the same original, including a simple shared computation. Preserve audit records independently of eviction. School histories, checkpoints and restored snapshots remain local experiments. No default memory policy changes.

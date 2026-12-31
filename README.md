@@ -8,6 +8,12 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## R5.1 | The Garden That Remembered Spring
+
+[Operator guide](docs/r51.md) · [Registration and Round 028](docs/r51-protocol.md) · [Engineering review](docs/r51-review.md) · [Exhibition XXIII](docs/r51-gallery/index.html)
+
+The experimental CPU worker compares keeping, archiving, revalidating and rebuilding angular procedures. Smoke is complete. Protected evaluation remains with the operator. Preview the schedule with `.\scripts\r51.ps1 -Mode DryRun -Profile Comprehensive`.
+
 ## M6 + R5 | Learning when to remember
 
 [Local operator guide](docs/m6.md) · [Registration and Round 027](docs/m6-protocol.md) · [Nodian exhibition XXII](docs/m6-gallery/index.html)

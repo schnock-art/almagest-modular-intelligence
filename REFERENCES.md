@@ -76,6 +76,8 @@ The series was a conceptual inspiration in discussions preceding AMI, particular
 
 L. A. Belady, [A study of replacement algorithms for a virtual-storage computer](https://ieeexplore.ieee.org/abstract/document/5388441), IBM Systems Journal 5(2), 1966. Research article. Recorded during R5 design on 31 December 2026 after choosing an offline comparator. Earlier familiarity uncertain. The [M6/R5 study](docs/m6-protocol.md) uses a farthest-next-use comparison with optional bypass. It bounds unit-cost hits under a slot limit. It does not predict elapsed time with unequal acquisition and monitoring costs. No external implementation or data imported.
 
+On 1 January 2027 [R5.1](docs/r51-protocol.md) retained the same Belady comparison for resident hits only. A compact hit, a file read and a full reconstruction have different costs. The offline bound does not optimise tier choice, invalidation, persistent writes or authority checks. No new external implementation, data or benchmark entered this extension.
+
 ## 3. Evidence and attribution practice
 
 An external result that resembles an AMI finding is useful context, not a replication unless the question, controls and measurements justify that claim. For future reports, identify which external work was known at registration, which was found afterwards, and which was used directly. If an outside result challenges a hypothesis, register the disagreement and revisit the relevant controls rather than selectively citing agreement.

@@ -1,5 +1,10 @@
 # Working on Almagest Modular Intelligence
 
+## Living bibliography and intellectual provenance
+
+Maintain [REFERENCES.md](REFERENCES.md) as the project develops. When a research task introduces a substantive external influence, relevant related work, counterexample or proposed benchmark, add or update its entry in the same branch. Verify bibliographic metadata against primary sources where possible; record the source type, relationship to AMI, affected research branches, limitations and the first known encounter or decision revision when available. Distinguish influences on the original design from later discoveries and subsequent changes; mark uncertain chronology explicitly. Distinguish fiction and philosophical inspiration, scientific theory, empirical evidence, and developer-reported results. Never present a bookmark as a reproduced AMI finding, omit conflicting evidence, or rewrite a frozen registration to incorporate hindsight. For actual experiments, record the exact external version, rights, comparator and results in the corresponding protocol and review as well. Citation does not grant permission to reuse third-party material.
+
+
 ## B2.2 and B3
 
 Preserve [the registration](docs/b3-registration.md), [baseline](docs/b3-baseline.json) and read-only B2.1 ancestry. See [operator guide](docs/b3.md). Keep human, model and controlled labels distinct. Never treat research replay as operational retention. Run only Smoke during engineering. The operator launches substantial campaigns. Keep local evidence outside Git.

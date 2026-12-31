@@ -10,6 +10,12 @@ The [B3 examination](b3.md) reports multidimensional capability profiles. Semant
 
 > Knowledge should remain revisable without requiring the destruction of everything that was learned alongside it.
 
+> The cost of acquiring knowledge does not establish its continued value.
+
+> The continued existence of knowledge, its accessibility, its validity and the authority to use it are independent properties.
+
+[R5.1](r51.md) separates current computation, resident procedures, compact records and persistent data. A tier describes access cost. Each restored value still needs a compatible source, dependencies and a current local grant. If a correction changes the meaning of a source, preserve the earlier observation and its scope for review. Losing a source can make revision impossible even when its compiled rule still works.
+
 [M6 + R5](m6.md) separates proposing a path, validating it, dispatching it and retaining it. A failure to connect ports does not establish that the operation is missing. Check intention, evidence, representation, units and authority first. A shorter explanation can still omit an exception or change which observation a clause concerns. Preserve those dependencies and the independent construction. When communicating a correction, identify the changed premise, affected versions and remaining limits. A receiver must reassess its own evidence and grant. The local experiment introduces no communication channel or default execution right.
 
 ## Semantic roles

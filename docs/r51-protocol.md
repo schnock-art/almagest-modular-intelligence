@@ -1,0 +1,53 @@
+# R5.1 · Registration 1 · Round 028
+
+1 January 2027. [Census, rights and pilot rule](r51-census.md), [operator](r51.md). Worker and evaluator at 0b7f575. Freeze this registration and the manifest inputs before protected evaluation. Original synthetic observations per census. No model, human panel, outside data, teaching or production effects. Keep the M6 evidence and all failed attempts. No erasure study on real assets.
+
+## Population and measurement
+
+The [schedule](../experiments/r51.py), [worker](../src/bin/r51/main.rs), [restoration](../src/bin/r51/restore.rs), [independent oracle](../experiments/r51_check.py) and [reductions](../experiments/r51_report.py) define R51/1. Use only the first completed Comprehensive run for confirmation. Smoke, Pilot, Standard, Comprehensive have 2, 4, 8, 32 blocks, seed 230000 + 1000 × zero-based profile index + zero-based block. Standard is descriptive. The exhibition uses a separate seed. Each block randomises paired arms and cell order. A cell contains a complete matched workload, capacity and lifetime. Restart an interrupted cell whole, keep the prior private attempt. No selective retries, replenishment, stopping on results, pooling across profiles or replacing missing measurements.
+
+Use the block as the paired unit. Parameters, graph widths, input phases and scheduling vary by block. These are related deterministic synthetic generators, with overlapping structures and one host. Independence is an assumption for timing inference, not a claim of independent authorship. Treat signs descriptively under correlated host noise. Repeated requests, edits, subgraphs and paired experience origins are never additional independent units. Only H1–H4 confirmatory. Register any new protected follow-up separately.
+
+Primary lifetime cells use 1,000 requests, four expanded slots and a 16-record archive limit. All lengths 1, 10, 100, 1,000 and 10,000. Additional season 2/4 and heterogeneous 8/32 capacities at 100 and 1,000. Native state budget charges the same allocated hot slots, compact array, archive index, history buckets, vector header, file handle option and two counters to all bounded arms. Include inline identity, revision, width, frequency, recency and table. Charge all tiers' metadata even if unused. Separate live occupancy from reserved heap, trace, allocator and OS caches. Combined disk resources differ versus no-archive policies. Compare fixed, archive and adaptive under matching upper limits. Unrestricted reserves n slots, but average operational bytes use occupied slots only.
+
+Measure serially under the established benchmark lock. One warmed resident process per lifetime cell, fresh logical state per arm. Wall ns from before allocation to after file sync and close, including policy, instrumentation, actual file operations and delivery. Exclude JSON, RPC, Python checks and state teardown. Record CPU samples separately, allowing coarse zeroes. Report post-arm RSS samples separately from peak live logical bytes. Exclude audit evidence from operational memory. Setup includes launch and a five-request warm-up. Gross E1 package windows include controller checks and I/O after meter initialisation. Missing on invalid or short windows. No device-cold, whole-machine or arm-specific energy claim. No system cache manipulation. Default invocation budget 60 minutes and 2,048 MiB under LocalAppData, checked between cells. Report first positive tested saving with the entire grid. No fitted crossover.
+
+## Interventions
+
+1. Reuse the M6 shift and mixed schedules with widths 32–79 or cheap arithmetic. Shift rotates demand every 100 and jointly revises every 75 requests. All references use the same R51 expanded 181-angle representation, lookup and clocks. Original means original M6 ranking, tie-breaking and admission, not historical binary timings. Regression tests compare answers, hits and evictions against frozen M6. Compare resident, all, LRU, price times visits, original selective, validity-purged LRU and price times visits. Only the purge differs for valid versus cost. Additional shift controls scan without action, drop frequency from ranking, suspend stale scores to zero or demote to one. The latter two can coincide when all current prices exceed one. No transfer of old evidence into new revisions.
+2. Count stale slots after the policy's invalidation pass before lookup. Integrate their charged slot bytes over each measured request interval using a left endpoint approximation. Count wrong-revision same-ID lookups, re-acquisitions, evictions with subsequent same-key demand and those occurring with stale residents. These latter coincidences do not prove causation. Check changes in paired occupancy, displacement and time alongside scan and frequency controls before attributing a reversal. Offline farthest-next-use with bypass bounds hot hits for unit-cost misses only.
+3. Stable uses one expensive DAG. Season and cheap cycle 12 keys in ten-request runs. Drift advances a four-key window with revisions. Heterogeneous adds scans, rare key 9, cheap hot traffic, 125-request revisions and changing availability of cheap arithmetic. Expensive widths 384–575. Each request indexes an angular function with changing input. On misses build weighted shortest paths or direct arithmetic. Verify stored offsets by independent dynamic programming before expansion. Exact binding includes instance seed, key, revision, width and schema. Logical L0 current computation, L1 expanded resident table, L2 four direct-mapped 24-byte records, L3 file-backed direct-mapped 24-byte records. Files contain data only. Keep research copies separately. Compact uses L2 alone, archive writes every eviction to L3, fixed does both and uses valid LRU. Adaptive purges expired keys, screens cheap or seldom-seen work, uses compact demotion and writes expensive reused victims after the observed churn threshold permits it. Width proxies future acquisition expense. The threshold is a heuristic, with no fitted forecast or future access.
+4. Restoration uses an atomic eight-record snapshot and distinct reader processes per policy. Compare blind offline output, full Dijkstra revalidation, dependency-aware verification by recurrence with changed component reconstruction, repair reusing a valid original offset when possible, and reacquisition without file input. First read and subsequent reads can share OS pages. Fourteen ordered probes per reader. Unchanged, observation change, numerical halving, unit, domain, dependency, version, revocation, absent evidence, missing dependency, corrupted offset, conflict, newly protected 180 and truncated write. Change component seed mod 8. Block unit, domain, revoked, absent, missing and conflict. Reconstruct rather than releasing a changed or damaged original. Truncation requires all eight reconstructions. No stored authority. Blind readings never execute. Measure per-event wall from open through validation, rebuilding and assignment, before JSON. The sparse contrast is the dependency event alone. The two validation algorithms differ, so any saving includes algorithm choice. Recheck unaffected components and retain the original snapshot after failure.
+5. Secondary experience panels map paired distinct observations to the same cyclic sum. Retain both, archive source with retained procedure, retain procedure only, remove both, never acquire, transplant procedure into a fresh process or equalise to empty state. A separate exam process receives only its assigned inputs. No seed, source file, feedback, index or cached answer for the deprived arms. Logical isolation assumes trusted research code. No adversarial sandbox claim. Verify 64 angular outputs, provenance pair, exception parameter and reinterpretation using double weight on the second observation. Missing original permits refusal. Only after exam may empty arms reacquire. This tests information loss under a many-to-one map, not subjective memory.
+
+## Decisions
+
+Require all 32 matched blocks, zero unexpected errors or unsafe releases outside blind, identical service in timed comparisons and matched resident allocation except unrestricted. Wrong values and inappropriate refusals count as errors. Retain diagnostic blind failures. Exact one-sided sign tests against 0.5, ties lose, Bonferroni 0.0125 each. At least 23 wins required, 91% power at win probability 0.8 under independence. Report descriptive paired 95% bootstrap savings intervals from 2,000 whole-block resamples with seeds 510–513. Never substitute pooled success for block wins.
+
+| Hypothesis | Per-block win |
+|---|---|
+| H1 | Valid cost saves over 5% versus cost on shift |
+| H2 | Fixed tier saves over 5% versus eviction with LRU and reacquisition on season |
+| H3 | Selective revalidation saves over 10% versus full revalidation on sparse change |
+| H4 | Adaptive saves over 5% versus original selective on heterogeneous |
+
+Development lock per census. Four Pilot heterogeneous blocks with four slots and 16 archive records. Eligible totals in ms were selective 17.6939, valid 20.0144, compact 24.2692, vlru 26.6456, lru 28.1618, archive 42.0206, fixed 45.1125 and cost 72.1610. All correct. Preserve selective even if another wins on protected data.
+
+## Round 028
+
+Forecast scoring independent of tests. Use all Comprehensive blocks only. All lifetime rows use the primary capacities and length. Savings and reductions are 100 × (1 − sum experimental / sum reference), signed. Missing pairs, failed eligibility, inequivalent timed service or zero denominator give null or withhold the ledger on incomplete audit. Do not suppress safety errors from their own rate.
+
+| ID | Population and calculation |
+|---|---|
+| F01 | H1 pooled wall saving |
+| F02 | Same comparison, integrated obsolete byte-ns reduction |
+| F03 | Shift valid cost versus original LRU wall saving |
+| F04 | H2 pooled wall saving |
+| F05 | Same as F04 on cheap season |
+| F06 | Season fixed versus unrestricted average live operational byte reduction, post-request live slots plus metadata |
+| F07 | Selective same-event original releases with correct values / 256 eligible unchanged records, percent |
+| F08 | Selective inappropriate original releases at affected component across 13 non-same probes / 416, percent. A newly reconstructed correct result is not an original release. |
+| F09 | H3 pooled edit wall saving including file read and repair |
+| F10 | H4 pooled wall saving |
+| F11 | Correct procedure-only answers / 2,048 independent-of-fitting exam requests, percent |
+| F12 | 100 × (archived correct reinterpretations − procedure-only correct reinterpretations) / 32, percentage points |

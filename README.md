@@ -8,6 +8,12 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## R5.1 | The Garden That Remembered Spring
+
+[Operator guide](docs/r51.md) · [Registration and Round 028](docs/r51-protocol.md) · [Engineering review](docs/r51-review.md) · [Exhibition XXIII](docs/r51-gallery/index.html)
+
+[Comprehensive review](docs/r51-results.md). Purging obsolete entries saved 62.21% against cost ranking under revision, yet LRU remained faster. Sparse revalidation saved 72.52%. Expensive seasonal archiving first saved time at 10,000 requests.
+
 ## M6 + R5 | Learning when to remember
 
 [Local operator guide](docs/m6.md) · [Registration and Round 027](docs/m6-protocol.md) · [Nodian exhibition XXII](docs/m6-gallery/index.html)

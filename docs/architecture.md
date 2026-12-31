@@ -4,6 +4,14 @@
 
 The [B3 examination](b3.md) reports multidimensional capability profiles. Semantic conservation requires preserving roles and exclusions. Representational adequacy asks whether a port can express them. Task-dependent sufficiency asks which observations the goal requires. Verify each binding locally and charge the acquisition and verification costs. An unsupported expression, a missing observation and a failed computation call for different interventions even when they produce the same refusal.
 
+## Acquisition and revision research principles
+
+> An intelligence should be able to learn not only what to remember, but when remembering is preferable to rediscovery.
+
+> Knowledge should remain revisable without requiring the destruction of everything that was learned alongside it.
+
+[M6 + R5](m6.md) separates proposing a path, validating it, dispatching it and retaining it. A failure to connect ports does not establish that the operation is missing. Check intention, evidence, representation, units and authority first. A shorter explanation can still omit an exception or change which observation a clause concerns. Preserve those dependencies and the independent construction. When communicating a correction, identify the changed premise, affected versions and remaining limits. A receiver must reassess its own evidence and grant. The local experiment introduces no communication channel or default execution right.
+
 ## Semantic roles
 
 > The presence of a concept in a communication does not establish its computational role within that communication.

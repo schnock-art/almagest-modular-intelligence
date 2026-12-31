@@ -8,6 +8,12 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## M6 + R5 | Learning when to remember
+
+[Local operator guide](docs/m6.md) · [Registration and Round 027](docs/m6-protocol.md) · [Nodian exhibition XXII](docs/m6-gallery/index.html)
+
+The experimental CPU worker discovers finite angular procedures, retains graph calibrations and revises shared dependencies. Development checks are complete. Protected evaluation is pending. From PowerShell run `.\scripts\m6.ps1 -Mode DryRun -Profile Comprehensive` to inspect the workload.
+
 ## B2.1 | The Library of AMIxandria
 
 [Standalone corpus preparation](docs/b21.md) and [protocol](docs/b21-protocol.md). The overnight campaign completed 100,000 slots. See the [scientific review](docs/b21-review.md) for verified replay and outstanding semantic adjudication. Keep raw research records private.

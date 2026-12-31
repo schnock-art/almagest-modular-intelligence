@@ -72,6 +72,10 @@ The series was a conceptual inspiration in discussions preceding AMI, particular
 - NIST, [Cryptographic Algorithm Transition Timelines](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition) (30 December 2026). Policy announcement illustrating how migration schedules can change.
 - **Relationship to S and E.** AMI already contemplated replaceable cryptography. On 31 December 2026 we made agility a foundational S requirement and proposed the [S9 migration study](docs/research.md#s9--cryptographic-migration-and-recovery). These sources motivate the design and cost measurements. They neither validate AMI recovery nor prescribe a universal timetable for independent trust domains.
 
+### Offline replacement opportunity
+
+L. A. Belady, [A study of replacement algorithms for a virtual-storage computer](https://ieeexplore.ieee.org/abstract/document/5388441), IBM Systems Journal 5(2), 1966. Research article. Recorded during R5 design on 31 December 2026 after choosing an offline comparator. Earlier familiarity uncertain. The [M6/R5 study](docs/m6-protocol.md) uses a farthest-next-use comparison with optional bypass. It bounds unit-cost hits under a slot limit. It does not predict elapsed time with unequal acquisition and monitoring costs. No external implementation or data imported.
+
 ## 3. Evidence and attribution practice
 
 An external result that resembles an AMI finding is useful context, not a replication unless the question, controls and measurements justify that claim. For future reports, identify which external work was known at registration, which was found afterwards, and which was used directly. If an outside result challenges a hypothesis, register the disagreement and revisit the relevant controls rather than selectively citing agreement.

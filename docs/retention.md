@@ -1,5 +1,7 @@
 # R · Retention, memory and experience
 
+[R5 with M6](m6.md) separates admission under a byte limit, changing the work inside a retained procedure and revising its dependencies. A stable hit may save graph construction while a cheap hit loses time. Charge the displaced procedure, validation, monitoring and repair. Compare consolidation with keeping the same original, including a simple shared computation. Preserve audit records independently of eviction. School histories, checkpoints and restored snapshots remain local experiments. No default memory policy changes.
+
 [S1, K2 and K3](sk-review.md) follow-up. Successors need fresh local permission even when the rule and lineage survive.
 
 [F3/F4](f34.md) stores edit roots, locks and requested clauses in a replayed chain. Component identities can survive local edits even when reconstruction has identical visual success.

@@ -1,5 +1,9 @@
 # Working on Almagest Modular Intelligence
 
+## B2.2 and B3
+
+Preserve [the registration](docs/b3-registration.md), [baseline](docs/b3-baseline.json) and read-only B2.1 ancestry. See [operator guide](docs/b3.md). Keep human, model and controlled labels distinct. Never treat research replay as operational retention. Run only Smoke during engineering. The operator launches substantial campaigns. Keep local evidence outside Git.
+
 ## Licensing and dataset handling
 
 Read [project terms](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.md) and the [experiment procedure](docs/experiment-licensing.md) before using data or releasing artefacts. Apply the procedure to every experiment, replay, gallery and teaching transfer. Record input rights and planned outputs in the protocol, then actual use, changes, attribution and release decisions in the review. Reference an existing record for unchanged replays. Keep frozen evidence intact.

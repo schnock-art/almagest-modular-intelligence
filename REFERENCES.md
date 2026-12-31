@@ -66,6 +66,12 @@ The series was a conceptual inspiration in discussions preceding AMI, particular
 - **TinyASR** (software; exact intended revision to be confirmed). [Candidate upstream repository](https://github.com/dkaraush/tinyasr).
 - Relationship: later speech/audio research bookmark, not an adopted module. ASR is speech-to-text, not text-to-speech. Relevant to future local perception and language experiments. Confirm the intended repository and revision, licensing for code and model weights, target languages, CPU real-time factor, memory and transcription accuracy before committing to an experiment.
 
+### Cryptographic agility
+
+- NIST, [Considerations for Achieving Crypto Agility: Strategies and Practices](https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final), CSWP 39 Update 1 (29 June 2026). Engineering guidance on replacing cryptographic mechanisms while maintaining operations.
+- NIST, [Cryptographic Algorithm Transition Timelines](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition) (30 December 2026). Policy announcement illustrating how migration schedules can change.
+- **Relationship to S and E.** AMI already contemplated replaceable cryptography. On 31 December 2026 we made agility a foundational S requirement and proposed the [S9 migration study](docs/research.md#s9--cryptographic-migration-and-recovery). These sources motivate the design and cost measurements. They neither validate AMI recovery nor prescribe a universal timetable for independent trust domains.
+
 ## 3. Evidence and attribution practice
 
 An external result that resembles an AMI finding is useful context, not a replication unless the question, controls and measurements justify that claim. For future reports, identify which external work was known at registration, which was found afterwards, and which was used directly. If an outside result challenges a hypothesis, register the disagreement and revisit the relevant controls rather than selectively citing agreement.

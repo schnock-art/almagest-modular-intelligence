@@ -36,3 +36,6 @@ The [candidate screen](docs/benchmarks.md#candidate-register-and-licence-screen)
 ## Optional external linguistic collections
 
 [External linguistic releases](docs/external-language.md) and [local acquisition review](docs/external-acquisition.md) register MASSIVE 1.1, Taskmaster-1 and -4 dialogues under CC BY 4.0, SGD and SGD-X under CC BY-SA 4.0, and the existing MIT GSM8K pins. Preserve upstream terms and credits. Local text evaluation only. No model conditioning or training.
+## B2.2 local reviewer
+
+Google Gemma 3 4B, installed Ollama digest in [E4.2 inventory](docs/e42-models.json), under [Gemma terms](https://gemma.ai/resources/terms/). Local synthetic semantic review only. No redistribution, training or transfer. See [study review](docs/b3.md).

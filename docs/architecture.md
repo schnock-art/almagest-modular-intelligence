@@ -1,5 +1,9 @@
 # Architecture and port contracts
 
+> An intelligence should be able to distinguish the limits of its knowledge, its representations, its evidence and its computational procedures.
+
+The [B3 examination](b3.md) reports multidimensional capability profiles. Semantic conservation requires preserving roles and exclusions. Representational adequacy asks whether a port can express them. Task-dependent sufficiency asks which observations the goal requires. Verify each binding locally and charge the acquisition and verification costs. An unsupported expression, a missing observation and a failed computation call for different interventions even when they produce the same refusal.
+
 ## Semantic roles
 
 > The presence of a concept in a communication does not establish its computational role within that communication.

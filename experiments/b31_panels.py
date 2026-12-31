@@ -107,7 +107,9 @@ def lifetime(kind,n,block):
     for j in range(n):
         k,v,width,_=q["jobs"][j%len(q["jobs"])]
         if kind in ("sparse","dense"):
-            v=j//(100 if kind=="sparse" else 5)
+            # M5 identifies 256 evidence versions. Revisit the same matrix on wrap.
+            period = 100 if kind == "sparse" else 5
+            v = (j // period) % 256
         jobs.append([k,v,width,rng.randrange(10000)])
     q["jobs"]=jobs
     expected=oracle(jobs)

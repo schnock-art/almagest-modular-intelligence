@@ -32,3 +32,9 @@ class Controls(unittest.TestCase):
         arms=lifetime("stable",10,1)["arms"]
         self.assertEqual(arms["never"]["stats"]["hits"],0)
         self.assertTrue(all(arms[k]["verified"] for k in ("fresh","never","lru")))
+
+    def test_dense_revision_wrap(self):
+        # Cross both the first invalid revision in the old schedule and its boundary.
+        result = lifetime("dense", 1286, 0)
+        for policy in ("fresh", "never", "lru"):
+            self.assertTrue(result["arms"][policy]["verified"])

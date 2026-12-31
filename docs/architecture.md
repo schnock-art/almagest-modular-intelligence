@@ -6,6 +6,16 @@ The [B3 examination](b3.md) reports multidimensional capability profiles. Semant
 
 ## Acquisition and revision research principles
 
+> The value of an experience may survive the acquisition of the capability it taught.
+
+> The sufficiency of a representation is relative to the questions it must support.
+
+> A representation sufficient for present behaviour may be insufficient for future learning.
+
+> Every abstraction makes a claim about which distinctions may safely be discarded.
+
+[A4.5](a45.md) tests these principles with finite procedures, relational roles and paired evidence. Require separate checks for well-formed definition, membership, execution, behavioural equivalence and fitness for purpose. An exact angular identity establishes no entitlement to recover its origin. Keep hard exceptions and unresolved observations visible when a grade is available.
+
 > An intelligence should be able to learn not only what to remember, but when remembering is preferable to rediscovery.
 
 > Knowledge should remain revisable without requiring the destruction of everything that was learned alongside it.

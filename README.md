@@ -8,6 +8,12 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## A4.5 | The Garden Within the Garden
+
+[Operator guide](docs/a45.md) · [Round 029 registration](docs/a45-protocol.md) · [Exhibition XXIV](docs/a45-gallery/index.html)
+
+The experimental CPU worker learns nested angular procedures from unsegmented traces. Separate tests examine bridge correspondence, competing interpretations and lost evidence. Preview the operator campaign with `.\scripts\a45.ps1 -Mode DryRun -Profile Comprehensive`.
+
 ## R5.1 | The Garden That Remembered Spring
 
 [Operator guide](docs/r51.md) · [Registration and Round 028](docs/r51-protocol.md) · [Engineering review](docs/r51-review.md) · [Exhibition XXIII](docs/r51-gallery/index.html)

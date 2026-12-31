@@ -1,5 +1,7 @@
 # R · Retention, memory and experience
 
+[A4.5](a45-protocol.md) tests which distinctions survive the same storage budget. Preserve a witness when two histories share retained bytes but require different revisions. Abstain when the remaining evidence cannot distinguish them. A favourable result for a known question family does not establish sufficiency for novel questions.
+
 ## R5.1 · Forgetting, archiving and restoration
 
 [Comprehensive findings](r51-results.md). Demotion and purge recovered identical hit counts under joint revisions. LRU still recovered 6,432 more hits than purged cost ranking. Keep current validity and expected reuse separate. Retaining only the procedure preserved all tested angular answers but lost the information needed to revise the interpretation.

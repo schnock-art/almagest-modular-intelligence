@@ -88,6 +88,10 @@ Keep the [L4 programme](language.md#l4-programme), M6 + R5 acquisition and conso
 
 **Cross-cutting research programme.** Autonomy and accountability should develop together, without requiring centralised control. Treat the [S0 architectural invariants](architecture.md#s0--constitutional-invariants) as design constraints for every branch, not as a safety layer to attach after capability development. They are requirements to be tested, not guarantees established by the current implementation.
 
+> The security of an intelligence should not depend on the permanence of any particular mathematical assumption.
+
+**Cryptographic agility is a foundational requirement across S.** Keep persistent identity, history and relationships separate from replaceable keys and algorithms. Each trust domain controls which schemes it accepts and when it retires them. Record which passports, modules and historical evidence depend on each scheme. Plan for post-quantum migration and for later changes across different mathematical families. See [engineering references](../REFERENCES.md#cryptographic-agility).
+
 The [local S1 study](sk-review.md) began alongside K2 and K3. Can a student learn a useful capability from a teacher while retaining local control over what it accepts, runs and passes on? Follow the [proposed transfer contract](architecture.md#s1-local-authority-over-transferred-capabilities). Keep an offline path with no mandatory registry, central issuer or network lookup. At the next campaign review, reassess the S dependencies and priorities against the capabilities actually demonstrated. Do not change the current campaign order.
 
 ### Constitutional foundations
@@ -133,7 +137,17 @@ S1 concerns the provenance and local acceptance of a **capability**. A separate 
 |---|---|---|
 | S8 · Agent identity and federated recognition | Compare a local identity with optional independently issued endorsements. Model distinct instance, developmental, capability and accountable identities through updates, restores, forks and handovers. Simulate independent trust domains that accept, reject or restrict each other's credentials, with offline verification and explicit freshness requirements. Test key rotation, expiry, withdrawal and selective disclosure. | Check continuity and distinct fork identities, incorrect acceptance/rejection, whether withdrawn credentials block the affected interaction without invalidating local identity, attribution completeness, private evidence disclosed and verification overhead. |
 
-Keep the minimal offline identity path and distinguish identity, signed claims, independently validated evidence and action authorisation. Avoid committing to a central registry, blockchain or particular credential format. Investigate cryptographic agility, including migration to post-quantum schemes, without selecting a mechanism or claiming security in advance.
+Keep the minimal offline identity path and distinguish identity, signed claims, independently validated evidence and action authorisation. Avoid committing to a central registry, blockchain or particular credential format.
+
+### S9 · Cryptographic migration and recovery
+
+Can independent trust domains preserve cooperation when a signing scheme loses trust? Compare routine S8 key rotation with migration between schemes on identical simulated histories. Vary warning delays, offline periods and whether forged claims entered the record before detection. Include false warnings, stale policy updates and attempts to restore a retired scheme.
+
+- **Planned migration.** Authenticate the transition and renew evidence while the old scheme is still trusted. Check that permissions never expand during migration.
+- **Emergency recovery.** Require independent evidence established before compromise to confirm continuity. Quarantine disputed claims and modules when evidence is insufficient. Re-signing a disputed history cannot establish its authenticity.
+- **Reconnection.** Preserve permitted local work offline. On return, apply local revocation and freshness rules before resuming affected exchanges. A peer warning alone cannot authorise a policy change.
+
+Measure false acceptance of forged claims, legitimate identities lost, unresolved histories, time to resume verified cooperation and useful offline work retained. With E, report CPU time, peak memory, energy and bytes exchanged per successful migration, including failed attempts in total costs.
 
 For each study, report useful coverage and E costs per verified success against the simplest local control. Separate simulated policy decisions from observed enforcement. Preregister failure criteria before running each study. Before introducing executable imports, consequential external effects or planning with wider external-action authority, establish independently tested containment, permissions, interruption and resource enforcement appropriate for those effects.
 

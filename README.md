@@ -12,7 +12,7 @@ The project releases its original software under [MPL 2.0](LICENSE), research wr
 
 [Operator guide](docs/r51.md) · [Registration and Round 028](docs/r51-protocol.md) · [Engineering review](docs/r51-review.md) · [Exhibition XXIII](docs/r51-gallery/index.html)
 
-The experimental CPU worker compares keeping, archiving, revalidating and rebuilding angular procedures. Smoke is complete. Protected evaluation remains with the operator. Preview the schedule with `.\scripts\r51.ps1 -Mode DryRun -Profile Comprehensive`.
+[Comprehensive review](docs/r51-results.md). Purging obsolete entries saved 62.21% against cost ranking under revision, yet LRU remained faster. Sparse revalidation saved 72.52%. Expensive seasonal archiving first saved time at 10,000 requests.
 
 ## M6 + R5 | Learning when to remember
 

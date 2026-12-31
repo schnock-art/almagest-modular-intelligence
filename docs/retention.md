@@ -2,6 +2,8 @@
 
 ## R5.1 · Forgetting, archiving and restoration
 
+[Comprehensive findings](r51-results.md). Demotion and purge recovered identical hit counts under joint revisions. LRU still recovered 6,432 more hits than purged cost ranking. Keep current validity and expected reuse separate. Retaining only the procedure preserved all tested angular answers but lost the information needed to revise the interpretation.
+
 The [registered intervention](r51-protocol.md) keeps cost ranking fixed and removes obsolete versions before selection. Compare this with scanning, demotion, suspension and removing historical frequency influence. Count displaced reusable entries and measure elapsed time separately. The M6 reversal alone cannot establish its cause.
 
 The [experimental hierarchy](r51.md) stores integer observations and angular procedures. Track available evidence, execution permission, revision, location, recovery cost and historical use independently. Retain the durable audit trail outside this hierarchy. A restored archive record never restores an execution grant. Test explanation and correction after operational access to original observations is withdrawn. No production forgetting or deletion policy follows.

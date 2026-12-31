@@ -1,6 +1,6 @@
 # Research roadmap and experiments
 
-[R5.1](r51.md) is registered for operator evaluation. Test obsolete occupancy, seasonal archiving, sparse restoration and adaptive tier selection before inferring a general retention policy. Preserve the [M6 reversal](m6-results.md) and alternative explanations. The [Round 028 ledger](r51-protocol.md) separates the ability to execute a retained rule from the ability to reinterpret its origin.
+[R5.1 Comprehensive](r51-results.md) supports validity-aware eviction and sparse restoration. Fixed archiving and adaptive tiering missed their primary targets. Separate validity changes from demand shifts in I5 and preserve source access for reinterpretation in A4.5. Before changing storage defaults, isolate archive setup and final sync on a fresh population.
 
 [M6 + R5 Comprehensive](m6-results.md) supported finite acquisition and targeted repair. Keep direct composition for A4.5, compare policy choices under changing demand for I5 and preserve independent validation and rollback for X2. Simple cost-aware retention won the primary mixed comparison but struggled after revisions. Test expiry on fresh registered blocks. The finite study cannot settle general acquisition or matrix retention.
 

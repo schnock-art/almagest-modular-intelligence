@@ -4,7 +4,7 @@ Almagest exists to advance the understanding and development of modular intellig
 
 > Knowledge should be allowed to propagate beyond the intelligence that first acquired it.
 
-[Licensing](LICENSING.md) · [Dataset register](THIRD_PARTY_NOTICES.md) · [Experiment procedure](docs/experiment-licensing.md) · [Contributing](CONTRIBUTING.md) · [Citation](CITATION.cff)
+[Licensing](LICENSING.md) · [Dataset register](THIRD_PARTY_NOTICES.md) · [Experiment procedure](docs/experiment-licensing.md) · [Contributing](CONTRIBUTING.md) · [Citation](CITATION.cff) · [Bibliography and intellectual influences](REFERENCES.md)
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 

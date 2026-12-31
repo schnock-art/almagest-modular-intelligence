@@ -166,6 +166,13 @@ def main():
     meta = json.loads(path.read_bytes())
     if meta["schedule"] != digest(encode(plans)) or meta["profile"] != args.profile:
         raise ValueError("schedule drift")
+    for source in [ROOT/"docs/m6-protocol.md", ROOT/"experiments/m314_store.py",
+                   *sorted((ROOT/"experiments").glob("m6*.py"))]:
+        if digest(source.read_bytes()) != meta["files"][str(source.relative_to(ROOT))]:
+            raise ValueError("restore registered evaluator and protocol")
+    if args.mode=="Resume" and (folder/"summary.json").exists():
+        print("already complete, use Audit or Analyze")
+        return
     key = digest(path.read_bytes())
     started = time.monotonic()
     deadline = started+args.minutes*60
@@ -203,7 +210,7 @@ def main():
                     used += cell.stat().st_size
                 compact.extend(reduce_cell(plan, rows))
                 if running and failure.exists():
-                    failure.unlink()
+                    failure.rename(failure.with_suffix(f".{time.time_ns()}.recovered"))
             except Exception as err:
                 if running:
                     atomic(failure, encode([plan[0], str(err)]))
@@ -214,20 +221,24 @@ def main():
             proc.wait(timeout=10)
             proc.stdout.close()
             atomic(segment, encode(close_counter(meter)))
-    if running:
-        atomic(folder/"duration.json", encode(time.monotonic()-started))
-    if args.mode == "Audit":
-        print("verified structure and outcomes", len(compact), "rows",
-              sum(r["errors"] for r in compact), "disagreements including controls")
-        return
+
     summary = summarize(compact, args.profile)
+    if args.mode == "Audit":
+        original = json.loads((folder/"summary.json").read_bytes())
+        if original["identity"]!=key or any(original[k]!=v for k,v in summary.items()):
+            raise ValueError("summary mismatch")
+        print("independently checked", len(compact), "rows", summary["errors"])
+        if any(not k.endswith("/aggressive") for k in summary["errors"]):
+            raise ValueError("unexpected disagreements, retain evidence")
+        return
     summary.update(reduction_and_run_seconds=time.monotonic()-started, identity=key,
                    package_segments=[json.loads(p.read_bytes()) for p in folder.glob("*.energy")],
                    setup_ns=[json.loads(p.read_bytes()) for p in folder.glob("*.setup")],
                    storage=sum(p.stat().st_size for p in folder.iterdir()))
-    atomic(folder/("analysis.json" if args.mode=="Analyze" else "summary.json"), encode(summary))
+    output = folder/("analysis.json" if args.mode=="Analyze" else "summary.json")
+    atomic(output, encode(summary))
     print("seconds", round(summary["reduction_and_run_seconds"], 2), "bytes", summary["storage"],
-          "disagreements", summary["errors"], folder/"summary.json")
+          "disagreements", summary["errors"], output)
 
 
 if __name__ == "__main__":

@@ -73,13 +73,14 @@ def summarize(rows, profile):
         out["bytes"] = max(r.get("bytes", 0) for r in rs)
         out["stages"] = list(map(sum, zip(*(r.get("stages", []) for r in rs))))
         totals["/".join(map(str, key))] = out
-    contrasts = [[(int(not r["verified"]), int(f["verified"])) for r, f in
-                  zip(sorted(auto, key=lambda x:x["seed"]), sorted(fixed, key=lambda x:x["seed"]))],
+    fixed_by_seed = {f["seed"]: f for f in fixed}
+    contrasts = [[(r["verified"], fixed_by_seed[r["seed"]]["verified"])
+                  for r in auto if r["seed"] in fixed_by_seed],
                  pairs[3], pairs[4], pairs[5]]
     decisions = []
     if profile == "Comprehensive":
         for i, p in enumerate(contrasts):
-            wins = (sum(x == y == 0 for x, y in p) if not i
+            wins = (sum(x and not y for x, y in p) if not i
                     else sum(100*x < (90 if i == 3 else 95)*y for x, y in p))
             prob = sum(comb(len(p), j) for j in range(wins, len(p)+1))/2**len(p)
             decisions.append(dict(wins=wins, blocks=len(p), p=prob,

@@ -77,6 +77,8 @@ def check(q, r):
     a, k, s, n = (q[x] for x in ("arm", "kind", "seed", "n"))
     require(0 < r["wall"] <= r["rpc"], "clock")
     require(0 <= sum(r.get("stages", [])) <= r["wall"]+r.get("prefix",0), "stages")
+    if "prep" in r:
+        require(sum(r["stages"]) <= r["prep"] <= r["wall"], "preparation")
     if k == "revision":
         initial = graph(s, 0)[0]
         require(initial == r["initial"] and len(r["records"]) == 9, "snapshot")

@@ -1,0 +1,73 @@
+# AMI bibliography and intellectual provenance
+
+This living register acknowledges the intellectual context of Almagest Modular Intelligence (AMI), distinguishes influences from independently developed related work and records candidates for future comparison. For citing AMI itself, see [CITATION.cff](CITATION.cff). For the experimental agenda and actual evidence, see the [research roadmap](docs/research.md) and the individual study registrations and reviews.
+
+## How to read and maintain this register
+
+- **Foundational influence:** ideas that project discussions identify as shaping the intellectual motivation or original direction of AMI. A citation added retrospectively is not proof that the exact publication was read before a particular design decision.
+- **Later related work:** a source encountered or explicitly identified after the relevant AMI idea or design was formulated; record whether it provides an analogy, an independent result, a counterexample or a potential comparator. Publication date is not discovery date.
+- **Benchmark candidate:** an external system or method proposed for evaluation, not an AMI result or an adopted dependency.
+- **Chronology uncertain:** use this when the first encounter or influence cannot be established. Do not retroactively assign priority or present a similar result as independent validation of AMI.
+
+For each new entry, record author(s), title, year/version, durable link, source type, relationship to AMI, affected branches, limitations and, when available, the first encounter or decision revision. Separate the history of the broad idea from the history of a specific paper or implementation. Keep contradictory and null findings alongside supportive ones. Record tested comparators and actual results in their study reviews rather than silently upgrading a bookmark to evidence.
+
+Initial register assembled 31 December 2026. The lineage below reflects project discussions; first-reading dates and decision-level attribution are not comprehensively reconstructed.
+
+## 1. Foundational intellectual influences
+
+### Michael Levin and collaborators — multiscale cognition and developmental individuality
+
+Levin's research programme was an intellectual influence on the discussions preceding AMI. The specific works below are retrospective bibliographic anchors, not a claim that every paper was consulted during the initial implementation.
+
+- **Levin, M. (2019).** The Computational Boundary of a “Self”: Developmental Bioelectricity Drives Multicellularity and Scale-Free Cognition. *Frontiers in Psychology*, 10, 2688. [DOI: 10.3389/fpsyg.2019.02688](https://doi.org/10.3389/fpsyg.2019.02688). Hypothesis and theory article. Connects the boundaries of cognitive agents with the extent of the goals they can regulate. Relevant to I (developmental individuality), K (knowledge transfer) and X (integration), especially bounded agency and changes in the scale of coordination.
+- **Levin, M. (2022).** Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds. *Frontiers in Systems Neuroscience*, 16, 768201. [DOI: 10.3389/fnsys.2022.768201](https://doi.org/10.3389/fnsys.2022.768201). Hypothesis and theory article. Motivates investigation of cognition across unconventional substrates through measurable capabilities rather than assumptions about implementation.
+- **Levin, M. (2023).** Bioelectric networks: the cognitive glue enabling evolutionary scaling from physiology to mind. *Animal Cognition*, 26, 1865–1891. [DOI: 10.1007/s10071-023-01780-3](https://doi.org/10.1007/s10071-023-01780-3). Review. Relevant to the emergence of coordinated competencies across levels (M, I, K, X), repair and developmental plasticity.
+- **McMillen, P., & Levin, M. (2024).** Collective intelligence: A unifying concept for integrating biology across scales and substrates. *Communications Biology*, 7, 378. [DOI: 10.1038/s42003-024-06037-4](https://doi.org/10.1038/s42003-024-06037-4). Perspective. Relevant to modular cooperation, hierarchical problem spaces and collective adaptation.
+
+**Interpretive boundary:** biological results and theoretical frameworks motivate the AMI design questions; they do not establish that AMI has equivalent mechanisms, organism-like agency or subjective experience. Compare operational properties such as task success, repair, coordination costs and history dependence using controlled experiments.
+
+### Carl Gustav Jung — individuation, shared structure and the collective unconscious
+
+- **Jung, C. G. (1969).** *The Archetypes and the Collective Unconscious*, 2nd ed., Collected Works, vol. 9, part 1. Princeton University Press. [Publisher record](https://press.princeton.edu/books/hardcover/9780691097619/the-collected-works-of-c-g-jung-volume-9-part-1); ISBN 9780691097619. Especially the essays on the collective unconscious and individuation.
+
+Jungian concepts featured in pre-AMI discussions about individuality, shared representations and the permeability of identity. This is a philosophical and psychological influence, retrospectively anchored to the collection; it is not evidence of an actual shared human information channel or a claim about the mechanics of Nodian learning. Relevant to I, K and R: distinguish common priors from learned and transmitted knowledge, test whether shared representations enable coordination without erasing developmental variation, and retain the genealogy of acquired capabilities. The architectural analogy is AMI's, not Jung's.
+
+### Adrian Tchaikovsky — alternative architectures of intelligence
+
+- **Tchaikovsky, A. (2015).** *Children of Time*. [Publisher record](https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-time/9781447273318). Alternative cognitive architectures, collective computation and transmission of capabilities across generations.
+- **Tchaikovsky, A. (2019).** *Children of Ruin*. [Publisher record](https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-ruin/9781509865864). Distributed cognition, radically different cognitive architectures and communication across incompatible experiences.
+- **Tchaikovsky, A. (2022).** *Children of Memory*. [Publisher record](https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-memory/9781529087208). The nature of individual identity, memory and intelligence across different forms of organisation.
+
+The series was a conceptual inspiration in discussions preceding AMI, particularly concerning heterogeneous minds, ecological intelligence and intergenerational knowledge (I, K, R, X). These are works of fiction and sources of research questions, not scientific findings or empirical support.
+
+## 2. External engineering precedents and later comparisons
+
+### LatentPort — communication through inference state
+
+- **Villani, S. P. (2026).** *LatentPort: Beyond KV Cache - Cross-Model Transfer of Recurrent Memory in Hybrid Language Models: A 4B-to-9B Hybrid-State Handoff Without Target Prefix Replay*. [arXiv:2609.25053](https://arxiv.org/abs/2609.25053). Preprint; [software repository](https://github.com/LatentPort/latentport).
+- Relationship: an external engineering precedent already recorded in the [M4/M5 roadmap](docs/research.md#m4-and-m5--two-different-uses-of-latent-representations). The precise initial encounter relative to AMI's original typed/latent-port design is not established here; do not imply derivation or independent confirmation of AMI merely from the overlap in terminology.
+- Scope: the paper describes transferring inference memory between a specific architecture-matched model pair, with evaluation of continuation loss. This does not demonstrate arbitrary learned-port interoperability, semantic equivalence, multimodal transfer or safe exchange.
+- AMI relevance: M, K, L and E. Include ordinary prefix replay, recipient-native inference, direct state reuse and learned bridges as appropriate; assess free continuation and task correctness, not only teacher-forced loss. Measure transfer and loading costs, CPU/GPU time, peak memory, and compatibility boundaries. Apply S admission rules before any transferred state is operationally trusted.
+
+### LPTune — learned recurrent-state intervention
+
+- **Villani, S. P. (2026).** LPTune, part of LatentPort. [Project documentation on PyPI](https://pypi.org/project/latentport/); [software repository](https://github.com/LatentPort/latentport).
+- Relationship: later benchmark bookmark recorded 31 December 2026, after AMI's initial architecture and capability-learning studies. Separate from the cross-model handoff preprint above.
+- Source type: developer-reported engineering results. The project describes an intervention applied to recurrent inference memory during generation without updating model parameters. The initially shared benchmark was a social-media report ([bookmark](https://lnkd.in/g4D4JynN)); its exact snapshot was not independently accessible during bibliography preparation. Current documentation may report a different panel. Do not combine the panels or treat the claims as replicated.
+- AMI relevance: E, K, L and G. Test against the same unmodified model, prompt, harness and task set at matched correctness and coverage. Include all attempts (including failures), time, energy if measurable, tokens, intervention storage, application/loading overhead, transfer or training cost and compatibility. Compare with AMI's typed execution and hybrid routes when the task privileges really match. Any advantage remains a hypothesis until tested; retain negative outcomes.
+
+### Symbolic regression — compact analytical capability discovery
+
+- **Cranmer, M. (2023).** *Interpretable Machine Learning for Science with PySR and SymbolicRegression.jl*. [arXiv:2305.01582](https://arxiv.org/abs/2305.01582); [project](https://github.com/MilesCranmer/PySR).
+- Relationship: later comparator already proposed in the research roadmap for offline analytical or hybrid capability discovery, not a claim about the origin of AMI's automatic cable learning. Relevant to E and M. Compare discovery cost, held-out accuracy, admissibility, execution cost, and lifetime amortisation against direct and learned routes. No AMI comparison is asserted here.
+
+### TinyASR — lightweight local speech perception
+
+- **TinyASR** (software; exact intended revision to be confirmed). [Candidate upstream repository](https://github.com/dkaraush/tinyasr).
+- Relationship: later speech/audio research bookmark, not an adopted module. ASR is speech-to-text, not text-to-speech. Relevant to future local perception and language experiments. Confirm the intended repository and revision, licensing for code and model weights, target languages, CPU real-time factor, memory and transcription accuracy before committing to an experiment.
+
+## 3. Evidence and attribution practice
+
+An external result that resembles an AMI finding is useful context, not a replication unless the question, controls and measurements justify that claim. For future reports, identify which external work was known at registration, which was found afterwards, and which was used directly. If an outside result challenges a hypothesis, register the disagreement and revisit the relevant controls rather than selectively citing agreement.
+
+Maintain this bibliography alongside the [agent instructions](AGENTS.md), [licensing rules](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.md) and [experiment procedure](docs/experiment-licensing.md). Listing a source does not grant rights to import its code, weights, datasets, artwork or text, nor does it establish endorsement of AMI by any cited author.

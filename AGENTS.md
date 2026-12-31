@@ -6,6 +6,10 @@ Read [project terms](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.m
 
 Check the exact upstream version, permitted purpose, notices, privacy and redistribution rights separately for data, media, weights and code. Keep raw external and private inputs, protected IDs and restricted derivatives out of Git. Hold unclear uses, document gaps and continue with cleared controls. Inspect staged and packaged outputs. Never apply project licences to third-party material or infer permission to train, publish or teach from permission to evaluate. Follow [contribution guidance](CONTRIBUTING.md).
 
+## Unattended research and B2.1
+
+For substantial unattended work, prepare a standalone local script, preregister the run, verify with mocks and a bounded pilot, then leave the full launch to the user. Resume scientific analysis from compact persisted summaries in a later session. Do not keep a remote agent running to supervise local computation. See [The Library of AMIxandria](docs/b21.md). Keep the corpus, audit handles and logs private. Preserve original responses for offline revalidation. No prospective training rights follow from storage.
+
 ## B2 local research library
 
 Read the [guide](docs/b2.md), [registration](docs/b2-protocol.md) and [review](docs/b2-review.md). Use a campaign-specific AMI_BENCH_ROOT outside all checkouts. Preserve the default private B2/1 library, its cohort snapshots and exposure registry. Never commit handles, databases, raw replies or logs. Check rights and lineage before opening a new panel. Keep families and counterfactuals together and reserve new protected ranges only once. Do not claim a new family from a renamed seed.

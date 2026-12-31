@@ -8,6 +8,10 @@ Almagest exists to advance the understanding and development of modular intellig
 
 The project releases its original software under [MPL 2.0](LICENSE), research writing under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) and original experimental data and gallery art under [CC0 1.0](LICENSES/CC0-1.0.txt). Third-party material retains its own terms. See the licensing guide for scope and exceptions.
 
+## B2.1 | The Library of AMIxandria
+
+[Standalone corpus preparation](docs/b21.md) and [protocol](docs/b21-protocol.md). The overnight campaign completed 100,000 slots. See the [scientific review](docs/b21-review.md) for verified replay and outstanding semantic adjudication. Keep raw research records private.
+
 ## B2 | The Library of Possible Gardens
 
 [Local library and overnight guide](docs/b2.md) / [research economics](docs/b2-review.md) / [exhibition XXI](docs/b2-gallery/index.html). Keep expensive experiments outside the build tree. Recheck stored responses when the evaluator changes. Use new draws for measurement.
@@ -457,3 +461,7 @@ The architecture remains CPU-first, targeting ordinary consumer hardware. GPU ba
 The [foundational abstractions and ecological intelligence branches](docs/research.md#cross-cutting-research-branches-foundational-abstractions-and-ecological-intelligence) propose logic, geometry and other reusable abstractions as first-class capabilities, nonlinguistic composition, cross-domain transfer, and adaptive resource observability. Their long-term hypothesis is that capability can grow without proportional growth in computational cost. This remains an experimental question, not a demonstrated scaling law.
 
 **An intelligence that learns not only what to compute, but how to need less computation.**
+
+## Optional external linguistic collections
+
+[Optional external text acquisition](docs/external-acquisition.md) runs independently from private corpus generation. See [source rights](docs/external-language.md) before use.

@@ -168,3 +168,7 @@ For [E4.2](e42-design.md), compare identical input privileges and output contrac
 ## L4D retirement
 
 [Protocol](l4d-protocol.md) / [review](l4d-review.md). Retire all 1,200 model-authored items including the 400 paired subset. Keep 16,800 controlled cases separate. After L4A exclude 5,167 historical CLEVR groups, select 256 by the [L4D manifest algorithm](../experiments/ld_external.py) and retire 5,423 cumulatively. No raw questions or group identifiers in Git.
+
+## Optional external linguistic collections
+
+[External text collection](external-acquisition.md) covers optional private indexing of the [reviewed releases](external-language.md). This decision supersedes earlier acquisition holds only for these exact text versions and purposes. No new external evaluation or fresh population claim.

@@ -26,6 +26,10 @@ Use [diverse L4 panels](benchmarks.md#l4-language-panels) across the four campai
 
 Keep A4.5 hierarchical concept composition and A4.6 consolidation as later options. Coordinate with M6 + R5 on acquisition. Preserve A5 + E5 for scaling. A complete mathematical catalogue is unnecessary for K1.
 
+## B2.1 Independent local linguistic corpus preparation
+
+[AMIxandria](b21.md) adds bounded unattended generation and retrospective revalidation. The 100,000-slot campaign is complete. [Review and audit](b21-review.md) found modest controlled yield and a deficit for directed sampling under the original verifier. Proceed to M6 + R5. Keep independent semantic adjudication separate from corpus replay. Investigate retrospective learning separately by testing whether later evidence can repair an earlier interpretation. Preserve original observation identity, require separate training permission and hold out new families.
+
 ## B2 Research costs and local benchmarks
 
 **Completed.** [B2/1](b2-review.md) preserved completed calls and found large replay savings for expensive inference. Verified database reads lost to cheap deterministic regeneration. Only 45 of 100 language intentions received a strict admission. Carry the [local library](b2.md) into M6 + R5 as research infrastructure. Evaluate acquisition and consolidation against new observations. Keep cache retrieval separate from knowledge acquisition.

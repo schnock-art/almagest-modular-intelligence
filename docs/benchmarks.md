@@ -172,3 +172,7 @@ For [E4.2](e42-design.md), compare identical input privileges and output contrac
 ## Optional external linguistic collections
 
 [External text collection](external-acquisition.md) covers optional private indexing of the [reviewed releases](external-language.md). This decision supersedes earlier acquisition holds only for these exact text versions and purposes. No new external evaluation or fresh population claim.
+
+## B3.1
+
+[Expanded examination](b31.md) separates synthetic controls, retired CLEVR replay, operational lifetimes and semantic review. Keep the 64 E4.2 scenes retired. No new external groups consumed.

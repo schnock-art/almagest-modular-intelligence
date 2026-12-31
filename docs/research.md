@@ -547,3 +547,7 @@ The [M3.1.2 review](m3.1.2-review.md) separates representation accuracy from rec
 The [M3.1.3 readiness review](m3.1.3-review.md) preregisters bootstrap sampling within the fixed grid cells, checks all paired artifact allowances, and rehearses the evaluation using only the independent test namespace. Conditional bootstrap intervals do not resolve sparse or dependent groups, and the supplementary production experiment remains sealed.
 
 How much shared structure should be imposed on independently trained encoders? How should the router trade time against energy when several paths meet the quality requirement? Which capabilities benefit from a learned controller over an explicit plan? Treat these as experiments and keep M1 independent of their answers.
+
+## B2.2.1 and B3.1
+
+[Development findings and commands](b31.md). Explicit meaning instructions increased false admissions on development controls. Keep the gate closed. Extend matched evidence and independently authored reviewer panels before broad semantic claims. Use persistent M5 lifetimes before M6/R5 decisions.

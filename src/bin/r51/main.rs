@@ -312,7 +312,11 @@ fn run(q: &Q) -> Value {
         }
         peak = peak.max(hot.len());
         live += hot.len();
-        let x = (q.seed + i * 71) % 181;
+        let x = if matches!(q.kind.as_str(), "mixed" | "shift") {
+            (q.seed + i) * 71 % 180
+        } else {
+            (q.seed + i * 71) % 181
+        };
         let y = entry.table[x];
         clock[12] += ns(t);
         trace.push([
@@ -353,6 +357,50 @@ fn main() {
                 "restore" | "learn" | "experience" | "prepare" => restore::run(&q),
                 _ => run(&q),
             }
+        );
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn compact_and_expanded_agree() {
+        for w in [0, 32, 79, 384, 575] {
+            let key = Key { id: 9, rev: 5, w };
+            let s = 64;
+            let k = distance(key.source(s), w);
+            assert_eq!(k, verify(key.source(s), w));
+            let hot = Hot::new(key, k, 1);
+            assert_eq!(decode(pack(s, &hot)), [s, 9, 5, w, k as usize, 1]);
+            for (x, y) in hot.table.into_iter().enumerate() {
+                assert_eq!(y as usize, (180 + k as usize - x) % 181);
+            }
+        }
+    }
+    #[test]
+    fn release_obsolete_only() {
+        let q = Q {
+            kind: "shift".into(),
+            arm: "valid".into(),
+            n: 225,
+            seed: 181,
+            cap: 4,
+            cold: 16,
+        };
+        let r = run(&q);
+        assert_eq!(r["churn"], 2);
+        assert!(r["trace"].as_array().unwrap().iter().all(|v| v[2] == 0));
+        let control = run(&Q {
+            arm: "cost".into(),
+            ..q
+        });
+        assert!(
+            control["trace"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .any(|v| v[2] != 0)
         );
     }
 }

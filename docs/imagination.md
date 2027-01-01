@@ -1,5 +1,30 @@
 # I · Imagination, simulation and counterfactual intelligence
 
+## I6 Counterfactual investigation
+
+Round 038 follows [L-G4.9](night.md). Can a learner expose a rare exception
+when all its current explanations agree? Separate the opportunity to
+encounter an exception from the ability to recognise it and revise the rule.
+
+| Study | Question |
+| --- | --- |
+| I6.1 | Can AMI generate valid interventions that challenge a prediction? |
+| I6.2 | Under matched budgets, when does it recover more exceptions than passive, random and conventional structured testing? |
+| I6.3 | How do clustered, persistent and horizon-dependent prediction errors affect which tests AMI chooses and which revisions survive independent checks? |
+| I6.4 | Can it expose omitted distinctions even when the current hypotheses agree? |
+
+Use the same independent observation channel for all eligible policies.
+Include inaccessible distinctions and worlds in which the original rule
+is correct. Charge for candidate generation, rejected attempts, prediction,
+observation and validation. Prefer the simplest mechanism meeting the
+registered service and reliability requirements at the lowest measured cost.
+
+Reserve I6.5 for the economics of stopping and I6.6 for cumulative revision
+across generations in coordination with K4.2. The broader I6 comparison
+of learned predictors with explicit simulation remains open.
+
+## Prior investigations
+
 [I5/1](i5.md) now tests bounded planning under supplied schedules. Earlier deferrals below remain historical. No claim of general channel transfer follows from the I3 controls. Forecast a request and the survival of its supporting capability separately. Compare horizon-specific errors with actual service and charge the cost of asking whether to think further. [The engineering stress check](i5-review.md) isolates distant error. Keep learned transition models for I6 and authorised environmental transfer for I7.
 
 [S1, K2 and K3](sk-review.md) follow-up. The school separates hypothetical descendant chains from locally authorised teaching.

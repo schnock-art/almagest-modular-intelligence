@@ -2,19 +2,19 @@
 from random import Random
 from itertools import combinations
 from i6_plan import job
-from i6_audit import cause, audit, require
+from i6_audit import cause, audit, require, value
 from i66_search import search, RANK, SINGLE
 from i66_life import lineage, blind, POLICIES, predict, sensor
 
 
-def follow(j, steps, group):
+def follow(j, steps, group, witnesses):
     """Repair the first hit using single-coordinate or grouped interventions."""
     read = cause(j)
     hit = next(
         (i for i, s in enumerate(steps) if s["reported"] != s["predicted"]), None
     )
     if hit is None:
-        return 0
+        return 0, 0
     x = steps[hit]["x"]
     candidates = [c for k in (1, 2, 3) for c in combinations(range(3, len(x)), k)]
     for s in steps[:hit]:
@@ -40,8 +40,14 @@ def follow(j, steps, group):
         observed = read(y)
         candidates = [c for c in candidates if change.isdisjoint(c) == observed]
     require(bool(candidates))
+    frozen = candidates[0]
+    verified = all(
+        value(j["d"], w["x"], all(w["x"][i] == x[i] for i in frozen))
+        == w["independent"]
+        for w in witnesses
+    )
     # Verify necessity independently for every selected coordinate.
-    return int(
+    return int(verified), int(
         all(
             (not read(x[:i] + [(x[i] + 1) % 10] + x[i + 1 :])) == (i in candidates[0])
             for i in range(3, len(x))
@@ -60,14 +66,18 @@ def block(seed, worker, wide=True, extended=False):
         s = seed + 100 * d
         out = search(s, d, wide)
         out["p3.original"] = int(row["recovered"])
-        out["p3.single"] = follow(j, row["steps"], False)
-        out["p3.group"] = follow(j, row["steps"], True)
+        out["p3.single"], out["p3.single.exact"] = follow(
+            j, row["steps"], False, row["witnesses"]
+        )
+        out["p3.group"], out["p3.group.exact"] = follow(
+            j, row["steps"], True, row["witnesses"]
+        )
         out["p3.hit"] = int(bool(row["encounter"]))
         out.update({"blind." + k: v for k, v in blind(s).items()})
         for h in range(8):
             for x in range(8):
                 require(sensor(d, h, x) == predict(d, h, x))
-        for scene in ("stable", "return", "shift", "overlap", "active"):
+        for scene in ("stable", "return", "shift", "overlap", "active", "dispute"):
             policies = (
                 POLICIES
                 if scene == "stable"

@@ -175,6 +175,7 @@ def lineage(seed, d, scenario, policy, length=16, limit=LIMIT, trace=False):
     store = []
     wire = b""
     branch = b""
+    rejected = rollback = lost = wrong = carried = real_peak = 0
     total = correct = eligible = harm = effort = peak = elapsed = 0
     history = []
     outputs = {}
@@ -195,6 +196,21 @@ def lineage(seed, d, scenario, policy, length=16, limit=LIMIT, trace=False):
                 if context == c and mask.bit_count() > 1:
                     claims = [a for a in claims if a[1:3] != [c, j] or a[0] > _]
         old, _ = infer(d, rows, claims, c)
+        # A separate, untrusted correction is checked only against local evidence.
+        if scenario == "dispute" and g:
+            j = local[0][2]
+            proposal = old[j] ^ (1 + g % 7)
+            candidate = [g - 1, c, j, proposal]
+            before = list(claims)
+            claims = claims + [candidate]
+            if any(k == j and predict(d, proposal, x) != y for _, _, k, x, y in local):
+                claims = before
+                rejected += 1
+            elif g % 3 == 0:
+                claims = before
+                rollback += 1
+            check(all(a in claims for a in before))
+        inherited = rows.copy()
         if scenario == "active":
             for row in local:
                 j = row[2]
@@ -219,7 +235,30 @@ def lineage(seed, d, scenario, policy, length=16, limit=LIMIT, trace=False):
                 old[j] if not any(a[2] == j for a in local) else h
                 for j, h in enumerate(best)
             ]
-        effort += len(rows) * 8 + len(claims) * 6
+        charge = (
+            8 * (len(inherited) + len(rows))
+            + 12 * len(claims)
+            + len(versions)
+            + len(wire)
+            + 2
+        )
+        check(charge <= 65536)
+        effort += charge
+        # Count the data structures themselves, including nested integer objects once.
+        if trace:
+            import sys
+
+            visited = set()
+
+            def live(x):
+                if id(x) in visited:
+                    return 0
+                visited.add(id(x))
+                return sys.getsizeof(x) + (
+                    sum(live(v) for v in x) if isinstance(x, list) else 0
+                )
+
+            real_peak = max(real_peak, live([rows, claims, versions, wire, best, alts]))
         claims = [a for a in claims if a[1] != c] + [
             [g, c, j, h]
             for j, h in enumerate(best)
@@ -241,6 +280,12 @@ def lineage(seed, d, scenario, policy, length=16, limit=LIMIT, trace=False):
             all(predict(d, h, x) == sensor(d, truth[j], x) for x in range(8))
             for j, h in enumerate(best)
         ]
+        wrong += sum(old[j] != truth[j] for j in range(6))
+        carried += sum(old[j] != truth[j] and old[j] == best[j] for j in range(6))
+        lost += sum(
+            old[j] == truth[j] and best[j] != truth[j] and j not in challenged
+            for j in range(6)
+        )
         eligible += len(challenged)
         correct += sum(verified[j] for j in challenged)
         harm += sum(old[j] == truth[j] and not verified[j] for j in range(6))
@@ -257,7 +302,8 @@ def lineage(seed, d, scenario, policy, length=16, limit=LIMIT, trace=False):
                     verified=verified,
                     wire=len(wire),
                     work=effort,
-                    received=rows[:-2],
+                    received=inherited,
+                    live=real_peak,
                 )
             )
         if g + 1 in (1, 2, 4, 8, 16, 32, 64, 128):
@@ -270,6 +316,11 @@ def lineage(seed, d, scenario, policy, length=16, limit=LIMIT, trace=False):
                 correct=correct,
                 eligible=eligible,
                 harm=harm,
+                rejected=rejected,
+                rollback=rollback,
+                wrong=wrong,
+                carried=carried,
+                lost=lost,
                 ns=elapsed,
                 calls=2 * (g + 1),
             )
@@ -283,7 +334,8 @@ def lineage(seed, d, scenario, policy, length=16, limit=LIMIT, trace=False):
 def blind(seed):
     r = Random(seed)
     target = set(r.sample(range(64), 8))
-    base = r.sample(range(64), 64)
+    offset = r.randrange(64)
+    base = [(i + offset) % 64 for i in range(64)]
     out = {}
     for method in (
         "shared",
@@ -318,5 +370,6 @@ def blind(seed):
                 available.sort(key=scores.__getitem__, reverse=True)
             hits.update(i for i in available[:4] if i in target)
         out[method] = len(hits) / 8
+        out[method + ".missed"] = len(target - hits)
         out[method + ".errors"] = errors
     return out

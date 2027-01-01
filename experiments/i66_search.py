@@ -285,9 +285,22 @@ def search(seed, d, wide):
         h, hist, n, work = trial(seed, xs, rules, read, m, init, goal, b, stop, cap)
         ns = perf_counter_ns() - start
         hit = int(any(hist.values()))
+        if not all(bit(h, i) == y for i, y in hist.items()):
+            raise ValueError("inconsistent hypothesis")
+        if not all(bit(h, i) == read(i) for i in range(128)) == (h == target):
+            raise ValueError("verification drift")
         ok = int(h == target and hit)
         service = int(bit(h, goal) == read(goal))
         future = (h ^ target).bit_count()
+        # Offline cost of continuing after agreement on the requested consequence.
+        extra = 0
+        if label.startswith("stop."):
+            survivors = [row[0] for row in pool]
+            for i, y in list(hist.items())[len(init) :]:
+                extra += int(len({bit(v, goal) for v in survivors}) == 1)
+                survivors = [v for v in survivors if bit(v, i) == y]
+            if len(survivors) != n:
+                raise ValueError("count drift")
         out.update(
             {
                 label + "." + key: value
@@ -296,6 +309,7 @@ def search(seed, d, wide):
                     hit=hit,
                     service=service,
                     future=future,
+                    extra=extra,
                     calls=len(hist),
                     remaining=n,
                     work=work,

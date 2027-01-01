@@ -1,5 +1,8 @@
 # Almagest Modular Intelligence
 
+[Round 036 night shift](docs/lg4.md) is ready for operator launch.
+[Smoke review](docs/round036.md) and Exhibition XXXI are engineering demonstrations.
+
 [Round 035 reviewed](docs/round035.md). Linear grammar matched the graph on both panels. Dictionary substitution matched both definition readers. See [the Wortschatz and Exhibition XXX](docs/wort.md).
 
 [Round 034 reviewed](docs/round034.md). L5C recovered more complete alternatives and generalised to some omitted combinations. The role head usually read the stated direction but often missed the required reversal. See the [L5C guide and Exhibition XXIX](docs/iris.md).

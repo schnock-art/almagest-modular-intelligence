@@ -1,5 +1,13 @@
 # Architecture and port contracts
 
+## Local lexical lessons
+
+[L-G4](lg4.md) separates form lookup, candidate concept IDs, versioned
+definitions, observations and private preview use. Only bounded flower and
+group data cross the experimental instance boundary. Recipients reconstruct
+reverse dependencies and totals locally. An ambiguous form has no default
+winner. No lesson can invoke code or update the production registry.
+
 ## Experimental word and sentence graphs
 
 [Wort/1](wort.md) indexes English surface forms to competing senses.

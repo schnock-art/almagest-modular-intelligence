@@ -1,5 +1,7 @@
 # Almagest Modular Intelligence
 
+[B3.2 · The Limits of the Map](docs/b32.md) freezes AMI-Baseline-02 before L5. [Engineering Smoke](docs/b32-review.md) is complete. Protected examination and [independent reviewer qualification](docs/b222-protocol.md) remain separate operator tasks.
+
 [I5 Comprehensive and Round 030](docs/i5-results.md) found that an analytical investment rule matched eight-step planning on exact calendars. Anticipatory retention and purpose-sensitive transfer passed their registered comparisons. Explore [Nodian Exhibition XXV](docs/i5-gallery/index.html).
 
 Almagest exists to advance the understanding and development of modular intelligence as a shared human endeavour. We encourage independent implementations, commercial applications, scientific investigation and the exchange of knowledge while preserving the openness of our common foundations.

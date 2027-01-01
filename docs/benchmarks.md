@@ -1,5 +1,7 @@
 # External benchmark plan
 
+[B3.2 and Round 031](b32-protocol.md) use [AMI-Baseline-02](b32-baseline.json) and the [pre-L5 census](b32-census.json). See [execution and private reporting](b32.md), [population lock](b32-lock.md) and [engineering exclusions](b32-review.md). Keep historical P0 observations separate from new combinations. Retire exposed Smoke prompts and seeds for independent claims. [B2.2.2](b222-protocol.md) leaves the automatic semantic gate closed.
+
 Check the [dataset register](../THIRD_PARTY_NOTICES.md) and [experiment release procedure](experiment-licensing.md) before use. The candidate screen below records leads for review. Only the four pinned B1 releases have existing local evaluation records.
 
 [L4C.1](l4c1.md) retires all 504 primary assignments, 40 scripts, 48 target-order pairs, adjudications and [controlled panels](l4c1-protocol.md). No new external groups. Hold external repair and dialogue corpora pending component review. Use fresh language for L4D.

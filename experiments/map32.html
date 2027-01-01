@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XXVI · The Limits of the Map</title>
+<style>
+*{box-sizing:border-box}body{background:#0c2227;color:#eceddc;font:16px/1.55 system-ui;margin:5vw auto;padding:0 5vw;max-width:1240px}
+h1,h2{font:normal clamp(36px,6vw,80px)/1 Georgia;margin:20px 0}h2{font-size:30px}
+small,label{letter-spacing:.12em;text-transform:uppercase;color:#eac579}
+section{padding:24px 0;border-top:1px solid #47615c;margin-top:24px}
+select,input,button{background:#17373c;color:inherit;border:1px solid #6d958e;padding:10px;border-radius:5px;font:inherit;max-width:100%}
+button{cursor:pointer}button:hover,button:focus{background:#32605e}
+#plot{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin:20px 0}
+#plot div{padding:16px;background:#143139;border-bottom:2px solid #a6ddbd}strong{display:block;font:30px Georgia;color:#ffda8f}
+meter{width:100%;height:18px}input[type=range]{width:340px;vertical-align:middle;accent-color:#eac579}
+pre{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;color:#c7e5de}
+td,th{padding:7px 12px;border-bottom:1px solid #315357;text-align:left;overflow-wrap:anywhere}
+table{width:100%;font-size:14px;border-collapse:collapse}#metrics{overflow:auto;max-height:55vh}
+</style>
+<small>Almagest · Nodian exhibition XXVI · AMI-Baseline-02</small>
+<h1>The Limits of the Map</h1><p id="status"></p>
+<section><label for="track">Measured comparison</label> <select id="track"></select>
+<h2 id="caption"></h2><input id="level" type="range" min="0" value="0" aria-label="Observed condition">
+<output id="condition"></output><div id="plot"></div><p id="note"></p></section>
+<section><h2>Examine the evidence</h2>
+<select id="family" aria-label="Family"></select> <input type="search" id="query" placeholder="Filter measures or examples">
+<p id="meta"></p><details><summary>Selected traces and failure examples</summary><pre id="examples"></pre></details>
+<div id="metrics"><table><thead><tr><th>Measure<th>Blocks<th>Mean<th>95% interval</thead><tbody id="rows"></tbody></table></div>
+</section>
+<script>
+const data=/*DATA*/, $=id=>document.getElementById(id);
+const first=Object.values(data)[0], rates=[100,95,90,80,70,60,50,25,0];
+$('status').textContent=first.profile+' · cohort '+first.cohort+' · '+Object.keys(data).length+' audited families. '+(first.profile==='Standard'&&!first.cohort?'Registered cohort.':'Diagnostic observations only. No Round 031 scores.');
+const tracks=[
+['planning','Reliability of future demand',rates,['greedy','net','two','four','eight','adaptive'],(x,a)=>'independent/'+x+'/'+a,'Verified eight-job completion. Each slider position changes the chance of a correct demand signal.'],
+['anticipation','Weight placed on future demand',rates,['expected','anticipate','diverse','recent'],(x,a)=>x+'/'+a+'/target/coverage','Fraction of questions answerable from 100 retained bytes. The target weight is a percentage.'],
+['vision','Evidence quality',['base','contrast','rotation','noise','resolution','occlusion','perspective'],['service','refusal','wrong'],(x,a)=>x+'/'+a,'Reading A from two synthetic rows. Wrong counts accepted errors.'],
+['english','Phrasing',['Count','How many','Passive','Cleft','Ellipsis','Typo'],['faithful','issued','service'],(x,a,i)=>'wording/'+[0,1,2,3,4,10][i]+'/'+a,'Same spatial intention. Open the English traces below to compare typed execution with wording.'],
+['hierarchy','Repeated expression size',[2,4,6,8],['hierarchy','supplied','compiled','direct'],(x,a)=>'repeat/'+x+'/16/'+a+'/wall','Mean worker nanoseconds per 16 outputs, including preparation. The slider changes the input exponent, not learned height.']
+].filter(t=>data[t[0]]);
+function option(id,label,value){$(id).add(new Option(label,value))}
+Object.keys(data).forEach(k=>option('family',k,k));
+tracks.forEach((t,i)=>option('track',t[1],i));
+function render(){
+ const [k,title,levels,arms,key,note]=tracks[+$('track').value], i=+$('level').value,x=levels[i];
+ $('caption').textContent=title;$('condition').textContent=x;$('note').textContent=note;
+ $('plot').replaceChildren();
+ for(const a of arms){
+  const v=data[k].curves[key(x,a,i)]?.mean, box=document.createElement('div'),n=document.createElement('strong');
+  box.textContent=a;n.textContent=v==null?'Unexamined':k==='hierarchy'?Math.round(v)+' ns':(100*v).toFixed(1)+'%';box.append(n);
+  if(k!=='hierarchy'&&v!=null){const bar=document.createElement('meter');bar.value=v;box.append(bar)}
+  $('plot').append(box)
+ }
+}
+function inspect(){
+ const r=data[$('family').value], q=$('query').value.toLowerCase();
+ $('meta').textContent=r.provenance+' · '+r.blocks+' blocks · '+r.seconds.toFixed(3)+' s acquisition · '+r.bytes+' checkpoint bytes';
+ $('examples').textContent=Object.entries(r.examples).filter(([k,v])=>JSON.stringify(v).toLowerCase().includes(q)).map(([k,v])=>'Block '+k+'\n'+JSON.stringify(v,null,2)).join('\n')||'No matching example in this selection.';
+ $('rows').replaceChildren();
+ for(const [name,v] of Object.entries(r.curves)){
+  if(!name.toLowerCase().includes(q))continue;
+  const tr=$('rows').insertRow();for(const text of [name,v.blocks,+v.mean.toPrecision(6),v.ci95?.map(x=>+x.toPrecision(4)).join(' to ')||'—'])tr.insertCell().textContent=text
+ }
+}
+function change(){const t=tracks[+$('track').value];$('level').max=t[2].length-1;$('level').value=0;$('family').value=t[0];$('query').value='';render();inspect()}
+$('track').onchange=change;$('level').oninput=render;$('family').onchange=inspect;$('query').oninput=inspect;
+if(tracks.length)change();else{$('track').closest('section').hidden=true;inspect()}
+</script></html>

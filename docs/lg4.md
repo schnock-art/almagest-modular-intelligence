@@ -78,7 +78,7 @@ limits and timings.
 ## Optional external diagnostics
 
 Read [the notices](../THIRD_PARTY_NOTICES.md) and [diagnostic plan](lg4-diagnostics.md).
-Only Fetch accesses the network. It stores upstream notices first, then
+The recovery entry point fetches missing inputs only. It stores upstream notices first, then
 the standard 2026 compressed XML, with URL and SHA-256 receipts under
 LG4-1.1/public. Keep those files together. Inspect the receipts and notices
 before use. This pins first acquisition, with no publisher-signed digest.
@@ -87,12 +87,15 @@ requires 107535 synsets, version 2026 and a bounded stream. Stop on mismatch.
 No EWT or literary texts are downloaded.
 
 ```powershell
-.\scripts\lg4.ps1 Fetch
-.\scripts\lg4.ps1 External
+.\target\m4-env\Scripts\python.exe experiments/wordnet_recovery.py Fetch
+.\target\m4-env\Scripts\python.exe experiments/wordnet_recovery.py External
 ```
 
-Alternatively after Fetch append -WithExternal to the Overnight Resume
-command. External starts after sealing. An external failure leaves synthetic
+The original PowerShell Fetch received HTTP 403 from Princeton. Use the two
+commands above instead of Fetch, External or -WithExternal in that wrapper.
+The recovery entry point uses the official plain-text 3.0 notice and records
+its own URL. External first completes missing downloads if necessary, then
+checks all receipts. An external failure leaves synthetic
 evidence intact. Each external invocation writes a distinct diagnostic
 file. It has no partial-import resume. Never count reruns as fresh.
 

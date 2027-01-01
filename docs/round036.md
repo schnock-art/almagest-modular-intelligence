@@ -52,3 +52,15 @@ bytes under Wort/1. Synthetic lessons stayed in memory. No external corpus
 or model acquired. Keep HTML, manifests, trial records, model files and
 all third-party inputs private. Only original code, design notes and
 engineering aggregates included. Review any scope or release change.
+
+## Later operator run and acquisition recovery
+
+The operator completed Overnight, 2048 sealed blocks. No protected
+reduction reviewed here. The separate Fetch stopped at Princeton HTTP 403.
+Recovery used Princeton's [3.0 distribution notice](https://wordnetcode.princeton.edu/3.0/LICENSE)
+with SHA-256 7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f.
+Retrieved standard 2026 GWA XML from the registered source, compressed
+SHA-256 4be64823834af267cb311995bcd46fca7a64f1c7d5b5f21c3fd747f78b861c5c.
+Verified receipt and version and CC BY 4.0 metadata. No source transformations,
+publication, training or teaching. Preserve private notices and receipts.
+Full external diagnostics remain operator-controlled. No synthetic pins changed.

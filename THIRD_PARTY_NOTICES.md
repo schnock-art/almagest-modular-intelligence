@@ -85,3 +85,10 @@ No redistribution of dependencies, lessons or checkpoints.
 * No Gutenberg works selected or acquired. Recheck exact edition, use,
   audience and jurisdiction before changing any hold. No project licence
   applies to upstream inputs.
+
+### L-G4/1.1 acquisition addendum
+
+After HTTP 403 on the Princeton HTML notice, retain the complete
+[official distribution licence](https://wordnetcode.princeton.edu/3.0/LICENSE)
+as princeton-3.0.txt with its own receipt. Same private use restrictions.
+See [acquisition record](docs/round036.md).

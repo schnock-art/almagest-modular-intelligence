@@ -1,5 +1,7 @@
 # Research roadmap and experiments
 
+[Round 031](b32-results.md) prioritises faithful goal construction, explicit clarification and revision for L5. Keep evidence quality separate from interpretation. Reserve fresh independent authors and structures before development. Retain the compilation and net investment controls. The observed planning crossover depends on the forecast error model.
+
 [B3.2](b32.md) examines the frozen pre-L5 candidate. Use the [engineering review](b32-review.md) to distinguish exposed controls from Round 031. Preserve a fresh post-L5 cohort. Keep M4.5 improvements and reviewer qualification independent of the examination.
 
 Two prospective questions remain open. Can AMI independently design informative examinations of its capabilities and limitations? Can AMI independently select an educational curriculum given observed limitations, available resources and anticipated future requirements? The current adaptive sampler belongs to the examiner. Neither self-modification nor autonomous curriculum selection is enabled.

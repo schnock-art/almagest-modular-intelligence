@@ -1,6 +1,6 @@
 # Almagest Modular Intelligence
 
-[B3.2 · The Limits of the Map](docs/b32.md) freezes AMI-Baseline-02 before L5. [Engineering Smoke](docs/b32-review.md) is complete. Protected examination and [independent reviewer qualification](docs/b222-protocol.md) remain separate operator tasks.
+[B3.2 Standard and Round 031](docs/b32-results.md) found that supplying the typed goal recovered all 1,536 failures across three controlled unfamiliar English constructions. All ten Standard families passed offline audit. [Independent reviewer qualification](docs/b222-protocol.md) remains open.
 
 [I5 Comprehensive and Round 030](docs/i5-results.md) found that an analytical investment rule matched eight-step planning on exact calendars. Anticipatory retention and purpose-sensitive transfer passed their registered comparisons. Explore [Nodian Exhibition XXV](docs/i5-gallery/index.html).
 

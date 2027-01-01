@@ -1,5 +1,7 @@
 # I · Imagination, simulation and counterfactual intelligence
 
+[I5/1](i5.md) now tests bounded planning under supplied schedules. Earlier deferrals below remain historical. No claim of general channel transfer follows from the I3 controls. Forecast a request and the survival of its supporting capability separately. Compare horizon-specific errors with actual service and charge the cost of asking whether to think further. [The engineering stress check](i5-review.md) isolates distant error. Keep learned transition models for I6 and authorised environmental transfer for I7.
+
 [S1, K2 and K3](sk-review.md) follow-up. The school separates hypothetical descendant chains from locally authorised teaching.
 
 [F3/F4](f34-review.md) found no delivery advantage for full preview over direct geometry in the clean vocabulary. Retain final observation and test channel-specific correction separately.

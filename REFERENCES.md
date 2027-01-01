@@ -1,5 +1,9 @@
 # AMI bibliography and intellectual provenance
 
+## I5 research provenance · 1 January 2027
+
+The operator's I5 assignment supplied the four principles now recorded in [architecture](docs/architecture.md), the Two Futures intervention and the Garden framing. This is a project design contribution at the I5 decision, with earlier intellectual priority unknown. [I3.2](docs/i32-review.md), [M6](docs/m6-results.md), [R5.1](docs/r51-results.md) and [A4.5](docs/a45-results.md) are prior internal experimental evidence. Their finite comparisons motivate I5 and do not establish the developmental hypothesis. [I5 engineering results](docs/i5-review.md) are subsequent controls. No new external benchmark or empirical source entered the campaign.
+
 This living register acknowledges the intellectual context of Almagest Modular Intelligence (AMI), distinguishes influences from independently developed related work and records candidates for future comparison. For citing AMI itself, see [CITATION.cff](CITATION.cff). For the experimental agenda and actual evidence, see the [research roadmap](docs/research.md) and the individual study registrations and reviews.
 
 ## How to read and maintain this register

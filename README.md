@@ -1,5 +1,7 @@
 # Almagest Modular Intelligence
 
+[I5 Comprehensive and Round 030](docs/i5-results.md) found that an analytical investment rule matched eight-step planning on exact calendars. Anticipatory retention and purpose-sensitive transfer passed their registered comparisons. Explore [Nodian Exhibition XXV](docs/i5-gallery/index.html).
+
 Almagest exists to advance the understanding and development of modular intelligence as a shared human endeavour. We encourage independent implementations, commercial applications, scientific investigation and the exchange of knowledge while preserving the openness of our common foundations.
 
 > Knowledge should be allowed to propagate beyond the intelligence that first acquired it.

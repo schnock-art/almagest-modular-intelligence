@@ -1,5 +1,7 @@
 # R · Retention, memory and experience
 
+[I5/1](i5-protocol.md) tests whether forecast-driven retention changes later answerability. Compare swapping expectations before selection with removing them after selection. Rebuilding a store from the protected research copy is an evaluator intervention. The operational reader has only the serialized fields and must acknowledge absent information.
+
 [A4.5 results](a45-results.md) show that a 99-byte structured table covered all known questions and 419 of 768 novel questions. Even at the largest budget the selected field omitted provenance. Test representation choice separately from capacity.
 
 [A4.5](a45-protocol.md) tests which distinctions survive the same storage budget. Preserve a witness when two histories share retained bytes but require different revisions. Abstain when the remaining evidence cannot distinguish them. A favourable result for a known question family does not establish sufficiency for novel questions.

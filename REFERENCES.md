@@ -129,3 +129,14 @@ read-only negative control. Open English Wordnet 2026 remains one curated
 source. An alternate path can establish an ancestor but does not certify
 a missing direct edge. No independent lexical comparator introduced.
 See the [architectural census](docs/night.md) for internal precedents.
+
+## I6.1–4 · Testing combinations
+
+Richard Kuhn, Raghu Kacker and Yu Lei. [Practical Combinatorial Testing](https://csrc.nist.gov/pubs/sp/800/142/final).
+NIST Special Publication 800-142, October 2010, DOI 10.6028/NIST.SP.800-142.
+Technical guidance, related work for I6.2 and I6.4. First documented here
+on 2 January 2027 after the development selection at 234b143. Earlier
+awareness unknown. The brief already requested pairwise and higher-order
+testing. AMI uses original truncated polynomial designs. No NIST software,
+coverage certificate or replication of empirical results. A short prefix
+can miss interactions even if a complete array would cover them.

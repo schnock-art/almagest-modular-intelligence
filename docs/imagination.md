@@ -2,7 +2,7 @@
 
 ## I6 Counterfactual investigation
 
-Round 038 follows [L-G4.9](night.md). Can a learner expose a rare exception
+[Round 038](i6.md) follows [L-G4.9](night.md). Can a learner expose a rare exception
 when all its current explanations agree? Separate the opportunity to
 encounter an exception from the ability to recognise it and revise the rule.
 
@@ -18,6 +18,10 @@ Include inaccessible distinctions and worlds in which the original rule
 is correct. Charge for candidate generation, rejected attempts, prediction,
 observation and validation. Prefer the simplest mechanism meeting the
 registered service and reliability requirements at the lowest measured cost.
+
+The [engineering review](round038.md) records an encounter bottleneck,
+a direct-case tie and a failed higher-order search. Keep the protected
+comparison separate.
 
 Reserve I6.5 for the economics of stopping and I6.6 for cumulative revision
 across generations in coordination with K4.2. The broader I6 comparison

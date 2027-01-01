@@ -1,5 +1,7 @@
 # Research roadmap and experiments
 
+[B3.2 extensions](b32-extensions.md) support proceeding to L5 on fresh constructions. Separately register a planning study that matches realised accuracy across different error clustering and a perception study that checks pixel-centre conventions against downstream relations. Preserve the original scores.
+
 [Round 031](b32-results.md) prioritises faithful goal construction, explicit clarification and revision for L5. Keep evidence quality separate from interpretation. Reserve fresh independent authors and structures before development. Retain the compilation and net investment controls. The observed planning crossover depends on the forecast error model.
 
 [B3.2](b32.md) examines the frozen pre-L5 candidate. Use the [engineering review](b32-review.md) to distinguish exposed controls from Round 031. Preserve a fresh post-L5 cohort. Keep M4.5 improvements and reviewer qualification independent of the examination.
@@ -24,7 +26,7 @@ L5 remains the next campaign. Group independent work in a future side-quest pass
 
 ### A1 numerical representation and overflow
 
-The [Standard review](b32-results.md) recorded overflow on 29 of 32 twelve-operation rational chains. Cross expression length with operand bit width independently. Include reducible intermediates, large coprime operands and cases where the final result fits even though a naïve intermediate overflows.
+The [Standard review](b32-results.md) recorded overflow on 29 of 32 twelve-operation rational chains. The [Comprehensive and Frontier review](b32-extensions.md) found 599 overflows in 640 such chains. Cross expression length with operand bit width independently. Include reducible intermediates, large coprime operands and cases where the final result fits even though a naïve intermediate overflows.
 
 Compare checked native arithmetic, cancellation before multiplication, wider checked intermediates and bounded promotion to arbitrary-precision rationals using established Rust libraries. Check each result against an independent exact reference. Preserve units, domain errors and exactness requirements. Report resource exhaustion separately from invalid input. Allow approximate or interval results only under an explicit compatible contract.
 
@@ -32,7 +34,7 @@ Measure verified coverage, incorrect commitments, promotion frequency, peak byte
 
 ### Epistemic reliability across computational interfaces
 
-Test the [architecture principle](architecture.md#epistemic-reliability-across-computational-interfaces) by holding a typed value fixed while varying its source, calibration and dependence on other evidence. Trace what survives each interface and whether it changes a downstream decision.
+The [Frontier comparison](b32-extensions.md) found that shared versus independent forecast errors reversed the preferred planner at similar aggregate accuracy. Treat this exploratory result as motivation for a fresh test. Test the [architecture principle](architecture.md#epistemic-reliability-across-computational-interfaces) by holding a typed value fixed while varying its source, calibration and dependence on other evidence. Trace what survives each interface and whether it changes a downstream decision.
 
 - **M4.5 and L5** separate OCR reliability from interpretation and binding. Test confident errors and correct refusals. For resized scenes, score exact coordinates, a preregistered tolerance and downstream relations separately, including cases where one pixel changes the answer.
 - **I6** match realised forecast accuracy while varying error clustering, persistence and horizon. Compare analytical selection with bounded planning on fresh paired episodes. Give the controller only information available at decision time.

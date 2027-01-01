@@ -1,5 +1,7 @@
 # Almagest Modular Intelligence
 
+[Comprehensive and Frontier review](docs/b32-extensions.md) confirms the controlled language bottleneck. At 80% nominal demand reliability, the ordering of eight-step planning and analytical selection reversed when prediction errors clustered across an episode.
+
 [B3.2 Standard and Round 031](docs/b32-results.md) found that supplying the typed goal recovered all 1,536 failures across three controlled unfamiliar English constructions. All ten Standard families passed offline audit. [Independent reviewer qualification](docs/b222-protocol.md) remains open.
 
 [I5 Comprehensive and Round 030](docs/i5-results.md) found that an analytical investment rule matched eight-step planning on exact calendars. Anticipatory retention and purpose-sensitive transfer passed their registered comparisons. Explore [Nodian Exhibition XXV](docs/i5-gallery/index.html).

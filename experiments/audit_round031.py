@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: MPL-2.0
-"""Independent read-only Standard 0 reduction. No candidate or examiner imports."""
+"""Independent cohort 0 reductions. Only Standard scores Round 031."""
+import argparse
 import hashlib
 import json
 import math
@@ -13,6 +14,11 @@ BASE = Path(os.environ['LOCALAPPDATA']) / 'Almagest/B32-1/Standard/0'
 SIZES = dict(regression=1, math=320, english=512, ports=32, hierarchy=32,
              planning=320, memory=32, vision=32, frontier=32, anticipation=32)
 RATES = {100,95,90,80,70,60,50,25,0}
+DESIGNS = {'Standard': (4200000,SIZES)}
+for label,start,mult in [('Comprehensive',5800000,1),('Frontier',7400000,4)]:
+    sizes = dict.fromkeys(SIZES,128*mult)
+    sizes.update(regression=1,math=3200*mult,english=4096*mult,planning=1280*mult)
+    DESIGNS[label] = start,sizes
 
 
 def require(condition, message):
@@ -24,20 +30,22 @@ def sha(b):
     return hashlib.sha256(b).hexdigest()
 
 
-def cells(name, summary):
-    folder = BASE / name
+def cells(name, summary, label='Standard'):
+    folder = BASE.parents[1] / label / '0' / name
     require(json.loads((folder/'summary.json').read_bytes()) == summary, 'profile drift')
     manifest = (folder/'manifest.json').read_bytes()
     m = json.loads(manifest)
-    n = SIZES[name]
-    require(m['profile']=='Standard' and m['cohort']==0 and m['family']==name, 'scope')
-    require(m['seeds']==list(range(4200000,4200000+n)), 'schedule')
+    start,sizes = DESIGNS[label]
+    n = sizes[name]
+    require(m['profile']==label and m['cohort']==0 and m['family']==name, 'scope')
+    require(m['seeds']==list(range(start,start+n)), 'schedule')
     require(len(list(folder.glob('*.cell')))==summary['blocks']==n, 'cell count')
     hashes = []
+    prefix = sha(manifest)
     for i,seed in enumerate(m['seeds']):
         blob = (folder/f'{i}.cell').read_bytes()
         hashes.append(sha(blob))
-        key = f'{sha(manifest)}:{i}'.encode()
+        key = f'{prefix}:{i}'.encode()
         require(sha(key+blob[64:]).encode()==blob[:64], 'cell integrity')
         record = json.loads(zlib.decompress(blob[64:]))
         require(record['seed']==seed, 'seed mismatch')
@@ -45,8 +53,9 @@ def cells(name, summary):
     require(sha(json.dumps(hashes,separators=(',',':')).encode())==summary['evidence'], 'ledger')
 
 
-def main():
-    profile = json.loads((BASE/'profile.json').read_bytes())
+def main(label='Standard'):
+    print(label,'primary' if label=='Standard' else 'diagnostic only')
+    profile = json.loads((BASE.parents[1]/label/'0'/'profile.json').read_bytes())
     entries = profile['entries']
     require(set(entries)==set(SIZES) and not profile['unexamined'], 'incomplete')
     counts = Counter()
@@ -58,9 +67,11 @@ def main():
         values[k].append((x,y))
 
     for name,summary in entries.items():
-        reported.update(summary['forecast'])
+        if label!='Standard':
+            require(not summary['forecast'],'unexpected primary scores')
+        reported.update(summary['forecast' if label=='Standard' else 'diagnostic'])
         bounds.update(summary['intervals'])
-        for r in cells(name,summary):
+        for block,r in enumerate(cells(name,summary,label)):
             if name=='regression':
                 require(set(r['cases'])==set('clearance anomaly constraints fit risk'.split())
                         and len(r['scenes'])==8,'regression')
@@ -96,6 +107,11 @@ def main():
                 sample(5,match[0]-match[10])
                 counts['unfamiliar refusals'] += sum(x['result']['status']=='refused' for x in rows[2:5])
             elif name=='vision':
+                def positions(items):
+                    return sorted((o['x'],o['y'],o['color'],o['shape']) for o in items)
+                if positions(r['objects'])!=positions(r['detected']):
+                    counts[f'geometry variant {block%4} failed'] += 1
+                    counts['empty detection'] += not r['detected']
                 rows = [x for x in r['rows'] if x['mode']!='missing']
                 require({x['mode'] for x in rows}==set('base contrast rotation noise resolution occlusion perspective'.split())
                         and len(rows)==7,'views')
@@ -104,6 +120,8 @@ def main():
                 counts['vision hits'] += hits
                 for x in rows:
                     y = x['result'].get('answer')
+                    high = any(t['row']=='A' and t['confidence']>=80 for t in x['tokens'])
+                    counts['issued confidence >=80'] += high and y is not None
                     if y is not None and y!=r['gold']:
                         counts['wrong readings'] += 1
                         counts['wrong confidence >=80'] += any(t['row']=='A' and t['confidence']>=80 for t in x['tokens'])
@@ -131,6 +149,12 @@ def main():
                     return len(t)==8 and t[-1][1]<=28
                 sample(9,won(100,'eight')-won(80,'eight'))
                 sample(10,won(80,'eight')-won(80,'net'))
+                for arm in ('net','eight'):
+                    counts['shared80 '+arm] += len(panel['shared',80][arm]['trace'])==8
+                for x in r['rows']:
+                    if x['mode'] in ('independent','shared') and x['rate']==80:
+                        counts[x['mode']+' correct signals'] += sum(
+                            (j==1)==p for j,(p,_) in zip(r['jobs'][1:],x['model'][1:],strict=True))
                 for p in [100,95,90,80,70,60,50,25,0]:
                     for a in ['eight','net','adaptive','four']:
                         counts[f'{p} {a}'] += won(p,a)
@@ -167,4 +191,6 @@ def main():
 
 
 if __name__=='__main__':
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('profile',nargs='?',default='Standard',choices=DESIGNS)
+    main(parser.parse_args().profile)

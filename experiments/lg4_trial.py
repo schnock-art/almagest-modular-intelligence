@@ -196,6 +196,7 @@ def run(seed):
     scale = {str(n): warm(n) for n in ([100, 10000] if seed % 2 else [10000, 100])}
     return dict(
         seed=seed,
+        boundaries=boundaries(seed),
         size=len(rows),
         depth=max(g.depth.values()),
         active=len(active),
@@ -226,3 +227,52 @@ def flat_service(index, q):
         for key, v in index[k].items():
             out[key] = out.get(key, 0) + m * v
     return out
+
+
+def boundaries(seed):
+    """One-factor diagnostics, separate from the service sample."""
+    base = dict(size=64, width=2, depth=3, shared=1, changes=1, senses=1, instances=1)
+    cases = [base] + [
+        {**base, k: v}
+        for k, v in dict(
+            size=256, width=6, depth=7, shared=2, changes=2, senses=8, instances=4
+        ).items()
+    ]
+    measurements = []
+    for config in cases:
+        rows = {
+            f"x{i}": ["flower", "red", 5 + (i + seed) % 5]
+            for i in range(config["size"])
+        }
+        prev = "x0"
+        for i in range(config["depth"]):
+            deps = [prev] + [
+                "x" + str(1 + j if j < config["shared"] else 10 + i * 6 + j)
+                for j in range(config["width"])
+            ]
+            prev = f"y{i}"
+            rows[prev] = ["group", *[[k, 1] for k in deps]]
+        start = now()
+        copies = [Graph(rows) for _ in range(config["instances"])]
+        setup = now() - start
+        senses = [prev] + [f"x{j}" for j in range(config["senses"] - 1)]
+        start = now()
+        visited = set()
+        for g in copies:
+            visited.update(g.closure(senses))
+            values = [g.read(k) for k in senses]
+            require(len(values) == len(senses))
+        traversal = now() - start
+        start = now()
+        touched = sum(
+            g.repair(f"x{j}", ["flower", "red", 10])
+            for g in copies
+            for j in range(config["changes"])
+        )
+        repair = now() - start
+        for j in range(config["changes"]):
+            rows[f"x{j}"] = ["flower", "red", 10]
+        expected = recursive(rows, ["group", [prev, 1]])
+        require(all(g.read(prev) == expected for g in copies))
+        measurements.append([config, len(visited), touched, setup, traversal, repair])
+    return measurements

@@ -10,15 +10,12 @@ from urllib.request import urlopen
 from xml.etree import ElementTree as ET
 from lg4 import require, pack
 
-UD = "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/r2.17/"
+
 URLS = {
     "princeton.html": "https://wordnet.princeton.edu/license-and-commercial-use",
     "community.html": "https://en-word.net/",
     "oewn-license.md": "https://raw.githubusercontent.com/globalwordnet/english-wordnet/2026-edition/LICENSE.md",
     "english-wordnet-2026.xml.gz": "https://en-word.net/static/english-wordnet-2026.xml.gz",
-    "README.md": UD + "README.md",
-    "LICENSE.txt": UD + "LICENSE.txt",
-    "en_ewt-ud-test.conllu": UD + "en_ewt-ud-test.conllu",
 }
 
 
@@ -40,11 +37,7 @@ def fetch(folder):
                     )
                 if name.endswith(".gz"):
                     require(data.startswith(b"\x1f\x8b"))
-                if name.endswith(".conllu"):
-                    require(b"# sent_id" in data)
-                if name == "README.md":
-                    require(b"2.17" in data and b"ShareAlike" in data)
-                if name.endswith(("LICENSE.txt", "license.md")):
+                if name.endswith("license.md"):
                     require(b"4.0" in data)
                 if dest.exists():
                     require(dest.read_bytes() == data, "orphan differs")
@@ -52,7 +45,9 @@ def fetch(folder):
                     temp = folder / (name + ".partial")
                     temp.write_bytes(data)
                     temp.replace(dest)
-                receipt.write_bytes(pack([url, hashlib.sha256(data).hexdigest()]))
+                tmp = folder / (name + ".receipt.partial")
+                tmp.write_bytes(pack([url, hashlib.sha256(data).hexdigest()]))
+                tmp.replace(receipt)
         verify(folder, name)
 
 
@@ -74,6 +69,7 @@ def wordnet(stream):
     examples = {}
     version = None
     for _, node in ET.iterparse(stream):
+        require(stream.tell() <= 512 * 2**20, "expanded resource limit")
         if node.tag == "LexicalEntry":
             word = node.find("Lemma").get("writtenForm").casefold()
             for sense in node.findall("Sense"):
@@ -240,9 +236,15 @@ def external(base, mode):
     with gzip.open(folder / "english-wordnet-2026.xml.gz") as stream:
         wn = wordnet(stream)
     require(wn["concepts"] == 107535, "unexpected population")
-    with (folder / "en_ewt-ud-test.conllu").open(encoding="utf8") as stream:
-        ud = ewt(stream)
-    result = dict(wordnet=wn, ewt=ud)
+    result = dict(
+        wordnet=wn,
+        ewt=None,
+        inputs={
+            name: json.loads((folder / (name + ".json")).read_bytes()) for name in URLS
+        },
+    )
     dest = folder / ("diagnostic-" + str(now()) + ".json")
-    dest.write_bytes(pack(result))
+    tmp = dest.with_suffix(".partial")
+    tmp.write_bytes(pack(result))
+    tmp.replace(dest)
     print(dest)

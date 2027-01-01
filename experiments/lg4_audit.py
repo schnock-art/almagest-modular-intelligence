@@ -115,6 +115,17 @@ def summary(records):
         costs["learning_" + k] = stats([r["learning"][k][2] for r in records])
     return dict(
         families=len(records),
+        boundaries=[
+            dict(
+                config=case[0],
+                visited=case[1],
+                touched=case[2],
+                median_ns=np.median(
+                    [r["boundaries"][i][3:] for r in records], axis=0
+                ).tolist(),
+            )
+            for i, case in enumerate(records[0]["boundaries"])
+        ],
         transfer_hits=service,
         reader_hits=arms,
         transfer_bytes={k: sum(r["transfer"][k][0] for r in records) for k in service},

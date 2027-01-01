@@ -73,7 +73,12 @@ def recursive(rows, q):
 class Graph:
     def __init__(self, rows):
         require(0 < len(rows) <= 10000)
-        self.rows = rows.copy()
+        self.rows = {
+            k: [v[0], *(x.copy() if isinstance(x, list) else x for x in v[1:])]
+            if type(v) is list and v
+            else v
+            for k, v in rows.items()
+        }
         self.users = defaultdict(set)
         self.cache = {}
         self.depth = {}
@@ -136,6 +141,7 @@ class Ledger:
     def resolve(self, word):
         senses = self.forms.get(word, [])
         require(len(senses) == 1, "unknown or ambiguous")
+        require(senses[0] in self.history[-1][1].rows, "revoked")
         return senses[0]
 
     def at(self, t, known=None):

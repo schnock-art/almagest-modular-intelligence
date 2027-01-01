@@ -20,7 +20,7 @@ from lg4_trial import run
 from lg4_audit import summary
 
 HERE = Path(__file__).resolve().parent
-BASE = Path(os.environ["LOCALAPPDATA"]) / "Almagest/LG4-1"
+BASE = Path(os.environ["LOCALAPPDATA"]) / "Almagest/LG4-1.1"
 PLAN = {"Smoke": (36, 4), "Study": (360000, 256), "Overnight": (3600000, 2048)}
 
 
@@ -41,6 +41,7 @@ def pin(profile):
         HERE / "wort_flower.py",
         HERE.parent / "scripts/lg4.ps1",
         HERE.parent / "docs/lg4-protocol.md",
+        HERE.parent / "docs/lg4-diagnostics.md",
     ]
     return dict(
         profile=profile,
@@ -100,6 +101,7 @@ def stable(r):
                 "invalid",
             )
         },
+        "boundaries": [v[:3] for v in r["boundaries"]],
         "repair": {k: v[1:] for k, v in r["repair"].items()},
         "transfer": {k: [*v[:2], v[-1]] for k, v in r["transfer"].items()},
         "learning": {k: [*v[:2], v[-1]] for k, v in r["learning"].items()},
@@ -119,6 +121,7 @@ def campaign(root, mode, profile, minutes, ram, stop=None):
         )
         return
     config = pin(profile)
+    require(mode in ("Preflight", "Resume", "Audit", "Analyze"))
     require(shutil.disk_usage(root.parent).free > 1024**3, "need 1 GiB free")
     print(profile, n, "families", digest(pack(config)), flush=True)
     if mode == "Preflight":
@@ -170,14 +173,28 @@ def campaign(root, mode, profile, minutes, ram, stop=None):
         memory(),
     )
     print(json.dumps(result))
+    if write and not (root / "resources").exists():
+        save(
+            root / "resources",
+            dict(
+                final_invocation_seconds=monotonic() - start,
+                peak_rss=memory(),
+                bytes=used,
+                minutes=minutes,
+                ram_gib=ram,
+            ),
+        )
 
 
 def main():
     mode, profile, minutes, ram = sys.argv[1:]
+    profile = profile.title()
+    mode = mode.title()
     root = (BASE / profile).resolve()
     require(not any((p / ".git").exists() for p in (root, *root.parents)))
     if mode == "Status":
         return campaign(root, mode, profile, int(minutes), int(ram))
+    require(root.parent == BASE.resolve() and profile in PLAN)
     root.mkdir(parents=True, exist_ok=True)
     with (BASE / "writer.lock").open("a+b") as lock:
         msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
@@ -188,7 +205,10 @@ def main():
         if mode in ("Fetch", "External"):
             from lg4_external import external
 
-            return external(BASE, mode)
+            before = monotonic()
+            external(BASE, mode)
+            print(mode, "seconds", round(monotonic() - before, 3), "peak RSS", memory())
+            return
         campaign(root, mode, profile, int(minutes), int(ram))
 
 

@@ -1,5 +1,15 @@
 # Architecture and port contracts
 
+## Epistemic reliability across computational interfaces
+
+> **The certainty with which information is represented must remain distinguishable from the reliability with which it was acquired.**
+
+A comparison can establish exactly that a reported reading exceeds a threshold. Whether the instrument actually exceeded it still depends on the observation. A Boolean forecast likewise gives a definite choice even when its source has unknown reliability.
+
+When a decision depends on evidence quality, preserve or reference the source, revision, assumptions, calibration conditions and shared dependencies through binding, compilation, retrieval and transfer. Distinguish measured uncertainty, a provider's confidence score and an independently calibrated probability. Record unknown reliability explicitly. Reusing one observation through several routes supplies no independent corroboration.
+
+A consumer should be able to explain which conclusions follow conditionally, which uncertainties could change the decision and what additional evidence would resolve them. Keep execution authority separate. The [roadmap investigation](research.md#side-quests-and-prerequisites) tests these requirements.
+
 ## Anticipation and sufficiency
 
 The sophistication of a computational strategy should be justified by the requirements of the problem and its anticipated consequences.

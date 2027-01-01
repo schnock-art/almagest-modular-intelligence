@@ -1,5 +1,9 @@
 # AMI bibliography and intellectual provenance
 
+## L5C · 1 January 2027
+
+The [Round 033 inverse-role diagnosis](docs/round033.md) and [Round 032 operation errors](docs/round032.md) motivated the [Round 034 design](docs/iris-protocol.md). The previously recorded Kim and Linzen COGS benchmark remains related work for omitted combinations. No benchmark items, models or results transferred. The isolated model-authored English frames are original controlled material from a related model, without independent human validation.
+
 ## L5B.1 · 1 January 2027
 
 Najoung Kim and Tal Linzen (2020), [COGS: A Compositional Generalization Challenge Based on Semantic Interpretation](https://aclanthology.org/2020.emnlp-main.731/), EMNLP. Peer-reviewed benchmark research. First documented check after b22a9f7. Related to L5B.1g and prospective L5C split design. Our omitted slot combinations exercise a much narrower space. No COGS data, code or results imported, no reproduction or implied reuse rights.

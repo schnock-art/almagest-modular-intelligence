@@ -1,5 +1,7 @@
 # L | Language and semantic grounding
 
+[Round 032](round032.md) located all 207 original held interpretation errors in operation choice. [L5B.1](rose.md) evaluates new grammar separately from scene size and compares supplied ambiguity with candidate discovery. Keep revisions, protected obligations and the distinction between a question and an instruction explicit in L5C and L5D.
+
 [L5A census](l5a-protocol.md) and [initial L5B](l5b-protocol.md) isolate the cost of reaching 24 scene goals. A passive rewrite is an explicit comparator. Learned proposals remain offline. See the [engineering review](l5.md) before interpreting development scores or opening a panel.
 
 [F4](f34-review.md) uses a separate constructive grammar. Reordered supported phrases succeeded, passive constructions failed. Preserve uncovered clauses, defaults, independent human paraphrases and source scope before extending translation.

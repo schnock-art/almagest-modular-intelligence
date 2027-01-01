@@ -1,5 +1,7 @@
 # Research roadmap and experiments
 
+[L5B.1](rose.md) separates historical regression from one fresh paired examination. After [Round 033](rose-protocol.md), register independent authors and blind generators, genuinely ambiguous dialogue, missing evidence, corrections and authority-sensitive unit, ordering, cancellation and quantity contrasts. Test larger goal spaces, learned candidate search and confidence calibration, graded lexical alternatives, matched auxiliary supervision, nonlinear object encoders and held-scale timing fits separately. The current two-width timing contrast cannot establish a scaling law. Reserve independent L5C families and L5D histories.
+
 [L5/1](l5.md) opens a narrow capacity and delegation study. After protected review, register a separate L5A extension for quantities, arithmetic, graph and geometric intentions, logical scope, protected sets and independent authors. Compare matched acquisition budgets only after teacher rights and semantic qualification. L5B follow-up should test factorised and nonlinear encoders, qualified L2 and general-model controls, calibrated refusal, hardware accounting and ablations of evidence, context and clarification. Preserve failed linear controls.
 
 Reserve independent generator, vocabulary, composition and error families for L5C binding and clarification. Reserve new multi-turn histories for L5D corrections, preference change, cancellation and epistemic versus interpretative revision. Keep native latent exchange in L6 and fresh end-to-end populations for X2.

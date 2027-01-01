@@ -1,5 +1,15 @@
 # Architecture and port contracts
 
+## Consequences of interpretation
+
+> The tolerance permitted for an interpretation should depend on the consequences of interpreting it incorrectly.
+
+> The significance of a linguistic distinction may be assessed by propagating its alternative interpretations through the computations, constraints and future commitments they would produce.
+
+Preserve the source wording and competing readings. Validate each tentative goal against the available evidence before simulating its consequences. Record which observation, assumptions and scope support each result. If a changed observation could alter a conclusion, revisit the dependent computation. Agreement on a count may suffice for a one-time numerical preview while leaving the member identities unresolved. A persistent prohibition still matters when no matching object exists.
+
+The [L5B.1 garden](rose.md) compares bounded predictions, asks for clarification on material conflicts and abstains on missing support. Purpose-relative sufficiency does not certify semantic identity. Neither validated meaning nor simulated execution grants authority to act.
+
 ## Epistemic reliability across computational interfaces
 
 > **The certainty with which information is represented must remain distinguishable from the reliability with which it was acquired.**

@@ -1,5 +1,9 @@
 # Third-party notices and dataset register
 
+## L5B.1 · 1 January 2027
+
+[Input decisions](docs/rose-protocol.md) and [engineering review](docs/rose.md). Local reuse of original L5 synthetic evidence and frozen weights. Same M4 NumPy and O1 rendering dependencies as L5/1. Only original procedural training data for new models. No external benchmark material, dependency redistribution, model publication or teaching.
+
 ## L5/1 · 1 January 2027
 
 [Register](docs/l5a-protocol.md) and [actual use](docs/l5.md). Original synthetic controls only. Existing M4 NumPy 2.2.6 (NumPy Developers, BSD terms and bundled notices in the installed distribution) and existing O1 renderer for trusted gallery readback used locally. No dependency redistribution, external datasets, downloaded weights, library teaching or private release.

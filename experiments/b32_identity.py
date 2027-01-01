@@ -1,9 +1,10 @@
 # SPDX-License-Identifier: MPL-2.0
-"""Run once on the registered checkout. Never refresh a baseline on resume."""
+"""Verify the immutable registration and separately pinned A1.2 worker."""
 import hashlib
 import json
 import platform
-import subprocess
+import os
+import importlib.metadata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,14 +15,17 @@ def digest(p):
     return hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
 
 
-def git(*args):
-    return subprocess.check_output(['git', *args], cwd=ROOT, text=True).strip()
-
-
 def verify():
     pin = json.loads((ROOT/'docs/b32-baseline.json').read_bytes())
     if pin['revision'] != REV or pin['python'] != platform.python_version():
         raise ValueError('candidate runtime drift')
+    if os.environ.get('AMI_CORE') and Path(os.environ['AMI_CORE']).resolve()!=ROOT/'target/release/ami.exe':
+        raise ValueError('unexpected OCR core override')
+    for package,version in pin['dependencies'].items():
+        if importlib.metadata.version(package)!=version:
+            raise ValueError('dependency drift '+package)
+    if digest('target/release/a12-bench.exe')!='5be2c104e3e3096324cf8d0d5738f191a79eb7d97a6f152bd8359fdb78d2b6d4':
+        raise ValueError('A1.2 worker drift')
     for p, h in pin['files'].items():
         if digest(p) != h:
             raise ValueError('candidate drift ' + p)
@@ -29,15 +33,4 @@ def verify():
 
 
 if __name__ == '__main__':
-    if git('rev-parse','HEAD') != REV or git('diff', REV, '--name-only','src','experiments','Cargo.lock','Cargo.toml'):
-        raise ValueError('requires original candidate')
-    files = git('ls-tree','-r','--name-only',REV,'experiments','src','Cargo.toml','Cargo.lock','docs/e42-models.json').splitlines()
-    files += ['target/release/'+x+'.exe' for x in 'ami a3 a45 m6 r51 i5'.split()]
-    pin = dict(name='AMI-Baseline-02', revision=REV, build='cargo build --release, default features',
-               rust=subprocess.check_output(['rustc','-Vv'],text=True), platform=platform.platform(),
-               cpu=platform.processor(), python=platform.python_version(), policy='unchanged, isolated state',
-               catalogue='docs/b32-census.json', models='docs/e42-models.json (optional B222 only)',
-               trees={p:git('rev-parse',REV+':'+p) for p in ['src','experiments','fixtures','Cargo.lock']},
-               files={p:digest(p) for p in files})
-    with (ROOT/'docs/b32-baseline.json').open('x') as f:
-        json.dump(pin,f,indent=2,sort_keys=True)
+    print(verify()['name'], REV)

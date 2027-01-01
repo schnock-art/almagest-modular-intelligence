@@ -1,5 +1,7 @@
 # L | Language and semantic grounding
 
+[Round 034](round034.md) separates reading a spatial word from choosing argument order. Test paired forward and inverse readings within new grammatical families before adopting any reversal heuristic. Evaluate candidate support separately from clarification success.
+
 [L5C](iris.md) separates discovery, role transformation, evidence checks and one clarification. Compare correct member bindings and canonical goals alongside answers. Keep a missing interpretation unresolved. Use fresh longitudinal histories for L5D.
 
 [Round 032](round032.md) located all 207 original held interpretation errors in operation choice. [L5B.1](rose.md) evaluates new grammar separately from scene size and compares supplied ambiguity with candidate discovery. Keep revisions, protected obligations and the distinction between a question and an instruction explicit in L5C and L5D.

@@ -1,5 +1,7 @@
 # L5C/1 | A Matter of Perspective
 
+**Study completed.** See [Round 034](round034.md) for the audit and decisions. The launch instructions below are historical. Preserve the opening and use Analyze for saved results.
+
 [Round 034 registration](iris-protocol.md) · [Round 033 failure](round033.md) · [Operator](../scripts/iris.ps1)
 
 ## Operator instructions

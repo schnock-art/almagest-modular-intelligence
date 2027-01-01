@@ -1,6 +1,6 @@
 # Almagest Modular Intelligence
 
-[L5C operator guide and Exhibition XXIX](docs/iris.md) cover relational perspective, alternative discovery and five semantic catalogues. Smoke passed replay but the learned role head missed every mock reversal. [Round 034](docs/iris-protocol.md) awaits operator execution.
+[Round 034 reviewed](docs/round034.md). L5C recovered more complete alternatives and generalised to some omitted combinations. The role head usually read the stated direction but often missed the required reversal. See the [L5C guide and Exhibition XXIX](docs/iris.md).
 
 [Round 033 reviewed](docs/round033.md). L5B.1 found a large wording effect and a systematic reversal of spatial roles. [Round 032](docs/round032.md) and [the retrospective comparison](docs/rose.md) remain separate. Exhibition XXVIII explores how a flower can change the answer to an ambiguous request.
 

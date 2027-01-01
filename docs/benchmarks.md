@@ -186,3 +186,7 @@ For [E4.2](e42-design.md), compare identical input privileges and output contrac
 ## L5B.1
 
 Retire the [Round 033](round033.md) Study grammar, scene blocks, corruptions, slot combinations as a test split and garden contrasts. Keep the original L5 opening intact. No external groups consumed.
+
+## L5C
+
+Retire all twelve authored reversal groups, the [Round 034](round034.md) Study scenes, perturbations, combination split, ambiguity templates and reply controls. Preserve the Study opening. No external groups consumed.

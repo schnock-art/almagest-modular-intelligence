@@ -1,5 +1,7 @@
 # L5B.1 | Linguistic generalisation and consequences
 
+**Study completed.** See [Round 033](round033.md). The opening and launch instructions below are historical. Use Analyze for saved results and preserve the opened panel.
+
 [Standard review](round032.md) · [Round 033 lock](rose-protocol.md)
 · [Operator](../scripts/rose.ps1) · [Examiner](../experiments/rose_run.py)
 

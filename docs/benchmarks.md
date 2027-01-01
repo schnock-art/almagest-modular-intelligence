@@ -182,3 +182,7 @@ For [E4.2](e42-design.md), compare identical input privileges and output contrac
 ## B3.1
 
 [Expanded examination](b31.md) separates synthetic controls, retired CLEVR replay, operational lifetimes and semantic review. Keep the 64 E4.2 scenes retired. No new external groups consumed.
+
+## L5B.1
+
+Retire the [Round 033](round033.md) Study grammar, scene blocks, corruptions, slot combinations as a test split and garden contrasts. Keep the original L5 opening intact. No external groups consumed.

@@ -1,6 +1,6 @@
 # Almagest Modular Intelligence
 
-[Round 032 reviewed](docs/round032.md). [L5B.1](docs/rose.md) reproduced the Standard predictions and evaluated Comprehensive on exactly the same exposed requests. Fresh comparisons await the operator. Exhibition XXVIII explores how a flower can change the answer to an ambiguous request.
+[Round 033 reviewed](docs/round033.md). L5B.1 found a large wording effect and a systematic reversal of spatial roles. [Round 032](docs/round032.md) and [the retrospective comparison](docs/rose.md) remain separate. Exhibition XXVIII explores how a flower can change the answer to an ambiguous request.
 
 [L5A and initial L5B](docs/l5.md) have passed engineering Smoke. The local guide includes Exhibition XXVII, **The Many Languages of a Garden**. Round 032 awaits operator evaluation.
 

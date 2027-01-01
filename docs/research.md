@@ -26,6 +26,27 @@ Two prospective questions remain open. Can AMI independently design informative 
 
 [B2.2 and B3](b3.md) establish a pre-M6/R5 reference and bounded smoke observations. Independently calibrate semantic review before expansion. Extend the fixed examination with additional independently scored families and repeat paired retention windows before drawing longitudinal conclusions.
 
+## L-G | Wortschatz, grammar and sentence graphs
+
+Can AMI learn a word once, use it in unfamiliar sentences and explain how the interpretation changes a computation? Explore this alongside the L5 sequence. Keep L5B.2 independent and preserve the L5C and L5D holdouts.
+
+[Round 033](round033.md) motivates the first comparison. All 288 family 10 predictions reversed the required direction. A reader might copy a direction word even when the sentence describes the anchor relative to the target. Test fresh constructions with word order, direction and participant roles varied independently. Compare “draw A left of B” with “draw A so B is right of A”. Both require the same plan. Swapping only the participants should change it.
+
+| Study | Proposed test |
+| --- | --- |
+| L-G1 · Lexicon | Link forms and lemmas to competing senses, grammatical properties and grounded concepts. Track evidence, confidence and provenance per link. Test sense selection and unseen inflections against a flat dictionary. |
+| L-G2 · Grammar | Compose reusable typed constructions with slots for participants, modifiers and scope. Hold out combinations of known constructions. |
+| L-G3 · Sentences | Bind source spans to roles in temporary candidate graphs. Map each to a typed plan and compare consequences across scenes. Test role reversal, negation and exclusion. Ask when plausible readings disagree materially. |
+| L-G4 · Acquisition | Teach one new word with reader weights frozen. Measure novel use, correction, retention of old meanings and transfer to another instance through K. |
+| L-G5 · Consolidation | Use M3 to propose reusable constructions from recurring sentence graphs. Test on unseen wording and roll back changes that damage prior capabilities. |
+| L-G6 · Generation | Generate utterances from plans using shared constructions. Have an independent reader recover the intended roles and scope. |
+| L-G7 · Multilingual grounding | Test whether language-specific forms and grammar can share grounded concepts across English, German and Spanish. Include ambiguous words and partial translations. |
+| L-G8 · Efficiency | Vary vocabulary size, local ambiguity and sentence depth independently. Record nodes visited, candidate counts, CPU latency, memory and update cost with E. |
+
+**First teaching demonstration.** Teach “A Schnockel is a red flower with seven petals.” Then ask “Draw three Schnockels to the left of the largest blue flower.” Check count, colour, petals, anchor and placement independently. Repeat with a second instance given only the new lexical entry and its grounded links. Reserve fresh invented words and definitions for evaluation.
+
+Compare the learned reader, explicit graphs and a learned ranker over graph candidates under matched evidence and search budgets. Account for hand-authored rules and extra supervision. Score role binding, plan fidelity, incorrect commitments and clarification separately. Use counterfactual scenes to expose plans that happen to agree on one answer. Register fresh tests before evaluation and keep opened L5 cases for regression only.
+
 ## Side quests and prerequisites
 
 L5 remains the next campaign. Group independent work in a future side-quest pass when its inputs and controls are ready. Preserve the [frozen B3.2 examination](b32.md) and register fresh comparisons before testing changes.

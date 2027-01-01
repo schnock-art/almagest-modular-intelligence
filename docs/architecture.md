@@ -10,6 +10,8 @@ When a decision depends on evidence quality, preserve or reference the source, r
 
 A consumer should be able to explain which conclusions follow conditionally, which uncertainties could change the decision and what additional evidence would resolve them. Keep execution authority separate. The [roadmap investigation](research.md#side-quests-and-prerequisites) tests these requirements.
 
+The [L5 research adapter](l5.md) illustrates this distinction. It proposes an index into a finite catalogue of `ami.goal.v1` structures. A well-typed proposal can still misinterpret a request. Existing evidence, plan and solve checks remain authoritative for local computation. L5 leaves `ask`, grants, retention and production routing unchanged.
+
 ## Anticipation and sufficiency
 
 The sophistication of a computational strategy should be justified by the requirements of the problem and its anticipated consequences.

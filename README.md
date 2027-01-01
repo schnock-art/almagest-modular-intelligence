@@ -1,5 +1,7 @@
 # Almagest Modular Intelligence
 
+[L5A and initial L5B](docs/l5.md) have passed engineering Smoke. The local guide includes Exhibition XXVII, **The Many Languages of a Garden**. Round 032 awaits operator evaluation.
+
 [Comprehensive and Frontier review](docs/b32-extensions.md) confirms the controlled language bottleneck. At 80% nominal demand reliability, the ordering of eight-step planning and analytical selection reversed when prediction errors clustered across an episode.
 
 [B3.2 Standard and Round 031](docs/b32-results.md) found that supplying the typed goal recovered all 1,536 failures across three controlled unfamiliar English constructions. All ten Standard families passed offline audit. [Independent reviewer qualification](docs/b222-protocol.md) remains open.

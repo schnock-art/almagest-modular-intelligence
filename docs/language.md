@@ -1,5 +1,7 @@
 # L | Language and semantic grounding
 
+[L5A census](l5a-protocol.md) and [initial L5B](l5b-protocol.md) isolate the cost of reaching 24 scene goals. A passive rewrite is an explicit comparator. Learned proposals remain offline. See the [engineering review](l5.md) before interpreting development scores or opening a panel.
+
 [F4](f34-review.md) uses a separate constructive grammar. Reordered supported phrases succeeded, passive constructions failed. Preserve uncovered clauses, defaults, independent human paraphrases and source scope before extending translation.
 
 **[L2.1 evaluated](l21-review.md).** Controlled single-link accuracy did not extend to broad questions. Test explicit scope, joins and missing evidence before increasing feature capacity again. Limit L3 to a grounding diagnostic with matched symbolic and perceptual evidence, an independent panel and a gate on wrong acceptance. Preserve the original L2 historical rationale below.

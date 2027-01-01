@@ -1,5 +1,9 @@
 # Third-party notices and dataset register
 
+## L5/1 · 1 January 2027
+
+[Register](docs/l5a-protocol.md) and [actual use](docs/l5.md). Original synthetic controls only. Existing M4 NumPy 2.2.6 (NumPy Developers, BSD terms and bundled notices in the installed distribution) and existing O1 renderer for trusted gallery readback used locally. No dependency redistribution, external datasets, downloaded weights, library teaching or private release.
+
 Reviewed 2026-12-29. This register covers the four external releases enabled by [B1](docs/b1-review.md). The [registry](experiments/b1_registry.py) records exact source URLs, archive ranges, sizes and SHA-256 pins. Use the [benchmark ledger](docs/benchmarks.md) for split history and exclusions. Use the [experiment procedure](docs/experiment-licensing.md) for changes.
 
 **Current AMI scope** is local evaluation from the pinned inputs and release of original aggregate measurements after checking for source content. A training split name does not approve training. Reassess training, adaptation, redistribution, publishing examples, challenge submission and sharing learned material separately. These are project decisions. Upstream terms may permit wider uses.

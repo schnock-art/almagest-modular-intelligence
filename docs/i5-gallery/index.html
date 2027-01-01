@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XXV · The Garden of Possible Futures</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:4vw;max-width:1180px;background:#f7f5e9;color:#173933;font:17px/1.5 Georgia,serif}
+header,section{border-top:1px solid #829c81;padding:22px 0}small,label,button,select,summary,th{font:600 14px/1.5 system-ui,sans-serif}
+small{letter-spacing:.16em}h1{font-size:clamp(38px,5vw,72px);line-height:1.02;margin:.4em 0;font-weight:400;max-width:800px}h2{font-weight:400;margin:0 0 14px}p{max-width:76ch}
+main{display:grid;grid-template-columns:2fr 3fr;gap:4vw;margin-bottom:24px}figure{margin:0;background:#192d50;padding:16px;color:#faf6df;border-radius:50% 50% 6px 6px;align-self:start}
+img{display:block;width:100%;border-radius:50%}figcaption{text-align:center;padding:12px}select,button{background:white;color:inherit;padding:9px 14px;border:1px solid #829c81;border-radius:5px;cursor:pointer}select{width:100%;margin:6px 0 12px}button[aria-pressed=true]{background:#173933;color:white}nav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 20px}
+table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c9d1bc;padding:7px 4px}output{display:block;background:#e4ead7;padding:15px;border-left:4px solid #507152}summary{cursor:pointer;margin-top:15px}a{color:inherit}
+@media(max-width:720px){main{display:block}figure{max-width:270px;margin:0 auto 20px}body{font-size:16px}}
+</style>
+<header><small>NODIAN EXHIBITION XXV · I5</small>
+<h1>The Garden of Possible Futures</h1>
+<p>Eight seasons. Twenty-eight ticks. A Nodian can tend a bed by hand or spend part of today learning a technique that might save work tomorrow. Only one technique fits in the workshop.</p></header>
+<main><figure><img id="art" alt="Mathematical garden from the I3 exhibition"><figcaption id="caption"></figcaption></figure>
+<div><label for="season">Choose a future</label><select id="season"></select>
+<nav id="actions" aria-label="Investment"></nav>
+<div id="score" aria-live="polite"></div>
+<details open><summary>Inspect each decision</summary><table><thead><tr><th>Turn</th><th>Need</th><th>Action</th><th>Spent</th></tr></thead><tbody id="trace"></tbody></table></details>
+</div></main>
+<section><h2>Two Nodians, one garden</h2>
+<p>Both saw the same thousand measurements. Each field book holds 100 bytes. One pupil expected questions about roots and the other about petals. Ask them after their expectations have been erased.</p>
+<label for="question">Ask about</label><select id="question"><option>Root pair · sum</option><option>Petal pair · sum</option><option>Unseen pair · product</option></select>
+<output id="answer" aria-live="polite"></output></section>
+<section><h2>Reading the garden</h2>
+<p>R means roots and P means petals. Hand work costs five. Acquisition adds four and leaves a technique awaiting validation. Repair includes validation for three ticks, then the job costs one on a hit or five otherwise. A ready technique costs one per matching job.</p>
+<p>Inspection buys a perfect calendar for two ticks. A field book costs two and retains the root pair for a surprise question. Those exchanges are exhibition rules. The images are the earlier I3 botanical, tapestry and reef studies. They illustrate seasons. The decisions and field books are deterministic I5 replays, separate from campaign measurements.</p>
+<a href="../i5.md">Operator notes</a> · <a href="../i5-protocol.md">Research design</a></section>
+<script src="season.js"></script>
+<script>
+const el=id=>document.getElementById(id), season=el('season'), question=el('question');
+let choice=2;
+for(const name of Object.keys(garden.seasons))season.add(new Option(name,name));
+season.selectedIndex=1;
+const marks=s=>s.replaceAll('1','R').replaceAll('2','P');
+const label={direct:'By hand',retrieve:'Reuse',repair:'Validate & serve',acquire1:'Learn roots',acquire2:'Learn petals'};
+function paint(){
+ const name=season.value, s=garden.seasons[name], a=s.rows[choice], [trace,states]=a.actual;
+ const spent=trace.at(-1)[1]+a.fee;
+ el('actions').replaceChildren(...s.rows.map((row,i)=>{
+  const b=document.createElement('button');b.textContent=row.title;b.setAttribute('aria-pressed',String(choice===i));
+  b.onclick=()=>{choice=i;paint();el('actions').children[i].focus()};return b;
+ }));
+ el('art').src='../i34-gallery/garden-1-'+['botanical','tapestry','reef','botanical','tapestry'][season.selectedIndex]+'.svg';
+ el('caption').textContent=trace.length+' of 8 beds tended · '+(28-spent)+' ticks left';
+ const extra=season.selectedIndex===4?' A root sum was requested. '+(a.keep?'The field book gives '+garden.pupils[0][0]+'.':'The evidence is gone. Abstain.'):'';
+ el('score').innerHTML='<output>Forecast <b>'+marks(a.cue)+'</b> · '+a.expected[0].length+' beds expected<br>Actual <b>'+marks(s.jobs)+'</b> · '+trace.length+' completed</output><p>'+spent+' ticks used, including '+a.fee+' up front. The controller expanded '+states+' states.'+extra+'</p>';
+ el('trace').innerHTML=Array.from(s.jobs,(j,i)=>'<tr><td>'+(i+1)+'</td><td>'+marks(j)+'</td><td>'+(trace[i]?label[trace[i][0]]:'Out of budget')+'</td><td>'+(trace[i]?trace[i][1]+a.fee:'—')+'</td></tr>').join('');
+}
+function ask(){el('answer').textContent=garden.pupils.map((p,i)=>(i?'Petal pupil gives ':'Root pupil gives ')+(p[question.selectedIndex]??'no answer')).join(' · ')}
+season.onchange=paint;question.onchange=ask;paint();ask();
+</script></html>

@@ -103,3 +103,11 @@ counters and rehashes files in place under the preceding acquisition
 addendum. No new extraction, external teaching, distribution or licence
 change. Synthetic lessons remain local. EWT and literary acquisition stay
 on hold. Review before changing audience or purpose.
+
+## Round 038 · I6/1
+
+[Input record](docs/i6-protocol.md), [artwork and local transfer](docs/i6-addendum.md)
+and [review](docs/round038.md). Reuse Night/1 only for local historical
+checks, existing Rust dependencies, NumPy and the O1 local SVG encoder.
+No external training examples, media or new dependency. No redistribution
+of private outputs or external components. Review changes of use.

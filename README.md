@@ -1,8 +1,12 @@
 # Almagest Modular Intelligence
 
+[Round 038 · The Garden of Impossible Flowers](docs/i6-results.md)
+completed both panels. AMI recovered every directly constructible case.
+Disagreement testing nearly matched it. [Operator guide](docs/i6.md) ·
+[Night reconstruction and Smoke](docs/round038.md).
+
 [Round 037 · The Flower That Couldn't Be Explained](docs/night.md)
-is ready for operator examination. [Engineering findings](docs/round037.md)
-cover the sealed Round 036 diagnosis and development controls only.
+completed locally. Preserve the [original engineering review](docs/round037.md).
 
 [Round 036 night shift](docs/lg4.md) completed. See the [diagnosis](docs/round037.md).
 [Smoke review](docs/round036.md) and Exhibition XXXI are engineering demonstrations.

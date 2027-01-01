@@ -2,7 +2,16 @@
 
 [L-G4.9](night.md) tests adequacy monitoring after the Round 036 early
 commitment failure. Provisional sequence with continuous L-G8 accounting
-is L-G4.9 → L5D → L-G5 → K4.2 → L6 → X2. Require separate registrations.
+is L-G4.9 → [I6.1–4](imagination.md#i6-counterfactual-investigation) → L5D →
+L-G5 → K4.2 → L6 → X2. Require separate registrations.
+
+[Round 038](i6-results.md) passed H1, H4 and H5 on both panels.
+Investigate ambiguity after a first witness and the trade-off between
+boundary and interaction coverage before adopting a dispatcher. Test it
+on new populations. Retain the comparison of purposeful interventions
+under matched observation and computation budgets. Compare simple structured
+tests and independent observations before expanding planning machinery.
+See [architectural principles](architecture.md#opportunities-to-challenge-knowledge).
 
 [Round 036](lg4-protocol.md) opens L-G4.1–8 with continuous L-G8 accounting.
 Await [operator execution](lg4.md) before deciding whether selective repair

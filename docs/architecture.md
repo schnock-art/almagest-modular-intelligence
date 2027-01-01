@@ -16,6 +16,33 @@ between a bad label, an omitted observation, a changed task or a missing
 predicate. Keep alternatives, permission to observe and permission to act
 separate. A finite validation result grants no operational authority.
 
+## Opportunities to challenge knowledge
+
+> The reliability of acquired knowledge depends partly on the opportunities an intelligence has had to discover that it is wrong.
+
+Record which distinctions an observation could reveal, how the learner
+selected it and whether the outcome came from an independent source.
+Repeated success on one kind of example can leave other conditions untested.
+
+The [I6 investigation](i6.md) tests this hypothesis with a research-only
+worker. Keep its proposal, forecast, independent observation, predicate
+revision and held-out assessment distinct. Only the evaluator sees the
+target. In the forecast diagnostic a simulated instrument uses target
+information to construct matched error rates. It has no authority to score
+a revision. See the [census](i6.md#architectural-census).
+
+> An intelligence capable of constructing questions that challenge its own explanations may acquire knowledge unavailable through passive experience within the same computational lifetime.
+
+Compare verified recovery under equal observation and computation budgets.
+An imagined outcome can guide the next question. Only independent evidence
+can establish whether the prediction survived the test.
+
+> An intelligence should be able to inherit knowledge without inheriting an obligation to believe it.
+
+Keep the original lesson, its provenance and subsequent challenges
+distinguishable. A recipient can suspend a claim, test a revision and
+restore an earlier version without altering the historical record.
+
 ## Local lexical lessons
 
 [L-G4](lg4.md) separates form lookup, candidate concept IDs, versioned

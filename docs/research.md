@@ -24,6 +24,31 @@ Two prospective questions remain open. Can AMI independently design informative 
 
 [B2.2 and B3](b3.md) establish a pre-M6/R5 reference and bounded smoke observations. Independently calibrate semantic review before expansion. Extend the fixed examination with additional independently scored families and repeat paired retention windows before drawing longitudinal conclusions.
 
+## Side quests and prerequisites
+
+L5 remains the next campaign. Group independent work in a future side-quest pass when its inputs and controls are ready. Preserve the [frozen B3.2 examination](b32.md) and register fresh comparisons before testing changes.
+
+### A1 numerical representation and overflow
+
+The [Standard review](b32-results.md) recorded overflow on 29 of 32 twelve-operation rational chains. The [Comprehensive and Frontier review](b32-extensions.md) found 599 overflows in 640 such chains. Cross expression length with operand bit width independently. Include reducible intermediates, large coprime operands and cases where the final result fits even though a naïve intermediate overflows.
+
+Compare checked native arithmetic, cancellation before multiplication, wider checked intermediates and bounded promotion to arbitrary-precision rationals using established Rust libraries. Check each result against an independent exact reference. Preserve units, domain errors and exactness requirements. Report resource exhaustion separately from invalid input. Allow approximate or interval results only under an explicit compatible contract.
+
+Measure verified coverage, incorrect commitments, promotion frequency, peak bytes and latency including the short-chain fast path. This can proceed independently of L5.
+
+### Epistemic reliability across computational interfaces
+
+The [Frontier comparison](b32-extensions.md) found that shared versus independent forecast errors reversed the preferred planner at similar aggregate accuracy. Treat this exploratory result as motivation for a fresh test. Test the [architecture principle](architecture.md#epistemic-reliability-across-computational-interfaces) by holding a typed value fixed while varying its source, calibration and dependence on other evidence. Trace what survives each interface and whether it changes a downstream decision.
+
+- **M4.5 and L5** separate OCR reliability from interpretation and binding. Test confident errors and correct refusals. For resized scenes, score exact coordinates, a preregistered tolerance and downstream relations separately, including cases where one pixel changes the answer.
+- **I6** match realised forecast accuracy while varying error clustering, persistence and horizon. Compare analytical selection with bounded planning on fresh paired episodes. Give the controller only information available at decision time.
+- **R, K and S** contrast independent corroboration with repeated copies of one source, stale revisions and revoked authority. Test whether an exact downstream operation silently erases uncertainty.
+- **X2** integrate once the source traces and independent references exist. Report calibration, coverage, wrong commitments, unnecessary refusals and investigation cost by source and task. Preserve the individual measures.
+
+### A4.6 reusable validation and selective rechecking
+
+Once versioned dependency traces can identify affected computations, connect A2 plan reuse, L4B revision, M6 repair, R5.1 restoration and A4.5 hierarchy. Compare direct compilation, full validation on each use and reuse of validated compiled procedures with selective rechecking. Change evidence, scope, units and permissions separately. Check current authority on every use and retain a verified fallback. Measure stale releases, preserved work and lifetime break-even. Evaluate genuinely deeper concept discovery separately from longer expressions.
+
 ## Current sequence after B2
 
 [A1.2 and A1.3](a12-review.md) completed the first campaign. [A4.2](a42-review.md) completed the second. [K1](k1-review.md) completed the third. [F1 and F2](f12-review.md) completed the fourth. [A4.3 and A4.4](a43-review.md) completed the fifth. [F3 and F4](f34-review.md) completed the sixth. [S1, K2 and K3](sk-review.md) completed the seventh. [X1](x-review.md) completed the eighth. [X1.1](x11-review.md) tested adequacy, competing providers and retention. [L4A](l4a-review.md) tested semantic coverage, wording and evidence binding. [L4B](l4b-review.md) found that even intact labels and correct answers can conceal a binding failure. [L4C](l4c-review.md) exposed poor transfer to independent model wording and corrections. [L4C.1](l4c1-review.md) found that role rules still lost to position controls on corrections. [L4D](l4d-review.md) found a large benefit from supplied diagnostic evidence, weaker selection with extra candidates and no demonstrated quality-equivalent saving. [B2](b2-review.md) completed the local benchmark library. Proceed to M6 + R5 before L5. Preserve permission, origin and revision across acquisition. Compare compact role and scope heads on fresh wording before scaling. Keep supplied and inferred semantics separate in attribution. Preserve missing requirements across transmission. Revisit A4.5 when richer composition is needed and defer A4.6 pending evidence on rare exceptions. Preserve direct expected service and analytical geometry as controls. Keep K2 and K3 experimental pending stronger validation and economic evidence. Keep direct construction available. The order below supersedes earlier scheduling notes. Revisit it after each campaign using evidence on correctness, coverage and cost.
@@ -141,6 +166,10 @@ For S1, pair each useful lesson with variants carrying stale validation, incompa
 ### Security experiments beyond the passport
 
 Retain the [paired quarantine trial](sk-protocol.md) as a regression control. Give two students the same starting state. Offer one a useful procedure and the other a plausible but incorrect variant with valid provenance. Repeat with misleading teaching examples. Test both on fresh cases and check that rejected material cannot change active memory or permissions. Use passive fixtures only. Defer executable module exchange until independent containment and resource enforcement can be tested.
+
+**Future task generation for S.** Can [InfronAI’s Qwen4-Cyber adapter](../REFERENCES.md#infronai-qwen4-35b-a3b-cyber) propose defensive exercises that expose gaps in our hand-written cases? Start offline with passive, synthetic records. For example, ask a Nodian whether a module transfer may proceed. Keep the manifest identical and vary only whether the grant covers the requested scope. Include cases where evidence is missing.
+
+Derive expected decisions independently from local policy. Reject ambiguous or duplicate cases and freeze accepted families before testing. Compare the adapter, its base model and hand-written templates at equal budgets on distinct policy cases covered, new reproducible AMI errors and cost per accepted case. As a separate follow-up, test the model as a reviewer on independently authored cases. It cannot grade its own questions or grant permissions.
 
 The following studies extend S2 and S3. Schedule them when the relevant boundaries exist. Use the [factory and instance design](architecture.md#factory-instance-and-host) to simulate them locally first.
 

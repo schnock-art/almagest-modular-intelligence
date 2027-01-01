@@ -86,6 +86,10 @@ L. A. Belady, [A study of replacement algorithms for a virtual-storage computer]
 
 On 1 January 2027 [R5.1](docs/r51-protocol.md) retained the same Belady comparison for resident hits only. A compact hit, a file read and a full reconstruction have different costs. The offline bound does not optimise tier choice, invalidation, persistent writes or authority checks. No new external implementation, data or benchmark entered this extension.
 
+### InfronAI Qwen4-35B-A3B-Cyber
+
+[InfronAI, Qwen4-35B-A3B-Cyber](https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber) · Developer model card and LoRA adapter. Encountered via a LinkedIn post on 1 January 2027, after the S design. Proposed for [defensive task generation](docs/research.md#security-experiments-beyond-the-passport) in S, with E tracking cost. Independent review is a secondary question. The developer reports 249/288 held-out task passes with the adapter versus 75/288 for the base model. Those scores establish neither question quality nor grading reliability. AMI has not tested the model or imported its weights.
+
 ## 3. Evidence and attribution practice
 
 [A4.5 census](docs/a45-census.md), 1 January 2027. The project uses adjacent-pair substitution as an experimental compression heuristic, the existing A4.2 correspondence search and the R5.1 collision construction. No outside implementation, empirical benchmark or published performance claim was imported. The internal lineage supports attribution of supplied vocabulary and controls. It does not establish priority for the underlying algorithms.

@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+[Round 039 | The Garden of Many Lifetimes](docs/i66.md) passed Smoke
+and independent inheritance checks. The protected I6.5 and I6.6 panels
+await operator launch.
+
 [Round 038 · The Garden of Impossible Flowers](docs/i6-results.md)
 completed both panels. AMI recovered every directly constructible case.
 Disagreement testing nearly matched it. [Operator guide](docs/i6.md) ·

@@ -62,6 +62,15 @@ class Garden(unittest.TestCase):
         self.assertEqual(result["forecast"]["F01"]["denominator"], 16)
         self.assertEqual(len(result["forecast"]["F04"]["interval"]), 2)
 
+    def test_two_mock_panels(self):
+        from audit_i66 import verify
+
+        with TemporaryDirectory() as tmp, patch.dict("i66_run.SIZES", {"Mock": 2}):
+            root = Path(tmp) / "Mock"
+            root.mkdir()
+            run(root, "Resume", "Mock")
+            verify(root)
+
     def test_interruption(self):
         with TemporaryDirectory() as tmp, patch.dict("i66_run.SIZES", {"Smoke": 2}):
             root = Path(tmp)

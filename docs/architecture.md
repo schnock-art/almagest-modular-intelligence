@@ -1,5 +1,7 @@
 # Architecture and port contracts
 
+The [L5 research adapter](l5.md) proposes an index into a finite catalogue of ami.goal.v1 structures. Existing evidence, plan and solve checks remain authoritative for local computation. A well-typed proposal can still misinterpret a request. No changes to ask, grants, retention or production routing.
+
 ## Anticipation and sufficiency
 
 The sophistication of a computational strategy should be justified by the requirements of the problem and its anticipated consequences.

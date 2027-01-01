@@ -1,5 +1,9 @@
 # Research roadmap and experiments
 
+[L5/1](l5.md) opens a narrow capacity and delegation study. After protected review, register a separate L5A extension for quantities, arithmetic, graph and geometric intentions, logical scope, protected sets and independent authors. Compare matched acquisition budgets only after teacher rights and semantic qualification. L5B follow-up should test factorised and nonlinear encoders, qualified L2 and general-model controls, calibrated refusal, hardware accounting and ablations of evidence, context and clarification. Preserve failed linear controls.
+
+Reserve independent generator, vocabulary, composition and error families for L5C binding and clarification. Reserve new multi-turn histories for L5D corrections, preference change, cancellation and epistemic versus interpretative revision. Keep native latent exchange in L6 and fresh end-to-end populations for X2.
+
 [B3.2 extensions](b32-extensions.md) support proceeding to L5 on fresh constructions. Separately register a planning study that matches realised accuracy across different error clustering and a perception study that checks pixel-centre conventions against downstream relations. Preserve the original scores.
 
 [Round 031](b32-results.md) prioritises faithful goal construction, explicit clarification and revision for L5. Keep evidence quality separate from interpretation. Reserve fresh independent authors and structures before development. Retain the compilation and net investment controls. The observed planning crossover depends on the forecast error model.

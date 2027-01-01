@@ -1,5 +1,9 @@
 # AMI bibliography and intellectual provenance
 
+## L5/1 · 1 January 2027
+
+Kilian Weinberger, Anirban Dasgupta, Josh Attenberg, John Langford and Alex Smola. [Feature Hashing for Large Scale Multitask Learning](https://arxiv.org/abs/0902.2206v5), 2009, revised 2010. Research preprint, related method. First documented check after the L5B linear baseline was implemented at 1984fd8. The unsigned character and scene buckets here can collide. No transfer of theoretical guarantees, experimental results or source code. The immediate design motivation was the internal B3.2 goal-supply control and the L4A rewrite, as recorded in the [census](docs/l5a-protocol.md).
+
 ## I5 research provenance · 1 January 2027
 
 The operator's I5 assignment supplied the four principles now recorded in [architecture](docs/architecture.md), the Two Futures intervention and the Garden framing. This is a project design contribution at the I5 decision, with earlier intellectual priority unknown. [I3.2](docs/i32-review.md), [M6](docs/m6-results.md), [R5.1](docs/r51-results.md) and [A4.5](docs/a45-results.md) are prior internal experimental evidence. Their finite comparisons motivate I5 and do not establish the developmental hypothesis. [I5 engineering results](docs/i5-review.md) are subsequent controls. No new external benchmark or empirical source entered the campaign.

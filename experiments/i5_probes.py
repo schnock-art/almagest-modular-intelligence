@@ -75,18 +75,18 @@ def memory(seed):
         for arm in ARMS:
             fields = unpack(retain(raw,arm,f,history,seed))
             rows[label+"/"+arm] = [rate(fields,i,o) for i,o in
-                [(0,"sum"),(0,"xor"),(b,"sum"),(b,"xor"),(4,"product")]]
+                [(0,"sum"),(0,"xor"),(b,"sum"),(b,"xor"),(4,"product"),(prediction,"sum"),(prediction,"xor")]]
     # A 100-byte sum-only representation loses operand distinctions.
     sums = b"I5s1"+b"".join(struct.pack(">BH",i,raw[i]+raw[(i+1)%32]) for i in BANKS[0])
     lookup = dict(struct.iter_unpack(">BH",sums[4:]))
     if len(sums)!=100 or any(lookup[i]!=raw[i]+raw[(i+1)%32] for i in BANKS[0]):
         raise ValueError("sum index")
     rows["sum_only"] = [sum(j==(i+1)%32 or i==(j+1)%32 for i,j,_ in streams[0,"sum"])/32,
-                        0,sum(j==(i+1)%32 or i==(j+1)%32 for i,j,_ in streams[b,"sum"])/32,0,0]
+                        0,sum(j==(i+1)%32 or i==(j+1)%32 for i,j,_ in streams[b,"sum"])/32,0,0,0,0]
     rows["full"] = [rate(dict(enumerate(raw)),i,o) for i,o in
-                    [(0,"sum"),(0,"xor"),(b,"sum"),(b,"xor"),(4,"product")]]
+                    [(0,"sum"),(0,"xor"),(b,"sum"),(b,"xor"),(4,"product"),(prediction,"sum"),(prediction,"xor")]]
     rows["oracle"] = [rate({j:raw[j] for j in BANKS[i]},i,o) for i,o in
-                      [(0,"sum"),(0,"xor"),(b,"sum"),(b,"xor"),(4,"product")]]
+                      [(0,"sum"),(0,"xor"),(b,"sum"),(b,"xor"),(4,"product"),(prediction,"sum"),(prediction,"xor")]]
     # Twin worlds agree on the retained representation and disagree on the omitted byte.
     saved = unpack(retain(raw,"anticipate",forecasts["good"],history,seed))
     missing = next(i for i in range(1000) if i not in saved)
@@ -104,6 +104,14 @@ def memory(seed):
     uniform = pupil(list(range(4))*16)
     random_pupil = pupil(rng.choices(range(4),k=64))
     development = []
+    # Rebuild each pupil independently after overwriting both the history and stored fields.
+    reset = []
+    for h,fields in zip(schools,pupils):
+        h0, fields0 = h.copy(), fields.copy()
+        h0[:] = list(range(4))*16
+        fields0.clear()
+        fields0.update(pupil(h0))
+        reset.append(fields0)
     for i,a in enumerate(pupils):
         j = (i+1)%4
         other = pupils[j]
@@ -112,7 +120,7 @@ def memory(seed):
             overlap=len(a.keys() & other.keys())/32,forecast_swap=rate(transplanted,i),
             evidence_swap=rate(other,i),removed_after=rate(a,i),removed_before=rate(uniform,i),
             random=rate(random_pupil,i),identical=rate(pupil(schools[i]),i),
-            equal_gap=abs(rate(uniform,i)-rate(pupil(list(range(4))*16),i))))
+            equal_gap=abs(rate(reset[i],i)-rate(reset[j],i))))
     return dict(rows=rows,development=development)
 
 

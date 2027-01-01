@@ -60,7 +60,7 @@ def block(plan,data):
         add("retention_suite_ns",mt)
         add("investigation_suite_ns",rt)
         for name,values in mem["rows"].items():
-            for panel,v in zip(["known","operation","location","both","withheld"],values):
+            for panel,v in zip(["known","operation","future","future_xor","withheld","location","both"],values):
                 add("memory/"+name+"/"+panel,v)
         for pair in mem["development"]:
             for k,v in pair.items():
@@ -82,7 +82,7 @@ def block(plan,data):
     b = {k:mean(v) for k,v in obs.items()}
     b.update({"time/"+a:times[a] for a in ROUTES})
     b["H1"] = b["exact/eight"]-b["exact/net"]
-    b["H2"] = b["memory/good/anticipate/location"]-b["memory/good/present/location"]
+    b["H2"] = b["memory/good/anticipate/future"]-b["memory/good/present/future"]
     b["H3"] = b["purpose/valid"]-b["inferred/valid"]
     b["H4"] = 1-times["adaptive"]/times["compiled"]
     b["D"] = b["school/matched"]-b["school/exchanged"]
@@ -94,7 +94,7 @@ def forecast(b):
     return dict(F01=100*b["exact/eight"],F02=100*(b["exact/eight"]-b["exact/greedy"]),
         F03=100*b["H1"],F04=100*(b["exact/eight"]-b["exact/four"]),
         F05=100*(b["exact/eight"]-b["wrong/eight"]),F06=100*b["H2"],
-        F07=100*(b["memory/good/anticipate/location"]-b["memory/bad/anticipate/location"]),
+        F07=100*(b["memory/good/anticipate/future"]-b["memory/bad/anticipate/future"]),
         F08=100*b["purpose/extra"],F09=100*b["purpose/invalid"],
         F10=100*(1-b["time/adaptive"]/b["time/compiled"]),F11=100*d,
         F12=100*b["school/equal_gap"]/abs(d) if abs(d)>=.05 else None)
@@ -118,5 +118,7 @@ def summarize(rows,profile):
             h!="D" or forecast(stats)["F12"]==0)
         decisions[h] = dict(effect=effect(blocks),wins=wins,p=p,interval=[boot[49],boot[1949]],
             supported=(p<=.01 and gate and effect(blocks)>.05) if profile=="Comprehensive" else None)
+    count = sum(data["verified"] for _,data in rows)
+    # Any disagreement or refusal in the eligible resident panel aborts verification.
     return dict(errors={},unsafe=0,blocks=n,forecast=forecast(stats),metrics=stats,
-                decisions=decisions,verified_windows=12*n,quality=1,coverage=1)
+                decisions=decisions,verified_windows_per_route=count,quality=count/(12*n),coverage=count/(12*n))

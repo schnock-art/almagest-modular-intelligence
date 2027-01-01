@@ -191,4 +191,5 @@ def audit_cell(plan,data,folder):
                     raise ValueError("replay")
                 if c=="exact" and p=="eight" and (done!=(optimum<=28) or done and trace[-1][1]!=optimum):
                     raise ValueError("exact solver mismatch")
+    data["verified"] = k//len(ROUTES)
     return [(plan,data)]

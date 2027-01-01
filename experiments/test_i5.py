@@ -40,7 +40,7 @@ class Contracts(unittest.TestCase):
             unpack(blob[:-1])
         with self.assertRaises(ValueError):
             unpack(b"I5v1"+bytes(96))
-        self.assertEqual(memory(400)["rows"]["full"],[1]*5)
+        self.assertEqual(memory(400)["rows"]["full"],[1]*7)
 
     def test_bridge(self):
         for seed in [100,101]:

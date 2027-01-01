@@ -1,0 +1,1010 @@
+{
+  "version": "8101d1894a71cee427d4a01e8bcd30068469d27d",
+  "defaults": {
+    "status": "experimental",
+    "authority": "isolated evaluation only",
+    "resources": "local CPU",
+    "evidence": "current scoped synthetic inputs only",
+    "preconditions": "valid typed ports and revision",
+    "limitations": "finite authored domain, no operational grant"
+  },
+  "ports": [
+    {
+      "family": "a1",
+      "function": null,
+      "id": "truth",
+      "meaning": "value: true|false|unknown (strings) -> truth",
+      "ports": "value: true|false|unknown (strings) -> truth",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "and",
+      "meaning": "a,b: truth -> truth",
+      "ports": "a,b: truth -> truth",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "or",
+      "meaning": "a,b: truth -> truth",
+      "ports": "a,b: truth -> truth",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "not",
+      "meaning": "a: truth -> truth",
+      "ports": "a: truth -> truth",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "require",
+      "meaning": "a: truth -> known truth or refusal",
+      "ports": "a: truth -> known truth or refusal",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "point",
+      "meaning": "space,xy -> point",
+      "ports": "space,xy -> point",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "vector",
+      "meaning": "space,xy -> vector",
+      "ports": "space,xy -> vector",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "region",
+      "meaning": "space,lo,hi -> closed rectangle",
+      "ports": "space,lo,hi -> closed rectangle",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "translate",
+      "meaning": "point,vector,to_frame -> point (axes aligned)",
+      "ports": "point,vector,to_frame -> point (axes aligned)",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "distance",
+      "meaning": "a,b: points -> exact L1 interval",
+      "ports": "a,b: points -> exact L1 interval",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "contains",
+      "meaning": "region,point -> truth",
+      "ports": "region,point -> truth",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "intersects",
+      "meaning": "a,b: regions -> truth",
+      "ports": "a,b: regions -> truth",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "interval",
+      "meaning": "unit,bounds -> closed interval or missing",
+      "ports": "unit,bounds -> closed interval or missing",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "above",
+      "meaning": "a,b: intervals -> strict greater truth",
+      "ports": "a,b: intervals -> strict greater truth",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "add",
+      "meaning": "a,b: non-temperature intervals -> interval",
+      "ports": "a,b: non-temperature intervals -> interval",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "simplify",
+      "meaning": "terms: [[a,b],...] -> canonical sum of a*x+b",
+      "ports": "terms: [[a,b],...] -> canonical sum of a*x+b",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "evaluate",
+      "meaning": "expr,x -> count interval",
+      "ports": "expr,x -> count interval",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "equivalent",
+      "meaning": "a,b: affine -> truth over integers",
+      "ports": "a,b: affine -> truth over integers",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "graph",
+      "meaning": "graph: {nodes,directed,edges:[{from,to}]} -> graph",
+      "ports": "graph: {nodes,directed,edges:[{from,to}]} -> graph",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "path",
+      "meaning": "graph,from,to -> shortest witness or empty",
+      "ports": "graph,from,to -> shortest witness or empty",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "reachable",
+      "meaning": "path -> truth",
+      "ports": "path -> truth",
+      "work": "see A1"
+    },
+    {
+      "family": "a1",
+      "function": null,
+      "id": "cycle",
+      "meaning": "graph -> truth",
+      "ports": "graph -> truth",
+      "work": "see A1"
+    },
+    {
+      "family": "logic",
+      "function": "implies",
+      "id": "implies",
+      "meaning": "Kleene not A or B",
+      "ports": "truth,truth -> truth",
+      "work": "1"
+    },
+    {
+      "family": "logic",
+      "function": "iff",
+      "id": "iff",
+      "meaning": "mutual implication",
+      "ports": "truth,truth -> truth",
+      "work": "1"
+    },
+    {
+      "family": "logic",
+      "function": "for_all",
+      "id": "for_all",
+      "meaning": "all p(x)<=0, vacuous on empty",
+      "ports": "domain,polynomial -> truth",
+      "work": "nd"
+    },
+    {
+      "family": "logic",
+      "function": "exists",
+      "id": "exists",
+      "meaning": "some p(x)<=0",
+      "ports": "domain,polynomial -> truth",
+      "work": "nd"
+    },
+    {
+      "family": "logic",
+      "function": "solve_le",
+      "id": "solve_le",
+      "meaning": "retain all p(x)<=0",
+      "ports": "domain,polynomial -> domain",
+      "work": "nd"
+    },
+    {
+      "family": "logic",
+      "function": "common",
+      "id": "common",
+      "meaning": "intersect ordered solutions",
+      "ports": "domain,domain -> domain",
+      "work": "n log m"
+    },
+    {
+      "family": "logic",
+      "function": "consistent",
+      "id": "consistent",
+      "meaning": "nonempty witness set",
+      "ports": "domain -> truth",
+      "work": "1"
+    },
+    {
+      "family": "algebra",
+      "function": "singleton",
+      "id": "singleton",
+      "meaning": "exact singleton only, abstain on nonzero width",
+      "ports": "count interval -> rational",
+      "work": "1"
+    },
+    {
+      "family": "algebra",
+      "function": "rat_add",
+      "id": "rat_add",
+      "meaning": "exact sum",
+      "ports": "rational,rational -> rational",
+      "work": "bigint"
+    },
+    {
+      "family": "algebra",
+      "function": "rat_mul",
+      "id": "rat_mul",
+      "meaning": "exact product",
+      "ports": "rational,rational -> rational",
+      "work": "bigint"
+    },
+    {
+      "family": "algebra",
+      "function": "rat_div",
+      "id": "rat_div",
+      "meaning": "quotient, nonzero divisor",
+      "ports": "rational,rational -> rational",
+      "work": "bigint"
+    },
+    {
+      "family": "algebra",
+      "function": "rat_less",
+      "id": "rat_less",
+      "meaning": "strict order",
+      "ports": "rational,rational -> truth",
+      "work": "bigint"
+    },
+    {
+      "family": "algebra",
+      "function": "canonical",
+      "id": "canonical",
+      "meaning": "reduce coefficients and trim high zeros",
+      "ports": "polynomial -> polynomial",
+      "work": "d"
+    },
+    {
+      "family": "algebra",
+      "function": "substitute",
+      "id": "substitute",
+      "meaning": "Horner evaluation",
+      "ports": "polynomial,rational -> rational",
+      "work": "d"
+    },
+    {
+      "family": "algebra",
+      "function": "poly_add",
+      "id": "poly_add",
+      "meaning": "coefficient sum",
+      "ports": "polynomial,polynomial -> polynomial",
+      "work": "d"
+    },
+    {
+      "family": "algebra",
+      "function": "poly_mul",
+      "id": "poly_mul",
+      "meaning": "convolution, degree <=16",
+      "ports": "polynomial,polynomial -> polynomial",
+      "work": "d^2"
+    },
+    {
+      "family": "algebra",
+      "function": "roots_real",
+      "id": "roots_real",
+      "meaning": "degree 1 or 2, distinct ordered real f64 roots",
+      "ports": "polynomial -> roots",
+      "work": "1"
+    },
+    {
+      "family": "linear",
+      "function": "vec_add",
+      "id": "vec_add",
+      "meaning": "equal shape and space, sum",
+      "ports": "vector,vector -> vector",
+      "work": "n"
+    },
+    {
+      "family": "linear",
+      "function": "vec_sub",
+      "id": "vec_sub",
+      "meaning": "equal shape and space, difference",
+      "ports": "vector,vector -> vector",
+      "work": "n"
+    },
+    {
+      "family": "linear",
+      "function": "scale",
+      "id": "scale",
+      "meaning": "dimensionless factor",
+      "ports": "vector,real -> vector",
+      "work": "n"
+    },
+    {
+      "family": "linear",
+      "function": "dot",
+      "id": "dot",
+      "meaning": "dimensionless inner product, same space",
+      "ports": "vector,vector -> real",
+      "work": "n"
+    },
+    {
+      "family": "linear",
+      "function": "cross",
+      "id": "cross",
+      "meaning": "oriented dimensionless 3D cross product",
+      "ports": "vector,vector -> vector",
+      "work": "1"
+    },
+    {
+      "family": "linear",
+      "function": "norm",
+      "id": "norm",
+      "meaning": "Euclidean length, preserves unit",
+      "ports": "vector -> real",
+      "work": "n"
+    },
+    {
+      "family": "linear",
+      "function": "euclidean",
+      "id": "euclidean",
+      "meaning": "same-space L2 distance",
+      "ports": "vector,vector -> real",
+      "work": "n"
+    },
+    {
+      "family": "linear",
+      "function": "angle",
+      "id": "angle",
+      "meaning": "nonzero vectors, radians",
+      "ports": "vector,vector -> radians",
+      "work": "n"
+    },
+    {
+      "family": "linear",
+      "function": "project",
+      "id": "project",
+      "meaning": "onto nonzero second vector",
+      "ports": "vector,vector -> vector",
+      "work": "n"
+    },
+    {
+      "family": "linear",
+      "function": "mat_add",
+      "id": "mat_add",
+      "meaning": "same dimensionless shape, sum",
+      "ports": "matrix,matrix -> matrix",
+      "work": "nm"
+    },
+    {
+      "family": "linear",
+      "function": "mat_mul",
+      "id": "mat_mul",
+      "meaning": "inner dimensions agree",
+      "ports": "matrix,matrix -> matrix",
+      "work": "nmk"
+    },
+    {
+      "family": "linear",
+      "function": "transpose",
+      "id": "transpose",
+      "meaning": "exchange rows and columns",
+      "ports": "matrix -> matrix",
+      "work": "nm"
+    },
+    {
+      "family": "linear",
+      "function": "det",
+      "id": "det",
+      "meaning": "square determinant",
+      "ports": "matrix -> real",
+      "work": "n^3"
+    },
+    {
+      "family": "linear",
+      "function": "inverse",
+      "id": "inverse",
+      "meaning": "square invertible, condition check",
+      "ports": "matrix -> matrix",
+      "work": "n^3"
+    },
+    {
+      "family": "linear",
+      "function": "solve_linear",
+      "id": "solve_linear",
+      "meaning": "square unique solution, condition check",
+      "ports": "matrix,vector -> vector",
+      "work": "n^3"
+    },
+    {
+      "family": "linear",
+      "function": "apply",
+      "id": "apply",
+      "meaning": "linear transform, retain frame",
+      "ports": "matrix,vector -> vector",
+      "work": "nm"
+    },
+    {
+      "family": "linear",
+      "function": "qr",
+      "id": "qr",
+      "meaning": "square QR, left Q right R",
+      "ports": "matrix -> parts",
+      "work": "n^3"
+    },
+    {
+      "family": "linear",
+      "function": "eigen",
+      "id": "eigen",
+      "meaning": "symmetric, left eigenvectors right diagonal",
+      "ports": "matrix -> parts",
+      "work": "n^3"
+    },
+    {
+      "family": "geometry",
+      "function": "coordinates",
+      "id": "coordinates",
+      "meaning": "exactly representable signed coordinates only",
+      "ports": "A1 point -> vector",
+      "work": "1"
+    },
+    {
+      "family": "geometry",
+      "function": "rotate",
+      "id": "rotate",
+      "meaning": "2D about origin, radians",
+      "ports": "vector,radians -> vector",
+      "work": "1"
+    },
+    {
+      "family": "geometry",
+      "function": "reframe",
+      "id": "reframe",
+      "meaning": "rotate 2D source then translate in target unit and frame",
+      "ports": "vector,vector,radians -> vector",
+      "work": "1"
+    },
+    {
+      "family": "geometry",
+      "function": "in_polygon",
+      "id": "in_polygon",
+      "meaning": "closed planar membership",
+      "ports": "polygon,vector -> truth",
+      "work": "n"
+    },
+    {
+      "family": "geometry",
+      "function": "box_of",
+      "id": "box_of",
+      "meaning": "axis-aligned lower and upper corners",
+      "ports": "polygon -> envelope",
+      "work": "n"
+    },
+    {
+      "family": "geometry",
+      "function": "segment_hit",
+      "id": "segment_hit",
+      "meaning": "closed planar segment intersection, nondegenerate",
+      "ports": "vector x4 -> truth",
+      "work": "1"
+    },
+    {
+      "family": "geometry",
+      "function": "line_distance",
+      "id": "line_distance",
+      "meaning": "2D point to infinite line through last two",
+      "ports": "vector x3 -> real",
+      "work": "1"
+    },
+    {
+      "family": "geometry",
+      "function": "plane_distance",
+      "id": "plane_distance",
+      "meaning": "3D point, plane point and nonzero unitless normal",
+      "ports": "vector x3 -> real",
+      "work": "1"
+    },
+    {
+      "family": "graph",
+      "function": "shortest",
+      "id": "shortest",
+      "meaning": "minimum nonnegative cost and witness",
+      "ports": "network,pair -> route",
+      "work": "E log V"
+    },
+    {
+      "family": "graph",
+      "function": "cost",
+      "id": "cost",
+      "meaning": "exact singleton accumulated weight",
+      "ports": "route -> count interval",
+      "work": "1"
+    },
+    {
+      "family": "graph",
+      "function": "components",
+      "id": "components",
+      "meaning": "strong components, connected for undirected",
+      "ports": "network -> groups",
+      "work": "V+E"
+    },
+    {
+      "family": "graph",
+      "function": "topo",
+      "id": "topo",
+      "meaning": "acyclic precedence order",
+      "ports": "directed network -> order",
+      "work": "V+E"
+    },
+    {
+      "family": "graph",
+      "function": "weighted_cycle",
+      "id": "weighted_cycle",
+      "meaning": "cycle in simple weighted graph ignoring weights",
+      "ports": "network -> truth",
+      "work": "V+E"
+    },
+    {
+      "family": "graph",
+      "function": "spanning",
+      "id": "spanning",
+      "meaning": "minimum tree, connected required",
+      "ports": "undirected network -> tree",
+      "work": "E log E"
+    },
+    {
+      "family": "graph",
+      "function": "matching",
+      "id": "matching",
+      "meaning": "maximum cardinality ignoring weights",
+      "ports": "undirected network -> pairs",
+      "work": "V^3"
+    },
+    {
+      "family": "graph",
+      "function": "flow",
+      "id": "flow",
+      "meaning": "maximum flow, weights are capacities, distinct terminals",
+      "ports": "directed network,pair -> count interval",
+      "work": "V^2 E"
+    },
+    {
+      "family": "probability",
+      "function": "interval_sub",
+      "id": "interval_sub",
+      "meaning": "integer enclosure, same non-temperature unit",
+      "ports": "interval,interval -> interval",
+      "work": "1"
+    },
+    {
+      "family": "probability",
+      "function": "interval_mul",
+      "id": "interval_mul",
+      "meaning": "four-corner enclosure on counts",
+      "ports": "interval,interval -> interval",
+      "work": "1"
+    },
+    {
+      "family": "probability",
+      "function": "expectation",
+      "id": "expectation",
+      "meaning": "dimensionless probability-weighted mean",
+      "ports": "law -> real",
+      "work": "n"
+    },
+    {
+      "family": "probability",
+      "function": "variance",
+      "id": "variance",
+      "meaning": "population second central moment",
+      "ports": "law -> real",
+      "work": "n"
+    },
+    {
+      "family": "probability",
+      "function": "conditional",
+      "id": "conditional",
+      "meaning": "P(A given B), positive B mass",
+      "ports": "joint -> real",
+      "work": "1"
+    },
+    {
+      "family": "probability",
+      "function": "bayes",
+      "id": "bayes",
+      "meaning": "new evidence only, positive normalizer",
+      "ports": "chance,likelihood -> chance",
+      "work": "1"
+    },
+    {
+      "family": "probability",
+      "function": "independent_and",
+      "id": "independent_and",
+      "meaning": "declared mutual independence and disjoint sources",
+      "ports": "chance,chance -> chance",
+      "work": "1"
+    },
+    {
+      "family": "probability",
+      "function": "probability",
+      "id": "probability",
+      "meaning": "explicit extraction of probability magnitude",
+      "ports": "chance -> real",
+      "work": "1"
+    },
+    {
+      "family": "probability",
+      "function": "real_above",
+      "id": "real_above",
+      "meaning": "same unit, strict comparison of stored numbers",
+      "ports": "real,real -> truth",
+      "work": "1"
+    },
+    {
+      "family": "statistics",
+      "function": "mean",
+      "id": "mean",
+      "meaning": "sample mean of dimensionless observations",
+      "ports": "vector -> real",
+      "work": "n"
+    },
+    {
+      "family": "statistics",
+      "function": "sample_variance",
+      "id": "sample_variance",
+      "meaning": "sample variance with n-1 denominator",
+      "ports": "vector -> real",
+      "work": "n"
+    },
+    {
+      "family": "statistics",
+      "function": "median",
+      "id": "median",
+      "meaning": "central order statistic or middle mean",
+      "ports": "vector -> real",
+      "work": "n log n"
+    },
+    {
+      "family": "statistics",
+      "function": "covariance",
+      "id": "covariance",
+      "meaning": "paired sample covariance",
+      "ports": "vector,vector -> real",
+      "work": "n"
+    },
+    {
+      "family": "statistics",
+      "function": "correlation",
+      "id": "correlation",
+      "meaning": "Pearson correlation, nonconstant pairs",
+      "ports": "vector,vector -> real",
+      "work": "n"
+    },
+    {
+      "family": "statistics",
+      "function": "regression",
+      "id": "regression",
+      "meaning": "OLS y on nonconstant x, with intercept",
+      "ports": "vector,vector -> fit",
+      "work": "n"
+    },
+    {
+      "family": "statistics",
+      "function": "mean95",
+      "id": "mean95",
+      "meaning": "two-sided Student t 95 percent mean CI, iid normal",
+      "ports": "vector -> estimate",
+      "work": "n"
+    },
+    {
+      "family": "calculus",
+      "function": "quadrature",
+      "id": "quadrature",
+      "meaning": "ten-node Gauss Legendre on bounded polynomial",
+      "ports": "polynomial,rational,rational -> real",
+      "work": "10d"
+    },
+    {
+      "family": "calculus",
+      "function": "minimize",
+      "id": "minimize",
+      "meaning": "leftmost minimizer on closed domain through degree two",
+      "ports": "polynomial,rational,rational -> rational",
+      "work": "bigint"
+    },
+    {
+      "family": "calculus",
+      "function": "derivative",
+      "id": "derivative",
+      "meaning": "exact formal derivative",
+      "ports": "polynomial -> polynomial",
+      "work": "d"
+    },
+    {
+      "family": "calculus",
+      "function": "integrate",
+      "id": "integrate",
+      "meaning": "exact oriented definite integral",
+      "ports": "polynomial,rational,rational -> rational",
+      "work": "d"
+    },
+    {
+      "family": "temporal",
+      "function": "before",
+      "id": "before",
+      "meaning": "strict precedence on ms clock",
+      "ports": "span,span -> truth",
+      "work": "1"
+    },
+    {
+      "family": "temporal",
+      "function": "overlap",
+      "id": "overlap",
+      "meaning": "closed intervals touch or overlap",
+      "ports": "span,span -> truth",
+      "work": "1"
+    },
+    {
+      "family": "temporal",
+      "function": "change",
+      "id": "change",
+      "meaning": "signed final minus initial observation",
+      "ports": "series -> count interval",
+      "work": "1"
+    },
+    {
+      "family": "temporal",
+      "function": "rate_of",
+      "id": "rate_of",
+      "meaning": "mean change per second, ms clock",
+      "ports": "series -> rate",
+      "work": "1"
+    },
+    {
+      "family": "temporal",
+      "function": "transitions",
+      "id": "transitions",
+      "meaning": "number of adjacent state changes",
+      "ports": "series -> count interval",
+      "work": "n"
+    }
+  ],
+  "components": [
+    {
+      "id": "A1 A1.1",
+      "owner": "A1",
+      "kind": "native CLI",
+      "ports": "supplied typed expression -> value or refusal",
+      "evaluator": "A11 repertoire",
+      "limitations": "unit and frame agreement",
+      "history": [
+        "A1",
+        "A1.1"
+      ]
+    },
+    {
+      "id": "A1.2 A1.3",
+      "owner": "A1.2",
+      "kind": "experimental",
+      "ports": "membership -> graded aggregation",
+      "evaluator": "audit_a12",
+      "limitations": "no probability interpretation",
+      "history": [
+        "A1.2",
+        "A1.3"
+      ]
+    },
+    {
+      "id": "A2 A3",
+      "owner": "A2",
+      "kind": "native compiler",
+      "ports": "bound clauses -> truth",
+      "evaluator": "a3_tasks",
+      "limitations": "directed links and scoped evidence",
+      "history": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "id": "A4 A4.1 A4.2 A4.3 A4.4",
+      "owner": "A4",
+      "kind": "experimental",
+      "ports": "source relations -> scoped analogy",
+      "evaluator": "audit_a42 audit_a43",
+      "limitations": "finite search",
+      "history": [
+        "A4",
+        "A4.1",
+        "A4.2",
+        "A4.3",
+        "A4.4"
+      ]
+    },
+    {
+      "id": "A4.5",
+      "owner": "A4.5",
+      "kind": "experimental",
+      "ports": "degree path and history -> answers and rules",
+      "evaluator": "a45_tasks",
+      "limitations": "four primitives, grant required",
+      "history": [
+        "A4.5"
+      ]
+    },
+    {
+      "id": "L1 L2 L3",
+      "owner": "L1",
+      "kind": "experimental",
+      "ports": "English and scene -> goal and answer",
+      "evaluator": "B32 scene oracle",
+      "limitations": "supplied scene or isolated image",
+      "history": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "L4A L4B L4C L4D",
+      "owner": "L4A",
+      "kind": "experimental",
+      "ports": "utterances -> alternatives and revisions",
+      "evaluator": "lb_dialogue.truth and L4 reviews",
+      "limitations": "local references only",
+      "history": [
+        "L4A",
+        "L4B",
+        "L4C",
+        "L4D"
+      ]
+    },
+    {
+      "id": "M4",
+      "owner": "M4",
+      "kind": "external specialist",
+      "ports": "two row RGB -> tokens",
+      "evaluator": "B32 reading oracle",
+      "limitations": "pinned local Tesseract, no sensor",
+      "history": [
+        "M4"
+      ]
+    },
+    {
+      "id": "M6 R5 K1 K2 K3",
+      "owner": "M6",
+      "kind": "experimental",
+      "ports": "workload and school -> routes",
+      "evaluator": "m6_check audit_k1 audit_sk",
+      "limitations": "simulated histories",
+      "history": [
+        "M6",
+        "R5",
+        "K1",
+        "K2",
+        "K3"
+      ]
+    },
+    {
+      "id": "R5.1",
+      "owner": "R5.1",
+      "kind": "experimental",
+      "ports": "demand and capacity -> archive trace",
+      "evaluator": "r51_check",
+      "limitations": "local state only",
+      "history": [
+        "R5.1"
+      ]
+    },
+    {
+      "id": "I1 I2 I3 I4",
+      "owner": "I1",
+      "kind": "supplied environment",
+      "ports": "observations -> investigation",
+      "evaluator": "audit_i12 audit_i34",
+      "limitations": "simulated observations",
+      "history": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ]
+    },
+    {
+      "id": "I5",
+      "owner": "I5",
+      "kind": "authored controller",
+      "ports": "current job and supplied demand model -> action",
+      "evaluator": "i5_tasks.verify",
+      "limitations": "one slot, eight jobs",
+      "history": [
+        "I5"
+      ]
+    },
+    {
+      "id": "F1 F2 F3 F4",
+      "owner": "F1",
+      "kind": "experimental",
+      "ports": "clauses -> construction",
+      "evaluator": "audit_f12 audit_f34",
+      "limitations": "limited reconstruction",
+      "history": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ]
+    },
+    {
+      "id": "X1 X1.1",
+      "owner": "X1",
+      "kind": "authored controller",
+      "ports": "typed world -> plan",
+      "evaluator": "audit_xc",
+      "limitations": "simulated prices",
+      "history": [
+        "X1",
+        "X1.1"
+      ]
+    },
+    {
+      "id": "E4 E4.1",
+      "owner": "E4",
+      "kind": "measurement",
+      "ports": "execution -> timing",
+      "evaluator": "audit_e41",
+      "limitations": "hardware dependent",
+      "history": [
+        "E4",
+        "E4.1"
+      ]
+    },
+    {
+      "id": "B32",
+      "owner": "B32",
+      "kind": "independent scoring",
+      "ports": "private observations -> profile",
+      "evaluator": "reduction replay",
+      "limitations": "no candidate access to labels",
+      "history": [
+        "B32"
+      ]
+    },
+    {
+      "id": "B222",
+      "owner": "B222",
+      "kind": "external specialist",
+      "ports": "pair -> judgment",
+      "evaluator": "blind labels",
+      "limitations": "pinned GPU, no admission",
+      "history": [
+        "B222"
+      ]
+    }
+  ]
+}

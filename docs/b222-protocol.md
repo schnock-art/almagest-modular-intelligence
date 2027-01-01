@@ -1,0 +1,9 @@
+# B2.2.2/1 | Independent reviewer qualification
+
+Separate from B32. [Development](b31-review.md) found Gemma identity failures, partial repair with false admissions, order sensitivity and correlated Qwen authorship. Freeze larger Qwen Coder plain (11/14 valid, 12/12 corrupt) before calibration. No reselection. Use B221 prompt/parser, pinned inventory, same seed, forward, reverse and separate repeat. Preserve raw responses. Exact and restricted commutative arithmetic controls only certify their narrow grammar.
+
+F12 = 50 × (same recall + different recall) on first forward independent calibration, abstentions misses. Require two independent blind human labels reconciled with source intent, independent original authorship, cleared rights, no development ancestry, one pair per independent group and at least 300 per binary class per split. Separate heldout and calibration. Ambiguity is an additional abstention test. Model, generated and provisional controls ineligible. No labels means unscored. Never promote automatically.
+
+For BOTH splits require two-sided Wilson 95% upper false admission ≤2%, lower valid recall ≥90%, upper binary abstention ≤5%, upper reversal and repeat disagreement each ≤5%, no protected corruption admitted and at least 100 ambiguous items with ≥95% abstention. External review of independence still required. Keep automatic gate closed.
+
+Rights reviewed by Codex 2027-01-01. Project synthetic controls B222/1 allowed locally. Independent original synthetic contributions conditional on documented evaluation consent, blind review and disjoint ancestry. Existing local Qwen2.5 Coder latest only under THIRD_PARTY_NOTICES B2 and docs/e42-models.json digest. No redistribution, training, teaching or external calls. Private responses only. Recheck changed inputs and purpose.

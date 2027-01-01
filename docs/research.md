@@ -2,7 +2,8 @@
 
 [L-G4.9](night.md) tests adequacy monitoring after the Round 036 early
 commitment failure. Provisional sequence with continuous L-G8 accounting
-is L-G4.9 → [I6.1–4](imagination.md#i6-counterfactual-investigation) → L5D →
+is L-G4.9 → [I6.1–4](imagination.md#i6-counterfactual-investigation) →
+I6.6 cumulative revision with a matched I6.5 follow-up control → L5D →
 L-G5 → K4.2 → L6 → X2. Require separate registrations.
 
 [Round 038](i6-results.md) passed H1, H4 and H5 on both panels.
@@ -12,6 +13,11 @@ on new populations. Retain the comparison of purposeful interventions
 under matched observation and computation budgets. Compare simple structured
 tests and independent observations before expanding planning machinery.
 See [architectural principles](architecture.md#opportunities-to-challenge-knowledge).
+
+Future [learning through play](imagination.md#learning-through-play)
+starts with two rules-only players in small games, then considers chess.
+Test retained learning, transfer to unfamiliar opponents and the cost of
+search separately. Keep this outside the I6.6 examination.
 
 [Round 036](lg4-protocol.md) opens L-G4.1–8 with continuous L-G8 accounting.
 Await [operator execution](lg4.md) before deciding whether selective repair

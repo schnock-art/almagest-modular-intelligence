@@ -1,6 +1,6 @@
 # Research roadmap and experiments
 
-[A4.5](a45.md) is registered for operator evaluation. Test discovery of nested procedures against direct compilation, purpose selection against fixed representations and evidence selection against unseen questions. Keep the supplied grammar and bridge roles distinct from mined sequences. Reassess I5 and X2 after review. A4.6 operational promotion remains separate.
+[A4.5 Comprehensive](a45-results.md) supported purpose selection and structured evidence retention. Keep direct dispatch and compilation for I5. Test task-relevant correspondence with extra structure for X2. Separate learned rule depth from expression length before A4.6.
 
 [R5.1 Comprehensive](r51-results.md) supports validity-aware eviction and sparse restoration. Fixed archiving and adaptive tiering missed their primary targets. Separate validity changes from demand shifts in I5 and preserve source access for reinterpretation in A4.5. Before changing storage defaults, isolate archive setup and final sync on a fresh population.
 

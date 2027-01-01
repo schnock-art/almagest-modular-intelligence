@@ -12,7 +12,7 @@ The project releases its original software under [MPL 2.0](LICENSE), research wr
 
 [Operator guide](docs/a45.md) · [Round 029 registration](docs/a45-protocol.md) · [Exhibition XXIV](docs/a45-gallery/index.html)
 
-The experimental CPU worker learns nested angular procedures from unsegmented traces. Separate tests examine bridge correspondence, competing interpretations and lost evidence. Preview the operator campaign with `.\scripts\a45.ps1 -Mode DryRun -Profile Comprehensive`.
+[Comprehensive results](docs/a45-results.md). Hierarchy and compilation served all 384 constructions. Compilation was 22.77 times faster at 1,000 expensive requests. Purpose selection and structured evidence retention passed their registered tests.
 
 ## R5.1 | The Garden That Remembered Spring
 

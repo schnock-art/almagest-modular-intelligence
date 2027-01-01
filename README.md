@@ -1,6 +1,10 @@
 # Almagest Modular Intelligence
 
-[Round 036 night shift](docs/lg4.md) is ready for operator launch.
+[Round 037 · The Flower That Couldn't Be Explained](docs/night.md)
+is ready for operator examination. [Engineering findings](docs/round037.md)
+cover the sealed Round 036 diagnosis and development controls only.
+
+[Round 036 night shift](docs/lg4.md) completed. See the [diagnosis](docs/round037.md).
 [Smoke review](docs/round036.md) and Exhibition XXXI are engineering demonstrations.
 
 [Round 035 reviewed](docs/round035.md). Linear grammar matched the graph on both panels. Dictionary substitution matched both definition readers. See [the Wortschatz and Exhibition XXX](docs/wort.md).

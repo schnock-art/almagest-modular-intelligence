@@ -92,3 +92,14 @@ After HTTP 403 on the Princeton HTML notice, retain the complete
 [official distribution licence](https://wordnetcode.princeton.edu/3.0/LICENSE)
 as princeton-3.0.txt with its own receipt. Same private use restrictions.
 See [acquisition record](docs/round036.md).
+
+## Round 037 · Night/1
+
+[Registration](docs/night-protocol.md), [lock](docs/night-lock.md) and
+[actual use](docs/round037.md). Reuse existing local Rust dependencies,
+NumPy, Wort/1 checkpoint integrity checks and unchanged LG4-1.1 receipts.
+The retired Open English Wordnet 2026 comparison reads existing aggregate
+counters and rehashes files in place under the preceding acquisition
+addendum. No new extraction, external teaching, distribution or licence
+change. Synthetic lessons remain local. EWT and literary acquisition stay
+on hold. Review before changing audience or purpose.

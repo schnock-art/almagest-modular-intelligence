@@ -1,5 +1,21 @@
 # Architecture and port contracts
 
+## Confidence and conceptual adequacy
+
+Confidence in an explanation should remain distinguishable from confidence in the adequacy of the concepts available to construct it.
+
+Agreement among every available explanation does not establish that an adequate explanation exists.
+
+Proposed computational principle under [experimental investigation](night.md) —
+“When existing representations systematically fail to distinguish observations requiring different outcomes, an intelligence should be able to investigate the distinctions its representations omit.”
+
+Preserve the observation channel, time, source and reliability alongside
+each disagreement. A collision refutes deterministic classification on
+those fields given reliable, consistent labels. It cannot by itself decide
+between a bad label, an omitted observation, a changed task or a missing
+predicate. Keep alternatives, permission to observe and permission to act
+separate. A finite validation result grants no operational authority.
+
 ## Local lexical lessons
 
 [L-G4](lg4.md) separates form lookup, candidate concept IDs, versioned

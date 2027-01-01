@@ -1,5 +1,9 @@
 # R · Retention, memory and experience
 
+[A4.5 results](a45-results.md) show that a 99-byte structured table covered all known questions and 419 of 768 novel questions. Even at the largest budget the selected field omitted provenance. Test representation choice separately from capacity.
+
+[A4.5](a45-protocol.md) tests which distinctions survive the same storage budget. Preserve a witness when two histories share retained bytes but require different revisions. Abstain when the remaining evidence cannot distinguish them. A favourable result for a known question family does not establish sufficiency for novel questions.
+
 ## R5.1 · Forgetting, archiving and restoration
 
 [Comprehensive findings](r51-results.md). Demotion and purge recovered identical hit counts under joint revisions. LRU still recovered 6,432 more hits than purged cost ranking. Keep current validity and expected reuse separate. Retaining only the procedure preserved all tested angular answers but lost the information needed to revise the interpretation.

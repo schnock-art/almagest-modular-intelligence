@@ -1,5 +1,7 @@
 # Research roadmap and experiments
 
+[A4.5 Comprehensive](a45-results.md) supported purpose selection and structured evidence retention. Keep direct dispatch and compilation for I5. Test task-relevant correspondence with extra structure for X2. Separate learned rule depth from expression length before A4.6.
+
 [R5.1 Comprehensive](r51-results.md) supports validity-aware eviction and sparse restoration. Fixed archiving and adaptive tiering missed their primary targets. Separate validity changes from demand shifts in I5 and preserve source access for reinterpretation in A4.5. Before changing storage defaults, isolate archive setup and final sync on a fresh population.
 
 [M6 + R5 Comprehensive](m6-results.md) supported finite acquisition and targeted repair. Keep direct composition for A4.5, compare policy choices under changing demand for I5 and preserve independent validation and rollback for X2. Simple cost-aware retention won the primary mixed comparison but struggled after revisions. Test expiry on fresh registered blocks. The finite study cannot settle general acquisition or matrix retention.

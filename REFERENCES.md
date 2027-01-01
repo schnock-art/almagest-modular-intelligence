@@ -80,6 +80,8 @@ On 1 January 2027 [R5.1](docs/r51-protocol.md) retained the same Belady comparis
 
 ## 3. Evidence and attribution practice
 
+[A4.5 census](docs/a45-census.md), 1 January 2027. The project uses adjacent-pair substitution as an experimental compression heuristic, the existing A4.2 correspondence search and the R5.1 collision construction. No outside implementation, empirical benchmark or published performance claim was imported. The internal lineage supports attribution of supplied vocabulary and controls. It does not establish priority for the underlying algorithms.
+
 An external result that resembles an AMI finding is useful context, not a replication unless the question, controls and measurements justify that claim. For future reports, identify which external work was known at registration, which was found afterwards, and which was used directly. If an outside result challenges a hypothesis, register the disagreement and revisit the relevant controls rather than selectively citing agreement.
 
 Maintain this bibliography alongside the [agent instructions](AGENTS.md), [licensing rules](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.md) and [experiment procedure](docs/experiment-licensing.md). Listing a source does not grant rights to import its code, weights, datasets, artwork or text, nor does it establish endorsement of AMI by any cited author.

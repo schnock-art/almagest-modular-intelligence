@@ -5,8 +5,10 @@ commitment failure. Provisional sequence with continuous L-G8 accounting
 is L-G4.9 → [I6.1–4](imagination.md#i6-counterfactual-investigation) → L5D →
 L-G5 → K4.2 → L6 → X2. Require separate registrations.
 
-[Round 038](i6.md) has completed [engineering verification](round038.md).
-Await the two operator panels before revising priorities. It tests whether purposeful interventions uncover rare exceptions
+[Round 038](i6-results.md) passed H1, H4 and H5 on both panels.
+Investigate ambiguity after a first witness and the trade-off between
+boundary and interaction coverage before adopting a dispatcher. Test it
+on new populations. Retain the comparison of purposeful interventions
 under matched observation and computation budgets. Compare simple structured
 tests and independent observations before expanding planning machinery.
 See [architectural principles](architecture.md#opportunities-to-challenge-knowledge).

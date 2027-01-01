@@ -1,9 +1,9 @@
 # Almagest Modular Intelligence
 
-[Round 038 · The Garden of Impossible Flowers](docs/i6.md) is ready for
-operator examination. [Night reconstruction and Smoke](docs/round038.md)
-separate encountering an exception from verifying a revised explanation.
-The protected I6 panels remain unopened.
+[Round 038 · The Garden of Impossible Flowers](docs/i6-results.md)
+completed both panels. AMI recovered every directly constructible case.
+Disagreement testing nearly matched it. [Operator guide](docs/i6.md) ·
+[Night reconstruction and Smoke](docs/round038.md).
 
 [Round 037 · The Flower That Couldn't Be Explained](docs/night.md)
 completed locally. Preserve the [original engineering review](docs/round037.md).

@@ -1,5 +1,7 @@
 # Research roadmap and experiments
 
+[B3.2 extensions](b32-extensions.md) support proceeding to L5 on fresh constructions. Separately register a planning study that matches realised accuracy across different error clustering and a perception study that checks pixel-centre conventions against downstream relations. Preserve the original scores.
+
 [Round 031](b32-results.md) prioritises faithful goal construction, explicit clarification and revision for L5. Keep evidence quality separate from interpretation. Reserve fresh independent authors and structures before development. Retain the compilation and net investment controls. The observed planning crossover depends on the forecast error model.
 
 [B3.2](b32.md) examines the frozen pre-L5 candidate. Use the [engineering review](b32-review.md) to distinguish exposed controls from Round 031. Preserve a fresh post-L5 cohort. Keep M4.5 improvements and reviewer qualification independent of the examination.

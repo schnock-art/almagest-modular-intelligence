@@ -1,5 +1,7 @@
 # External benchmark plan
 
+Retire [Comprehensive and Frontier cohort 0](b32-extensions.md) and their exposed templates. Both are diagnostic extensions. Keep Standard as the sole architectural scoring population for Round 031.
+
 [Standard cohort 0](b32-results.md) is complete. Retire all consulted cases and wording templates from fresh claims and L5 development. Keep F12 unscored pending independent blind labels.
 
 [B3.2 and Round 031](b32-protocol.md) use [AMI-Baseline-02](b32-baseline.json) and the [pre-L5 census](b32-census.json). See [execution and private reporting](b32.md), [population lock](b32-lock.md) and [engineering exclusions](b32-review.md). Keep historical P0 observations separate from new combinations. Retire exposed Smoke prompts and seeds for independent claims. [B2.2.2](b222-protocol.md) leaves the automatic semantic gate closed.

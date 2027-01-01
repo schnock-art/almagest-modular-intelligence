@@ -130,6 +130,10 @@ For S1, pair each useful lesson with variants carrying stale validation, incompa
 
 Retain the [paired quarantine trial](sk-protocol.md) as a regression control. Give two students the same starting state. Offer one a useful procedure and the other a plausible but incorrect variant with valid provenance. Repeat with misleading teaching examples. Test both on fresh cases and check that rejected material cannot change active memory or permissions. Use passive fixtures only. Defer executable module exchange until independent containment and resource enforcement can be tested.
 
+**Future task generation for S.** Can [InfronAI’s Qwen4-Cyber adapter](../REFERENCES.md#infronai-qwen4-35b-a3b-cyber) propose defensive exercises that expose gaps in our hand-written cases? Start offline with passive, synthetic records. For example, ask a Nodian whether a module transfer may proceed. Keep the manifest identical and vary only whether the grant covers the requested scope. Include cases where evidence is missing.
+
+Derive expected decisions independently from local policy. Reject ambiguous or duplicate cases and freeze accepted families before testing. Compare the adapter, its base model and hand-written templates at equal budgets on distinct policy cases covered, new reproducible AMI errors and cost per accepted case. As a separate follow-up, test the model as a reviewer on independently authored cases. It cannot grade its own questions or grant permissions.
+
 The following studies extend S2 and S3. Schedule them when the relevant boundaries exist. Use the [factory and instance design](architecture.md#factory-instance-and-host) to simulate them locally first.
 
 | Stage | Investigation | Evidence to collect |

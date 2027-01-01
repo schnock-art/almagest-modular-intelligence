@@ -1,5 +1,7 @@
 # Research roadmap and experiments
 
+[I5 Comprehensive](i5-results.md) supports forecast-informed retention and purpose-sensitive investigation. Net investment matched exact eight-step service at lower controller cost. Keep fixed compilation. For fresh integration tests compare direct solvers with identical objectives and use calendars that distinguish one investment from repeated switching. Preserve the original I5 scheduling decision below.
+
 [I5/1](i5.md) supersedes the earlier scheduling deferrals only for finite supplied models. I3.2 isolated count effects, M6 and R5.1 supplied competing investments and A4.5 established strong compilation and a concrete correspondence failure. This permits a bounded experiment while transfer of persistence estimates to unfamiliar channels remains unresolved. [Development evidence](i5-review.md) includes a cost reversal. Await operator Comprehensive before revising priorities. Leave I6 learned models, I7 environmental transfer, A4.6 consolidation, L5 language, O3 output and X2 integration separate.
 
 [A4.5 Comprehensive](a45-results.md) supported purpose selection and structured evidence retention. Keep direct dispatch and compilation for I5. Test task-relevant correspondence with extra structure for X2. Separate learned rule depth from expression length before A4.6.

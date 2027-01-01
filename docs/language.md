@@ -1,5 +1,7 @@
 # L | Language and semantic grounding
 
+[Round 035](round035.md) found that both authored readers solved every registered frame. Most slot errors involved direction. The noun-span ablation lost coverage through type rejection. Test overlapping palettes and independent wording before attributing gains to graph structure. See [operation and limitations](wort.md). Keep observed words, role hypotheses, mathematical conversion and preview authority separate.
+
 [Round 034](round034.md) separates reading a spatial word from choosing argument order. Test paired forward and inverse readings within new grammatical families before adopting any reversal heuristic. Evaluate candidate support separately from clarification success.
 
 [L5C](iris.md) separates discovery, role transformation, evidence checks and one clarification. Compare correct member bindings and canonical goals alongside answers. Keep a missing interpretation unresolved. Use fresh longitudinal histories for L5D.

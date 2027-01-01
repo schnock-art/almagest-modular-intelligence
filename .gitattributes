@@ -1,0 +1,2 @@
+# Preserve the byte digest in the frozen Wort/1 Study manifest.
+scripts/wort.ps1 -text whitespace=cr-at-eol

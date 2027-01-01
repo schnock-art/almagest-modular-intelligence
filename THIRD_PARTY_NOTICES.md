@@ -1,5 +1,9 @@
 # Third-party notices and dataset register
 
+## Wort/1 ? 2 January 2027
+
+[Scope](docs/wort-protocol.md), [engineering use](docs/wort.md) and [Study review](docs/round035.md). Original local synthetic controls, user-supplied concept, historical AMI weights and existing L5/1 NumPy installation only. No new external dataset, model, dependency redistribution or operational teaching.
+
 ## L5C/1 · 1 January 2027
 
 [Registration](docs/iris-protocol.md) and [engineering review](docs/iris.md). Original synthetic training and model-authored evaluation templates, previously installed NumPy and O1 renderer under the L5/1 notices. No third-party corpus, external weights, dependency redistribution, teaching or licence transfer.

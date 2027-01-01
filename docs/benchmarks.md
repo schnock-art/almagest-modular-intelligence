@@ -1,5 +1,7 @@
 # External benchmark plan
 
+[Round 035](round035.md) retires Wort/1 protected and confirmation families, generated names, layouts, risk probes and consulted development and Smoke material. Preserve the original local store for replay only.
+
 Retire [Comprehensive and Frontier cohort 0](b32-extensions.md) and their exposed templates. Both are diagnostic extensions. Keep Standard as the sole architectural scoring population for Round 031.
 
 [Standard cohort 0](b32-results.md) is complete. Retire all consulted cases and wording templates from fresh claims and L5 development. Keep F12 unscored pending independent blind labels.

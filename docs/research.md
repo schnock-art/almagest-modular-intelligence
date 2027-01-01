@@ -1,5 +1,7 @@
 # Research roadmap and experiments
 
+[I5/1](i5.md) supersedes the earlier scheduling deferrals only for finite supplied models. I3.2 isolated count effects, M6 and R5.1 supplied competing investments and A4.5 established strong compilation and a concrete correspondence failure. This permits a bounded experiment while transfer of persistence estimates to unfamiliar channels remains unresolved. [Development evidence](i5-review.md) includes a cost reversal. Await operator Comprehensive before revising priorities. Leave I6 learned models, I7 environmental transfer, A4.6 consolidation, L5 language, O3 output and X2 integration separate.
+
 [A4.5 Comprehensive](a45-results.md) supported purpose selection and structured evidence retention. Keep direct dispatch and compilation for I5. Test task-relevant correspondence with extra structure for X2. Separate learned rule depth from expression length before A4.6.
 
 [R5.1 Comprehensive](r51-results.md) supports validity-aware eviction and sparse restoration. Fixed archiving and adaptive tiering missed their primary targets. Separate validity changes from demand shifts in I5 and preserve source access for reinterpretation in A4.5. Before changing storage defaults, isolate archive setup and final sync on a fresh population.

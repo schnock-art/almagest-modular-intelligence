@@ -1,5 +1,17 @@
 # Architecture and port contracts
 
+## Anticipation and sufficiency
+
+The sophistication of a computational strategy should be justified by the requirements of the problem and its anticipated consequences.
+
+The correspondence required between two structures depends on the operation an intelligence intends to transfer between them.
+
+Increasing the capacity of a representation cannot recover distinctions that its encoding systematically excludes.
+
+An intelligence's expectations of the future may influence which parts of its past remain available to it.
+
+The last proposition is a developmental hypothesis. [I5](i5.md) intervenes on forecast counts and retained evidence separately. Keep a typed goal, its structural encoding and executable distinct. Consider direct execution and deterministic compilation first on compatible deterministic inputs. Bind a retrieved artefact to source, revisions, scope and validation, then check authority anew. Charge planning and fallback to the selecting route. Neither a future model nor a replay grants execution permission.
+
 > An intelligence should be able to distinguish the limits of its knowledge, its representations, its evidence and its computational procedures.
 
 The [B3 examination](b3.md) reports multidimensional capability profiles. Semantic conservation requires preserving roles and exclusions. Representational adequacy asks whether a port can express them. Task-dependent sufficiency asks which observations the goal requires. Verify each binding locally and charge the acquisition and verification costs. An unsupported expression, a missing observation and a failed computation call for different interventions even when they produce the same refusal.

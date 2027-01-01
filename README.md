@@ -1,5 +1,7 @@
 # Almagest Modular Intelligence
 
+[I5 · Planning across possible futures](docs/i5.md) is ready for operator evaluation. [Engineering results](docs/i5-review.md) include a horizon reversal under misleading forecasts. Explore [Nodian Exhibition XXV](docs/i5-gallery/index.html).
+
 Almagest exists to advance the understanding and development of modular intelligence as a shared human endeavour. We encourage independent implementations, commercial applications, scientific investigation and the exchange of knowledge while preserving the openness of our common foundations.
 
 > Knowledge should be allowed to propagate beyond the intelligence that first acquired it.

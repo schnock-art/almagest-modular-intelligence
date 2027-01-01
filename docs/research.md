@@ -1,5 +1,10 @@
 # Research roadmap and experiments
 
+[Round 036](lg4-protocol.md) opens L-G4.1–8 with continuous L-G8 accounting.
+Await [operator execution](lg4.md) before deciding whether selective repair
+or teaching warrants integration. Preserve the [Smoke counterexample](round036.md)
+to first-unique-fit admission. External F11 remains unavailable.
+
 [Round 035](round035.md) found equal exactness with linear grammar and equal single-name service with dictionary substitution. For full L-G4 test simultaneous names, interference, selective correction, evidence preservation and local transfer against those controls. Preserve the sequence of full L-G4 acquisition and transfer, L5D dialogue and revision, L-G5 consolidation, L6 native interfaces and X2 integrated examination. Reserve L-G6 generation and L-G7 multilingual grounding.
 
 [L5C engineering review](iris.md) and [Round 034](iris-protocol.md) cover four signed spatial relations, one anchor, explicit ambiguity and closed reply wording. Follow up with symmetric, undefined, conditional and lossy transformations, nested graphs, colour-balanced rebinding, newly registered solver ports, independent human replies and genuine contextual dialogue. Compare learned candidate generation against lexical constraints, graded correction, nonlinear object encoders and matched auxiliary supervision. Vary vocabulary, capability count and depth independently before extending scaling claims. Reserve intention revision histories for L5D.

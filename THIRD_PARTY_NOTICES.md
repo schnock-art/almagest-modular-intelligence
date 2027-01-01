@@ -55,3 +55,33 @@ The [candidate screen](docs/benchmarks.md#candidate-register-and-licence-screen)
 ## B2.2 local reviewer
 
 Google Gemma 3 4B, installed Ollama digest in [E4.2 inventory](docs/e42-models.json), under [Gemma terms](https://gemma.ai/resources/terms/). Local synthetic semantic review only. No redistribution, training or transfer. See [study review](docs/b3.md).
+
+## L-G4/1.1 · 2 January 2027
+
+[Registration](docs/lg4-protocol.md), [external diagnostics](docs/lg4-diagnostics.md)
+and [actual engineering use](docs/round036.md). Historical L5C weights
+and NumPy under Wort/1, private verification and synthetic evaluation only.
+No redistribution of dependencies, lessons or checkpoints.
+
+* [Open English Wordnet Community](https://en-word.net/), [standard 2026 XML](https://github.com/globalwordnet/english-wordnet/releases/tag/2026-edition).
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  Derived from WordNet 3.0, copyright 2006 Princeton University.
+  Conditional private diagnostic use only. Preserve the [full Princeton
+  notice](https://wordnet.princeton.edu/license-and-commercial-use)
+  including title, disclaimer and publicity restrictions on every copy
+  including internal modifications. Retain community attribution, links,
+  licence, notices, release receipts and changes together with the data.
+  Changes are case folding, projection, masking, indexing and aggregate
+  counting. Fetch stores notice pages and licence in the private directory.
+  No endorsement. Hold training, onward lessons and redistribution.
+* [UD English EWT r2.17 README](https://github.com/UniversalDependencies/UD_English-EWT/blob/r2.17/README.md)
+  and [licence](https://github.com/UniversalDependencies/UD_English-EWT/blob/r2.17/LICENSE.txt).
+  Annotations copyright 2013–2021 Board of Trustees of The Leland Stanford
+  Junior University. Annotations and database rights under CC BY-SA 4.0.
+  Preserve attribution, change history and share-alike for shared adaptations.
+  Underlying web texts include other rights holders and potential personal
+  material. Hold acquisition and all corpus use pending separate clearance.
+  The adapter has only seen an original synthetic CoNLL-U control.
+* No Gutenberg works selected or acquired. Recheck exact edition, use,
+  audience and jurisdiction before changing any hold. No project licence
+  applies to upstream inputs.

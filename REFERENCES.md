@@ -105,3 +105,19 @@ On 1 January 2027 [R5.1](docs/r51-protocol.md) retained the same Belady comparis
 An external result that resembles an AMI finding is useful context, not a replication unless the question, controls and measurements justify that claim. For future reports, identify which external work was known at registration, which was found afterwards, and which was used directly. If an outside result challenges a hypothesis, register the disagreement and revisit the relevant controls rather than selectively citing agreement.
 
 Maintain this bibliography alongside the [agent instructions](AGENTS.md), [licensing rules](LICENSING.md), [third-party register](THIRD_PARTY_NOTICES.md) and [experiment procedure](docs/experiment-licensing.md). Listing a source does not grant rights to import its code, weights, datasets, artwork or text, nor does it establish endorsement of AMI by any cited author.
+
+## Round 036 · later proposed evaluation resources, 2 January 2027
+
+First documented LG4 selection at the operator's request after Round 035.
+Earlier awareness uncertain. Neither source informed the original Wortschatz.
+
+* Open English Wordnet Community. [Open English Wordnet 2026](https://github.com/globalwordnet/english-wordnet/releases/tag/2026-edition),
+  standard GWA XML. Curated lexical database derived from Princeton WordNet.
+  L-G4.7 and L-G8 candidate for sense lookup, graph masking and scaling.
+  Publisher counts and example associations are resource descriptions.
+  Missing edges carry no negative label. No local corpus result.
+* Universal Dependencies contributors. [English Web Treebank v2.17](https://github.com/UniversalDependencies/UD_English-EWT/tree/r2.17),
+  15 November 2025. Converted and manually corrected dependency treebank.
+  L-G4.8 grammatical comparator only. Text rights and privacy require
+  separate review. Dependency labels cannot verify semantic execution.
+  [Use decisions](THIRD_PARTY_NOTICES.md).

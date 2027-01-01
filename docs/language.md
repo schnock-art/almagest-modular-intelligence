@@ -1,5 +1,9 @@
 # L | Language and semantic grounding
 
+[L-G4](lg4.md) extends the private vocabulary to nested definitions,
+repair and local lessons. Its deterministic English grammar is restricted
+to generated definitions. No changes to the operational reader.
+
 [Round 035](round035.md) found that both authored readers solved every registered frame. Most slot errors involved direction. The noun-span ablation lost coverage through type rejection. Test overlapping palettes and independent wording before attributing gains to graph structure. See [operation and limitations](wort.md). Keep observed words, role hypotheses, mathematical conversion and preview authority separate.
 
 [Round 034](round034.md) separates reading a spatial word from choosing argument order. Test paired forward and inverse readings within new grammatical families before adopting any reversal heuristic. Evaluate candidate support separately from clarification success.

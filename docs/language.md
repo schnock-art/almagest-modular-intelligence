@@ -1,5 +1,10 @@
 # L | Language and semantic grounding
 
+[The Nachtblümchen](night.md) separates identifying an explanation
+within a vocabulary from testing whether the vocabulary preserves needed
+distinctions. Reader weights remain untouched. The study operates on
+structured observations and has no natural-language acquisition score.
+
 [L-G4](lg4.md) extends the private vocabulary to nested definitions,
 repair and local lessons. Its deterministic English grammar is restricted
 to generated definitions. No changes to the operational reader.

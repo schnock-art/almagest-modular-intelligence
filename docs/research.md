@@ -1,5 +1,9 @@
 # Research roadmap and experiments
 
+[L-G4.9](night.md) tests adequacy monitoring after the Round 036 early
+commitment failure. Provisional sequence with continuous L-G8 accounting
+is L-G4.9 → L5D → L-G5 → K4.2 → L6 → X2. Require separate registrations.
+
 [Round 036](lg4-protocol.md) opens L-G4.1–8 with continuous L-G8 accounting.
 Await [operator execution](lg4.md) before deciding whether selective repair
 or teaching warrants integration. Preserve the [Smoke counterexample](round036.md)
@@ -252,6 +256,17 @@ A transferable capability should identify its version independently of its host 
 ### Revising a transmitted lesson
 
 **K4.1 · Knowledge revision and epistemic accountability (proposed).** Extend K4 ecological adaptation with [the correction contract](architecture.md#revising-a-transmitted-lesson). Coordinate local decisions with S3 and dependency tracking with R6.
+
+**K4.2 · Adaptive teaching and recipient modelling (proposed).**
+Can knowledge improve after the disappearance of its original teacher?
+Can an intelligence establish what another intelligence does not yet understand?
+Can a teacher discover deficiencies in its own knowledge while investigating
+the knowledge of a student? Can AMI construct and revise a bounded model of
+a recipient's knowledge, misconceptions, missing prerequisites and uncertainty
+to improve teaching? Compare local tests and a fixed lesson against adaptive
+selection. Keep conjectures about another student revisable and separate
+from that student's own evidence. P11 in Round 037 only tests a removed
+teacher with a shared feature layout.
 
 > **The ability to transmit knowledge should be accompanied by the ability to communicate evidence that challenges it.**
 

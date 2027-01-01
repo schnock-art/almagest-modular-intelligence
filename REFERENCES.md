@@ -121,3 +121,11 @@ Earlier awareness uncertain. Neither source informed the original Wortschatz.
   L-G4.8 grammatical comparator only. Text rights and privacy require
   separate review. Dependency labels cannot verify semantic execution.
   [Use decisions](THIRD_PARTY_NOTICES.md).
+
+## Round 037 · L-G4.9
+
+Subsequent use of the [Round 036 resources](docs/round037.md) for a
+read-only negative control. Open English Wordnet 2026 remains one curated
+source. An alternate path can establish an ancestor but does not certify
+a missing direct edge. No independent lexical comparator introduced.
+See the [architectural census](docs/night.md) for internal precedents.

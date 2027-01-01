@@ -1,5 +1,9 @@
 # AMI bibliography and intellectual provenance
 
+## L5B.1 · 1 January 2027
+
+Najoung Kim and Tal Linzen (2020), [COGS: A Compositional Generalization Challenge Based on Semantic Interpretation](https://aclanthology.org/2020.emnlp-main.731/), EMNLP. Peer-reviewed benchmark research. First documented check after b22a9f7. Related to L5B.1g and prospective L5C split design. Our omitted slot combinations exercise a much narrower space. No COGS data, code or results imported, no reproduction or implied reuse rights.
+
 ## L5/1 · 1 January 2027
 
 Kilian Weinberger, Anirban Dasgupta, Josh Attenberg, John Langford and Alex Smola. [Feature Hashing for Large Scale Multitask Learning](https://arxiv.org/abs/0902.2206v5), 2009, revised 2010. Research preprint, related method. First documented check after the L5B linear baseline was implemented at 1984fd8. The unsigned character and scene buckets here can collide. No transfer of theoretical guarantees, experimental results or source code. The immediate design motivation was the internal B3.2 goal-supply control and the L4A rewrite, as recorded in the [census](docs/l5a-protocol.md).

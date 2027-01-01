@@ -1,5 +1,9 @@
 # Architecture and port contracts
 
+## Perspective and argument order
+
+In [L5C](iris.md), preserve the target, anchor, expressed relation and predicted argument order before deriving a canonical goal. For example, the anchor being right of a candidate puts the candidate left of the anchor in the same frame. This algebra is supplied. Recognising which participant occupies which role is a separate linguistic problem. An inverse requires a declared relation and compatible observations. Do not infer that every transformation is invertible or that reconstructing an argument grants permission.
+
 ## Consequences of interpretation
 
 > The tolerance permitted for an interpretation should depend on the consequences of interpreting it incorrectly.

@@ -1,5 +1,9 @@
 # Third-party notices and dataset register
 
+## L5C/1 · 1 January 2027
+
+[Registration](docs/iris-protocol.md) and [engineering review](docs/iris.md). Original synthetic training and model-authored evaluation templates, previously installed NumPy and O1 renderer under the L5/1 notices. No third-party corpus, external weights, dependency redistribution, teaching or licence transfer.
+
 ## L5B.1 · 1 January 2027
 
 [Input decisions](docs/rose-protocol.md) and [engineering review](docs/rose.md). Local reuse of original L5 synthetic evidence and frozen weights. Same M4 NumPy and O1 rendering dependencies as L5/1. Only original procedural training data for new models. No external benchmark material, dependency redistribution, model publication or teaching.

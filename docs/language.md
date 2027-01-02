@@ -1,5 +1,23 @@
 # L | Language and semantic grounding
 
+## Round 041
+
+L5D.1 investigates how a pending question helps interpret an unfamiliar
+reply. Compare named and ordinal answers, alternatives outside the offered
+set, corrections, refusal and withdrawal. Test how well each mechanism
+recovers the intended meaning before ranking it. Then compare question
+policies with identical alternatives and different remaining budgets.
+
+Separate supplied alternatives, naturally missed meanings and deliberately
+withheld candidates. Track exact identification, useful shared consequences,
+wrong commitments, abstention and interaction cost. Reserve fresh independent
+language before development. Report any gap in eligible evidence explicitly.
+
+See the [architectural principles](architecture.md#choosing-questions-and-checking-candidate-coverage)
+and [research sequence](research.md#research-sequence-after-round-040).
+
+## Earlier language studies
+
 [L5D](l5d.md) connects a bounded speaker journal to LG4 lexical
 repair and I66 disagreement. Compare supplied and discovered alternatives
 separately. The studio has no execution authority.

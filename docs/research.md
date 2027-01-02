@@ -1,14 +1,29 @@
 # Research roadmap and experiments
 
-[L5D/1](l5d.md) separates linguistic candidate discovery, question
-selection and delayed state recovery. Keep independent author forecasts
-open until eligible evidence exists.
+## Research sequence after Round 040
 
-[L-G4.9](night.md) tests adequacy monitoring after the Round 036 early
-commitment failure. Provisional sequence with continuous L-G8 accounting
-is L-G4.9 → [I6.1–4](imagination.md#i6-counterfactual-investigation) →
-I6.6 cumulative revision with a matched I6.5 follow-up control → L5D →
-L-G5 → K4.2 → L6 → X2. Require separate registrations.
+| Order | Campaign | Objective |
+| --- | --- | --- |
+| 1 | [L5D.1](language.md#round-041) | Contextual candidate discovery, adequacy and clarification |
+| 2 | L-G5 | Acquisition of reusable grammatical procedures |
+| 3 | L5E, if appropriate | Specialised linguistic learning and consolidation |
+| 4 | R5.2 | Reversible representation and anticipatory retention |
+| 5 | K4.2 | Adaptive teaching |
+| 6 | A4.6 | Compilation and procedural consolidation |
+| 7 | L6 | Native typed and latent linguistic interfaces |
+| 8 | X2 | Integrated examination |
+
+Reassess L5E after L5D.1 and L-G5 identify which linguistic gaps remain.
+Keep separate registrations and continuous L-G8 cost accounting.
+Earlier sequences below record historical decisions.
+
+## Earlier campaigns
+
+[Round 040](l5d-results.md) separates candidate discovery, question choice
+and delayed state recovery. Keep unavailable forecasts open until eligible
+independent evidence exists. [L-G4.9](night.md) followed Round 036 with
+adequacy monitoring. [I6](imagination.md#i6-counterfactual-investigation)
+extended investigation to experiments and cumulative revision.
 
 [Round 038](i6-results.md) passed H1, H4 and H5 on both panels.
 Investigate ambiguity after a first witness and the trade-off between

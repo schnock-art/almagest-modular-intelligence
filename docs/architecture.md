@@ -1,5 +1,26 @@
 # Architecture and port contracts
 
+## Choosing the simplest adequate mechanism
+
+> An intelligence should be able to employ the simplest adequate mechanism it possesses, including mechanisms whose operation requires little ongoing intelligence.
+
+First establish what the task requires. A candidate must preserve the
+intended meaning, uncertainty, evidence and permissions that matter for
+the decision. Compare eligible mechanisms on the same inputs and measure
+the cost of selection, preparation, execution, validation and later revision
+over the expected workload.
+
+Use an established procedure, lookup, compiler or conventional algorithm
+when it meets those requirements economically. Prefer the simpler option
+when measured differences are immaterial. A more elaborate selector must
+justify its own cost against a strong fixed alternative. Retain the evidence
+needed to reconsider the choice when requirements or conditions change.
+
+For example, [Round 039](i66-results.md) found that conventional disagreement
+testing recovered more explanations than the adaptive portfolio. In dialogue,
+compare a direct clarification with a planned sequence and check that both
+respect corrections, protected requirements and withdrawal.
+
 ## Confidence and conceptual adequacy
 
 Confidence in an explanation should remain distinguishable from confidence in the adequacy of the concepts available to construct it.

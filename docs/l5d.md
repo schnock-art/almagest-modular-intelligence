@@ -1,5 +1,8 @@
 # Round 040 · The Garden We Imagined Together
 
+[Comprehensive results](l5d-results.md) supersede the launch status below.
+Both panels are sealed and retired. Use Audit or Analyze for review.
+
 [Registration and architectural census](l5d-protocol.md) · [Development lock](l5d-lock.json)
 · [Reader](../experiments/l5d.py) · [Procedural speakers](../experiments/l5d_panel.py)
 

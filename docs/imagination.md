@@ -23,9 +23,30 @@ The [engineering review](round038.md) records an encounter bottleneck,
 a direct-case tie and a failed higher-order search. Keep the protected
 comparison separate.
 
-Reserve I6.5 for the economics of stopping and I6.6 for cumulative revision
-across generations in coordination with K4.2. The broader I6 comparison
+I6.5 studies follow-up discrimination and the economics of stopping.
+I6.6 studies cumulative revision across generations in coordination with
+K4.2. Give matched students the same first contradiction to isolate the
+contribution of inherited explanations, evidence and follow-up choices.
+Compare a chain of successors with one persistent learner at equal total
+cost. Keep the full I6.5 and K4.2 questions separately testable. The broader I6 comparison
 of learned predictors with explicit simulation remains open.
+
+## Learning through play
+
+Future I/K study. Give two Nodians the rules, legal moves and terminal
+outcomes of a small finite game. Let each learn through local play.
+Freeze both at intervals and test against earlier selves, fixed opponents
+and unfamiliar opponents from independent runs. Swap sides and vary
+starting positions. Compare to frozen players with identical search
+budgets. Remove retained state to check whether gains survive only through
+search. For small games, use an independent solver for evaluation only.
+
+Consider chess once the small-game controls work. Keep opening books,
+human game histories, engine scores, handcrafted strategy and pretraining
+out of the rules-only condition. Document any supplied representation,
+search procedure and learning bias. Track decisions, outcomes and compute
+per game so a student can replay a turning point and test another move.
+This proposal carries no claim of demonstrated game learning.
 
 ## Prior investigations
 

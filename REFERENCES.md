@@ -140,3 +140,11 @@ awareness unknown. The brief already requested pairwise and higher-order
 testing. AMI uses original truncated polynomial designs. No NIST software,
 coverage certificate or replication of empirical results. A short prefix
 can miss interactions even if a complete array would cover them.
+
+## Learning through play · 2 January 2027
+
+Project discussion following Round 038. Schnock proposed giving two
+Nodians the rules of chess and observing what they learn through play.
+This is a [future I/K benchmark idea](docs/imagination.md#learning-through-play).
+No chess engine, game records, external implementation or results were
+used in this proposal.

@@ -43,6 +43,30 @@ Keep the original lesson, its provenance and subsequent challenges
 distinguishable. A recipient can suspend a claim, test a revision and
 restore an earlier version without altering the historical record.
 
+## Designing informative experiments
+
+Three principles guide how AMI should choose and evaluate experiments.
+[Round 038](i6-results.md) motivates them within controlled environments.
+
+> The capacity to change the conditions under which reality is observed may be as consequential as the capacity to reason about those observations.
+
+Compare passive observation, random valid interventions and deliberate
+selection separately. Record which conditions the investigator could
+change and what each intervention cost.
+
+> The usefulness of a predictive model depends partly on whether its errors conceal the experiences most capable of correcting it.
+
+At equal average accuracy, check which experiments each predictor excludes.
+Keep an independent observation channel and record missed opportunities
+to see a contradiction.
+
+> The discovery that an explanation is wrong creates an opportunity to learn. The ability to distinguish between its possible replacements determines what can be learned from that opportunity.
+
+Record encounter, recognition, proposed revision and independent validation
+separately. Give competing investigators the same initial contradiction
+when comparing their follow-up choices. Preserve alternatives that remain
+indistinguishable under the permitted observations.
+
 ## Local lexical lessons
 
 [L-G4](lg4.md) separates form lookup, candidate concept IDs, versioned

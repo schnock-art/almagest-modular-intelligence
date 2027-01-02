@@ -1,5 +1,11 @@
 # L | Language and semantic grounding
 
+## From dialogue to a curriculum
+
+[B2.3](b23.md) prepares private, meaning-first lesson candidates. Use a
+separate [L5D.2 examination](curriculum.md#independent-examination) before
+L-G5. Keep generator identity, label reliability and learner exposure separate.
+
 ## Round 041
 
 L5D.1 investigates how a pending question helps interpret an unfamiliar

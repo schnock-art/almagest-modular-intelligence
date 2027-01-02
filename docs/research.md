@@ -2,9 +2,14 @@
 
 ## Research sequence after Round 040
 
+After [Round 041](l5d1-results.md), use the [school curriculum](curriculum.md)
+to compare different educational histories. Register B2.3 collection and
+L5D.2 evaluation separately. Retain earlier forecast gaps.
+
 | Order | Campaign | Objective |
 | --- | --- | --- |
-| 1 | [L5D.1](language.md#round-041) | Contextual candidate discovery, adequacy and clarification |
+| 1a | [B2.3](b23.md) | Qualify linguistic collections and measure usable variation |
+| 1b | [L5D.2](curriculum.md#independent-examination) | Independent generalisation and counterbalanced clarification |
 | 2 | L-G5 | Acquisition of reusable grammatical procedures |
 | 3 | L5E, if appropriate | Specialised linguistic learning and consolidation |
 | 4 | R5.2 | Reversible representation and anticipatory retention |

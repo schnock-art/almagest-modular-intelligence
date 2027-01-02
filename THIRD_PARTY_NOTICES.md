@@ -1,5 +1,12 @@
 # Third-party notices and dataset register
 
+## B2.3 school use · 2 January 2027
+
+For new studies the [purpose register](docs/external-language.md#school-use-addendum)
+supersedes the earlier evaluation-only defaults below only for the listed
+uses after their conditions are met. Preserve all earlier study restrictions.
+[Candidate generation](docs/b23.md) uses original prompts only.
+
 ## Wort/1 ? 2 January 2027
 
 [Scope](docs/wort-protocol.md), [engineering use](docs/wort.md) and [Study review](docs/round035.md). Original local synthetic controls, user-supplied concept, historical AMI weights and existing L5/1 NumPy installation only. No new external dataset, model, dependency redistribution or operational teaching.

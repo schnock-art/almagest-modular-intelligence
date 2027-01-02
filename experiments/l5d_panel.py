@@ -13,8 +13,9 @@ from lg4 import require
 
 def history(r, n, held=False):
     a, b = r.sample(COLOURS, 2)
-    rows = [("A", f"i want {a}", ("want", a))]
-    for t in range(1, n - 1):
+    first = r.randrange(n - 2) if n > 2 else 0
+    rows = []
+    for t in range(n - 1):
         x = r.choice(COLOURS)
         side = r.choice(["left", "right"])
         unit = r.choice(["cm", "mm"])
@@ -31,7 +32,9 @@ def history(r, n, held=False):
                 (f"i generally prefer {x}", ("prefer", x)),
             ]
         )
-        if t == n // 2:
+        if t == first:
+            who, text, goal = "A", f"i want {a}", ("want", a)
+        elif t == (first + n) // 2:
             who, text, goal = "A", f"i now want {b}", ("want", b)
         if held and r.random() < 0.25:
             text = r.choice(
@@ -39,7 +42,7 @@ def history(r, n, held=False):
                     "please " + text,
                     text + " pls",
                     text.upper(),
-                    f"it is {b} that i want"
+                    f"it is {goal[1]} that i want"
                     if goal[0] == "want"
                     else text + " if possible",
                 ]
@@ -162,9 +165,13 @@ def clarify(r, scores):
     for axis in range(4):
         outcomes = {x >> axis & 1 for x in pool}
         ask = len(outcomes) > 1
-        result = (target >> axis & 1) if ask else next(iter(outcomes))
-        require(result == target >> axis & 1)
-        scores[f"unnecessary{axis}"] = int(not ask)
+        expected = target >> axis & 1
+        reply = read("yes" if expected else "no")
+        always = int(reply == ("reply", "yes"))
+        result = always if ask else next(iter(outcomes))
+        require(result == always == expected)
+        scores[f"unnecessary{axis}"] = int(len(outcomes) == 1)
+        scores[f"avoidable{axis}"] = int(ask and len(outcomes) == 1)
 
 
 def lexical(r, seed, scores):
@@ -262,7 +269,89 @@ def block(seed, i):
     r = Random(seed)
     scores = {}
     longitudinal(r, i, scores)
-    clarify(r, scores)
+    clarify(Random(f"clarify/{seed}"), scores)
     lexical(r, seed, scores)
     revision(r, scores)
+    diagnostic(Random(f"future/{seed}"), scores)
     return scores
+
+
+def diagnostic(r, scores):
+    # The request is sampled after the prefix. Retention cannot see which
+    # speaker or evidence type will matter.
+    s = Session()
+    selected = Session()
+    expected = {}
+    for who in "AB":
+        a, b, c = r.sample(COLOURS, 3)
+        expected[who, "original"] = a
+        expected[who, "observation"] = b
+        for text in (
+            "i want " + a,
+            "i observed " + b,
+            "i meant " + c,
+            "i now want " + c,
+            "she said it should be " + a,
+            "what if it were " + a,
+            "i think it was " + c,
+        ):
+            s.say(text, who)
+            if read(text)[0] == "want":
+                selected.say(text, who)
+    who, key = r.choice(list(expected))
+    query = (
+        "what colour did i originally ask for"
+        if key == "original"
+        else "what did i last observe"
+    )
+    for mode, store in (("hybrid", s), ("intentOnly", selected)):
+        scores["future." + mode] = int(
+            store.say(query, who) == ("ask", expected[who, key])
+        )
+    s.say("only change the bottom row to red")
+    s.say("only change the left flower in the bottom row to blue")
+    s.say("you may prepare but do not save")
+    v = s.voices["A"]
+    scores["nested"] = int(
+        v.get("bottom") == "red"
+        and v.get("bottom.left") == "blue"
+        and v.get("permission") == "prepare only"
+    )
+    # One surface name, independent senses and a revision that must not
+    # propagate across voices. A one-copy group acts as a local synonym.
+    for who, n in zip("AB", (4, 6)):
+        s.say(f"sun means a blue {n} petal flower", who)
+        s.say("star means 1 sun", who)
+    s.say("sun means a red 8 petal flower")
+    scores["speakerWords"] = int(
+        [s.say("count petals in star", w)[1] for w in "AB"] == [8, 6]
+    )
+    # Preference forms only after comparing offered colours. The policy
+    # ranks the available options and can revise on a new offer.
+    rank = list(COLOURS)
+    r.shuffle(rank)
+    a, b, c = r.sample(COLOURS, 3)
+    session = Session()
+
+    def offer(x, y):
+        session.say(f"i want {x} or {y}")
+        session.say("yes" if rank.index(x) < rank.index(y) else "no")
+        return session.voices["A"].get("want")
+
+    initial = offer(a, b)
+    final = offer(initial, c)
+    scores["changedAfterOffer"] = int(initial != final)
+    scores["converged"] = int(final == next(x for x in rank if x in (a, b, c)))
+    # Literal versus edited, including interrupted, passive and informal forms.
+    probes = [
+        ("i want " + a + " no " + b, ("want", b)),
+        ("i i want " + a, ("want", a)),
+        ("i want uh " + a, ("want", a)),
+        ("the iris is to the right of the rose", ("relation", "left")),
+        ("blue pls", ("want", "blue")),
+        ("i wnat " + b, ("want", b)),
+        ("i prefer " + a, ("prefer", a)),
+        ("i want " + a + " instead", ("want", a)),
+    ]
+    scores["variation"] = mean(read(q) == goal for q, goal in probes)
+    scores["variationOpen"] = mean(read(q)[0] == "unsupported" for q, _ in probes)

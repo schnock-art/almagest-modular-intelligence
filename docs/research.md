@@ -1,5 +1,9 @@
 # Research roadmap and experiments
 
+[L5D/1](l5d.md) separates linguistic candidate discovery, question
+selection and delayed state recovery. Keep independent author forecasts
+open until eligible evidence exists.
+
 [L-G4.9](night.md) tests adequacy monitoring after the Round 036 early
 commitment failure. Provisional sequence with continuous L-G8 accounting
 is L-G4.9 → [I6.1–4](imagination.md#i6-counterfactual-investigation) →

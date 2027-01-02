@@ -1,5 +1,9 @@
 # Almagest Modular Intelligence
 
+[Round 040 · The Garden We Imagined Together](docs/l5d.md) adds a
+local dialogue studio and a registered conversational study. Smoke
+passed. Protected evaluation awaits operator launch.
+
 [Round 039 | The Garden of Many Lifetimes](docs/i66-results.md) completed
 both panels. At generation 16, rich inheritance matched persistent
 learning. Conventional disagreement beat adaptive search.

@@ -1,8 +1,9 @@
 # Almagest Modular Intelligence
 
-[Round 041 · The Question Before the Answer](docs/l5d1.md) adds an
-experimental reply studio and a registered contextual discovery study.
-Smoke passed. Protected evaluation awaits operator launch.
+[Round 041 · The Question Before the Answer](docs/l5d1-results.md)
+completed both panels. With one question left, prioritising exact recovery
+improved identification but increased wrong commitments and reduced
+current-task completion compared with balanced splitting. [Studio](docs/l5d1.md).
 
 [Round 040 · The Garden We Imagined Together](docs/l5d-results.md)
 completed both panels. Disagreement beat a fixed question, while random

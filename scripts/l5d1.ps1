@@ -13,7 +13,7 @@ try {
  if ($Mode -in 'Gallery','Studio') {
    & $python experiments/l5d1_gallery.py $Mode
  } else {
-   & $python experiments/l5d1_run.py $Mode $Profile
+   & $python experiments/run_round041.py $Mode $Profile
  }
  if ($LASTEXITCODE) {throw "L5D.1 $Mode failed"}
 } finally {Pop-Location}

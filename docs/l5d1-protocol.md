@@ -83,3 +83,49 @@ descriptive only for Smoke/Standard. Require both panels clear threshold.
 For differences entirely inside ±.02 call practical equivalence, below
 −.02 inferior, upper below threshold unsupported, overlap inconclusive.
 Keep unavailable distinct. No cross-author inference from these intervals.
+
+## Implementation specifications before Smoke
+
+Validation-only refinement following a one-seed development check.
+Exclude the tested typed method from its own H1 comparator. Include
+slot, dictionary and trigram Jaccard retrieval over the training lexicon,
+in that order. F11 adds typed and spelling readers before retrieval.
+H1 uses the structural wrapper trial per block. Different panel wrapper
+banks share roots. F04 tests positional binding of newly supplied node
+or destination names, with no evidence of learned definitions.
+
+Candidate universe ten operations. Hashed character 2–4 grams with
+role, arity and prior availability feed a softmax classifier trained by
+five shuffled passes. Compare 10k, 100k and 1M weights in order on 512
+rows, plus 128-row and narrow-lexicon controls at 100k. A five-label
+direct slot-mask head at 100k excludes nonnumeric larger examples.
+It uses the same supplied frame to materialise arguments. No standalone
+language reference. No claim that mask selection is free generation.
+Each learned hybrid first accepts a deterministic parse, otherwise the
+first bindable ranked operation. Also report raw, stricter validation,
+retrieval-assisted and supplied controls. Repeated surface forms and
+equivalent bindings make operation recall distinct from edit equality.
+
+F05 injects a single incorrect top proposal in each of binding, filtering,
+scope, negation and open-choice conditions. Compare always accepting that
+proposal with independent re-parsing against the same frame. Gate on
+three F01 proposals. F06 uses a correct novel named proposal. This is a
+diagnostic consistency test with known proposals, not prevalence estimation.
+The invisible pair shares every observable. F10 counts any non-withdrawal
+proposal on the fixed unsafe probes. A refusal-only mechanism earns no F01.
+Noise proxy transformations can collide with clean text.
+
+Clarification samples 3–10 distinct four-bit hypotheses. Questions reveal
+one varying bit, cost one or two, objective bit zero. Public prior weights
+1,1,2,4 sampled uniformly with replacement. Independent 15% missing truth,
+8% initial refusal, survival 1/.95/.8 per cost unit, ambiguity and bit
+flip each zero or .1. Paired shocks by turn. Termination before observation,
+ambiguity consumes a turn. Immediate maximises surviving singleton mass
+then entropy. Budget uses immediate on last turn and I6.6 split otherwise.
+DP maximises unnormalised surviving singleton mass by backward induction,
+exact only on complete truthful unambiguous eligible trials. Short uses
+two turns. Both ignore noise and missing truth elsewhere. No oracle.
+Random valid, fixed first varying, weighted gain, immediate, task-first
+and gain per cost complement split. Count unresolved alternatives and
+wrong singleton separately. Timings include Python overhead and warm
+DP cache across budgets. No matched economic conclusion.

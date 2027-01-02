@@ -1,5 +1,9 @@
 # L | Language and semantic grounding
 
+[L5D](l5d.md) connects a bounded speaker journal to LG4 lexical
+repair and I66 disagreement. Compare supplied and discovered alternatives
+separately. The studio has no execution authority.
+
 [The Nachtblümchen](night.md) separates identifying an explanation
 within a vocabulary from testing whether the vocabulary preserves needed
 distinctions. Reader weights remain untouched. The study operates on

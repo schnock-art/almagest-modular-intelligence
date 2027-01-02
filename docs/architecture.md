@@ -21,7 +21,23 @@ testing recovered more explanations than the adaptive portfolio. In dialogue,
 compare a direct clarification with a planned sequence and check that both
 respect corrections, protected requirements and withdrawal.
 
+## Curriculum as an architectural component
+
+A curriculum describes the experiences available to a learner, their order,
+the capabilities already supplied and the evidence required for advancement.
+Version it independently of the learner. Record which lesson, example and
+feedback changed a capability. Keep examination answers outside the teaching
+channel. The [first school curriculum](curriculum.md) tests whether an
+existing mathematical operation can acquire an unfamiliar linguistic use.
+
 ## Choosing questions and checking candidate coverage
+
+> When several questions are equally informative about the world, prefer the question whose answer is most useful to the task at hand.
+
+Test this proposed tie-breaker with equal costs and permissions. Shuffle
+the objective, alternatives and question order independently. [Round 041](l5d1-results.md)
+placed the objective first, so a fixed ordering could reproduce an apparent
+planning benefit.
 
 > The best question depends on how much opportunity remains to ask another question.
 

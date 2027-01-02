@@ -148,3 +148,11 @@ Nodians the rules of chess and observing what they learn through play.
 This is a [future I/K benchmark idea](docs/imagination.md#learning-through-play).
 No chess engine, game records, external implementation or results were
 used in this proposal.
+
+## B2.3 school curriculum · 2 January 2027
+
+Schnock proposed testing letters before words and addition and subtraction
+before multiplication after [Round 041](docs/l5d1-results.md). This is a
+prospective AMI design hypothesis. The [source register](docs/external-language.md)
+records the existing external corpora and model terms. The first pilot uses
+original prompts only. No human developmental claim follows.

@@ -21,6 +21,31 @@ testing recovered more explanations than the adaptive portfolio. In dialogue,
 compare a direct clarification with a planned sequence and check that both
 respect corrections, protected requirements and withdrawal.
 
+## Choosing questions and checking candidate coverage
+
+> The best question depends on how much opportunity remains to ask another question.
+
+With four equally plausible meanings and one reliable binary reply left,
+a two–two split leaves ambiguity either way. A one–three split can identify
+one meaning outright. With two replies, a balanced first question can
+resolve all four if the next question can separate either remaining pair.
+Record the remaining budget and whether the objective requires a unique
+meaning or only an agreed consequence.
+
+> The value of an observation depends partly on the opportunities that remain to act upon the information it provides.
+
+Consider which decisions are still open, when the answer will arrive and
+whether a later task can use it. Include the cost of asking and respect
+withdrawal even when another observation would be informative.
+
+> Confidence in selecting an interpretation must remain distinguishable from confidence that the intended meaning was among the interpretations considered.
+
+Record the alternatives examined, evidence for coverage and unresolved
+requirements separately from the chosen interpretation. A unique survivor
+may still be wrong. Allow a speaker to reject every option, supply a new
+one or end the exchange. [Round 040](l5d-results.md) motivates testing
+candidate discovery separately from question choice.
+
 ## Confidence and conceptual adequacy
 
 Confidence in an explanation should remain distinguishable from confidence in the adequacy of the concepts available to construct it.
